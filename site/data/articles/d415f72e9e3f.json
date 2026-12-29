@@ -1,0 +1,239 @@
+{
+ "id": "d415f72e9e3f",
+ "title": "Malek Spinning, Dominage Steel shares surge sans undisclosed info",
+ "url": "https://www.tbsnews.net/economy/stocks/malek-spinning-dominage-steel-shares-surge-sans-undisclosed-info-1646561",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:35:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Two listed Bangladeshi companies experienced notable increases in their share prices and trading volumes despite having no hidden information to justify the changes. Market experts advise investors to carefully evaluate fundamental financial health rather than relying solely on sudden market spikes.",
+ "words": 602,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/29/no_psi_share_surge.png",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "What was the approximate percentage increase in Dominage Steel's share price over the past 12 trading sessions?",
+   "evidence": "Dominage Steel has surged 24%.",
+   "show_evidence": true,
+   "options": [
+    "Around 30 percent",
+    "Around 19 percent",
+    "Around 24 percent",
+    "Around 15 percent"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that Dominage Steel's share price surged by 24 percent over the past 12 trading sessions.",
+   "why_wrong": [
+    "This figure is too high compared to the reported 24 percent surge.",
+    "This was the percentage increase for Malek Spinning, not Dominage Steel.",
+    "",
+    "This figure is not mentioned in relation to Dominage Steel's share price surge."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the Dhaka Stock Exchange send letters to Malek Spinning and Dominage Steel?",
+   "evidence": "The Dhaka Stock Exchange (DSE) today (29 December) sent letters to both companies seeking explanations for the unusual movements in their share prices",
+   "show_evidence": true,
+   "options": [
+    "To congratulate them on reaching record high profits",
+    "To investigate illegal foreign currency transactions",
+    "To warn them about potential bankruptcy proceedings",
+    "To seek explanations for unusual movements in their share prices"
+   ],
+   "answer": 3,
+   "explanation": "The passage clearly states that the exchange sent letters to ask for explanations regarding the unusual movements in share prices and trading activity.",
+   "why_wrong": [
+    "The text does not mention congratulating the companies on record profits.",
+    "There is no mention of investigating illegal foreign currency transactions.",
+    "The text does not discuss impending bankruptcy proceedings for either company.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the relationship between a company's higher revenue and its profitability based on Malek Spinning's results?",
+   "evidence": "its consolidated net profit declined to Tk134 crore from Tk144 crore during the same period, indicating that higher revenue did not translate into higher profitability.",
+   "show_evidence": true,
+   "options": [
+    "Lower revenue caused Malek Spinning to produce more yarn.",
+    "An increase in revenue does not automatically mean profitability will also increase.",
+    "Malek Spinning suffered a massive loss in overall revenue.",
+    "Higher revenue always guarantees higher net profit."
+   ],
+   "answer": 1,
+   "explanation": "Malek Spinning grew its revenue but experienced a decline in net profit, proving that higher revenue does not always result in higher profitability.",
+   "why_wrong": [
+    "The text does not state that lower revenue caused higher production.",
+    "",
+    "Malek Spinning's revenue actually increased, not decreased.",
+    "This is contradicted by Malek Spinning's results where revenue rose but net profit fell."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"substantial\" most closely mean as used in the phrase \"witnessed substantial trading activity\"?",
+   "evidence": "Both stocks also witnessed substantial trading activity yesterday.",
+   "show_evidence": true,
+   "options": [
+    "Temporary or brief",
+    "Considerable or large",
+    "Minor or insignificant",
+    "Illegal or fraudulent"
+   ],
+   "answer": 1,
+   "explanation": "Substantial means of considerable importance, size, or worth. Synonyms include large, significant, and considerable. Example: The company reported a substantial increase in quarterly sales.",
+   "why_wrong": [
+    "While the activity happened yesterday, substantial refers to the volume, not the duration.",
+    "",
+    "This is the exact opposite of substantial, which denotes a large amount.",
+    "The text does not imply that the trading activity was illegal."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to market insiders, what should investors evaluate alongside share price movements?",
+   "evidence": "investors should assess share price movements alongside earnings, profitability, cash flow, net asset value and trading patterns.",
+   "show_evidence": true,
+   "options": [
+    "Only the daily weather conditions and market rumors",
+    "Government tax policies and international exchange rates",
+    "Earnings, profitability, cash flow, net asset value and trading patterns",
+    "Social media popularity and CEO interviews"
+   ],
+   "answer": 2,
+   "explanation": "The text directly advises checking earnings, profitability, cash flow, net asset value, and trading patterns instead of just looking at share price movements.",
+   "why_wrong": [
+    "Market insiders do not suggest relying on weather or rumors.",
+    "Tax policies and exchange rates are not listed by the insiders in this context.",
+    "",
+    "Social media and CEO interviews are not mentioned as metrics to assess."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What type of products does Malek Spinning Mills primarily manufacture and export?",
+   "evidence": "The company primarily manufactures and exports yarn of different counts.",
+   "show_evidence": true,
+   "options": [
+    "Pharmaceutical products",
+    "Ready-made garments and cotton",
+    "Pre-engineered steel buildings",
+    "Yarn of different counts"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly mentions that Malek Spinning primarily manufactures and exports yarn of different counts.",
+   "why_wrong": [
+    "Pharmaceuticals are listed as projects built by Dominage Steel, not products made by Malek Spinning.",
+    "While it is in the textile sector, the text specifies it manufactures yarn.",
+    "Pre-engineered steel buildings are produced by Dominage Steel, not Malek Spinning.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "surge",
+   "pronunciation": "/sɜːrdʒ/",
+   "meaning": "A sudden and great increase",
+   "bengali": "হঠাৎ বৃদ্ধি",
+   "synonyms": [
+    "jump",
+    "spike",
+    "rise"
+   ],
+   "antonyms": [
+    "drop",
+    "fall",
+    "decline"
+   ],
+   "example": "There was a sudden surge in electricity demand during the heatwave.",
+   "original": ""
+  },
+  {
+   "word": "consolidated",
+   "pronunciation": "/kənˈsɒlɪdeɪtɪd/",
+   "meaning": "Combined into a single unit or total",
+   "bengali": "সম্বিৎ",
+   "synonyms": [
+    "combined",
+    "merged",
+    "unified"
+   ],
+   "antonyms": [
+    "separated",
+    "divided",
+    "unconsolidated"
+   ],
+   "example": "The consolidated financial report includes data from all subsidiary companies.",
+   "original": "In FY26, the company's consolidated revenue stood at Tk2,430 crore, compared with Tk2,287 crore in the previous year."
+  },
+  {
+   "word": "profitability",
+   "pronunciation": "/ˌprɒfɪtəˈbɪləti/",
+   "meaning": "The state or financial benefit of yielding a profit",
+   "bengali": "লাভজনকতা",
+   "synonyms": [
+    "gainfulness",
+    "lucrativeness"
+   ],
+   "antonyms": [
+    "unprofitability",
+    "loss"
+   ],
+   "example": "The new management strategy aimed to improve the overall profitability of the factory.",
+   "original": "indicating that higher revenue did not translate into higher profitability."
+  },
+  {
+   "word": "turnover",
+   "pronunciation": "/ˈtɜːrnˌoʊvər/",
+   "meaning": "The total amount of goods sold or shares traded in a particular period",
+   "bengali": "টার্নওভার / কোঁচের পরিমাণ",
+   "synonyms": [
+    "trading volume",
+    "sales volume"
+   ],
+   "antonyms": [
+    "stagnation"
+   ],
+   "example": "The stock market experienced a high daily turnover yesterday.",
+   "original": "Dominage Steel recorded a turnover of around 3.416 million shares worth Tk34.87 crore."
+  },
+  {
+   "word": "substantial",
+   "pronunciation": "/səbˈstænʃəl/",
+   "meaning": "Of considerable importance, size, or worth",
+   "bengali": "যেঢ়ে বা তাৎপর্যপূর্ণ",
+   "synonyms": [
+    "considerable",
+    "significant",
+    "large"
+   ],
+   "antonyms": [
+    "insignificant",
+    "slight",
+    "minor"
+   ],
+   "example": "She made a substantial contribution to the charity fund.",
+   "original": "Both stocks also witnessed substantial trading activity yesterday."
+  },
+  {
+   "word": "fundamental",
+   "pronunciation": "/ˌfʌndəˈmentl/",
+   "meaning": "Forming a necessary base or core; of central importance",
+   "bengali": "মৌলিক",
+   "synonyms": [
+    "basic",
+    "primary",
+    "essential"
+   ],
+   "antonyms": [
+    "secondary",
+    "incidental"
+   ],
+   "example": "Understanding math is fundamental to learning advanced economics.",
+   "original": "Market insiders say a rise in a company's share price does not necessarily indicate an improvement in its business performance or financial fundamentals."
+  }
+ ]
+}

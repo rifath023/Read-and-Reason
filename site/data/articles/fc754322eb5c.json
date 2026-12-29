@@ -1,0 +1,224 @@
+{
+ "id": "fc754322eb5c",
+ "title": "2 former MPs sued over attack on Fatikchhari police station; 11 held",
+ "url": "https://www.tbsnews.net/bangladesh/2-former-mps-sued-over-attack-fatikchhari-police-station-11-held-1646546",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2026-12-29T21:40:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Following recent political violence and a police station attack in Fatikchhari, authorities have filed a major case against thousands of individuals, including two former members of parliament. Police have already arrested several suspects and are utilizing video evidence to identify other participants in the unrest.",
+ "words": 322,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/27/image-428779-1790493006.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did tension and violence initially break out in Fatikchhari upazila?",
+   "evidence": "tension and violence erupted in different areas of Fatikchhari upazila on Monday, centring on the blockade programme announced by the activity-banned Awami League.",
+   "show_evidence": true,
+   "options": [
+    "Because of a sudden natural disaster affecting the regional highway",
+    "Centring on the blockade programme announced by the activity-banned Awami League",
+    "Due to a local sports tournament causing massive traffic jams",
+    "Because police officers raided private residences without any warning"
+   ],
+   "answer": 1,
+   "explanation": "The passage explicitly states that the unrest centered around the blockade program announced by the banned party.",
+   "why_wrong": [
+    "The text attributes the chaos to political blockades, not a natural disaster.",
+    "",
+    "Sports tournaments are not mentioned anywhere in the source text.",
+    "Police raids are not the stated cause of the initial tension and violence."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What method do authorities plan to use to identify the culprits of the attack?",
+   "evidence": "He said those involved in the attack would be identified through an examination of the footage and evidence",
+   "show_evidence": true,
+   "options": [
+    "Asking local politicians to voluntarily name every attacker",
+    "Relying solely on anonymous phone calls from distant cities",
+    "Examining video footage and other gathered evidence",
+    "Waiting for the suspects to surrender at the police station"
+   ],
+   "answer": 2,
+   "explanation": "The Superintendent of Police explicitly stated that video footage and evidence are being collected to identify those involved.",
+   "why_wrong": [
+    "Voluntary naming by politicians is not stated in the passage.",
+    "Anonymous phone calls are not mentioned as the identification method.",
+    "",
+    "Waiting for surrender is not mentioned as the primary strategy."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'disrupting' mean in the context of traffic flow?",
+   "evidence": "Blockade supporters obstructed several points of the Chattogram-Khagrachhari regional highway from the morning, disrupting traffic",
+   "show_evidence": true,
+   "options": [
+    "Cleaning up debris after a storm",
+    "Interrupting or blocking the normal flow",
+    "Repairing damaged roads and bridges",
+    "Improving the speed of public transport"
+   ],
+   "answer": 1,
+   "explanation": "'Disrupting' means causing disorder or interruption. Synonyms: disturbing, halting. Example: The heavy rain ended up disrupting the outdoor concert.",
+   "why_wrong": [
+    "Debris cleanup is unrelated to the word meaning in this context.",
+    "",
+    "Road repairs are not what disrupting traffic refers to here.",
+    "Traffic flow was hindered, not improved."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many individuals have been arrested by the police so far in connection with the incident?",
+   "evidence": "Police have so far arrested 11 people in connection with the incident.",
+   "show_evidence": true,
+   "options": [
+    "Twenty-two people",
+    "Two hundred and fifty people",
+    "Two thousand and fifty people",
+    "Eleven people"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly mentions that police have arrested 11 people so far.",
+   "why_wrong": [
+    "22 is a random number not found in the text regarding arrests.",
+    "250 is the number of identified people in the case, not those arrested.",
+    "2,050 is part of the unnamed accused count, not the number arrested.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which political office was attacked and set on fire during the violence?",
+   "evidence": "At one stage, a group of people attacked, vandalised and set fire to the upazila BNP office in Bibirhat.",
+   "show_evidence": true,
+   "options": [
+    "The local independent candidate office",
+    "The Awami League central office",
+    "The Tarikat Federation party office",
+    "The upazila BNP office in Bibirhat"
+   ],
+   "answer": 3,
+   "explanation": "The passage notes that a group attacked and set fire to the upazila BNP office in Bibirhat.",
+   "why_wrong": [
+    "Independent candidate offices are not mentioned in the article.",
+    "The Awami League is mentioned as banned, but their office was not targeted in this manner.",
+    "The Tarikat Federation is not stated as having its office burned down.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What can be inferred about the severity of the damage inflicted on the police station?",
+   "evidence": "During the attack, three police pickup vans and five motorcycles were set ablaze, while two other pickup vans were vandalised.",
+   "show_evidence": true,
+   "options": [
+    "The damage was minimal, affecting only a single office chair.",
+    "Multiple vehicles were burned or damaged, and equipment was stolen.",
+    "No police property was touched during the entire protest.",
+    "Only civilian cars parked outside were affected by the fire."
+   ],
+   "answer": 1,
+   "explanation": "The text details multiple burned and vandalized vehicles, structural damage, and stolen items like computers and CCTV cameras, showing severe damage.",
+   "why_wrong": [
+    "The damage was extensive, not limited to a single chair.",
+    "",
+    "Police property was clearly destroyed and damaged.",
+    "Police vehicles and station property were targeted, not just civilian cars."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "blockade",
+   "pronunciation": "/blɒˈkeɪd/",
+   "meaning": "an act or means of sealing off a place to prevent goods or people from entering or leaving",
+   "bengali": "অবরোধ",
+   "synonyms": [
+    "barricade",
+    "siege",
+    "block"
+   ],
+   "antonyms": [
+    "opening",
+    "access"
+   ],
+   "example": "The political party called for a sudden blockade across major city roads.",
+   "original": "centring on the blockade programme announced by the activity-banned Awami League."
+  },
+  {
+   "word": "obstructed",
+   "pronunciation": "/əbˈstrʌktɪd/",
+   "meaning": "blocked or got in the way of; hindered",
+   "bengali": "বাধাগ্রস্ত করা",
+   "synonyms": [
+    "blocked",
+    "impeded",
+    "hindered"
+   ],
+   "antonyms": [
+    "cleared",
+    "aided",
+    "opened"
+   ],
+   "example": "A fallen tree obstructed the pathway through the park.",
+   "original": "Blockade supporters obstructed several points of the Chattogram-Khagrachhari regional highway"
+  },
+  {
+   "word": "vandalised",
+   "pronunciation": "/ˈvændəlaɪzd/",
+   "meaning": "deliberately damaged or destroyed public or private property",
+   "bengali": "ভাঙচুর করা",
+   "synonyms": [
+    "damaged",
+    "destructed",
+    "ruined"
+   ],
+   "antonyms": [
+    "repaired",
+    "protected",
+    "restored"
+   ],
+   "example": "Unknown vandals vandalised the public bus stop overnight.",
+   "original": "another group attacked Fatikchhari Police Station, vandalising different parts of the premises"
+  },
+  {
+   "word": "commuters",
+   "pronunciation": "/kəˈmjuːtərz/",
+   "meaning": "people who travel some distance to work on a regular basis",
+   "bengali": "দৈনিক যাত্রীরা",
+   "synonyms": [
+    "travelers",
+    "passengers",
+    "goers"
+   ],
+   "antonyms": [
+    "residents",
+    "locals"
+   ],
+   "example": "Daily commuters faced severe delays because of the railway strike.",
+   "original": "causing immense suffering to commuters and long-distance passengers."
+  },
+  {
+   "word": "ablaze",
+   "pronunciation": "/əˈbleɪz/",
+   "meaning": "burning fiercely; on fire",
+   "bengali": "প্রজ্বলিত / আগুনে পুড়ছে",
+   "synonyms": [
+    "burning",
+    "fiery",
+    "flaming"
+   ],
+   "antonyms": [
+    "extinguished",
+    "quenched"
+   ],
+   "example": "The old wooden shed was completely ablaze by the time firefighters arrived.",
+   "original": "three police pickup vans and five motorcycles were set ablaze"
+  }
+ ]
+}

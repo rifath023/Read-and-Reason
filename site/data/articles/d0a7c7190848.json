@@ -1,0 +1,219 @@
+{
+ "id": "d0a7c7190848",
+ "title": "Asian markets gain despite US strikes on Cuba",
+ "url": "https://www.tbsnews.net/economy/stocks/asian-markets-gain-despite-us-strikes-cuba-1646536",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:35:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Asian stock markets mostly rose despite US military strikes in Cuba and Wall Street's overnight losses. Analysts noted that investors treated the event as minor background noise, unlike Middle East conflicts that threaten global oil supplies.",
+ "words": 418,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/03/18/stocks.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "Which specific Asian index led the regional gains with a 2.4% increase?",
+   "evidence": "Taiwan's benchmark Taiex led regional gains, closing 2.4% higher.",
+   "show_evidence": true,
+   "options": [
+    "Hong Kong's Hang Seng",
+    "Japan's Nikkei 225",
+    "Taiwan's Taiex index",
+    "South Korea's Kospi"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly points out that Taiwan's benchmark Taiex led regional gains, closing 2.4% higher.",
+   "why_wrong": [
+    "Hong Kong's Hang Seng opened 0.9% higher, not 2.4%.",
+    "Japan's Nikkei 225 gained 1.4%, not 2.4%.",
+    "",
+    "South Korea's Kospi rose 1.9%, not 2.4%."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did investors treat the US military strikes on Cuba as 'geopolitical background noise'?",
+   "evidence": "investors were treating the strikes on Cuba as \"geopolitical background noise\", given the country's limited influence on global energy supplies.",
+   "show_evidence": true,
+   "options": [
+    "Because the strikes only targeted empty naval shipyards during the night.",
+    "Because Asian stock traders were completely unaware that the attacks happened.",
+    "Because Cuba has a very limited influence on global energy supplies.",
+    "Because the US president promised that no further attacks would ever occur."
+   ],
+   "answer": 2,
+   "explanation": "Analyst Tim Waterer explained that the strikes were treated as background noise specifically because of Cuba's limited influence on global energy supplies.",
+   "why_wrong": [
+    "The text does not mention empty shipyards as the reason for investor indifference.",
+    "The text notes investors were largely unfazed by the uncertainty, not unaware of it.",
+    "",
+    "Although Trump said he did not expect further attacks, the reason given for investor reaction is energy influence."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "How did India's BSE Sensex perform compared to the rest of the Asian region?",
+   "evidence": "India, however, bucked the regional trend, with the BSE Sensex falling 0.7% as of 07:00 GMT, according to Al Jazeera.",
+   "show_evidence": true,
+   "options": [
+    "It matched the exact growth rate of Taiwan's Taiex index.",
+    "It remained completely unchanged during the morning trading session.",
+    "It gained the most points out of all regional stock exchanges.",
+    "It moved in the opposite direction by falling while others rose."
+   ],
+   "answer": 3,
+   "explanation": "The article uses the phrase 'bucked the regional trend' because while other Asian markets rose, India's Sensex fell by 0.7%.",
+   "why_wrong": [
+    "It fell while Taiwan's index rose by 2.4%, so it did not match growth.",
+    "It fell by 0.7%, so it did not remain unchanged.",
+    "It fell instead of gaining the most points.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'unfazed' mean in the context of investors being unfazed by geopolitical uncertainty?",
+   "evidence": "investors appeared largely unfazed by geopolitical uncertainty following US military strikes on Cuba.",
+   "show_evidence": true,
+   "options": [
+    "Completely panicked and selling all stock holdings",
+    "Not disturbed or worried by a difficult situation",
+    "Excited and eager to start a new business venture",
+    "Unable to understand the economic data presented"
+   ],
+   "answer": 1,
+   "explanation": "Unfazed means not perturbed, worried, or upset by an event. Synonyms include calm, undisturbed, unperturbed. Example: Despite the heavy rain, the hikers remained unfazed and continued their journey.",
+   "why_wrong": [
+    "Panicked is the opposite of being unfazed.",
+    "",
+    "Excited goes beyond merely being unaffected or calm.",
+    "Understanding data is unrelated to being emotionally unaffected by news."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which US stock index is described in the text as technology-heavy?",
+   "evidence": "Wall Street's benchmark S&P 500 closed 0.2% lower on Monday, while the technology-heavy Nasdaq Composite declined 0.4%.",
+   "show_evidence": true,
+   "options": [
+    "Nasdaq Composite",
+    "Hang Seng Index",
+    "Taiex Index",
+    "BSE Sensex"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly identifies the Nasdaq Composite as technology-heavy.",
+   "why_wrong": [
+    "",
+    "Hang Seng Index belongs to Hong Kong.",
+    "Taiex is Taiwan's benchmark index.",
+    "BSE Sensex is an Indian market index, not a technology-heavy US index."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "unfazed",
+   "pronunciation": "/ʌnˈfeɪzd/",
+   "meaning": "not troubled or disturbed by something that happens",
+   "bengali": "অবিচলিত",
+   "synonyms": [
+    "undisturbed",
+    "unperturbed",
+    "calm"
+   ],
+   "antonyms": [
+    "perturbed",
+    "worried",
+    "anxious"
+   ],
+   "example": "She remained unfazed by the harsh criticism from her colleagues.",
+   "original": "investors appeared largely unfazed by geopolitical uncertainty following US military strikes on Cuba."
+  },
+  {
+   "word": "benchmark",
+   "pronunciation": "/ˈbentʃmɑːk/",
+   "meaning": "a standard or point of reference against which things may be compared",
+   "bengali": "মানদণ্ড",
+   "synonyms": [
+    "standard",
+    "gauge",
+    "criterion"
+   ],
+   "antonyms": [
+    "anomaly",
+    "outlier"
+   ],
+   "example": "This test score serves as a benchmark for student performance.",
+   "original": "Taiwan's benchmark Taiex led regional gains, closing 2.4% higher."
+  },
+  {
+   "word": "geopolitical",
+   "pronunciation": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+   "meaning": "relating to politics, especially international relations, as influenced by geographical factors",
+   "bengali": "ভূ-রাজনীতিক",
+   "synonyms": [
+    "strategic",
+    "political"
+   ],
+   "antonyms": [
+    "domestic"
+   ],
+   "example": "Geopolitical tensions often cause fluctuations in global fuel prices.",
+   "original": "investors appeared largely unfazed by geopolitical uncertainty following US military strikes on Cuba."
+  },
+  {
+   "word": "extension",
+   "pronunciation": "/ɪkˈstenʃn/",
+   "meaning": "an act or instance of making something longer or stretching it out",
+   "bengali": "মেয়াদবৃদ্ধি / বাড়ানো",
+   "synonyms": [
+    "prolongation",
+    "continuation",
+    "expansion"
+   ],
+   "antonyms": [
+    "reduction",
+    "abbreviation",
+    "termination"
+   ],
+   "example": "The company granted a one-week extension on the project deadline.",
+   "original": "He pointed to the six-month extension of the US-China trade truce through 10 July as a positive development"
+  },
+  {
+   "word": "retaliation",
+   "pronunciation": "/rɪˌtæliˈeɪʃn/",
+   "meaning": "the action of returning a military attack; counter-attack or revenge",
+   "bengali": "প্রতিশোধ / প্রতিক্রিয়া",
+   "synonyms": [
+    "revenge",
+    "reprisal",
+    "counterattack"
+   ],
+   "antonyms": [
+    "forgiveness",
+    "pardon"
+   ],
+   "example": "The country threatened military retaliation if the border was crossed again.",
+   "original": "and the possibility of Chinese retaliation over rare earths remain concerns for investors."
+  },
+  {
+   "word": "uncertainty",
+   "pronunciation": "/ʌnˈsɜːtnti/",
+   "meaning": "the state of being unsure or doubtful about something",
+   "bengali": "অনিশ্চয়তা",
+   "synonyms": [
+    "doubt",
+    "indecision",
+    "unpredictability"
+   ],
+   "antonyms": [
+    "certainty",
+    "surety"
+   ],
+   "example": "Economic uncertainty makes people hesitant to spend money.",
+   "original": "investors appeared largely unfazed by geopolitical uncertainty following US military strikes on Cuba."
+  }
+ ]
+}
