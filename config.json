@@ -1,0 +1,19 @@
+{
+  "max_new_per_run": 3,
+  "max_new_per_day": 12,
+  "max_age_hours": 36,
+  "min_words": 250,
+  "max_attempts": 3,
+  "verify_answers": true,
+  "keep_articles": 500,
+  "sources": [
+    {"name": "Dhaka Tribune", "enabled": true,
+     "feeds": ["https://www.dhakatribune.com/feed/business", "https://www.dhakatribune.com/feed"]},
+    {"name": "The Daily Star", "enabled": true,
+     "feeds": ["https://www.thedailystar.net/frontpage/rss.xml"]},
+    {"name": "The Business Standard", "enabled": true,
+     "feeds": ["https://www.tbsnews.net/googlenews.xml"]},
+    {"name": "The Financial Express", "enabled": true,
+     "feeds": ["https://thefinancialexpress.com.bd/feed"]}
+  ]
+}
