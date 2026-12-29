@@ -1,0 +1,137 @@
+{
+ "id": "demo",
+ "demo": true,
+ "title": "Demo: Evening volunteers give a town library new life",
+ "url": "#",
+ "source": "Sample passage (fictional)",
+ "author": null,
+ "published": null,
+ "category": "Education",
+ "difficulty": "Intermediate",
+ "summary": "A practice example that disappears once real articles are collected.",
+ "text": [
+  "For years, the small library in Shantipur opened only three mornings a week, and its shelves gathered dust. Last spring, a group of college students offered to keep it open in the evenings without pay.",
+  "The change was modest but its effect was not. Children who had no quiet place to study began to arrive after sunset, and several parents, initially sceptical, now walk them there.",
+  "Yet the volunteers admit that goodwill alone cannot sustain the project. The roof leaks during the monsoon, and most of the students will leave the town once they graduate."
+ ],
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main idea of the passage?",
+   "evidence": "The change was modest but its effect was not.",
+   "show_evidence": false,
+   "options": [
+    "Parents have taken over the running of a town library",
+    "Volunteers revived a library, but its future is uncertain",
+    "Libraries should open only in the evenings",
+    "Students are leaving Shantipur because the library leaks"
+   ],
+   "why_wrong": [
+    "Parents bring children; they do not run it.",
+    "",
+    "No general rule like this is suggested.",
+    "The leak and the departures are separate problems."
+   ],
+   "answer": 1,
+   "explanation": "The passage describes a success and then a limit to it."
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does 'sceptical' mean here?",
+   "evidence": "several parents, initially sceptical, now walk them there",
+   "show_evidence": true,
+   "options": [
+    "careless",
+    "doubtful",
+    "wealthy",
+    "grateful"
+   ],
+   "why_wrong": [
+    "Nothing suggests they did not care.",
+    "",
+    "Money is not discussed.",
+    "'Now' shows their attitude changed from something less positive."
+   ],
+   "answer": 1,
+   "explanation": "Sceptical means doubtful. Synonym: unconvinced. Example: She was sceptical of the advertisement."
+  },
+  {
+   "type": "sentence",
+   "question": "What does this sentence mean?",
+   "evidence": "The change was modest but its effect was not.",
+   "show_evidence": true,
+   "options": [
+    "Neither the step nor the result mattered",
+    "A small step produced a large result",
+    "The result was too small to measure",
+    "A large step produced a small result"
+   ],
+   "why_wrong": [
+    "'Was not' means the effect was not modest.",
+    "",
+    "The next sentence shows a clear result.",
+    "This reverses the meaning."
+   ],
+   "answer": 1,
+   "explanation": "'Its effect was not' is short for 'its effect was not modest'."
+  },
+  {
+   "type": "inference",
+   "question": "What can we infer about the children before last spring?",
+   "evidence": "Children who had no quiet place to study began to arrive after sunset",
+   "show_evidence": false,
+   "options": [
+    "They visited the library every evening",
+    "Some found it hard to study at home",
+    "Their parents taught them there",
+    "None of them attended any school"
+   ],
+   "why_wrong": [
+    "It did not open in the evenings then.",
+    "",
+    "Parents were not involved then.",
+    "The passage does not mention schooling."
+   ],
+   "answer": 1,
+   "explanation": "They had no quiet place to study, so home was probably noisy or crowded."
+  },
+  {
+   "type": "context",
+   "question": "In 'goodwill alone cannot sustain the project', what does 'sustain' mean?",
+   "evidence": "goodwill alone cannot sustain the project",
+   "show_evidence": true,
+   "options": [
+    "bring it to an end",
+    "keep it going",
+    "explain its purpose",
+    "make it famous"
+   ],
+   "why_wrong": [
+    "This is the opposite.",
+    "",
+    "The next sentence is about survival.",
+    "Fame is not the concern."
+   ],
+   "answer": 1,
+   "explanation": "Sustain means to keep something going. Synonym: maintain. Example: Rain sustains the crops."
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "modest",
+   "pronunciation": "/ˈmɒdɪst/",
+   "meaning": "small; not large",
+   "bengali": "সামান্য",
+   "synonyms": [
+    "small",
+    "limited"
+   ],
+   "antonyms": [
+    "huge"
+   ],
+   "example": "He earns a modest salary.",
+   "original": "The change was modest but its effect was not."
+  }
+ ],
+ "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20fill%3D%27%231d4d63%27/%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2722%27%20r%3D%279%27%20fill%3D%27%23ffd66b%27/%3E%3Cpath%20d%3D%27M18%2045%2050%2025%2082%2045z%27%20fill%3D%27%23e07a5f%27/%3E%3Crect%20x%3D%2724%27%20y%3D%2745%27%20width%3D%2752%27%20height%3D%2738%27%20fill%3D%27%23f4efe2%27/%3E%3Crect%20x%3D%2731%27%20y%3D%2753%27%20width%3D%2714%27%20height%3D%2713%27%20fill%3D%27%23ffc94d%27/%3E%3Crect%20x%3D%2755%27%20y%3D%2753%27%20width%3D%2714%27%20height%3D%2713%27%20fill%3D%27%23ffc94d%27/%3E%3Crect%20x%3D%2744%27%20y%3D%2768%27%20width%3D%2712%27%20height%3D%2715%27%20fill%3D%27%236b4b3e%27/%3E%3Crect%20y%3D%2783%27%20width%3D%27100%27%20height%3D%2717%27%20fill%3D%27%232f7d5b%27/%3E%3C/svg%3E"
+}

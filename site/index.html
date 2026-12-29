@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read and Reason</title>
+<style>
+:root{--bg:#f3f5f2;--card:#fff;--ink:#14201c;--mute:#5f6f69;--line:#e1e7e3;--accent:#0b7a55;--soft:#e4f4ec;--good:#dff5e7;--good-line:#27a567;--bad:#fde7e4;--bad-line:#dc5a4b;--shadow:0 2px 6px #0b2e1f0d,0 10px 28px #0b2e1f12}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1412;--card:#18201d;--ink:#eaf0ed;--mute:#97a8a1;--line:#2a3631;--accent:#45d19f;--soft:#17342a;--good:#143828;--bad:#42211d;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;padding-bottom:84px;-webkit-tap-highlight-color:transparent}
+a{color:var(--accent)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;line-height:1.3;letter-spacing:-.01em}h1{font-size:1.55rem}h3{margin:10px 0 6px;font-size:1.15rem}
+header{background:linear-gradient(135deg,#06402d,#0b7a55 65%,#17a673);color:#fff;padding:18px 16px 46px;border-radius:0 0 28px 28px}
+header div{max-width:720px;margin:auto}header b{font:700 1.45rem Georgia,"Noto Serif",serif;display:block}header span{opacity:.85;font-size:.92rem}
+main{max-width:752px;margin:-28px auto 0;padding:0 16px}footer{max-width:752px;margin:24px auto;padding:0 16px;text-align:center}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav a{flex:1;max-width:160px;text-align:center;text-decoration:none;color:var(--mute);font-size:.75rem;font-weight:600;border-radius:14px;padding:4px}
+nav a i{display:block;font-style:normal;font-size:1.25rem;line-height:1.5}nav a[aria-current]{background:var(--soft);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.meta{color:var(--mute);font-size:.82rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 10px;margin:0 6px 4px 0;background:var(--soft);color:var(--accent)}
+.tag.Intermediate{background:#fff0cc;color:#855800}.tag.Advanced{background:#f3e3ff;color:#7628a8}
+.row{display:flex;gap:12px;padding:12px;color:var(--ink);text-decoration:none}
+.thumb{position:relative;flex:none;width:104px;height:104px;border-radius:12px;overflow:hidden;background:var(--soft);display:grid;place-items:center;font-size:2rem}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.text{min-width:0;flex:1}.row h3,.row p{margin:0 0 4px;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.row h3{font-size:1rem;-webkit-line-clamp:3}.row p{font-size:.85rem;color:var(--mute);-webkit-line-clamp:2;line-height:1.45}.row .tag{margin:0}
+.filters{display:flex;gap:8px;overflow-x:auto;background:var(--card);border-radius:18px;padding:10px;box-shadow:var(--shadow);border:1px solid var(--line)}
+select{flex:1;min-width:0;font:inherit;font-size:.85rem;padding:8px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button,.btn{font:inherit;font-weight:700;padding:12px 20px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:linear-gradient(135deg,#0b7a55,#119469);border:0;color:#fff}.wide{display:block;width:100%;text-align:center}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.head{padding-top:20px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:4}.bar div{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:700;padding:0;margin-bottom:8px}
+.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--card);font-size:.85rem;margin-right:8px}
+label{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:14px;padding:11px 12px;margin:8px 0;cursor:pointer;transition:border-color .15s,background .15s}
+label input{margin-top:6px;accent-color:var(--accent);flex:none}label:has(:checked){border-color:var(--accent);background:var(--soft)}
+label.good{background:var(--good);border-color:var(--good-line)}label.bad{background:var(--bad);border-color:var(--bad-line)}
+blockquote{margin:10px 0;background:var(--soft);border-radius:0 12px 12px 0;border-left:4px solid var(--accent);padding:8px 12px;font-family:Georgia,"Noto Serif",serif}
+.score{text-align:center}.ring{width:130px;height:130px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0)}
+.ring b{width:102px;height:102px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.6rem}
+meter{width:100%;height:12px}summary{cursor:pointer;font-weight:700;padding:8px 0}
+</style>
+</head>
+<body>
+<header><div><b>📖 Read and Reason</b><span>Read the news. Sharpen your English.</span></div></header>
+<nav aria-label="Main"><a href="#/"><i>📰</i>Latest</a><a href="#/daily"><i>🎯</i>Practice</a><a href="#/vocab"><i>🔤</i>Words</a><a href="#/history"><i>📈</i>Progress</a></nav>
+<main id="main">Loading…</main>
+<footer class="meta">Headlines and articles belong to their publishers. Summaries and questions are AI-generated and can contain mistakes.</footer>
+<script>
+const $=document.getElementById('main');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https?:\/\//.test(u)?esc(u):'#';
+const when=d=>d?new Date(d).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Dhaka'}):'';
+const NAMES={main_idea:'Main idea',vocabulary:'Vocabulary',context:'Context',inference:'Inference',sentence:'Sentence meaning',factual:'Facts'};
+const history_=()=>{try{return JSON.parse(localStorage.getItem('rr')||'[]')}catch{return[]}};
+const record=r=>{try{localStorage.setItem('rr',JSON.stringify([r,...history_()].slice(0,300)))}catch{}};
+const json=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u);return r.json()};
+let index=[],demo=null,filter={category:'',source:'',difficulty:''};
+const article=id=>demo&&id===demo.id?demo:json(`data/articles/${encodeURIComponent(id)}.json`);
+
+const tags=a=>`<span class="tag">${esc(a.category)}</span><span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span>`;
+const thumb=a=>/^(https:|data:image\/svg)/.test(a.image||'')?`<img src="${esc(a.image)}" alt="" loading="lazy" onerror="this.remove()">`:'';
+const cards=list=>list.map(a=>`<a class="card row" href="#/a/${esc(a.id)}"><div class="thumb" aria-hidden="true">📰${thumb(a)}</div>
+<div class="text"><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><div class="meta">${esc(a.source)} · <span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span></div></div></a>`).join('')||'<div class="card">Nothing here yet.</div>';
+
+function home(){
+  const sel=(k,label)=>`<select data-k="${k}" aria-label="${label}"><option value="">${label}: all</option>${[...new Set(index.map(a=>a[k]))].map(v=>`<option ${filter[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select> `;
+  $.innerHTML='<div class="filters">'+sel('category','Topic')+sel('source','Paper')+sel('difficulty','Level')+'</div>'+cards(index.filter(a=>Object.entries(filter).every(([k,v])=>!v||a[k]===v)).slice(0,60));
+  $.querySelectorAll('select').forEach(s=>s.onchange=()=>{filter[s.dataset.k]=s.value;home()});
+}
+function daily(){
+  const done=new Set(history_().map(h=>h.id));
+  $.innerHTML='<div class="card"><h1>🎯 Daily practice</h1>Three articles you have not tried yet.</div>'+cards(index.filter(a=>!done.has(a.id)).slice(0,3));
+}
+const word=v=>`<div class="card"><h3>${esc(v.word)} <span class="meta">${esc(v.pronunciation)}</span></h3>
+<div>${esc(v.meaning)}</div>${v.bengali?`<div lang="bn">${esc(v.bengali)}</div>`:''}
+${v.synonyms?.length?`<div><b>Synonyms:</b> ${esc(v.synonyms.join(', '))}</div>`:''}
+${v.antonyms?.length?`<div><b>Antonyms:</b> ${esc(v.antonyms.join(', '))}</div>`:''}
+<div><b>Example:</b> ${esc(v.example)}</div>${v.original?`<blockquote>${esc(v.original)}</blockquote>`:''}</div>`;
+
+async function vocab(){
+  const all=(await Promise.all(index.slice(0,8).map(a=>article(a.id)))).flatMap(a=>a.vocabulary);
+  const today=all.length?all[Math.floor(Date.now()/864e5)%all.length]:null;
+  $.innerHTML=today?`<div class="card"><span class="tag">⭐ Word of the day</span></div>${word(today)}<h2>Recent words</h2>${all.map(word).join('')}`:'<p>No words yet.</p>';
+}
+async function page(id){
+  const a=await article(id);
+  $.innerHTML=`<div class="card">${tags(a)}<h1>${esc(a.title)}</h1><div class="meta">${esc(a.source)} · ${esc(when(a.published))}${a.author?' · '+esc(a.author):''}</div>
+  <p>${esc(a.summary)}</p></div>
+  ${a.demo?`<div class="card">${a.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`:`<div class="card"><b>Step 1.</b> Read the full article on ${esc(a.source)}, then come back.<br><a class="btn primary wide" target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">Read the original article ↗</a></div>`}
+  <h2>Quiz</h2><div id="result" aria-live="polite"></div><div class="bar" role="progressbar" aria-label="Questions answered"><div><i></i></div></div><form>${a.questions.map((q,i)=>`<div class="card"><fieldset><legend><span class="num">${i+1}</span>${esc(q.question)}</legend>
+  ${q.show_evidence?`<blockquote>${esc(q.evidence)}</blockquote>`:''}
+  ${q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}" required><span>${esc(o)}</span></label>`).join('')}
+  </fieldset><div class="why"></div></div>`).join('')}<button class="primary wide">Submit answers</button></form>
+  <h2>Vocabulary</h2><details><summary>Show words (best after the quiz)</summary>${a.vocabulary.map(word).join('')}</details>`;
+  const form=$.querySelector('form');
+  form.onchange=()=>{$.querySelector('.bar i').style.width=100*form.querySelectorAll(':checked').length/a.questions.length+'%'};
+  form.onsubmit=e=>{
+    e.preventDefault();let score=0;const types={};
+    a.questions.forEach((q,i)=>{
+      const pick=+new FormData(form).get('q'+i),ok=pick===q.answer,box=form.children[i];score+=ok;
+      const t=types[q.type]||=[0,0];t[0]+=ok;t[1]++;
+      const labels=box.querySelectorAll('label');labels[q.answer].classList.add('good');if(!ok)labels[pick].classList.add('bad');
+      box.querySelectorAll('input').forEach(x=>x.disabled=true);
+      box.querySelector('.why').innerHTML=`<p><b>${ok?'Correct.':'Not correct.'}</b> Answer: ${esc(q.options[q.answer])}</p>
+      ${ok?'':`<p><b>Why your choice is wrong:</b> ${esc(q.why_wrong[pick])}</p>`}<p>${esc(q.explanation)}</p><blockquote>${esc(q.evidence)}</blockquote>`;
+    });
+    if(!a.demo)record({id:a.id,title:a.title,score,total:a.questions.length,types,at:new Date().toISOString()});
+    form.querySelector('button').remove();
+    const r=document.getElementById('result');const pct=Math.round(100*score/a.questions.length);
+    $.querySelector('.bar').remove();
+    r.innerHTML=`<div class="card score"><div class="ring" style="--p:${pct}"><b>${score}/${a.questions.length}</b></div><h2>${pct>=80?'Excellent! 🎉':pct>=50?'Good work 👍':'Keep practising 💪'}</h2><p>Check the explanations below.</p><button type="button">Try again</button></div>`;
+    r.querySelector('button').onclick=()=>page(id);r.scrollIntoView();
+  };
+}
+function progress(){
+  const h=history_(),sum={};
+  h.forEach(x=>Object.entries(x.types).forEach(([k,[c,n]])=>{sum[k]||=[0,0];sum[k][0]+=c;sum[k][1]+=n}));
+  $.innerHTML=`<div class="card"><h1>📈 My progress</h1><span class="meta">Saved only on this device.</span></div>${h.length?`<div class="card">${Object.entries(sum).map(([k,[c,n]])=>`<div>${esc(NAMES[k]||k)}: <b>${Math.round(100*c/n)}%</b> (${c}/${n})<br><meter min="0" max="1" value="${c/n}" style="width:100%"></meter></div>`).join('')}</div>
+  ${h.map(x=>`<div class="card"><a href="#/a/${esc(x.id)}">${esc(x.title)}</a><div class="meta">${x.score}/${x.total} · ${esc(when(x.at))}</div></div>`).join('')}`:'<p>Take a quiz to see your scores here.</p>'}`;
+}
+async function route(){
+  const [,p,id]=location.hash.split('/');
+  document.querySelectorAll('nav a').forEach(x=>x.getAttribute('href')==='#/'+(p==='a'?'':p||'')?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+  try{await(p==='a'?page(id):p==='daily'?daily():p==='vocab'?vocab():p==='history'?progress():home())}
+  catch{$.innerHTML='<p>Sorry, this page could not be loaded.</p>'}
+  scrollTo(0,0);
+}
+(async()=>{
+  try{index=await json('data/index.json')}catch{}
+  if(!index.length)try{demo=await json('demo.json');index=[demo]}catch{}
+  onhashchange=route;route();
+})();
+</script>
+</body>
+</html>
