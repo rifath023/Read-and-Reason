@@ -1,0 +1,261 @@
+{
+ "id": "db01432582f7",
+ "title": "Stocks rally on renewed investor confidence, turnover jumps 23% to Tk1,087cr",
+ "url": "https://www.tbsnews.net/economy/stocks/stocks-rally-renewed-investor-confidence-turnover-jumps-23-tk1087cr-1646566",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:45:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "The stock market experienced a significant positive shift with rising indices and increased turnover due to several contributing factors. Key drivers include recovering investor confidence amid stabilizing political conditions, a policy rate reduction by the central bank, and renewed activity in initial public offerings.",
+ "words": 948,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2020/07/23/dse_stock_market.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why are some portfolio managers actively buying shares of companies with strong fundamentals?",
+   "evidence": "portfolio managers were rebalancing their holdings ahead of the year-end closing by buying shares of promising companies with strong fundamentals to improve portfolio performance",
+   "show_evidence": true,
+   "options": [
+    "To rebalance their holdings and improve portfolio performance ahead of the year-end closing.",
+    "To help struggling manufacturing firms avoid filing for bankruptcy before the upcoming audit.",
+    "To protest against the recent reduction in the national policy interest rate by fifty basis points.",
+    "To comply with new emergency regulations issued directly by the central banking authority."
+   ],
+   "answer": 0,
+   "explanation": "The passage explicitly states they were rebalancing holdings ahead of the year-end closing to improve performance.",
+   "why_wrong": [
+    "",
+    "Avoiding bankruptcy for manufacturing firms is not mentioned as the motivation.",
+    "Rate cuts made equities more attractive, and managers were buying to improve performance, not to protest.",
+    "Emergency central bank regulations are not mentioned as the reason for portfolio rebalancing."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the relationship between lower interest rates and the stock market based on the text?",
+   "evidence": "Market participants expect the rate cut to influence fund management by banks and financial institutions while creating scope for lower borrowing costs.",
+   "show_evidence": true,
+   "options": [
+    "Lower interest rates completely eliminate all risks associated with trading mutual funds.",
+    "Lower interest rates automatically force all listed companies to shut down their operations.",
+    "Lower interest rates can make equities more attractive compared to fixed bank deposits.",
+    "Lower interest rates stop investors from opening new beneficiary owners accounts."
+   ],
+   "answer": 2,
+   "explanation": "The text notes that a downward trend in interest rates could make equities more attractive than bank deposits.",
+   "why_wrong": [
+    "Risk is inherent in investing and is never completely eliminated by rate changes.",
+    "The text states rate cuts create positive conditions, not force companies to shut down.",
+    "",
+    "Rate cuts encourage market participation, which could prompt more investors to open accounts."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'lull' mean in the context of the introductory paragraph?",
+   "evidence": "renewed activity in the initial public offering (IPO) market after a prolonged lull.",
+   "show_evidence": true,
+   "options": [
+    "A temporary period of calm, inactivity, or quietness.",
+    "A sudden and aggressive financial market crash.",
+    "A legal document required to register a new firm.",
+    "An official government tax levied on corporate profits."
+   ],
+   "answer": 0,
+   "explanation": "Lull means a temporary interval of quiet or lack of activity. Synonyms: pause, hiatus, downtime. Antonyms: activity, bustle. Example: After a morning lull, the store became very busy.",
+   "why_wrong": [
+    "",
+    "A crash is a severe downturn, whereas a lull refers to inactivity.",
+    "A legal document is an agreement or certificate, not a period of quiet.",
+    "An official tax is a levy or duty, unrelated to market activity levels."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best rephrases the sentence about the DSEX index rise?",
+   "evidence": "At the end of the session, the DSE benchmark index, DSEX, rose 54 points, or around 0.96%, to 5,688 points",
+   "show_evidence": true,
+   "options": [
+    "The DSEX benchmark index increased by about 0.96% to reach 5,688 points by the end of the session.",
+    "The DSEX benchmark index remained completely unchanged throughout the entire trading session today.",
+    "The DSEX benchmark index dropped below 5,634 points following unexpected negative market news.",
+    "The DSEX benchmark index fell sharply by 54 points because of heavy selling pressure at the close."
+   ],
+   "answer": 0,
+   "explanation": "The sentence indicates that the DSEX rose 54 points (about 0.96%) to 5,688 points, which matches the correct option.",
+   "why_wrong": [
+    "",
+    "The text explicitly notes the index increased, so it did not remain unchanged.",
+    "The index went up from 5,634 to 5,688, so it did not drop.",
+    "The text states the index rose, not fell sharply."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "By how many basis points did Bangladesh Bank cut its policy rate?",
+   "evidence": "Meanwhile, Bangladesh Bank has cut its policy rate by 50 basis points to 9%",
+   "show_evidence": true,
+   "options": [
+    "Seventy basis points.",
+    "Twenty basis points.",
+    "Fifty basis points.",
+    "Ninety basis points."
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that Bangladesh Bank cut its policy rate by 50 basis points.",
+   "why_wrong": [
+    "Seventy basis points does not match the figure provided in the text.",
+    "Twenty basis points is not mentioned in relation to the policy rate cut.",
+    "",
+    "Ninety basis points is incorrect as the rate was reduced by 50 basis points."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which sector accounted for the largest share of total transactions in sector-wise turnover?",
+   "evidence": "In sector-wise turnover, the textile sector accounted for the largest share at 20.1% of total transactions.",
+   "show_evidence": true,
+   "options": [
+    "The banking sector.",
+    "The ceramics sector.",
+    "The general insurance sector.",
+    "The textile sector."
+   ],
+   "answer": 3,
+   "explanation": "The analysis shows that the textile sector accounted for the largest share at 20.1% of total transactions.",
+   "why_wrong": [
+    "Banking contributed 12.1%, which is smaller than the textile sector's share.",
+    "Ceramics posted gains in returns but did not lead the turnover share.",
+    "General insurance followed with 18.4%, making it second rather than first.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "lull",
+   "pronunciation": "/lʌl/",
+   "meaning": "A temporary interval of quiet or lack of activity",
+   "bengali": "বিরতি বা শান্ত অবস্থা",
+   "synonyms": [
+    "pause",
+    "hiatus",
+    "quiet period"
+   ],
+   "antonyms": [
+    "activity",
+    "bustle",
+    "commotion"
+   ],
+   "example": "After a brief lull in the storm, the heavy rain started again.",
+   "original": "renewed activity in the initial public offering (IPO) market after a prolonged lull."
+  },
+  {
+   "word": "benchmark",
+   "pronunciation": "/ˈbɛntʃˌmɑrk/",
+   "meaning": "A standard or point of reference against which things may be compared",
+   "bengali": "মানদণ্ড",
+   "synonyms": [
+    "standard",
+    "measure",
+    "gauge"
+   ],
+   "antonyms": [
+    "anomaly",
+    "deviation"
+   ],
+   "example": "This test score serves as a benchmark for student progress.",
+   "original": "At the end of the session, the DSE benchmark index, DSEX, rose 54 points"
+  },
+  {
+   "word": "dampen",
+   "pronunciation": "/ˈdæmpən/",
+   "meaning": "Make less strong or intense",
+   "bengali": "ম্লান করা বা হ্রস্ব করা",
+   "synonyms": [
+    "reduce",
+    "diminish",
+    "lessen"
+   ],
+   "antonyms": [
+    "boost",
+    "intensify",
+    "increase"
+   ],
+   "example": "The sudden rain could not dampen our excitement for the trip.",
+   "original": "investor confidence, which had been dampened by recent political tensions and unrest."
+  },
+  {
+   "word": "favourable",
+   "pronunciation": "/ˈfeɪvərəbəl/",
+   "meaning": "Expressing approval or creating advantageous conditions",
+   "bengali": "অনুকূল",
+   "synonyms": [
+    "advantageous",
+    "positive",
+    "propitious"
+   ],
+   "antonyms": [
+    "unfavourable",
+    "adverse",
+    "disadvantageous"
+   ],
+   "example": "The weather forecast looks favourable for our outdoor wedding.",
+   "original": "expectations of greater political stability were creating a more favourable investment climate"
+  },
+  {
+   "word": "momentum",
+   "pronunciation": "/moʊˈmɛntəm/",
+   "meaning": "The impetus gained by a moving object or process",
+   "bengali": "গতিবেগ",
+   "synonyms": [
+    "impetus",
+    "drive",
+    "strength"
+   ],
+   "antonyms": [
+    "inertia",
+    "halt"
+   ],
+   "example": "The runner gained momentum as she approached the finish line.",
+   "original": "with the trend gaining significant momentum today."
+  },
+  {
+   "word": "dereulate",
+   "pronunciation": "/diˈrɛɡjuˌleɪt/",
+   "meaning": "Remove regulations or restrictions from an industry or activity",
+   "bengali": "নিয়ন্ত্রণমুক্ত করা",
+   "synonyms": [
+    "free",
+    "liberate",
+    "unfetter"
+   ],
+   "antonyms": [
+    "regulate",
+    "restrict",
+    "control"
+   ],
+   "example": "The government decided to deregulate the telecommunications industry.",
+   "original": "the government was also continuing its efforts to deregulate various aspects of the capital market."
+  },
+  {
+   "word": "resumption",
+   "pronunciation": "/rɪˈzʌmpʃən/",
+   "meaning": "The action of beginning something again after a pause or interruption",
+   "bengali": "পুনরায় শুরু",
+   "synonyms": [
+    "restart",
+    "reopening",
+    "continuation"
+   ],
+   "antonyms": [
+    "cessation",
+    "halt",
+    "stop"
+   ],
+   "example": "Citizens look forward to the resumption of normal train services tomorrow.",
+   "original": "Market insiders said the resumption of new listings would create fresh investment opportunities"
+  }
+ ]
+}

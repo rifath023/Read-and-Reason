@@ -1,0 +1,269 @@
+{
+ "id": "32df14a7d0fc",
+ "title": "National Tea seeks Tk19cr unpaid share proceeds, priority claim in Padma Bank liquidation",
+ "url": "https://www.tbsnews.net/economy/stocks/national-tea-seeks-tk19cr-unpaid-share-proceeds-priority-claim-padma-bank-liquidation",
+ "source": "The Business Standard",
+ "author": "Rafiqul Islam",
+ "published": "2026-12-29T21:45:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "National Tea Company is urgently demanding that Padma Bank return millions of taka in unpaid share subscription money. Because of this financial delay, the state-backed company is facing severe cash shortages and has requested regulatory intervention.",
+ "words": 649,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/02/20/national_tea_company.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary demand of National Tea Company regarding Padma Bank?",
+   "evidence": "state-owned National Tea Company is pressing the lender to urgently refund Tk19.07 crore in unpaid share subscription proceeds and ensure its claim receives priority",
+   "show_evidence": true,
+   "options": [
+    "To take over management control of the troubled bank",
+    "To merge completely with Pubali Bank instead of Padma Bank",
+    "To refund unpaid share proceeds and receive claim priority",
+    "To provide commercial loans at a lower interest rate"
+   ],
+   "answer": 2,
+   "explanation": "The article states that National Tea is pressing the lender to urgently refund Tk19.07 crore in unpaid share subscription proceeds and ensure priority in liquidation.",
+   "why_wrong": [
+    "The article does not mention taking over management control of the bank.",
+    "Pubali Bank was only mentioned as the intended destination for the funds, not for a merger.",
+    "",
+    "They are trying to recover their own deposited subscription money, not asking for a commercial loan."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"liquidation\" mean in the context of the article?",
+   "evidence": "ensure its claim receives priority in any potential liquidation.",
+   "show_evidence": false,
+   "options": [
+    "The complete closure and selling off of a company's assets",
+    "The successful merger of two competing commercial banks",
+    "The rapid expansion of branch networks into rural areas",
+    "The restructuring of high-interest loans into fixed bonds"
+   ],
+   "answer": 0,
+   "explanation": "Liquidation means winding up a company's affairs and selling its assets to pay debts. Synonyms: wind-up, dissolution, closure. Example: The failing retail store faced liquidation after failing to pay its suppliers.",
+   "why_wrong": [
+    "",
+    "Liquidation is the opposite of merging to continue operations.",
+    "Liquidation is a closure process, not an expansion.",
+    "It refers to closing down and selling assets, not just restructuring loans."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the nature of the Tk19.07 crore held by Padma Bank?",
+   "evidence": "the Tk19.07 crore was not an ordinary commercial loan or investment, but subscription money deposited by retail and institutional investors",
+   "show_evidence": true,
+   "options": [
+    "It represents profits earned from recent tea exports abroad",
+    "It consists of deposits from investors meant for placement shares",
+    "It is a government subsidy granted to support struggling gardens",
+    "It is ordinary commercial loan capital provided by the bank"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly distinguishes the money from ordinary loans, identifying it as subscription money deposited by investors for placement shares.",
+   "why_wrong": [
+    "The text does not mention tea exports as the source of these funds.",
+    "",
+    "It is investor subscription money, not a government subsidy.",
+    "The article specifically notes it was not an ordinary commercial loan."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What percentage of Padma Bank's loans are classified as defaulted?",
+   "evidence": "Its capital has turned negative, 92% of its loans are classified as defaulted, and both its interest income and liquidity position remain critical.",
+   "show_evidence": true,
+   "options": [
+    "99 percent",
+    "92 percent",
+    "75 percent",
+    "51 percent"
+   ],
+   "answer": 1,
+   "explanation": "The article states clearly that 92% of Padma Bank's loans are classified as defaulted.",
+   "why_wrong": [
+    "99 percent is higher than the figure stated in the text.",
+    "",
+    "75 percent is not mentioned in the text.",
+    "51 percent is the government's stake in National Tea Company, not the defaulted loan percentage."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How did Padma Bank attempt to return the funds after National Tea decided to transfer them?",
+   "evidence": "the troubled lender paid Tk25 crore through a pay order. It subsequently paid another Tk20 lakh in three instalments",
+   "show_evidence": true,
+   "options": [
+    "By refusing any payment until the Bangladesh Bank inquiry concluded",
+    "By transferring the full amount electronically in one single transaction",
+    "By paying Tk25 crore via pay order and Tk20 lakh in three instalments",
+    "By offering shares in another state-owned bank instead of cash payments"
+   ],
+   "answer": 2,
+   "explanation": "The text details that the bank paid Tk25 crore through a pay order and another Tk20 lakh in three instalments.",
+   "why_wrong": [
+    "They did make partial payments instead of refusing outright.",
+    "They did not pay the full amount at once; a balance of Tk19.07 crore remains unpaid.",
+    "",
+    "They paid via pay order and instalments, not with shares of another bank."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which regulatory body wrote to the central bank after National Tea sought intervention?",
+   "evidence": "Subsequently, the BSEC wrote to the central bank, requesting necessary action to ensure the company recovers its share subscription money.",
+   "show_evidence": true,
+   "options": [
+    "The Ministry of Finance and Planning",
+    "The Anti-Corruption Commission",
+    "The Registrar of Joint Stock Companies and Firms",
+    "The Bangladesh Securities and Exchange Commission (BSEC)"
+   ],
+   "answer": 3,
+   "explanation": "The article states that the BSEC wrote to the central bank requesting necessary action after National Tea sought intervention.",
+   "why_wrong": [
+    "The Ministry of Finance is not mentioned as the writer of this letter.",
+    "The Anti-Corruption Commission is not mentioned in relation to this letter.",
+    "The Registrar of Joint Stock Companies is not cited in this context.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "liquidation",
+   "pronunciation": "/ˌlɪkwɪˈdeɪʃn/",
+   "meaning": "the winding up of a firm by melting down or selling its assets to settle debts",
+   "bengali": "লিকুইডেশন বা অবলুপ্তি",
+   "synonyms": [
+    "winding-up",
+    "dissolution",
+    "closure",
+    "realisation"
+   ],
+   "antonyms": [
+    "establishment",
+    "creation",
+    "continuation"
+   ],
+   "example": "The failing business faced liquidation to pay off its mounting debts.",
+   "original": "ensure its claim receives priority in any potential liquidation."
+  },
+  {
+   "word": "proceeds",
+   "pronunciation": "/ˈprəʊsiːdz/",
+   "meaning": "the money obtained from an event or activity such as a sale",
+   "bengali": "লব্ধ অর্থ বা প্রাপ্তি",
+   "synonyms": [
+    "returns",
+    "yield",
+    "receipts",
+    "revenue"
+   ],
+   "antonyms": [
+    "losses",
+    "costs",
+    "expenses"
+   ],
+   "example": "The charity concert donated all its proceeds to local hospitals.",
+   "original": "refund Tk19.07 crore in unpaid share subscription proceeds"
+  },
+  {
+   "word": "administrator",
+   "pronunciation": "/ədˈmɪnɪstreɪtə(r)/",
+   "meaning": "a person responsible for running a business or organization",
+   "bengali": "প্রশাসক",
+   "synonyms": [
+    "manager",
+    "controller",
+    "director",
+    "official"
+   ],
+   "antonyms": [
+    "subordinate",
+    "employee"
+   ],
+   "example": "The court appointed a new administrator to oversee the troubled hospital.",
+   "original": "sent a letter last week to Padma Bank's administrator seeking an urgent release"
+  },
+  {
+   "word": "defaulted",
+   "pronunciation": "/dɪˈfɔːltɪd/",
+   "meaning": "failed to fulfill an obligation, especially to repay a loan",
+   "bengali": "ঋণখেলাপি",
+   "synonyms": [
+    "unpaid",
+    "delinquent",
+    "overdue",
+    "non-performing"
+   ],
+   "antonyms": [
+    "repaid",
+    "settled",
+    "current"
+   ],
+   "example": "The bank struggled because many borrowers defaulted on their loans.",
+   "original": "92% of its loans are classified as defaulted"
+  },
+  {
+   "word": "intervention",
+   "pronunciation": "/ˌɪntəˈvenʃn/",
+   "meaning": "action taken to improve or help a situation",
+   "bengali": "হস্তক্ষেপ",
+   "synonyms": [
+    "interference",
+    "involvement",
+    "mediation",
+    "arbitration"
+   ],
+   "antonyms": [
+    "non-interference",
+    "withdrawal",
+    "detachment"
+   ],
+   "example": "The central bank's intervention saved the currency from further decline.",
+   "original": "The company has also sought intervention from Bangladesh Bank"
+  },
+  {
+   "word": "deteriorated",
+   "pronunciation": "/dɪˈtɪəriəreɪtɪd/",
+   "meaning": "became progressively worse over time",
+   "bengali": "অবনতি ঘটেছে",
+   "synonyms": [
+    "worsened",
+    "declined",
+    "decayed",
+    "regressed"
+   ],
+   "antonyms": [
+    "improved",
+    "recovered",
+    "flourished"
+   ],
+   "example": "Road conditions deteriorated rapidly after the heavy monsoon rains.",
+   "original": ""
+  },
+  {
+   "word": "subsidy",
+   "pronunciation": "/ˈsʌbsədi/",
+   "meaning": "a sum of money granted by the state to help an industry or business",
+   "bengali": "ভর্তুকি",
+   "synonyms": [
+    "grant",
+    "allowance",
+    "financial aid",
+    "contributions"
+   ],
+   "antonyms": [
+    "tax",
+    "charge",
+    "levy"
+   ],
+   "example": "The government provides a small subsidy to farmers for buying seeds.",
+   "original": "Despite policy support and facilities from Bangladesh Bank"
+  }
+ ]
+}

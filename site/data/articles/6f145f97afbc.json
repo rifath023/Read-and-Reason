@@ -1,0 +1,262 @@
+{
+ "id": "6f145f97afbc",
+ "title": "BSEC fines UCB Stock Brokerage Tk10 lakh for margin loan violations",
+ "url": "https://www.tbsnews.net/economy/stocks/bsec-fines-ucb-stock-brokerage-tk10-lakh-margin-loan-violations-1646551",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:40:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "The country's securities regulator has penalized a major brokerage house for breaching rules related to margin loans. The firm was found to have crossed credit limits and ignored mandatory shortfall protocols, though it blamed unfavorable market conditions for the portfolio drops.",
+ "words": 383,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/29/ucb_stock.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary subject of the article?",
+   "evidence": "The Bangladesh Securities and Exchange Commission (BSEC) has fined UCB Stock Brokerage Tk10 lakh for violating margin loan regulations",
+   "show_evidence": true,
+   "options": [
+    "New regulations were introduced by the BSEC regarding stock market trading limits.",
+    "A company successfully defended itself against financial penalties in a hearing.",
+    "The stock market experienced a steep downturn of about 1,000 points recently.",
+    "A brokerage firm was penalized by the regulator for breaking margin loan rules."
+   ],
+   "answer": 3,
+   "explanation": "The main focus of the text is the fine imposed on UCB Stock Brokerage by the BSEC due to rule violations.",
+   "why_wrong": [
+    "No new regulations were introduced; instead, existing rules were violated.",
+    "The company's defense was actually rejected by the commission.",
+    "The market downturn is mentioned only as the firm's defense, not the main topic.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'stipulated' mean as used in the article?",
+   "evidence": "Failure to pay within the stipulated period will result in a certificate case",
+   "show_evidence": true,
+   "options": [
+    "Extended or lengthened",
+    "Specified or required",
+    "Flexible or changing",
+    "Unplanned or random"
+   ],
+   "answer": 1,
+   "explanation": "Stipulated means specified, demanded, or required as a condition. Synonyms include specified, stated, and designated. Antonyms include vague and unspecified. Example: 'The students must complete the assignment within the stipulated time limit.'",
+   "why_wrong": [
+    "The text mentions a fixed 30-day period, not an extended one.",
+    "",
+    "The period is fixed rather than flexible.",
+    "The timeframe is officially required, not random."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did UCB Stock Brokerage claim that client accounts fell into negative equity?",
+   "evidence": "The firm attributed the erosion of client equity to the prolonged floor price regime from July 2022 to January 2024",
+   "show_evidence": true,
+   "options": [
+    "Adverse market conditions and prolonged floor price restrictions",
+    "Sudden changes to the tax laws introduced by the government",
+    "The brokerage company's refusal to collect deposits from clients",
+    "Deliberate fraud committed by the clients to avoid paying debts"
+   ],
+   "answer": 0,
+   "explanation": "The brokerage blamed the floor price regime and subsequent market downturn for the drop in client equity.",
+   "why_wrong": [
+    "",
+    "Tax laws are not discussed anywhere in the article.",
+    "The text states they extended credit beyond limits, not that they refused deposits.",
+    "There is no mention of deliberate fraud by clients in the text."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the BSEC's view on the brokerage's explanation?",
+   "evidence": "However, the commission rejected the brokerage's explanation, noting that its own statement confirmed the alleged violations.",
+   "show_evidence": true,
+   "options": [
+    "The regulator decided to extend the payment deadline for the firm.",
+    "The regulator agreed to lower the penalty after hearing the defense.",
+    "The regulator believed the defense admitted to the rule breaches.",
+    "The regulator felt the fine amount was too high for the offense."
+   ],
+   "answer": 2,
+   "explanation": "The text states the commission rejected the explanation because the firm's own statement confirmed the violations.",
+   "why_wrong": [
+    "The payment deadline of 30 days remains in place without extension.",
+    "The fine was imposed, showing the penalty was not reduced.",
+    "",
+    "There is no indication that the regulator thought the fine was too high."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What legal action will be taken if the brokerage fails to pay the fine on time?",
+   "evidence": "Failure to pay within the stipulated period will result in a certificate case being filed under the Public Demands Recovery Act, 1913",
+   "show_evidence": true,
+   "options": [
+    "Seizure of all personal properties owned by the company directors",
+    "Criminal charges filed against the Assistant Vice President",
+    "Immediate closure of all branches belonging to the brokerage firm",
+    "A certificate case under the Public Demands Recovery Act, 1913"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that failing to pay will result in a certificate case under the Public Demands Recovery Act, 1913.",
+   "why_wrong": [
+    "The recovery is for land revenue, not the personal properties of directors.",
+    "No criminal charges against specific individuals are mentioned for non-payment.",
+    "The text does not mention closing all branches of the firm.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the 1:1 margin ratio restriction apply to?",
+   "evidence": "for individual stocks with a price-to-earnings (P/E) ratio of up to 40.",
+   "show_evidence": true,
+   "options": [
+    "Newly issued initial public offerings during their first week",
+    "Only stocks belonging to banking and financial institutions",
+    "All stocks listed on the exchange without exception",
+    "Individual stocks with a P/E ratio of up to 40"
+   ],
+   "answer": 3,
+   "explanation": "The text specifies that the 1:1 credit ratio is allowed for individual stocks with a price-to-earnings ratio of up to 40.",
+   "why_wrong": [
+    "IPOs are not mentioned in relation to this rule.",
+    "There is no mention of restricting this to banking institutions.",
+    "The rule specifies individual stocks with a P/E ratio up to 40, not all stocks.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did UCB Stock Brokerage's representative attend the hearing?",
+   "evidence": "Assistant Vice President Md Rafiqul Islam appeared at a hearing on 11 August 2025.",
+   "show_evidence": true,
+   "options": [
+    "22 December 2024",
+    "28 December 2024",
+    "11 August 2025",
+    "January 2024"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that Assistant Vice President Md Rafiqul Islam appeared at the hearing on 11 August 2025.",
+   "why_wrong": [
+    "22 December is the date of the enforcement order.",
+    "28 December is when the order was published on the website.",
+    "",
+    "January 2024 marks the end of the floor price regime."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Permissible",
+   "pronunciation": "/pərˈmɪsəbəl/",
+   "meaning": "Allowed or permitted by law or rule.",
+   "bengali": "स्वीकार्य",
+   "synonyms": [
+    "allowed",
+    "permitted",
+    "acceptable"
+   ],
+   "antonyms": [
+    "forbidden",
+    "prohibited",
+    "illegal"
+   ],
+   "example": "Driving above the speed limit is not permissible on this highway.",
+   "original": "extending credit facilities beyond the permissible limit"
+  },
+  {
+   "word": "Mandatory",
+   "pronunciation": "/ˈmændətɔːri/",
+   "meaning": "Required by law or rules; compulsory.",
+   "bengali": "বাধ্যতামূলক",
+   "synonyms": [
+    "compulsory",
+    "required",
+    "obligatory"
+   ],
+   "antonyms": [
+    "optional",
+    "voluntary"
+   ],
+   "example": "Wearing a helmet is mandatory for all motorcycle riders.",
+   "original": "failing to make mandatory margin calls"
+  },
+  {
+   "word": "Stipulated",
+   "pronunciation": "/ˈstɪpjʊleɪtɪd/",
+   "meaning": "Specified or demanded as part of an agreement.",
+   "bengali": "নির্দিষ্ট করা",
+   "synonyms": [
+    "specified",
+    "stated",
+    "designated"
+   ],
+   "antonyms": [
+    "unspecified",
+    "implied"
+   ],
+   "example": "The project must be finished within the stipulated deadline.",
+   "original": "Failure to pay within the stipulated period"
+  },
+  {
+   "word": "Attributed",
+   "pronunciation": "/əˈtrɪbjuːtɪd/",
+   "meaning": "Regarded as being caused by someone or something.",
+   "bengali": "আরোপিত",
+   "synonyms": [
+    "ascribed",
+    "assigned",
+    "credited"
+   ],
+   "antonyms": [
+    "disconnected",
+    "dissociated"
+   ],
+   "example": "The team attributed their success to hard work and good teamwork.",
+   "original": "The firm attributed the erosion of client equity"
+  },
+  {
+   "word": "Erosion",
+   "pronunciation": "/ɪˈrəʊʒən/",
+   "meaning": "The gradual destruction or diminution of something.",
+   "bengali": "ক্ষয়",
+   "synonyms": [
+    "wear",
+    "deterioration",
+    "reduction"
+   ],
+   "antonyms": [
+    "growth",
+    "build-up",
+    "strengthening"
+   ],
+   "example": "Economic instability can lead to the erosion of public trust.",
+   "original": "The firm attributed the erosion of client equity"
+  },
+  {
+   "word": "Disburse",
+   "pronunciation": "/dɪsˈbɜːrs/",
+   "meaning": "Pay out money from a fund.",
+   "bengali": "বিতরণ করা",
+   "synonyms": [
+    "distribute",
+    "pay out",
+    "allocate"
+   ],
+   "antonyms": [
+    "collect",
+    "gather",
+    "withhold"
+   ],
+   "example": "The bank will disburse the loan amount next week.",
+   "original": "the margin loans were initially disbursed in compliance"
+  }
+ ]
+}
