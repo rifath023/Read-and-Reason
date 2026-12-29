@@ -1,0 +1,251 @@
+{
+ "id": "1a68a5001856",
+ "title": "Deputy Speaker accuses India of sheltering those who undermined democracy",
+ "url": "https://www.tbsnews.net/bangladesh/deputy-speaker-accuses-india-sheltering-those-who-undermined-democracy-1646581",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2026-12-29T21:50:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh's Deputy Speaker criticized India for sheltering the ousted prime minister and attempting to create instability, while emphasizing the nation's unity on sovereignty during a parliamentary journalism workshop.",
+ "words": 688,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/29/kaysar_kamal4.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed by Deputy Speaker Barrister Kayser Kamal during the workshop?",
+   "evidence": "the entire nation is united when it comes to sovereignty",
+   "show_evidence": true,
+   "options": [
+    "The nation stands completely united in protecting its sovereignty against external threats.",
+    "Law enforcement agencies have successfully maintained order throughout the country.",
+    "Bangladesh must sever all diplomatic ties with neighboring nations immediately.",
+    "Journalists should focus exclusively on reporting international diplomatic relations."
+   ],
+   "answer": 0,
+   "explanation": "The speaker emphasized that despite political competition, the entire nation remains united when it concerns national sovereignty.",
+   "why_wrong": [
+    "",
+    "The speaker actually expressed strong dissatisfaction with the law-and-order situation.",
+    "The article does not suggest severing all diplomatic ties.",
+    "Journalists were urged to investigate specific issues, but it was not the primary message about sovereignty."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'sovereignty' mean in the context of the article?",
+   "evidence": "the entire nation is united when it comes to sovereignty",
+   "show_evidence": true,
+   "options": [
+    "Military alliance with foreign states",
+    "Supreme power or independent authority",
+    "Economic dominance over regional markets",
+    "Political party competition and rivalry"
+   ],
+   "answer": 1,
+   "explanation": "Sovereignty means supreme power or authority of a state to govern itself. Synonyms: autonomy, independence, self-determination. Antonyms: dependence, subjection. Example: The country fought hard to protect its sovereignty from foreign interference.",
+   "why_wrong": [
+    "It means independence, not forming military alliances.",
+    "",
+    "It does not refer to economic dominance.",
+    "It stands in contrast to political rivalry."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the Deputy Speaker reference Sikkim during his address?",
+   "evidence": "Citing Sikkim as an example, Kayser Kamal said it was no longer an independent country.",
+   "show_evidence": true,
+   "options": [
+    "To encourage tourism and cultural exchange programs",
+    "To highlight successful border management strategies",
+    "To praise its economic development and trade policies",
+    "To warn about the potential dangers of foreign conspiracies and loss of independence"
+   ],
+   "answer": 3,
+   "explanation": "Sikkim was cited as an example of a place that lost its independence to warn listeners about far-reaching conspiracies against Bangladesh.",
+   "why_wrong": [
+    "Tourism was completely unrelated to the discussion.",
+    "It was used as a warning regarding sovereignty, not border management.",
+    "Economic development was not the topic of his reference.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which organizations jointly organized the training workshop on investigative parliamentary journalism?",
+   "evidence": "The Bangladesh Parliament Journalists Association (BPJA) and Management and Resources Development Initiative (MRDI) jointly organised the workshop.",
+   "show_evidence": true,
+   "options": [
+    "The Ministry of Information and the National Press Club",
+    "The International Crimes Tribunal and the Supreme Court Bar Association",
+    "The Editors Council and the Foreign Correspondences Association",
+    "The Bangladesh Parliament Journalists Association and Management and Resources Development Initiative"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that the BPJA and MRDI jointly organized the event.",
+   "why_wrong": [
+    "The Ministry of Information is not mentioned as the organizer.",
+    "The International Crimes Tribunal was not involved in organizing the journalism workshop.",
+    "The Editors Council is not mentioned in relation to organizing this workshop.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What did Chief Whip Nurul Islam Moni urge journalists to investigate?",
+   "evidence": "Chief Whip Moni urged journalists to investigate how Sheikh Hasina had been provided with state facilities in India.",
+   "show_evidence": true,
+   "options": [
+    "The historical background of the Language Movement of 1952",
+    "The financial transactions of local NGOs and development agencies",
+    "The operational budget of the National Parliament's Media Centre",
+    "How Sheikh Hasina received state facilities and traveled to India without a valid passport"
+   ],
+   "answer": 3,
+   "explanation": "The evidence shows the chief whip asked journalists to investigate the state facilities provided to Hasina and her travel concerns.",
+   "why_wrong": [
+    "The Language Movement was mentioned by the deputy speaker, not as a target for journalists to investigate.",
+    "Local NGOs were not the subject of his call for investigation.",
+    "Parliament media centre budgets were not mentioned.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where was the concluding session of the training workshop held?",
+   "evidence": "addressing the concluding session of a two-day training workshop on investigative parliamentary journalism at the National Parliament's Media Centre.",
+   "show_evidence": true,
+   "options": [
+    "At the National Parliament's Media Centre",
+    "At the main office of the Press Information Department",
+    "Within the headquarters of the Management and Resources Development Initiative",
+    "Inside the Supreme Court conference hall"
+   ],
+   "answer": 0,
+   "explanation": "The article states that the workshop session took place at the National Parliament's Media Centre.",
+   "why_wrong": [
+    "",
+    "The Press Information Department is not mentioned in the text.",
+    "MRDI was an organizer, but the venue was the Parliament's Media Centre.",
+    "The Supreme Court is not mentioned as the venue."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Ousted",
+   "pronunciation": "/ˈaʊstɪd/",
+   "meaning": "Driven out or forcibly removed from a position of power or authority",
+   "bengali": "ক্ষমতাচ্যুত",
+   "synonyms": [
+    "dethroned",
+    "deposed",
+    "overthrown",
+    "expelled"
+   ],
+   "antonyms": [
+    "installed",
+    "elected",
+    "appointed"
+   ],
+   "example": "The ousted leader went into exile following massive public protests.",
+   "original": "sheltering ousted prime minister Sheikh Hasina"
+  },
+  {
+   "word": "Sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "The authority of a state to govern itself or another state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy",
+    "self-rule"
+   ],
+   "antonyms": [
+    "subjection",
+    "dependence",
+    "captivity"
+   ],
+   "example": "Every independent nation fiercely protects its national sovereignty.",
+   "original": "the entire nation is united when it comes to sovereignty"
+  },
+  {
+   "word": "Conspiracy",
+   "pronunciation": "/kənˈspɪrəsi/",
+   "meaning": "A secret plan by a group to do something unlawful or harmful",
+   "bengali": "ষড়যন্ত্র",
+   "synonyms": [
+    "plot",
+    "scheme",
+    "collusion",
+    "intrigue"
+   ],
+   "antonyms": [
+    "honesty",
+    "frankness",
+    "openness"
+   ],
+   "example": "The police uncovered a dangerous conspiracy to destabilize the government.",
+   "original": "foil any such conspiracy"
+  },
+  {
+   "word": "Miscreant",
+   "pronunciation": "/ˈmɪskriənt/",
+   "meaning": "A person who behaves badly or breaks the law",
+   "bengali": "দুষ্কৃতকারী",
+   "synonyms": [
+    "criminal",
+    "wrongdoer",
+    "lawbreaker",
+    "culprit"
+   ],
+   "antonyms": [
+    "saint",
+    "lawman",
+    "benefactor"
+   ],
+   "example": "Armed miscreants created panic in the neighborhood late at night.",
+   "original": "alleging that armed miscreants had openly moved around"
+  },
+  {
+   "word": "Authoritarian",
+   "pronunciation": "/ɔːˌθɒrɪˈteəriən/",
+   "meaning": "Enforcing strict obedience to authority at the expense of personal freedom",
+   "bengali": "স্বৈরাচারী",
+   "synonyms": [
+    "dictatorial",
+    "despotic",
+    "autocratic",
+    "tyrannical"
+   ],
+   "antonyms": [
+    "democratic",
+    "liberal",
+    "egalitarian"
+   ],
+   "example": "The citizens rejoiced after finally overthrowing the authoritarian regime.",
+   "original": "struggle against Sheikh Hasina's authoritarian rule"
+  },
+  {
+   "word": "Instability",
+   "pronunciation": "/ˌɪnstəˈbɪləti/",
+   "meaning": "The state of being unstable and prone to change or collapse",
+   "bengali": "অস্থিরতা",
+   "synonyms": [
+    "volatility",
+    "insecurity",
+    "fluctuation",
+    "turmoil"
+   ],
+   "antonyms": [
+    "stability",
+    "steadiness",
+    "security"
+   ],
+   "example": "Economic instability often leads to social unrest in developing nations.",
+   "original": "create unrest and instability in Bangladesh"
+  }
+ ]
+}

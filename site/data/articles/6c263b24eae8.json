@@ -1,0 +1,258 @@
+{
+ "id": "6c263b24eae8",
+ "title": "Railway to hold stakeholder meetings every six months to improve services",
+ "url": "https://www.tbsnews.net/bangladesh/railway-hold-stakeholder-meetings-every-six-months-improve-services-1646576",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:45:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh Railway plans to hold regular coordination meetings twice a year to listen to feedback from commuters and staff. The initiative aims to address operational challenges, cleanliness issues, and staffing shortages to enhance overall service quality.",
+ "words": 327,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/29/956537065_953464567762213_2319578138748768093_n.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the newly announced stakeholder meetings for Bangladesh Railway?",
+   "evidence": "Bangladesh Railway will hold stakeholder coordination meetings every six months to identify shortcomings in passenger services",
+   "show_evidence": true,
+   "options": [
+    "To stop all operations during the winter season",
+    "To increase ticket prices across all routes",
+    "To reduce the number of employees in the workforce",
+    "To identify service flaws and make improvement plans"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that the meetings are meant to identify shortcomings in passenger services and develop improvement plans based on feedback.",
+   "why_wrong": [
+    "There is no mention of stopping operations during winter.",
+    "The text mentions that fares have not increased in the past decade.",
+    "Employees highlighted shortages of manpower, and the meetings are not meant to reduce staff.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Mamunul Islam state that most railway organizations around the world cannot make profits?",
+   "evidence": "Railway is a service-oriented organisation. Most railway organisations around the world cannot make profits, but they try to maintain a balance",
+   "show_evidence": true,
+   "options": [
+    "To show that employees do not deserve medical facilities",
+    "To prove that the railway is failing financially",
+    "To justify an immediate increase in ticket fares",
+    "To explain that the railway is primarily meant to serve the public"
+   ],
+   "answer": 3,
+   "explanation": "He noted that it is a service-oriented organization trying to balance costs and income rather than purely chasing profit.",
+   "why_wrong": [
+    "He praised the benefits provided to employees, so this is incorrect.",
+    "He was explaining its service-oriented nature, not declaring financial failure.",
+    "He mentioned fares have not increased in the past decade, so it is not a justification for a fare hike.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the current staffing situation of Bangladesh Railway?",
+   "evidence": "recruitment had remained suspended since 2018, leaving the railway operating with less than half of its approved workforce.",
+   "show_evidence": true,
+   "options": [
+    "New workers are being recruited every month.",
+    "The railway has too many workers for its daily tasks.",
+    "All employees hired before 2018 have retired.",
+    "Staff members are overworked due to a severe shortage of personnel."
+   ],
+   "answer": 3,
+   "explanation": "Operating with less than half of the approved workforce due to suspended recruitment since 2018 implies that existing staff face heavy workloads.",
+   "why_wrong": [
+    "The text explicitly states recruitment has remained suspended since 2018.",
+    "They are operating with less than half of the approved workforce, which means they lack workers.",
+    "The text says recruitment has been suspended, not that all old employees have retired.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'subsidised' mean in the context of this passage?",
+   "evidence": "continued to provide passenger services at subsidised rates.",
+   "show_evidence": true,
+   "options": [
+    "Completely free of any charge",
+    "Extremely expensive and unaffordable",
+    "Partially paid for or supported by the government",
+    "Punished with extra fees"
+   ],
+   "answer": 2,
+   "explanation": "Subsidized means a portion of the cost is covered or supported, allowing services to be offered at lower rates. Synonyms: supported, backed. Example: The government provides subsidized meals for students.",
+   "why_wrong": [
+    "Subsidized rates still require payment, just at a reduced cost.",
+    "The text contrasts it by keeping fares unchanged and low.",
+    "",
+    "Subsidized means financial assistance, not a punishment or extra fee."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to railway employees, what makes reaching the desired service standard difficult in a short time?",
+   "evidence": "Under these constraints, bringing services up to the desired standard within a short period would be difficult, they said.",
+   "show_evidence": true,
+   "options": [
+    "Too many passengers buying tickets legally",
+    "Excessive equipment and too many workers",
+    "Infrastructure shortages, equipment issues, and manpower gaps",
+    "The regular holding of stakeholder meetings every six months"
+   ],
+   "answer": 2,
+   "explanation": "Employees highlighted shortages of infrastructure, equipment, and manpower, operating with less than half the approved workforce.",
+   "why_wrong": [
+    "Ticket black-marketing is a passenger complaint, not an employee constraint preventing service standards.",
+    "They actually suffer from shortages of equipment and manpower.",
+    "",
+    "The meetings are proposed solutions, not the constraints hindering progress."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which department organised the meeting held at Chattogram Railway Station?",
+   "evidence": "The announcement came at a meeting organised by the commercial department of Bangladesh Railway's Eastern Zone at Chattogram Railway Station",
+   "show_evidence": true,
+   "options": [
+    "The security force Nirapatta Bahini",
+    "The commercial department of the Eastern Zone",
+    "The mechanical engineering department",
+    "The district police department"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly mentions that the meeting was organized by the commercial department of Bangladesh Railway's Eastern Zone.",
+   "why_wrong": [
+    "Nirapatta Bahini officers attended, but did not organize the meeting.",
+    "",
+    "The mechanical engineering department attended, but did not organize it.",
+    "District police attended, but the meeting belongs to the railway's commercial department."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Since which year has recruitment remained suspended according to the railway employees?",
+   "evidence": "They said recruitment had remained suspended since 2018",
+   "show_evidence": true,
+   "options": [
+    "2010",
+    "2015",
+    "2018",
+    "2020"
+   ],
+   "answer": 2,
+   "explanation": "The text states that recruitment had remained suspended since 2018.",
+   "why_wrong": [
+    "The text specifies 2018, not 2010.",
+    "The text specifies 2018, not 2015.",
+    "",
+    "The text specifies 2018, not 2020."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "subsidy",
+   "pronunciation": "/ˈsʌbsɪdi/",
+   "meaning": "a sum of money granted by the state or a public body to help an industry or keep prices low",
+   "bengali": "ভর্কালী",
+   "synonyms": [
+    "financial assistance",
+    "grant",
+    "support",
+    "allowance"
+   ],
+   "antonyms": [
+    "charge",
+    "penalty"
+   ],
+   "example": "The government gives a subsidy to farmers to buy seeds.",
+   "original": "continued to provide passenger services at subsidised rates."
+  },
+  {
+   "word": "shortcoming",
+   "pronunciation": "/ˈʃɔːtˌkʌmɪŋ/",
+   "meaning": "a fault or failure to reach a certain standard",
+   "bengali": "ত্রুটি",
+   "synonyms": [
+    "flaw",
+    "deficiency",
+    "weakness",
+    "imperfection"
+   ],
+   "antonyms": [
+    "strength",
+    "advantage",
+    "perfection"
+   ],
+   "example": "We must find every shortcoming in our project before submission.",
+   "original": "identify shortcomings in passenger services and develop improvement plans"
+  },
+  {
+   "word": "constraint",
+   "pronunciation": "/kənˈstreɪnt/",
+   "meaning": "a limitation or restriction",
+   "bengali": "বাধ্যবাধকতা / সীমাবদ্ধতা",
+   "synonyms": [
+    "limitation",
+    "restriction",
+    "restraint"
+   ],
+   "antonyms": [
+    "freedom",
+    "openness"
+   ],
+   "example": "Budget constraints forced us to cancel the trip.",
+   "original": "Under these constraints, bringing services up to the desired standard"
+  },
+  {
+   "word": "accountability",
+   "pronunciation": "/əˌkaʊntəˈbɪlɪti/",
+   "meaning": "the fact or condition of being accountable; responsibility",
+   "bengali": "দম্যতা / দায়বদ্ধতা",
+   "synonyms": [
+    "responsibility",
+    "liability",
+    "answerability"
+   ],
+   "antonyms": [
+    "irresponsibility"
+   ],
+   "example": "Accountability is essential for a good leader.",
+   "original": "They also stressed the need to strengthen accountability in service delivery"
+  },
+  {
+   "word": "stakeholder",
+   "pronunciation": "/ˈsteɪkˌhəʊldə/",
+   "meaning": "one who has a share or an interest in an enterprise",
+   "bengali": "স্টেকহোল্ডার / শেয়ারকী",
+   "synonyms": [
+    "party",
+    "participant",
+    "investor"
+   ],
+   "antonyms": [
+    "outsider"
+   ],
+   "example": "Every stakeholder must be present at the annual meeting.",
+   "original": "Bangladesh Railway will hold stakeholder coordination meetings every six months"
+  },
+  {
+   "word": "manpower",
+   "pronunciation": "/ˈmænˌpaʊə/",
+   "meaning": "the number of people working or available for work or service",
+   "bengali": "জনশক্তি",
+   "synonyms": [
+    "workforce",
+    "personnel",
+    "staff",
+    "labor"
+   ],
+   "antonyms": [],
+   "example": "The factory needs more manpower to finish the order on time.",
+   "original": "Railway employees, meanwhile, highlighted shortages of infrastructure, equipment and manpower."
+  }
+ ]
+}

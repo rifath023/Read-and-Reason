@@ -1,0 +1,255 @@
+{
+ "id": "d3a2dab5a927",
+ "title": "Faridpur traffic, daily life largely normal despite AL shutdown call",
+ "url": "https://www.tbsnews.net/bangladesh/faridpur-traffic-daily-life-largely-normal-despite-al-shutdown-call-1646571",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-29T21:45:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Daily life and transportation in Faridpur continued mostly without disruption despite a 48-hour shutdown announced by the Awami League. While nearby roadblocks caused some travel delays, security forces maintained order following previous clashes in the region.",
+ "words": 380,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/29/faridpur_traffic.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the news report?",
+   "evidence": "Traffic and daily life remained largely normal in Faridpur today (29 December), despite the 48-hour shutdown called by the activities-banned Awami League.",
+   "show_evidence": true,
+   "options": [
+    "The normal continuation of daily life and traffic in Faridpur during a political shutdown",
+    "The permanent closure of major highways connecting Dhaka to the southwestern region",
+    "The complete halt of all economic activities in Faridpur due to a political strike",
+    "The arrest of political leaders following violent clashes in Bhanga upazila"
+   ],
+   "answer": 0,
+   "explanation": "The article's main point is that despite the shutdown call, everyday life and traffic in Faridpur stayed largely normal.",
+   "why_wrong": [
+    "",
+    "Major highways experienced normal movement except for disruptions in specific areas like Muksudpur-Kashiani.",
+    "Activities did not completely halt; they remained largely normal.",
+    "The text focuses on the normal traffic and the shutdown, not on arrests of political leaders."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How long was the shutdown called by the Awami League?",
+   "evidence": "despite the 48-hour shutdown called by the activities-banned Awami League.",
+   "show_evidence": true,
+   "options": [
+    "A 24-hour shutdown",
+    "A one-week shutdown",
+    "A 72-hour shutdown",
+    "A 48-hour shutdown"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that a 48-hour shutdown was called.",
+   "why_wrong": [
+    "The text does not mention a 24-hour shutdown.",
+    "The text does not mention a one-week shutdown.",
+    "The text does not mention a 72-hour shutdown.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did some long-distance routes to the southwestern region get disrupted?",
+   "evidence": "However, roadblocks in Muksudpur-Kashiani in Gopalganj and Tekerhat in Madaripur disrupted some long-distance routes to the southwestern region",
+   "show_evidence": true,
+   "options": [
+    "Roadblocks in nearby areas disrupted transport",
+    "Law enforcement closed all roads for repairs",
+    "A bridge collapsed near the Bhanga Expressway",
+    "Severe weather conditions flooded the highways"
+   ],
+   "answer": 0,
+   "explanation": "Roadblocks set up in Muksudpur-Kashiani and Tekerhat caused disruptions to long-distance routes passing through Faridpur.",
+   "why_wrong": [
+    "",
+    "Law enforcement was patrolling to prevent disorder, not closing roads for repairs.",
+    "There is no mention of a collapsed bridge.",
+    "There is no mention of weather conditions or flooding."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the security measures taken by law enforcement during the shutdown?",
+   "evidence": "Meanwhile, the army and other law enforcement agencies maintained a heightened presence and intensified regular patrols along highways and at key intersections",
+   "show_evidence": true,
+   "options": [
+    "Police forces were withdrawn from highways to avoid conflicts",
+    "Security forces were deployed heavily to maintain order and prevent trouble",
+    "Authorities ignored the political situation completely",
+    "The military took over all civilian administrative offices in the district"
+   ],
+   "answer": 1,
+   "explanation": "The heightened presence and intensified patrols show that security forces were actively working to prevent sabotage and disorder.",
+   "why_wrong": [
+    "Forces were intensified, not withdrawn.",
+    "",
+    "Authorities did not ignore the situation; they increased their presence.",
+    "The text mentions patrols on highways and intersections, not taking over administrative offices."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'intensified' mean in the context of law enforcement patrols?",
+   "evidence": "maintained a heightened presence and intensified regular patrols along highways",
+   "show_evidence": true,
+   "options": [
+    "Delayed until a later date",
+    "Made stronger, greater, or more frequent",
+    "Cancelled due to bad weather",
+    "Reduced or decreased in frequency"
+   ],
+   "answer": 1,
+   "explanation": "Intensified means made more intense, stronger, or increased in degree or frequency. Synonyms: increased, boosted, heightened. Antonyms: reduced, decreased. Example: The school intensified security measures after the incident.",
+   "why_wrong": [
+    "This refers to postponement, which is incorrect.",
+    "",
+    "This refers to cancellation, which does not fit the word meaning.",
+    "This describes a reduction, which is the opposite of intensified."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'activities-banned' indicate about the Awami League in this report?",
+   "evidence": "despite the 48-hour shutdown called by the activities-banned Awami League.",
+   "show_evidence": true,
+   "options": [
+    "The party has voluntarily stopped all public meetings for a year.",
+    "The party only operates online without physical gatherings.",
+    "The party has been prohibited from carrying out political activities.",
+    "The party has changed its name to avoid legal issues."
+   ],
+   "answer": 2,
+   "explanation": "The term 'activities-banned' shows that the political party is legally restricted from conducting normal political activities.",
+   "why_wrong": [
+    "It was a ban rather than a voluntary stop.",
+    "The text does not state that they only operate online.",
+    "",
+    "There is no mention of a name change."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did Sheikh Hasina flee to India following the student-led uprising?",
+   "evidence": "Hasina, who fled to India on 5 August 2024 after a student-led uprising toppled her government",
+   "show_evidence": true,
+   "options": [
+    "28 December 2024",
+    "5 August 2024",
+    "26 December 2024",
+    "29 December 2024"
+   ],
+   "answer": 1,
+   "explanation": "The article states clearly that she fled to India on 5 August 2024.",
+   "why_wrong": [
+    "28 December was when she reached the border and turned back.",
+    "",
+    "26 December was when clashes occurred in Bhanga upazila.",
+    "29 December was the date of the shutdown reported in the article."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "shutdown",
+   "pronunciation": "/ˈʃʌtˌdaʊn/",
+   "meaning": "a temporary closing down of a business, industry, or activity",
+   "bengali": "ধর্মঘট / বন্ধ",
+   "synonyms": [
+    "strike",
+    "closure",
+    "stoppage"
+   ],
+   "antonyms": [
+    "opening",
+    "continuation"
+   ],
+   "example": "The factory announced a two-day shutdown for maintenance work.",
+   "original": "despite the 48-hour shutdown called by the activities-banned Awami League."
+  },
+  {
+   "word": "vehicular",
+   "pronunciation": "/vəˈhɪkjələr/",
+   "meaning": "relating to or involving vehicles",
+   "bengali": "যানবাহন সংক্রান্ত",
+   "synonyms": [
+    "transport",
+    "traffic"
+   ],
+   "antonyms": [],
+   "example": "Vehicular movement was restricted on the bridge during peak hours.",
+   "original": "Vehicular movement continued normally throughout the day"
+  },
+  {
+   "word": "disrupted",
+   "pronunciation": "/dɪsˈrʌptɪd/",
+   "meaning": "interrupted or prevented from continuing normally",
+   "bengali": "ব্যাহত",
+   "synonyms": [
+    "disturbed",
+    "interrupted",
+    "upset"
+   ],
+   "antonyms": [
+    "organized",
+    "maintained"
+   ],
+   "example": "Heavy snowfall disrupted public transportation across the city.",
+   "original": "disrupted some long-distance routes to the southwestern region"
+  },
+  {
+   "word": "intensified",
+   "pronunciation": "/ɪnˈtɛnsɪfaɪd/",
+   "meaning": "made stronger, greater, or more intense",
+   "bengali": "তীব্র করা / বৃদ্ধি করা",
+   "synonyms": [
+    "increased",
+    "boosted",
+    "heightened"
+   ],
+   "antonyms": [
+    "decreased",
+    "reduced"
+   ],
+   "example": "The police intensified patrols in the neighborhood to prevent crime.",
+   "original": "intensified regular patrols along highways and at key intersections"
+  },
+  {
+   "word": "toppled",
+   "pronunciation": "/ˈtɒpəld/",
+   "meaning": "removed from power by force",
+   "bengali": "ক্ষমতাচ্যুত করা",
+   "synonyms": [
+    "overthrew",
+    "dethroned",
+    "deposed"
+   ],
+   "antonyms": [
+    "supported",
+    "established"
+   ],
+   "example": "The popular revolution toppled the authoritarian regime.",
+   "original": "after a student-led uprising toppled her government following 15 consecutive years"
+  },
+  {
+   "word": "protest",
+   "pronunciation": "/ˈprəʊtɛst/",
+   "meaning": "a statement or action expressing disapproval of or objection to something",
+   "bengali": "প্রতিবাদ",
+   "synonyms": [
+    "objection",
+    "demonstration",
+    "complaint"
+   ],
+   "antonyms": [
+    "approval",
+    "support"
+   ],
+   "example": "Citizens gathered in the square to stage a peaceful protest.",
+   "original": "saying the programme was intended to protest attempts to prevent Hasina's return"
+  }
+ ]
+}
