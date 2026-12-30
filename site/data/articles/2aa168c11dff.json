@@ -1,0 +1,195 @@
+{
+ "id": "2aa168c11dff",
+ "title": "Bangladesh Shilpakala Academy announces programmes to mark Khaleda Zia’s first death anniversary",
+ "url": "https://www.thedailystar.net/culture/news/bangladesh-shilpakala-academy-announces-programmes-mark-khaleda-zias-first-death-anniversary-4373636",
+ "source": "The Daily Star",
+ "author": "Arts & Entertainment Desk",
+ "published": "2026-12-30T17:31:07+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh Shilpakala Academy is organizing various events including a memorial meeting, prayer session, and a theatrical roadshow to observe the first death anniversary of former Prime Minister Begum Khaleda Zia. Several notable guests, speakers, and officials are scheduled to participate in these commemorative activities across different locations.",
+ "words": 292,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Screenshot%202026-12-30%20173331.png",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "At what time is the \"Smaran Sabha O Doa\" scheduled to begin?",
+   "evidence": "The memorial meeting and prayer session, titled “Smaran Sabha O Doa”, will begin at 4:00pm at the National Theatre Hall of Shilpakala Academy.",
+   "show_evidence": true,
+   "options": [
+    "5:00 pm",
+    "7:00 pm",
+    "3:00 pm",
+    "4:00 pm"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly specifies that the memorial meeting and prayer session will begin at 4:00pm.",
+   "why_wrong": [
+    "5:00 pm is the time for the theatrical roadshow, not the memorial meeting.",
+    "7:00 pm is the time for the second theatrical roadshow performance.",
+    "3:00 pm is not mentioned in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word \"premises\" as used in the text?",
+   "evidence": "The programmes will take place today (December 30), starting in the afternoon, at the academy’s premises in the capital and in Jatrabari.",
+   "show_evidence": true,
+   "options": [
+    "A theoretical assumption",
+    "A building and its land",
+    "A set of legal documents",
+    "A preliminary statement"
+   ],
+   "answer": 1,
+   "explanation": "In this context, premises means a building together with its grounds. Synonyms: property, site, grounds. Antonyms: outside, wilderness. Example: The school premises were cleaned before the students returned.",
+   "why_wrong": [
+    "A theoretical assumption refers to a premise in logic, not physical grounds.",
+    "",
+    "Legal documents relate to a different legal definition of the word.",
+    "A preliminary statement is a completely different definition not related to a physical location."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Based on the article, where will the second performance of the theatrical roadshow take place?",
+   "evidence": "The first performance is scheduled for 5pm in front of Shilpakala Academy, followed by another at 7pm at Jatrabari intersection.",
+   "show_evidence": true,
+   "options": [
+    "At the University of Dhaka",
+    "In front of Shilpakala Academy",
+    "At the Jatrabari intersection",
+    "At the National Theatre Hall"
+   ],
+   "answer": 2,
+   "explanation": "The text notes that the second performance follows at the Jatrabari intersection.",
+   "why_wrong": [
+    "The University of Dhaka is only mentioned as a professor's workplace.",
+    "In front of Shilpakala Academy is the location of the first performance.",
+    "",
+    "The National Theatre Hall is where the Smaran Sabha O Doa takes place."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is the title of the theatrical roadshow arranged by the Theatre Department?",
+   "evidence": "Meanwhile, the academy’s Theatre Department has arranged a theatrical roadshow titled “Uncompromising on Democracy and the Question of Bangladesh” to mark the occasion.",
+   "show_evidence": true,
+   "options": [
+    "Smaran Sabha O Doa",
+    "Research, Publication and New Media Department",
+    "Uncompromising on Democracy and the Question of Bangladesh",
+    "Bangladesh Defence Journal"
+   ],
+   "answer": 2,
+   "explanation": "The exact title of the theatrical roadshow provided in the text is \"Uncompromising on Democracy and the Question of Bangladesh\".",
+   "why_wrong": [
+    "Smaran Sabha O Doa is the title of the memorial meeting and prayer session.",
+    "Research, Publication and New Media Department is the name of an academy department.",
+    "",
+    "Bangladesh Defence Journal is the name of a publication."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is the director of the theatrical production?",
+   "evidence": "The production is directed by Rudra Mohammad Ali Akbar Mintu.",
+   "show_evidence": true,
+   "options": [
+    "Abu Rushd",
+    "Habib-un-Nabi Khan Sohel",
+    "Md Saifur Rahman",
+    "Rudra Mohammad Ali Akbar Mintu"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly credits Rudra Mohammad Ali Akbar Mintu as the director of the production.",
+   "why_wrong": [
+    "Abu Rushd is an editor.",
+    "Habib-un-Nabi Khan Sohel is a speaker at the memorial meeting.",
+    "Md Saifur Rahman is the director of the Research, Publication and New Media Department.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "premises",
+   "pronunciation": "/ˈprɛmɪsɪ/",
+   "meaning": "A house or building, together with its land and outbuildings.",
+   "bengali": "প্রাঙ্গণ",
+   "synonyms": [
+    "property",
+    "grounds",
+    "site",
+    "facility"
+   ],
+   "antonyms": [
+    "exterior",
+    "outside"
+   ],
+   "example": "Smoking is strictly prohibited within the hospital premises.",
+   "original": "The programmes will take place today (December 30), starting in the afternoon, at the academy’s premises in the capital and in Jatrabari."
+  },
+  {
+   "word": "memorial",
+   "pronunciation": "/məˈmɔɾɪəl/",
+   "meaning": "Done, written, or existing to serve as a reminder of someone or something.",
+   "bengali": "স্মারক",
+   "synonyms": [
+    "commemorative",
+    "monumental",
+    "tribute"
+   ],
+   "antonyms": [
+    "forgetful"
+   ],
+   "example": "The city built a memorial to honor the fallen soldiers.",
+   "original": ""
+  },
+  {
+   "word": "anniversary",
+   "pronunciation": "/ˌænɪˈvɜːsəri/",
+   "meaning": "The date on which an event took place in a previous year.",
+   "bengali": "বার্ষকী",
+   "synonyms": [
+    "commemoration",
+    "yearly observance"
+   ],
+   "antonyms": [],
+   "example": "They celebrated their tenth wedding anniversary with a dinner party.",
+   "original": ""
+  },
+  {
+   "word": "archaeologist",
+   "pronunciation": "/ˌɑːkiˈɒlədʒəst/",
+   "meaning": "A person who studies human history and prehistory through the excavation of sites.",
+   "bengali": "পুরাতত্ত্ববিদ",
+   "synonyms": [
+    "excavator",
+    "antiquarian"
+   ],
+   "antonyms": [],
+   "example": "The archaeologist discovered ancient pottery during the dig.",
+   "original": ""
+  },
+  {
+   "word": "uncompromising",
+   "pronunciation": "/ʌˈkɒmprəmaɪzɪŋ/",
+   "meaning": "Showing an unwillingness to make concessions or change one's position.",
+   "bengali": "অপেলাস / অপ্যাজ",
+   "synonyms": [
+    "firm",
+    "resolute",
+    "unyielding",
+    "inflexible"
+   ],
+   "antonyms": [
+    "flexible",
+    "yielding"
+   ],
+   "example": "She maintained an uncompromising stance on ethical standards.",
+   "original": "Meanwhile, the academy’s Theatre Department has arranged a theatrical roadshow titled “Uncompromising on Democracy and the Question of Bangladesh” to mark the occasion."
+  }
+ ]
+}

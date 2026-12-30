@@ -1,0 +1,238 @@
+{
+ "id": "1eb65358aee1",
+ "title": "Declare Indian High Commissioner Trivedi persona non grata: Nahid Islam to govt",
+ "url": "https://www.thedailystar.net/news/politics/news/declare-indian-high-commissioner-trivedi-persona-non-grata-nahid-islam-govt-4373621",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-30T17:14:18+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A political leader in Bangladesh has called for the expulsion of the Indian High Commissioner, accusing neighboring India of plotting against national sovereignty. The leader also presented several demands regarding domestic security, political bans, and policy changes during a press briefing.",
+ "words": 318,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/1000252816.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the article, how did Sheikh Hasina allegedly manage to enter India?",
+   "evidence": "how the ousted prime minister had reached the Petrapole border and cleared Indian immigration without a passport or travel documents",
+   "show_evidence": true,
+   "options": [
+    "With full diplomatic clearance and valid travel documents",
+    "Through secret negotiations led by the home minister of Bangladesh",
+    "Using official clearance provided by the Jatiya Party office",
+    "By crossing the Petrapole border without a passport or travel documents"
+   ],
+   "answer": 3,
+   "explanation": "The text questions how she reached the Petrapole border and cleared immigration without a passport or travel documents.",
+   "why_wrong": [
+    "The text explicitly states she did so without a passport or travel documents.",
+    "Secret negotiations by the home minister are not mentioned in relation to her border crossing.",
+    "The Jatiya Party office is mentioned regarding police action, not her border crossing.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What does Nahid Islam imply about the current government's handling of national security?",
+   "evidence": "while the government had failed to provide political leadership",
+   "show_evidence": true,
+   "options": [
+    "The government handled the situation better than political activists did.",
+    "The government successfully led political activists to defend the country.",
+    "The government worked closely with the BNP and NCP to protect sovereignty.",
+    "The government was ineffective and failed to provide necessary political leadership."
+   ],
+   "answer": 3,
+   "explanation": "Nahid Islam criticized the government response by explicitly stating that political activists defended sovereignty while the government failed to provide political leadership.",
+   "why_wrong": [
+    "He stated the opposite, claiming the government failed while activists stepped up.",
+    "He stated political activists defended the country, not the government.",
+    "He criticized the government's response rather than praising cooperation with them.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the meaning of the word 'detrimental' as used in the context of agreements detrimental to national interests?",
+   "evidence": "cancellation of agreements detrimental to national interests",
+   "show_evidence": true,
+   "options": [
+    "Secretive and hidden from public knowledge",
+    "Harmful and damaging to the country's welfare",
+    "Temporary and subject to regular review",
+    "Beneficial and advantageous for economic growth"
+   ],
+   "answer": 1,
+   "explanation": "In this context, 'detrimental' means harmful or damaging. Synonyms include damaging, injurious, and hurtful. Example: Pollution is detrimental to the environment.",
+   "why_wrong": [
+    "While agreements might be secret, detrimental specifically refers to the negative impact.",
+    "",
+    "Detrimental refers to harm, not how long something lasts.",
+    "This is the opposite of detrimental."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many demands did the NCP chief put forward during his press briefing?",
+   "evidence": "The NCP chief put forward six demands",
+   "show_evidence": true,
+   "options": [
+    "Seven demands regarding foreign policy changes",
+    "Five demands focusing only on media outlets",
+    "Six demands including arrests and asset confiscation",
+    "Four distinct demands regarding border security"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that the NCP chief put forward six demands.",
+   "why_wrong": [
+    "The text specifies six demands, not seven.",
+    "The text specifies six demands covering various issues, not just media.",
+    "",
+    "The text specifies six demands, not four."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which date did Nahid Islam suggest should be annually recognized as Resistance Against Hegemony Day?",
+   "evidence": "recognise December 28 annually as Resistance Against Hegemony Day",
+   "show_evidence": true,
+   "options": [
+    "December 28",
+    "January 1",
+    "January",
+    "Monday"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly suggests recognizing December 28 annually as Resistance Against Hegemony Day.",
+   "why_wrong": [
+    "",
+    "January is only mentioned regarding a potential visit, not this day.",
+    "January is a month, and the specific date mentioned is December 28.",
+    "Monday is mentioned regarding an office incident, not this day."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "persona non grata",
+   "pronunciation": "/pɜːrˈsoʊnə nɒn ˈɡrɑːtə/",
+   "meaning": "An unwelcome person; a diplomat unwelcome by the host country",
+   "bengali": "অবাঞ্ছিত ব্যক্তি",
+   "synonyms": [
+    "unwelcome person",
+    "banished",
+    "prohibited"
+   ],
+   "antonyms": [
+    "welcome",
+    "honored guest"
+   ],
+   "example": "The foreign diplomat was declared persona non grata after interfering in local elections.",
+   "original": ""
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "The authority of a state to govern itself or another state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "self-rule"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The nation fought fiercely to protect its sovereignty from foreign threats.",
+   "original": "plot against Bangladesh's sovereignty"
+  },
+  {
+   "word": "destabilise",
+   "pronunciation": "/diːˈsteɪbəlaɪz/",
+   "meaning": "Upset the stability of and cause unrest in an organization or country",
+   "bengali": "অস্থিতিশীল করা",
+   "synonyms": [
+    "undermine",
+    "subvert",
+    "disrupt"
+   ],
+   "antonyms": [
+    "stabilize",
+    "secure",
+    "strengthen"
+   ],
+   "example": "Foreign actors tried to destabilise the government through misinformation.",
+   "original": "plotting to destabilise Bangladesh for months"
+  },
+  {
+   "word": "detrimental",
+   "pronunciation": "/ˌdetrɪˈmentl/",
+   "meaning": "Tending to cause harm; damaging",
+   "bengali": "ক্ষতিকর",
+   "synonyms": [
+    "harmful",
+    "damaging",
+    "injurious"
+   ],
+   "antonyms": [
+    "beneficial",
+    "advantageous"
+   ],
+   "example": "Excessive sugar consumption is detrimental to your health.",
+   "original": "cancellation of agreements detrimental to national interests"
+  },
+  {
+   "word": "confiscation",
+   "pronunciation": "/ˌkɒnfɪˈskeɪʃn/",
+   "meaning": "The action of taking or seizing someone's property with authority",
+   "bengali": "বাজেটাপ্তি বা সম্পত্তি বাজেয়াপ্তকরণ",
+   "synonyms": [
+    "seizure",
+    "appropriation",
+    "expropriation"
+   ],
+   "antonyms": [
+    "return",
+    "restitution",
+    "giving"
+   ],
+   "example": "The court ordered the confiscation of assets acquired through illegal means.",
+   "original": "confiscation of their assets for public welfare"
+  },
+  {
+   "word": "hegemony",
+   "pronunciation": "/hɪˈɡeməni/",
+   "meaning": "Leadership or dominance, especially by one state over others",
+   "bengali": "আধিপত্য",
+   "synonyms": [
+    "dominance",
+    "supremacy",
+    "ascendancy"
+   ],
+   "antonyms": [
+    "subordination",
+    "equality"
+   ],
+   "example": "Smaller nations often resist the cultural hegemony of superpowers.",
+   "original": "Resistance Against Hegemony Day"
+  },
+  {
+   "word": "reiterate",
+   "pronunciation": "/riːˈɪtəreɪt/",
+   "meaning": "Say something again or a number of times for emphasis",
+   "bengali": "পুনরাবৃত্তি করা",
+   "synonyms": [
+    "repeat",
+    "restate",
+    "reaffirm"
+   ],
+   "antonyms": [
+    "take back",
+    "retract"
+   ],
+   "example": "The manager had to reiterate the safety rules to all new employees.",
+   "original": "He also reiterated his demand for the home minister's resignation"
+  }
+ ]
+}
