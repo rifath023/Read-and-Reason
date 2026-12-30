@@ -1,0 +1,227 @@
+{
+ "id": "aaaf6f2fac38",
+ "title": "Chhatra Shakti, leftist student groups clash at DU over control of room",
+ "url": "https://www.thedailystar.net/campus/news/chhatra-shakti-leftist-student-groups-clash-du-over-control-room-4373846",
+ "source": "The Daily Star",
+ "author": "DU Correspondent",
+ "published": "2026-12-30T22:33:19+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Violence erupted at Dhaka University between Jatiya Chhatra Shakti and leftist student groups regarding the control of a campus room. The clashes led to multiple injuries, confrontations with the university proctor, and a subsequent administrative decision to keep the contested room temporarily closed.",
+ "words": 513,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/du%20clashes%202.JPG",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did the tension initially begin between the two student factions?",
+   "evidence": "an argument broke out between the two groups over control of a room previously used by Prapad.",
+   "show_evidence": true,
+   "options": [
+    "Controversy surrounding the election results of the student union body",
+    "Disagreements over the scheduling of university semester final examinations",
+    "A dispute regarding the control and use of a specific room in the Ducsu building",
+    "Protests organized against the increase in tuition fees by the administration"
+   ],
+   "answer": 2,
+   "explanation": "The context provided in the article shows that the argument started because both groups wanted control of the room previously used by Prapad.",
+   "why_wrong": [
+    "Student union elections are not discussed in the text.",
+    "Exam schedules are not mentioned anywhere in the article.",
+    "",
+    "Tuition fees are not mentioned as a cause of the conflict."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the role of the university administration after the clashes?",
+   "evidence": "the university administration decided to keep the room temporarily closed until the dispute was resolved. It also urged both sides to exercise restraint",
+   "show_evidence": true,
+   "options": [
+    "They permanently expelled all members involved in the political student groups.",
+    "They ignored the complaints and left the campus without any leadership.",
+    "They took steps to calm the situation by locking the room and appealing for peace.",
+    "They took sides and handed over the contested room permanently to the leftists."
+   ],
+   "answer": 2,
+   "explanation": "The administration intervened by dispersing groups, closing the room temporarily, and urging both sides to remain peaceful.",
+   "why_wrong": [
+    "There is no mention of permanent expulsions in the text.",
+    "The proctor and administration actively responded and issued directives.",
+    "",
+    "The administration kept the room closed rather than giving it to one group."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "Which of the following best defines the word 'obstructed' as used in the article?",
+   "evidence": "Chhatra Shakti activists obstructed them.",
+   "show_evidence": true,
+   "options": [
+    "To help someone achieve their intended goals easily",
+    "To ignore completely without taking any notice",
+    "To block, hinder, or prevent someone from moving forward",
+    "To encourage someone through enthusiastic cheering"
+   ],
+   "answer": 2,
+   "explanation": "Obstructed means to block or prevent an action. Synonyms: blocked, hindered, impeded. Antonyms: helped, assisted. Example: The fallen tree obstructed the flow of traffic on the road.",
+   "why_wrong": [
+    "This is the opposite of obstructing.",
+    "Ignoring is different from actively blocking an action.",
+    "",
+    "Encouraging is the opposite meaning of hindering."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What was the immediate physical action taken by leftist activists just before the main altercation began?",
+   "evidence": "Just before the altercation began this evening, leftist activists broke the lock and tried to hang their organisational banner there",
+   "show_evidence": true,
+   "options": [
+    "They submitted a formal written apology to the university proctor's office.",
+    "They organized a peaceful cultural rally in front of the campus cafeteria.",
+    "They locked all the doors of the Ducsu building to trap their opponents.",
+    "They broke the lock of the disputed room and attempted to hang their banner."
+   ],
+   "answer": 3,
+   "explanation": "The text states that leftist activists broke the lock and tried to hang their organizational banner right before the altercation.",
+   "why_wrong": [
+    "They confronted the proctor only after the incident, not before.",
+    "The text describes an aggressive confrontation, not a peaceful cultural rally.",
+    "They did not lock the entire building; they only tried to access the specific room.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where did the second round of physical altercation take place around 9:00pm?",
+   "evidence": "another round of physical altercation took place in front of Madhur Canteen within minutes.",
+   "show_evidence": true,
+   "options": [
+    "Inside the university library",
+    "In front of Madhur Canteen",
+    "Near the main campus gate",
+    "Outside the administrative building"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that the second round of altercation occurred in front of Madhur Canteen.",
+   "why_wrong": [
+    "The university library is not mentioned in the article.",
+    "",
+    "The main campus gate is not cited as the location for the second clash.",
+    "The administrative building is not where the second fight happened."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is identified in the article as the General Secretary of Chhatra Shakti's Dhaka University unit?",
+   "evidence": "Chhatra Shakti's Dhaka University unit General Secretary Ferdous Aiyam said",
+   "show_evidence": true,
+   "options": [
+    "Ferdous Aiyam",
+    "Israfil Ratan",
+    "Bayezid Hasan",
+    "Shantu Barua"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly quotes Ferdous Aiyam as the General Secretary of Chhatra Shakti's Dhaka University unit.",
+   "why_wrong": [
+    "",
+    "Israfil Ratan is the university proctor.",
+    "Bayezid Hasan is listed as one of the injured members of Chhatra Shakti.",
+    "Shantu Barua is an assistant proctor."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Intermittent",
+   "pronunciation": "/ˌɪntərˈmɪtənt/",
+   "meaning": "Stopping and starting at irregular intervals; not continuous.",
+   "bengali": "বিরতি দিয়ে দিয়ে; সাময়িক",
+   "synonyms": [
+    "sporadic",
+    "periodic",
+    "occasional"
+   ],
+   "antonyms": [
+    "continuous",
+    "constant",
+    "ceaseless"
+   ],
+   "example": "We experienced intermittent rain showers throughout the entire afternoon.",
+   "original": "and continued intermittently for nearly two hours."
+  },
+  {
+   "word": "Escalate",
+   "pronunciation": "/ˈɛskəˌleɪt/",
+   "meaning": "To become or cause to become more intense or serious.",
+   "bengali": "তীব্রতর হওয়া বা করা",
+   "synonyms": [
+    "intensify",
+    "increase",
+    "flare up"
+   ],
+   "antonyms": [
+    "decrease",
+    "deescalate",
+    "reduce"
+   ],
+   "example": "A minor disagreement between the neighbors quickly escalated into a major argument.",
+   "original": "The argument soon escalated into pushing and physical altercations"
+  },
+  {
+   "word": "Obstruct",
+   "pronunciation": "/əbˈstrʌkt/",
+   "meaning": "To block or prevent someone or something from passing or progressing.",
+   "bengali": "বাধা দেওয়া; প্রতিহত করা",
+   "synonyms": [
+    "block",
+    "hinder",
+    "impediment"
+   ],
+   "antonyms": [
+    "aid",
+    "help",
+    "assist"
+   ],
+   "example": "Large boxes were placed to obstruct the doorway during the renovation.",
+   "original": "but Chhatra Shakti activists obstructed them."
+  },
+  {
+   "word": "Restraint",
+   "pronunciation": "/rɪˈstreɪnt/",
+   "meaning": "A measure or condition that keeps someone or something under control; self-control.",
+   "bengali": "সংযম; আত্মনিয়ন্ত্রণ",
+   "synonyms": [
+    "self-control",
+    "moderation",
+    "discipline"
+   ],
+   "antonyms": [
+    "abandon",
+    "impulsiveness",
+    "excess"
+   ],
+   "example": "The police officer urged the angry crowd to exercise restraint.",
+   "original": "It also urged both sides to exercise restraint and maintain a peaceful campus environment."
+  },
+  {
+   "word": "Provocative",
+   "pronunciation": "/prəˈvɒkətɪv/",
+   "meaning": "Causing annoyance, anger, or another strong reaction, especially deliberately.",
+   "bengali": "উস্কানিমূলক",
+   "synonyms": [
+    "inflammatory",
+    "inciting",
+    "irritating"
+   ],
+   "antonyms": [
+    "soothing",
+    "calming",
+    "unprovocative"
+   ],
+   "example": "His provocative remarks during the meeting upset several coworkers.",
+   "original": "They chanted provocative slogans and attacked us."
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "id": "dd020200a128",
+ "title": "IGP questions how armed individuals can use weapons in police presence",
+ "url": "https://www.thedailystar.net/news/crime-justice/news/igp-questions-how-armed-individuals-can-use-weapons-police-presence-4373841",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-30T22:14:40+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Inspector General of Police recently expressed strong dissatisfaction with police performance during a closed-door meeting. He instructed superintendents of police to lead operations directly and warned of strict action against negligence.",
+ "words": 484,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/police_meeting.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What was the primary focus of the IGP's directives during the monthly crime review meeting?",
+   "evidence": "directed superintendents of police (SPs) to take a direct role in field operations.",
+   "show_evidence": true,
+   "options": [
+    "To restructure the border security protocols of the country",
+    "To improve police leadership and ensure strict action against criminals and negligence",
+    "To decrease the number of joint operations conducted with the army",
+    "To celebrate the successful reduction of crime rates in November"
+   ],
+   "answer": 1,
+   "explanation": "The article highlights the IGP's instructions for SPs to lead operations directly and his warnings about negligence, making leadership improvement and tough law enforcement the main focus.",
+   "why_wrong": [
+    "Strengthening border vigilance is only one specific instruction, not the overall primary focus.",
+    "",
+    "The text states the police bear primary responsibility while the army plays a supporting role, but does not talk about decreasing joint operations.",
+    "The meeting reviewed crime rates and expressed dissatisfaction, not celebration."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the article, why did the IGP criticize some superintendents of police?",
+   "evidence": "The police chief also criticised some SPs for sending subordinate officers to the scenes of incidents instead of going themselves.",
+   "show_evidence": true,
+   "options": [
+    "For sending junior officers to incident scenes instead of going personally",
+    "For switching off their mobile phones for four hours during duty",
+    "For failing to attend the virtual meeting from their respective districts",
+    "For failing to prevent the attack on Detective Branch Sub-Inspector Babla Das"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that the police chief criticized SPs for sending subordinate officers to the scenes instead of going themselves.",
+   "why_wrong": [
+    "",
+    "Switching off phones for four hours was specifically attributed to the removed SP of Jashore, not SPs in general.",
+    "The article notes they joined the meeting virtually, without criticizing their attendance format.",
+    "While an officer was killed in Jashore, the criticism mentioned regarding sending subordinates was a general practice rather than solely about that specific incident."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the recent handling of the Jashore incident involving the local SP?",
+   "evidence": "Two days later, Rafiqul was withdrawn and instructed to report to Police Headquarters. The withdrawal order, signed by the IGP, did not specify any reason.",
+   "show_evidence": true,
+   "options": [
+    "The authorities took administrative action following suspicious behavior during the attack",
+    "The SP resigned voluntarily to take responsibility for the security lapse",
+    "The SP was promoted because of his quick response to the attack",
+    "The government transferred the SP to a higher security post in the capital"
+   ],
+   "answer": 0,
+   "explanation": "The article discusses the removed SP's suspicious behavior (staying at Police Lines with phone off) followed closely by his withdrawal, implying the removal was a consequence of this conduct.",
+   "why_wrong": [
+    "",
+    "The text says he was withdrawn by order of the IGP, not that he resigned voluntarily.",
+    "He was withdrawn, not promoted.",
+    "He was instructed to report to Police Headquarters after being withdrawn, not given a higher security post."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'vigilance' mean in the context of border district instructions?",
+   "evidence": "instructing them to strengthen vigilance along the borders and prevent sabotage.",
+   "show_evidence": true,
+   "options": [
+    "A temporary reduction in patrolling and checkpoint activities",
+    "The physical construction of heavy barriers and walls",
+    "A peaceful negotiation process with local political activists",
+    "Careful attention and watchfulness to notice potential danger"
+   ],
+   "answer": 3,
+   "explanation": "Vigilance means keeping careful watch for possible danger or difficulties. Synonyms include watchfulness, alertness, and attentiveness. Example: The guards maintained strict vigilance throughout the night.",
+   "why_wrong": [
+    "It means increasing watchfulness, not reducing patrols.",
+    "Vigilance is an action of being alert, not a physical building or barrier.",
+    "Vigilance refers to watchfulness, not negotiation.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role do the army and other forces play during the ongoing joint operation according to the IGP?",
+   "evidence": "police would bear primary responsibility for the ongoing joint operation, with the army and other forces playing a supporting role.",
+   "show_evidence": true,
+   "options": [
+    "They lead all tactical decisions and command the police units",
+    "They are solely responsible for border security and sabotage prevention",
+    "They play a supporting role while the police bear primary responsibility",
+    "They operate independently without any coordination with the police"
+   ],
+   "answer": 2,
+   "explanation": "The text clearly states that the army and other forces play a supporting role while the police bear primary responsibility.",
+   "why_wrong": [
+    "The police bear primary responsibility, not the army leading them.",
+    "Border security instructions were given to border SPs, not making the army solely responsible.",
+    "",
+    "They are part of a joint operation, meaning they coordinate rather than operate completely independently."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which police officer was shot dead during an attack in Jashore?",
+   "evidence": "On Sunday, Detective Branch Sub-Inspector Babla Das was shot dead and five others",
+   "show_evidence": true,
+   "options": [
+    "Babla Das",
+    "Md Ali Hossain Fakir",
+    "Syed Rafiqul Islam",
+    "Md Ahsan Habib Palash"
+   ],
+   "answer": 0,
+   "explanation": "The factual detail is explicitly stated in the text regarding the victim of the attack in Jashore.",
+   "why_wrong": [
+    "",
+    "Md Ali Hossain Fakir is the Inspector General of Police.",
+    "Syed Rafiqul Islam is the removed SP of Jashore.",
+    "Md Ahsan Habib Palash is the Additional IGP who chaired the meeting."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How did metropolitan police commissioners and district SPs attend the monthly crime review meeting?",
+   "evidence": "Metropolitan police commissioners, range deputy inspectors general and district SPs joined the meeting virtually.",
+   "show_evidence": true,
+   "options": [
+    "They joined the meeting virtually from their respective locations",
+    "They were excused from attending the monthly review completely",
+    "They traveled directly to Police Headquarters in Dhaka for the session",
+    "They sent written reports without participating in the discussion"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that these officials joined the meeting virtually.",
+   "why_wrong": [
+    "",
+    "They did attend, as confirmed by the statement that they joined virtually.",
+    "The text specifies they joined virtually rather than traveling to PHQ.",
+    "They joined the meeting directly, not just sending reports."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "vigilance",
+   "pronunciation": "/ˈvɪdʒɪləns/",
+   "meaning": "The action or state of keeping careful watch for possible danger or difficulties.",
+   "bengali": "সতর্কতা",
+   "synonyms": [
+    "watchfulness",
+    "alertness",
+    "attentiveness"
+   ],
+   "antonyms": [
+    "carelessness",
+    "negligence",
+    "heedlessness"
+   ],
+   "example": "The security guards maintained strict vigilance around the perimeter.",
+   "original": "instructing them to strengthen vigilance along the borders and prevent sabotage."
+  },
+  {
+   "word": "subordinate",
+   "pronunciation": "/səˈbɔːdɪnət/",
+   "meaning": "Lower in rank or position.",
+   "bengali": "অধীনস্থ",
+   "synonyms": [
+    "inferior",
+    "junior",
+    "lower"
+   ],
+   "antonyms": [
+    "superior",
+    "senior"
+   ],
+   "example": "The manager consulted with every subordinate before making a final decision.",
+   "original": "He also said police would bear primary responsibility for the ongoing joint operation, with the army and other forces playing a supporting role."
+  },
+  {
+   "word": "sabotage",
+   "pronunciation": "/ˈsæbətɑːʒ/",
+   "meaning": "Deliberately destroy, damage, or obstruct something, especially for political or military advantage.",
+   "bengali": "নাশকতা",
+   "synonyms": [
+    "vandalism",
+    "destruction",
+    "damage"
+   ],
+   "antonyms": [
+    "protection",
+    "construction"
+   ],
+   "example": "Police caught the suspects before they could commit any act of sabotage.",
+   "original": "instructing them to strengthen vigilance along the borders and prevent sabotage."
+  },
+  {
+   "word": "expedite",
+   "pronunciation": "/ˈekspədaɪt/",
+   "meaning": "Make an action or process happen sooner or be accomplished more quickly.",
+   "bengali": "দ্রুততর করা",
+   "synonyms": [
+    "accelerate",
+    "speed up",
+    "hasten"
+   ],
+   "antonyms": [
+    "delay",
+    "slow down"
+   ],
+   "example": "The office implemented new software to expedite the document approval process.",
+   "original": ""
+  },
+  {
+   "word": "negligence",
+   "pronunciation": "/ˈneɡlɪdʒəns/",
+   "meaning": "Failure to take proper care in doing something.",
+   "bengali": "অবহেলা",
+   "synonyms": [
+    "carelessness",
+    "laxity",
+    "dereliction"
+   ],
+   "antonyms": [
+    "care",
+    "attention",
+    "dililigence"
+   ],
+   "example": "The accident occurred due to severe negligence by the machine operator.",
+   "original": "the IGP warned that police personnel would face legal and departmental action if negligence in duty was established."
+  },
+  {
+   "word": "dissatisfaction",
+   "pronunciation": "/ˌdɪsˌsætɪsˈfækʃn/",
+   "meaning": "A feeling of absence of satisfaction or pleasure.",
+   "bengali": "অসন্তোষ",
+   "synonyms": [
+    "discontent",
+    "displeasure",
+    "frustration"
+   ],
+   "antonyms": [
+    "satisfaction",
+    "contentment"
+   ],
+   "example": "Residents voiced their dissatisfaction with the delayed public services.",
+   "original": "Expressing dissatisfaction with the performance of some police personnel, the IGP questioned their reluctance to work"
+  },
+  {
+   "word": "affiliate",
+   "pronunciation": "/əˈfiliət/",
+   "meaning": "Officially attach or connect to an organization.",
+   "bengali": "যুক্ত করা বা সম্পৃক্ত করা",
+   "synonyms": [
+    "associate",
+    "connect",
+    "join"
+   ],
+   "antonyms": [
+    "separate",
+    "disconnect"
+   ],
+   "example": "The local sports club decided to affiliate with the national federation.",
+   "original": "Additional IGP (Crime and Operations) Md Ahsan Habib Palash, who chaired the meeting, said no criminal must be spared, regardless of political affiliation."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "6f3bce6b93b3",
+ "title": "Dollar hovers near 22-month high",
+ "url": "https://www.thedailystar.net/business/economy/news/dollar-hovers-near-22-month-high-4373856",
+ "source": "The Daily Star",
+ "author": [
+  "Reuters",
+  "Singapore/London"
+ ],
+ "published": "2026-12-30T22:39:38+06:00",
+ "category": "Business",
+ "difficulty": "Advanced",
+ "summary": "The US dollar remained strong near a 22-month high due to expectations of monetary tightening and safe-haven demand. Meanwhile, the Japanese yen stayed near intervention territory amid persistent interest rate gaps with the United States.",
+ "words": 716,
+ "image": "",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article?",
+   "evidence": "The US dollar firmed on Wednesday, hovering around a 22-month high and on track for its ​biggest annual gain in more than a decade",
+   "show_evidence": false,
+   "options": [
+    "The strengthening of the US dollar and its factors amidst global market movements",
+    "The sudden economic recovery and growth of the European Union member states",
+    "The decision by the Bank of Japan to lower interest rates to historical lows",
+    "The complete collapse of the stock market following unexpected inflation reports"
+   ],
+   "answer": 0,
+   "explanation": "The text centers on the US dollar staying strong near a multi-month high, driven by monetary tightening and safe-haven demand.",
+   "why_wrong": [
+    "",
+    "The article actually notes the euro is falling and headed for its worst year since 2015.",
+    "The article discusses Japanese intervention and rates, but the central focus is the US dollar.",
+    "The article mentions stock market volatility as a demand factor, not a complete market collapse."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why has the greenback maintained its strong position according to the report?",
+   "evidence": "The greenback’s strength has been underpinned by expectations of further monetary tightening and safe-haven demand during bouts of stock market volatility.",
+   "show_evidence": true,
+   "options": [
+    "Due to sudden unexpected drops in the benchmark US Treasury yields",
+    "Because global investors are shifting their capital exclusively into Euros",
+    "Due to expectations of further monetary tightening and safe-haven demand",
+    "Because of decreasing interest rates set by the Federal Reserve"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that monetary tightening expectations and safe-haven demand support the dollar.",
+   "why_wrong": [
+    "Treasury yields actually ticked higher.",
+    "The euro is falling, not attracting exclusive capital shifts.",
+    "",
+    "The Fed has been raising rates, not decreasing them."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'hawkish' most closely mean in the context of central bank policy?",
+   "evidence": "with the Fed maintaining a hawkish bias, we think it is too early to fight dollar strength.",
+   "show_evidence": true,
+   "options": [
+    "Being completely neutral about future changes in national monetary policy",
+    "Favoring lower interest rates to stimulate a sluggish economy",
+    "Focusing entirely on environmental policies rather than financial markets",
+    "Favoring high interest rates to control inflation and tighten money supply"
+   ],
+   "answer": 3,
+   "explanation": "Hawkish means supporting high interest rates to fight inflation. Synonyms: strict, aggressive on inflation. Antonym: dovish. Example: The central bank took a hawkish stance to curb rising prices.",
+   "why_wrong": [
+    "A hawkish stance is decidedly not neutral.",
+    "That describes a dovish stance, which is the opposite.",
+    "It relates to monetary policy and inflation, not environmental policies.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'priced in' mean when used by traders regarding rate hikes?",
+   "evidence": "Traders have priced in odds of 83.8 percent that the Fed will ​raise rates by a quarter point",
+   "show_evidence": true,
+   "options": [
+    "The government has set fixed retail prices for consumer goods",
+    "Traders are demanding refunds for past financial transactions",
+    "Traders have completely ignored future economic announcements",
+    "Financial markets have already anticipated and accounted for the expected events"
+   ],
+   "answer": 3,
+   "explanation": "Priced in means that market participants have already factored the expectations into asset prices.",
+   "why_wrong": [
+    "It refers to financial market expectations, not retail goods.",
+    "It has nothing to do with refunds.",
+    "Traders are actively factoring them in, not ignoring them.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the trading value of the euro against the dollar mentioned in the second paragraph?",
+   "evidence": "The euro was last trading at $1.061, falling 0.1 percent against the dollar.",
+   "show_evidence": true,
+   "options": [
+    "Trading at exactly $1.261",
+    "Trading at exactly $1.161",
+    "Trading at exactly $1.000",
+    "Trading at exactly $1.061"
+   ],
+   "answer": 3,
+   "explanation": "The text directly states that the euro was last trading at $1.061.",
+   "why_wrong": [
+    "The figure given is 1.061, not 1.261.",
+    "The correct figure is 1.061, not 1.161.",
+    "The figure given is 1.061, not parity.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What target range did the Fed set for its rate during the December 8 to 9 meeting?",
+   "evidence": "where the Fed raised its rate to a range of 4.00 percent to 4.25 percent",
+   "show_evidence": true,
+   "options": [
+    "Between 4.00 percent and 4.25 percent",
+    "Between 5.00 percent and 5.25 percent",
+    "Between 3.00 percent and 3.25 percent",
+    "Between 2.00 percent and 2.25 percent"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly notes the Fed raised its rate to a range of 4.00 percent to 4.25 percent.",
+   "why_wrong": [
+    "",
+    "That range is higher than what the text specifies for that meeting.",
+    "That range is incorrect according to the article.",
+    "That range is too low based on the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "firmed",
+   "pronunciation": "/fɜːmd/",
+   "meaning": "became stronger or increased in value",
+   "bengali": "শক্তিশালী হওয়া",
+   "synonyms": [
+    "strengthened",
+    "gained",
+    "rose"
+   ],
+   "antonyms": [
+    "weakened",
+    "softened",
+    "declined"
+   ],
+   "example": "The local currency firmed against major foreign currencies after the new trade agreement.",
+   "original": "The US dollar firmed on Wednesday, hovering around a 22-month high"
+  },
+  {
+   "word": "hawkish",
+   "pronunciation": "/ˈhɔːkɪʃ/",
+   "meaning": "favoring high interest rates and tight monetary policy to combat inflation",
+   "bengali": "মুদ্রাস্ফীতি দমনে কঠোর সুদ হার সমর্থক",
+   "synonyms": [
+    "strict",
+    "aggressive"
+   ],
+   "antonyms": [
+    "dovish",
+    "accommodative"
+   ],
+   "example": "The central bank maintained a hawkish tone despite slowing economic growth.",
+   "original": "with the Fed maintaining a hawkish bias, we think it is too early to fight dollar strength."
+  },
+  {
+   "word": "intervention",
+   "pronunciation": "/ˌɪntəˈvenʃn/",
+   "meaning": "action taken by a government or central bank to influence its currency's exchange rate",
+   "bengali": "সরকার বা কেন্দ্রীয় ব্যাংক কর্তৃক মুদ্রা বাজারে হস্তক্ষেপ",
+   "synonyms": [
+    "interference",
+    "action",
+    "involvement"
+   ],
+   "antonyms": [
+    "noninterference",
+    "neglect"
+   ],
+   "example": "The government launched a market intervention to stabilize the falling exchange rate.",
+   "original": "when a coordinated US-Japan intervention sent the pair tumbling in late July."
+  },
+  {
+   "word": "resilience",
+   "pronunciation": "/rɪˈzɪliəns/",
+   "meaning": "the capacity to recover quickly from difficulties or toughness",
+   "bengali": "সহনশীলতা বা পুনরুত্থান ক্ষমতা",
+   "synonyms": [
+    "strength",
+    "toughness",
+    "adaptability"
+   ],
+   "antonyms": [
+    "fragility",
+    "weakness"
+   ],
+   "example": "The economic resilience of the country surprised many foreign investors.",
+   "original": "consensus ​remains upbeat on US growth and labour market resilience"
+  },
+  {
+   "word": "benchmark",
+   "pronunciation": "/ˈbentʃmɑːk/",
+   "meaning": "a standard or point of reference against which things may be compared",
+   "bengali": "মানদণ্ড",
+   "synonyms": [
+    "standard",
+    "criterion",
+    "measure"
+   ],
+   "antonyms": [
+    "anomaly",
+    "outlier"
+   ],
+   "example": "The 10-year bond serves as a key benchmark for mortgage rates.",
+   "original": "Benchmark 10-year Treasury ​yields ticked higher to 5.079 percent"
+  },
+  {
+   "word": "liquidity",
+   "pronunciation": "/lɪˈkwɪdəti/",
+   "meaning": "the availability of liquid assets to a market or company",
+   "bengali": "লবণাক্ততা বা বাজারে মুদ্রার সহজপ্রাপ্যতা",
+   "synonyms": [
+    "cash flow",
+    "funds"
+   ],
+   "antonyms": [
+    "illiquidity",
+    "insolvency"
+   ],
+   "example": "Thin holiday trading reduced market liquidity significantly.",
+   "original": "Monex’s Rees attributed the morning’s decline in dollar/yen to thin liquidity"
+  }
+ ]
+}
