@@ -1,0 +1,259 @@
+{
+ "id": "06e9ac023c03",
+ "title": "Govt committed to carrying forward unfinished work of Zia, Khaleda Zia: PM",
+ "url": "https://www.tbsnews.net/bangladesh/govt-committed-carrying-forward-unfinished-work-zia-khaleda-zia-pm-1647241",
+ "source": "The Business Standard",
+ "author": "BSS",
+ "published": "2026-12-30T17:40:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Beginner",
+ "summary": "Prime Minister Tarique Rahman spoke at a winter clothes distribution event on the first death anniversary of Begum Khaleda Zia. He emphasized completing the unfinished work of Ziaur Rahman and Khaleda Zia to build a prosperous Bangladesh. He also highlighted the importance of protecting the nation's independence, sovereignty, and democracy.",
+ "words": 614,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/30/pm_tarique2.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of the prime minister's speech during the event?",
+   "evidence": "one of his government's key responsibilities is to complete the unfinished work of Shaheed President Ziaur Rahman and former prime minister Begum Khaleda Zia",
+   "show_evidence": true,
+   "options": [
+    "To remember the history of the armed forces in the past",
+    "To announce a new election schedule for the constituency",
+    "To finish past leaders' work and build the desired nation",
+    "To distribute winter clothes to students and teachers only"
+   ],
+   "answer": 2,
+   "explanation": "The prime minister stated that a key responsibility of his government is to complete the unfinished work of Ziaur Rahman and Khaleda Zia to build the country people aspire to.",
+   "why_wrong": [
+    "While armed forces were mentioned regarding sovereignty, it was not the primary message of the speech.",
+    "The text does not mention any announcement of a new election schedule.",
+    "",
+    "Winter clothes were distributed to distressed and cold-hit people, not just students and teachers."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'aspire' mean as used in the context of building the country?",
+   "evidence": "build the country that the people aspire to",
+   "show_evidence": true,
+   "options": [
+    "To relocate to another foreign nation",
+    "To strongly desire or hope for something",
+    "To forget about past political promises",
+    "To criticize the current economic state"
+   ],
+   "answer": 1,
+   "explanation": "Aspire means to direct one's hopes or ambitions towards achieving something. Synonyms include yearn, desire, and long. Example: The students aspire to achieve top grades.",
+   "why_wrong": [
+    "It has nothing to do with relocating to another country.",
+    "",
+    "Aspiring means having hopes or desires, not forgetting promises.",
+    "It refers to hopes for the future, not criticizing the economy."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the prime minister mention the Dhaka-17 constituency during his speech?",
+   "evidence": "Begum Khaleda Zia had also once contested from the constituency and was elected its member of parliament (MP).",
+   "show_evidence": true,
+   "options": [
+    "Because it is the largest industrial zone in the capital",
+    "Because the winter clothes were manufactured in that area",
+    "Because he plans to build a new parliament building there",
+    "Because his mother was once elected an MP from that area"
+   ],
+   "answer": 3,
+   "explanation": "The text notes that Begum Khaleda Zia had contested from and was elected as an MP from the Dhaka-17 constituency, establishing a personal connection.",
+   "why_wrong": [
+    "The article does not state that it is the largest industrial zone.",
+    "The text does not state where the winter clothes were manufactured.",
+    "There is no mention of building a new parliament building.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the political goals of Ziaur Rahman and Khaleda Zia?",
+   "evidence": "the main political goals of the two leaders were to change the fate of the people, develop the country and protect its independence",
+   "show_evidence": true,
+   "options": [
+    "They concentrated only on winning local sports tournaments",
+    "They focused on national development and protecting sovereignty",
+    "They aimed to dissolve the armed forces and local police",
+    "They wanted to isolate the country from international trade"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states their goals were to change people's fate, develop the country, and protect its independence and sovereignty.",
+   "why_wrong": [
+    "Sports tournaments are not mentioned anywhere in the article.",
+    "",
+    "The text praises the armed forces, so dissolving them was never a goal.",
+    "There is no mention of isolating the country from international trade."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific items were distributed during the programme attended by the prime minister?",
+   "evidence": "addressing a winter clothes distribution programme for distressed and cold-hit people",
+   "show_evidence": true,
+   "options": [
+    "Medical supplies and vaccines for local hospitals",
+    "Educational books and notebooks for school children",
+    "Winter clothes for distressed and cold-hit people",
+    "Agricultural seeds and fertilizer for local farmers"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly mentions that the event was a winter clothes distribution programme for distressed and cold-hit people.",
+   "why_wrong": [
+    "Medical supplies and vaccines are not mentioned in the text.",
+    "Educational books and notebooks are not mentioned as distributed items.",
+    "",
+    "Agricultural items like seeds and fertilizer are not mentioned."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role do students and the masses play according to the prime minister's remarks?",
+   "evidence": "students and the masses had restored democracy and established people's freedom of speech by shedding their blood",
+   "show_evidence": true,
+   "options": [
+    "They organized the winter clothes distribution event",
+    "They served as members of the armed forces defending borders",
+    "They drafted the new economic policies for the government",
+    "They restored democracy and established freedom of speech"
+   ],
+   "answer": 3,
+   "explanation": "The prime minister credited students and the masses with restoring democracy and establishing freedom of speech by shedding their blood.",
+   "why_wrong": [
+    "The text does not say students organized the clothes distribution.",
+    "The text mentions armed forces separately regarding defending sovereignty.",
+    "Drafting economic policies is not attributed to them in this context.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "On what date did the prime minister deliver this speech?",
+   "evidence": "Prime Minister Tarique Rahman today (30 December) said",
+   "show_evidence": true,
+   "options": [
+    "26 March",
+    "30 December",
+    "16 December",
+    "21 February"
+   ],
+   "answer": 1,
+   "explanation": "The dateline and opening sentence clearly state that the speech took place on 30 December.",
+   "why_wrong": [
+    "26 March is Independence Day, which is not mentioned here.",
+    "",
+    "16 December is Victory Day, which is not mentioned in the text.",
+    "21 February is not mentioned in the article."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "Supreme power or authority of a state to govern itself",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The citizens are ready to defend the sovereignty of their homeland.",
+   "original": "protect its independence and sovereignty as well"
+  },
+  {
+   "word": "pledge",
+   "pronunciation": "/plɛdʒ/",
+   "meaning": "A solemn promise or undertaking",
+   "bengali": "অঙ্গীকার",
+   "synonyms": [
+    "vow",
+    "commitment",
+    " oath"
+   ],
+   "antonyms": [
+    "breach",
+    "denial"
+   ],
+   "example": "The leaders made a pledge to work together for community welfare.",
+   "original": "let this be our pledge and expectation"
+  },
+  {
+   "word": "distressed",
+   "pronunciation": "/dɪˈstrɛst/",
+   "meaning": "Suffering from extreme anxiety, sorrow, or pain, or lacking basic necessities",
+   "bengali": "দুস্থ",
+   "synonyms": [
+    "needy",
+    "suffering",
+    "troubled"
+   ],
+   "antonyms": [
+    "prosperous",
+    "comfortable"
+   ],
+   "example": "Volunteers provided food and shelter to the distressed families after the flood.",
+   "original": "winter clothes distribution programme for distressed and cold-hit people"
+  },
+  {
+   "word": "hegemony",
+   "pronunciation": "/hɪˈɡɛməni/",
+   "meaning": "Leadership or dominance, especially by one state over others",
+   "bengali": "আধিপত্য",
+   "synonyms": [
+    "dominance",
+    "supremacy",
+    "control"
+   ],
+   "antonyms": [
+    "subordination",
+    "weakness"
+   ],
+   "example": "Small nations often struggle to resist the hegemony of larger powers.",
+   "original": "Protecting them from hegemony was also one of the major goals"
+  },
+  {
+   "word": "salvation",
+   "pronunciation": "/salˈveɪʃ(ə)n/",
+   "meaning": "Deliverance from sin and its consequences, or saving someone from harm",
+   "bengali": "মুক্তি / কল্যাণ",
+   "synonyms": [
+    "redemption",
+    "deliverance",
+    "rescue"
+   ],
+   "antonyms": [
+    "damnation",
+    "ruin"
+   ],
+   "example": "Family members gathered to pray for the salvation of the departed soul.",
+   "original": "alongside seeking the salvation of Khaleda Zia's soul"
+  },
+  {
+   "word": "inaugurate",
+   "pronunciation": "/ɪˈnɔːɡjʊreɪt/",
+   "meaning": "Begin or introduce a system, policy, or event officially",
+   "bengali": "উদ্বোধন করা",
+   "synonyms": [
+    "launch",
+    "start",
+    "initiate"
+   ],
+   "antonyms": [
+    "conclude",
+    "terminate"
+   ],
+   "example": "The mayor will inaugurate the new public library tomorrow morning.",
+   "original": "the prime minister inaugurated the programme by distributing winter clothes"
+  }
+ ]
+}

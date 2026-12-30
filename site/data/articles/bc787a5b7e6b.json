@@ -1,0 +1,239 @@
+{
+ "id": "bc787a5b7e6b",
+ "title": "Khaleda Zia never compromised on country's independence, sovereignty: Rizvi",
+ "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-never-compromised-countrys-independence-sovereignty-rizvi-1647246",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T17:45:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "BNP leaders and officials gathered at a memorial meeting in Dhaka to commemorate the first death anniversary of former prime minister Begum Khaleda Zia. Speakers highlighted her political struggles, her steadfast refusal to compromise on democratic principles, and her role in promoting peace during times of national crisis.",
+ "words": 350,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/30/rizvi.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the memorial meeting described in the article?",
+   "evidence": "The BFDC organized the programme marking the first death anniversary of former prime minister Khaleda Zia.",
+   "show_evidence": true,
+   "options": [
+    "To mark the first death anniversary of Khaleda Zia",
+    "To discuss upcoming national parliamentary elections",
+    "To launch a new political party and elect leaders",
+    "To protest against the existing Digital Security Act"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that the event at BFDC was organized to mark the first death anniversary of the former prime minister.",
+   "why_wrong": [
+    "",
+    "The text does not mention any upcoming parliamentary elections.",
+    "The article discusses existing political ideology, not launching a new party.",
+    "While mentioned as laws she opposed, this was not the main focus of the event."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How did Khaleda Zia respond during the anti-Ershad movement according to Ruhul Kabir Rizvi?",
+   "evidence": "many political parties had decided to participate in elections under Ershad at that time, but Begum Khaleda Zia firmly rejected the move.",
+   "show_evidence": true,
+   "options": [
+    "She joined hands with Ershad to form a coalition government.",
+    "She participated in the elections along with other parties.",
+    "She fled the country to avoid political persecution.",
+    "She firmly rejected participating in elections under Ershad."
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly notes that while other parties chose to join the elections, she firmly rejected the move.",
+   "why_wrong": [
+    "She opposed Ershad's elections rather than forming a coalition.",
+    "She did the opposite by refusing to join those elections.",
+    "The article does not mention her fleeing the country during this time.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Khaleda Zia's message during the July Uprising?",
+   "evidence": "Her message played an important role in maintaining peace and restraint in the country during the crisis",
+   "show_evidence": true,
+   "options": [
+    "It encouraged people to take the law into their own hands.",
+    "It demanded the immediate repeal of the indemnity law.",
+    "It helped calm the public and discouraged acts of violence.",
+    "It instructed people to attack political opponents immediately."
+   ],
+   "answer": 2,
+   "explanation": "Rizvi stated that her message urged people to remain calm and not take the law into their own hands, which helped maintain peace.",
+   "why_wrong": [
+    "The article states she explicitly told people NOT to take the law into their own hands.",
+    "The indemnity law is mentioned elsewhere, not in connection with her video message.",
+    "",
+    "She urged people not to attack anyone, contradicting this option."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who chaired the memorial programme held at the BFDC?",
+   "evidence": "BFDC Managing Director Masuma Rahman Tani chaired the programme.",
+   "show_evidence": true,
+   "options": [
+    "Ruhul Kabir Rizvi",
+    "Zahed Ur Rahman",
+    "Masuma Rahman Tani",
+    "Aknur Rahman"
+   ],
+   "answer": 2,
+   "explanation": "The article clearly states that BFDC Managing Director Masuma Rahman Tani chaired the programme.",
+   "why_wrong": [
+    "Rizvi was the chief guest at the event.",
+    "Zahed Ur Rahman attended as a special guest.",
+    "",
+    "Aknur Rahman attended as a special guest."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best explains how Khaleda Zia shaped the BNP according to Rizvi?",
+   "evidence": "Begum Khaleda Zia transformed that political ideology into a large and strong organisation through political struggle, sacrifice and firm leadership.",
+   "show_evidence": true,
+   "options": [
+    "By completely ignoring the nationalist politics started by Ziaur Rahman",
+    "By relying exclusively on foreign assistance and temporary alliances",
+    "By building upon an existing foundation through struggle and leadership",
+    "By avoiding any form of political struggle or personal sacrifice"
+   ],
+   "answer": 2,
+   "explanation": "Rizvi explained that she took the foundation laid by Ziaur Rahman and built it into a strong organization through struggle and leadership.",
+   "why_wrong": [
+    "She transformed the ideology laid by Ziaur Rahman rather than ignoring it.",
+    "The article highlights her internal leadership and struggle, not foreign help.",
+    "",
+    "The text explicitly mentions her political struggle and sacrifice."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which specific laws did Rizvi mention Khaleda Zia had always been vocal against?",
+   "evidence": "Khaleda Zia had always been vocal against controversial laws, including the Digital Security Act and the indemnity law concerning the power sector.",
+   "show_evidence": true,
+   "options": [
+    "The Digital Security Act and the power sector indemnity law",
+    "The public safety act and the anti-corruption legislation",
+    "The tax evasion act and the national security ordinance",
+    "The constitution amendment act and the election commission act"
+   ],
+   "answer": 0,
+   "explanation": "The text directly names the Digital Security Act and the indemnity law concerning the power sector as the laws she opposed.",
+   "why_wrong": [
+    "",
+    "These laws are not mentioned in the article.",
+    "These laws are not mentioned in the article.",
+    "These laws are not mentioned in the article."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrɪnti/",
+   "meaning": "supreme power or authority of a state to govern itself",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The citizens protested against any threat to their national sovereignty.",
+   "original": ""
+  },
+  {
+   "word": "patriotism",
+   "pronunciation": "/ˈpætriətɪzəm/",
+   "meaning": "love for and devotion to one's country",
+   "bengali": "দেশপ্রেম",
+   "synonyms": [
+    "nationalism",
+    "loyalty",
+    "devotion"
+   ],
+   "antonyms": [
+    "treason",
+    "disloyalty"
+   ],
+   "example": "His deep patriotism was evident in the way he served the nation.",
+   "original": ""
+  },
+  {
+   "word": "morality",
+   "pronunciation": "/məˈræləti/",
+   "meaning": "principles concerning the distinction between right and wrong or good and bad behaviour",
+   "bengali": "নৈতিকতা",
+   "synonyms": [
+    "ethics",
+    "integrity",
+    "virtue"
+   ],
+   "antonyms": [
+    "immorality",
+    "corruption"
+   ],
+   "example": "Leaders should always maintain high standards of public morality.",
+   "original": ""
+  },
+  {
+   "word": "transformed",
+   "pronunciation": "/trænsˈfɔːmd/",
+   "meaning": "changed completely in form or appearance, usually for the better",
+   "bengali": "রূপান্তরিত",
+   "synonyms": [
+    "converted",
+    "altered",
+    "revamped"
+   ],
+   "antonyms": [
+    "preserved",
+    "maintained"
+   ],
+   "example": "The small club was transformed into a large community organization.",
+   "original": ""
+  },
+  {
+   "word": "dilapidated",
+   "pronunciation": "/dɪˈlæpɪdeɪtɪd/",
+   "meaning": "in a state of disrepair or ruin as a result of age or neglect",
+   "bengali": "জরাজীর্ণ",
+   "synonyms": [
+    "run-down",
+    "decrepit",
+    "ruined"
+   ],
+   "antonyms": [
+    "pristine",
+    "repaired"
+   ],
+   "example": "They lived in a dilapidated house on the outskirts of the town.",
+   "original": ""
+  },
+  {
+   "word": "restraint",
+   "pronunciation": "/rɪˈstreɪnt/",
+   "meaning": "moderation or self-control in actions or feelings",
+   "bengali": "সংযম",
+   "synonyms": [
+    "self-control",
+    "moderation",
+    "prudence"
+   ],
+   "antonyms": [
+    "recklessness",
+    "excess"
+   ],
+   "example": "The police urged the crowd to exercise restraint during the protest.",
+   "original": ""
+  }
+ ]
+}
