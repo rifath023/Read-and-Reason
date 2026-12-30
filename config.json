@@ -1,6 +1,6 @@
 {
   "max_new_per_run": 3,
-  "max_new_per_day": 12,
+  "max_new_per_day": 30,
   "max_age_hours": 36,
   "min_words": 250,
   "max_attempts": 3,

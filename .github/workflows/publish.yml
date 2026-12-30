@@ -1,7 +1,7 @@
 name: Collect and publish
 on:
   schedule:
-    - cron: "17 1-16/3 * * *"   # every 3 hours, about 07:00-22:00 Dhaka
+    - cron: "17 1-17 * * *"   # every hour, 07:17 to 23:17 Dhaka
   workflow_dispatch:
   push:
     branches: [main]
