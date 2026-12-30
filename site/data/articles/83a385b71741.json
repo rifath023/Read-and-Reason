@@ -1,0 +1,211 @@
+{
+ "id": "83a385b71741",
+ "title": "Workplace deaths drop, injuries rise in 2026",
+ "url": "https://www.thedailystar.net/business/news/workplace-deaths-drop-injuries-rise-2026-4373616",
+ "source": "The Daily Star",
+ "author": "Star Business Report",
+ "published": "2026-12-30T17:02:53+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A recent report by the OSHE Foundation reveals that workplace fatalities in Bangladesh decreased in 2026, while injuries increased compared to the previous year. Most of the casualties occurred in the informal sector, with transport and industry recording the highest numbers of incidents.",
+ "words": 487,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Workplace%20Accident%20Statistics%202026.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the report released by the OSHE Foundation?",
+   "evidence": "At least 991 workers were killed and 365 injured in workplace accidents across Bangladesh in 2026, according to a report released today.",
+   "show_evidence": true,
+   "options": [
+    "To highlight the statistics and causes of workplace accidents in Bangladesh for 2026",
+    "To celebrate a complete elimination of worker injuries in the transport sector",
+    "To announce an increase in the number of formal sector jobs available nationwide",
+    "To promote private transport companies and their safety guidelines to the public"
+   ],
+   "answer": 0,
+   "explanation": "The report focuses entirely on presenting data regarding workplace accidents, deaths, and injuries across different sectors in Bangladesh for the year 2026.",
+   "why_wrong": [
+    "",
+    "Injuries actually rose in 2026, and they were not eliminated.",
+    "The text discusses workplace casualties, not the availability of formal sector jobs.",
+    "The report analyzes workplace accidents rather than promoting private transport companies."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total workers were reported killed in workplace accidents in 2026?",
+   "evidence": "At least 991 workers were killed and 365 injured in workplace accidents across Bangladesh in 2026, according to a report released today.",
+   "show_evidence": true,
+   "options": [
+    "365 workers",
+    "1,356 workers",
+    "991 workers",
+    "1,190 workers"
+   ],
+   "answer": 2,
+   "explanation": "The text clearly states that at least 991 workers were killed in workplace accidents during 2026.",
+   "why_wrong": [
+    "365 is the number of injured workers recorded in 2026, not killed.",
+    "1,356 represents the overall casualties (deaths and injuries combined) for 2026.",
+    "",
+    "1,190 was the death toll from the previous year, 2025."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Which sector experienced the highest number of total casualties according to the report?",
+   "evidence": "Transport recorded the most casualties, with 440 workers killed and 67 injured, bringing the total to 507.",
+   "show_evidence": true,
+   "options": [
+    "Industry and manufacturing",
+    "Transport sector",
+    "Agriculture sector",
+    "Infrastructure and construction"
+   ],
+   "answer": 1,
+   "explanation": "The passage explicitly states that transport recorded the most casualties with a total of 507.",
+   "why_wrong": [
+    "Industry and manufacturing recorded 310 casualties, which is lower than transport.",
+    "",
+    "Agriculture recorded 203 casualties.",
+    "Infrastructure and construction recorded 163 casualties."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What did the OSHE Foundation urge the government to establish concerning workplace accidents?",
+   "evidence": "It also urged the government to establish a reliable national database of workplace accidents.",
+   "show_evidence": true,
+   "options": [
+    "A reliable national database to track all workplace accidents",
+    "A private transport company to transport injured workers safely",
+    "A mandatory writing exam for all informal sector employees",
+    "A strict tax penalty for companies that fail to hire children"
+   ],
+   "answer": 0,
+   "explanation": "The sentence states that OSHE urged the government to set up a dependable national database for workplace accidents.",
+   "why_wrong": [
+    "",
+    "The text mentions transport casualties, but not establishing a private transport company.",
+    "The text discusses employment contracts, not mandatory writing exams.",
+    "The text calls for an end to hazardous child labour, not penalties for failing to hire children."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the leading cause of death among workers in the agricultural sector?",
+   "evidence": "Thunderstorms claimed 118 of the 182 lives lost in agriculture.",
+   "show_evidence": true,
+   "options": [
+    "Falls from great heights during construction",
+    "Thunderstorms while working outdoors",
+    "Fires and explosions inside factories",
+    "Road crashes involving heavy transport vehicles"
+   ],
+   "answer": 1,
+   "explanation": "The passage notes that thunderstorms claimed 118 out of 182 lives lost in agriculture, making it the primary cause there.",
+   "why_wrong": [
+    "Falls from height are listed among general causes, not as the primary agricultural hazard.",
+    "",
+    "Fires and explosions are listed as other major causes, not the main one in agriculture.",
+    "Road crashes were the leading cause of death overall (511 workers), not specifically in agriculture."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "casualty",
+   "pronunciation": "/ˈkæʒuəlti/",
+   "meaning": "a person killed or injured in a country or accident",
+   "bengali": "হতাহত ব্যক্তি",
+   "synonyms": [
+    "victim",
+    "fatality",
+    "injury"
+   ],
+   "antonyms": [
+    "survivor"
+   ],
+   "example": "The storm caused many casualties along the coastal village.",
+   "original": "Overall casualties stood at 1,356 this year, 56 fewer than the 1,412 recorded last year."
+  },
+  {
+   "word": "unveil",
+   "pronunciation": "/ʌnˈveɪl/",
+   "meaning": "to show or announce something new to the public for the first time",
+   "bengali": "উন্মোচন করা",
+   "synonyms": [
+    "reveal",
+    "disclose",
+    "present"
+   ],
+   "antonyms": [
+    "conceal",
+    "hide"
+   ],
+   "example": "The committee will unveil its new educational plan tomorrow morning.",
+   "original": ""
+  },
+  {
+   "word": "informal",
+   "pronunciation": "/ɪnˈfɔːml/",
+   "meaning": "not official or not regulated by formal contracts and laws",
+   "bengali": "অনানুষ্ঠানিক",
+   "synonyms": [
+    "unregulated",
+    "unofficial",
+    "casual"
+   ],
+   "antonyms": [
+    "formal",
+    "official"
+   ],
+   "example": "Many street vendors work within the informal sector of the economy.",
+   "original": ""
+  },
+  {
+   "word": "audit",
+   "pronunciation": "/ˈɔːdɪt/",
+   "meaning": "an official inspection of an organization's accounts, safety, or procedures",
+   "bengali": "নিরীক্ষা",
+   "synonyms": [
+    "inspection",
+    "examination",
+    "check"
+   ],
+   "antonyms": [],
+   "example": "The factory must pass a safety audit before resuming full operations.",
+   "original": ""
+  },
+  {
+   "word": "compensation",
+   "pronunciation": "/ˌkɒmpenˈseɪʃn/",
+   "meaning": "money given to someone to make up for loss, injury, or suffering",
+   "bengali": "ক্ষতিপূরণ",
+   "synonyms": [
+    "reimbursement",
+    "reparation",
+    "indemnity"
+   ],
+   "antonyms": [],
+   "example": "The injured worker demanded fair financial compensation from his employer.",
+   "original": ""
+  },
+  {
+   "word": "accountability",
+   "pronunciation": "/əˌkaʊntəˈbɪləti/",
+   "meaning": "the fact of being responsible for one's actions and decisions",
+   "bengali": "জবাবদিহিতা",
+   "synonyms": [
+    "responsibility",
+    "answerability",
+    "liability"
+   ],
+   "antonyms": [
+    "irresponsibility"
+   ],
+   "example": "Strong leadership requires complete accountability for workplace safety standards.",
+   "original": "It urged employers, government agencies and trade unions to coordinate prevention efforts, involve workers directly and ensure accountability for workplace safety."
+  }
+ ]
+}

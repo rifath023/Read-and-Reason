@@ -1,0 +1,235 @@
+{
+ "id": "0de42c49072d",
+ "title": "Surma turns years of community work into an unopposed win",
+ "url": "https://www.thedailystar.net/news/news/surma-turns-years-community-work-unopposed-win-4373566",
+ "source": "The Daily Star",
+ "author": "Mintu Deshwara",
+ "published": "2026-12-30T15:41:15+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Surma Akter, a transgender woman from Habiganj, is set to be elected unopposed to a local government seat after years of dedicated community service. Her journey highlights how grassroots activism and personal dedication can overcome social barriers and earn public trust.",
+ "words": 424,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/surma.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why is Surma's upcoming election considered unique or significant according to the text?",
+   "evidence": "Surma, a transgender woman from Habiganj's Lakhai upazila, is set to be elected unopposed to a reserved women's seat",
+   "show_evidence": true,
+   "options": [
+    "She is the only candidate running in the entire district of Habiganj.",
+    "She won the previous election four years ago by a landslide margin.",
+    "She is a transgender woman who has earned an unopposed win through years of public service.",
+    "She is the first person in her upazila to ever run for a union parishad position."
+   ],
+   "answer": 2,
+   "explanation": "The text highlights her identity as a transgender woman and her transition from community work to an unopposed political win.",
+   "why_wrong": [
+    "She is the sole candidate for a specific seat covering Wards 7, 8, and 9, not the entire district.",
+    "She fell 116 votes short four years ago, meaning she did not win.",
+    "",
+    "She contested the same post last time, proving she is not the first to run."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Surma's relationship with her local community?",
+   "evidence": "Now, as she returns to the race, no one is standing against her.",
+   "show_evidence": true,
+   "options": [
+    "People in her wards barely know who she is because she stays inside her home.",
+    "The community only supports her because she belongs to a wealthy political family.",
+    "Residents were forced by local authorities not to run against her in the election.",
+    "The community strongly respects her due to her consistent help and social development efforts."
+   ],
+   "answer": 3,
+   "explanation": "The absence of opponents and the testimonies of residents getting help show deep community respect and trust.",
+   "why_wrong": [
+    "The text shows she is actively involved in helping pregnant women and building culverts, meaning she is well-known.",
+    "The text notes she used her own earnings and grew up amid social neglect, not a wealthy background.",
+    "There is no mention of coercion or force by authorities in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'marginalised' most closely mean in the context of the passage?",
+   "evidence": "Having grown up amid social neglect, I understand the hardships faced by marginalised people",
+   "show_evidence": true,
+   "options": [
+    "Employed directly by government welfare departments",
+    "Living in remote areas far away from any towns",
+    "Financially wealthy and politically influential",
+    "Treated as insignificant or pushed to the edge of society"
+   ],
+   "answer": 3,
+   "explanation": "Marginalised means treated as peripheral or disadvantaged. Synonyms: disadvantaged, sidelined, excluded. Antonyms: privileged, centered, empowered. Example: The charity focuses on supporting marginalised youth in the city.",
+   "why_wrong": [
+    "The text contrasts her social work with a lack of government support so far.",
+    "It refers to social standing rather than physical geographical location.",
+    "The text refers to social neglect and hardships, the opposite of wealthy.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much money did Surma spend from her own earnings to build culverts in her wards?",
+   "evidence": "Over the past four years, Surma said, she has spent Tk 4 lakh from her own earnings to build four culverts in her wards.",
+   "show_evidence": true,
+   "options": [
+    "Tk 4 lakh",
+    "Tk 9 thousand",
+    "Tk 2 lakh",
+    "Tk 116 thousand"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states she spent Tk 4 lakh from her own earnings.",
+   "why_wrong": [
+    "",
+    "9,000 is the approximate number of voters in her wards.",
+    "This amount is not supported by the text.",
+    "116 is the number of votes she fell short by four years ago."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best describes the function of the sentence about the childbirth complication?",
+   "evidence": "A woman from my household once faced complications during childbirth, and the organisation helped take her to a doctor",
+   "show_evidence": true,
+   "options": [
+    "To describe the personal medical history of Surma Akter's family members",
+    "To provide a specific real-life example of the organisation's positive impact on locals",
+    "To prove that hospitals in Habiganj are fully equipped for emergency surgeries",
+    "To explain why the government decided to fund the local union parishad election"
+   ],
+   "answer": 1,
+   "explanation": "Mobarak Mia shares this story to illustrate the practical, helpful nature of the ANC's social activities.",
+   "why_wrong": [
+    "The resident speaking is Mobarak Mia, not a member of Surma's immediate family.",
+    "",
+    "The sentence highlights an organisation's help, not the general equipment level of hospitals.",
+    "The sentence has nothing to do with government funding for elections."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to Mahfuzur Rahman, what is the deadline for withdrawing candidacy?",
+   "evidence": "The last date for withdrawing candidacy is January 3, while polling is scheduled for January 21, he said.",
+   "show_evidence": true,
+   "options": [
+    "January 4",
+    "December 31",
+    "January 21",
+    "January 3"
+   ],
+   "answer": 3,
+   "explanation": "Upazila Election Officer Mahfuzur Rahman states that January 3 is the last date for withdrawing candidacy.",
+   "why_wrong": [
+    "This date is not mentioned in relation to the election timeline.",
+    "This date does not appear in the text.",
+    "January 21 is the scheduled date for polling, not withdrawal.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "unopposed",
+   "pronunciation": "/ʌnəˈpəʊzd/",
+   "meaning": "having no competitors or opponents in a contest or election",
+   "bengali": "বিনা প্রতিদ্বন্দ্বিতায়",
+   "synonyms": [
+    "uncontested",
+    "alone"
+   ],
+   "antonyms": [
+    "contested",
+    "challenged"
+   ],
+   "example": "She won the club president position unopposed because no one else ran.",
+   "original": "Now, as she returns to the race, no one is standing against her."
+  },
+  {
+   "word": "marginalised",
+   "pronunciation": "/ˈmɑːdʒɪnəlaɪzd/",
+   "meaning": "treated as insignificant or pushed to the edge of a group or society",
+   "bengali": "প্রান্তিক বা সমাজচ্যুত",
+   "synonyms": [
+    "disadvantaged",
+    "sidelined",
+    "excluded"
+   ],
+   "antonyms": [
+    "privileged",
+    "centralised"
+   ],
+   "example": "The non-profit organisation works hard to uplift marginalised communities.",
+   "original": "She has spent years working for marginalised communities and currently serves as vice-president"
+  },
+  {
+   "word": "culvert",
+   "pronunciation": "/ˈkʌlvət/",
+   "meaning": "a tunnel carrying a stream or open drain under a road or railroad",
+   "bengali": "কালভার্ট বা ছোট সেতু",
+   "synonyms": [
+    "drain",
+    "conduit",
+    "pipe"
+   ],
+   "antonyms": [],
+   "example": "The heavy rain damaged the small culvert connecting the two neighborhoods.",
+   "original": "Over the past four years, Surma said, she has spent Tk 4 lakh from her own earnings to build four culverts in her wards."
+  },
+  {
+   "word": "exclusion",
+   "pronunciation": "/ɪkˈskluːʒn/",
+   "meaning": "the process of shutting something or someone out from a group or privilege",
+   "bengali": "বর্জন বা বাদ দেওয়া",
+   "synonyms": [
+    "banishment",
+    "rejection",
+    "omission"
+   ],
+   "antonyms": [
+    "inclusion",
+    "acceptance"
+   ],
+   "example": "Social exclusion can severely impact a person's mental health and opportunities.",
+   "original": "Though transgender people often face social exclusion, Surma has established herself in the community"
+  },
+  {
+   "word": "discrimination",
+   "pronunciation": "/dɪˌskrɪmɪˈneɪʃn/",
+   "meaning": "the unjust or prejudicial treatment of different categories of people",
+   "bengali": "বৈষম্য",
+   "synonyms": [
+    "bias",
+    "prejudice",
+    "inequity"
+   ],
+   "antonyms": [
+    "equality",
+    "fairness"
+   ],
+   "example": "Laws are necessary to protect citizens from discrimination in the workplace.",
+   "original": "Her initiative could help reduce discrimination and advance the rights of marginalised communities"
+  },
+  {
+   "word": "complications",
+   "pronunciation": "/ˌkɒmplɪˈkeɪʃnz/",
+   "meaning": "circumstances that make a situation more difficult or complex, especially medical issues during childbirth",
+   "bengali": "জটিলতা",
+   "synonyms": [
+    "difficulties",
+    "issues",
+    "problems"
+   ],
+   "antonyms": [
+    "simplicity",
+    "ease"
+   ],
+   "example": "The patient experienced unexpected medical complications after the surgery.",
+   "original": "A woman from my household once faced complications during childbirth, and the organisation helped"
+  }
+ ]
+}

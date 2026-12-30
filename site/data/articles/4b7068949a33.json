@@ -1,0 +1,253 @@
+{
+ "id": "4b7068949a33",
+ "title": "Inside Indian media’s push for Hasina’s return: Rumor Scanner finds 49 false reports",
+ "url": "https://www.thedailystar.net/fact-check/news/inside-indian-medias-push-hasinas-return-rumor-scanner-finds-49-false-reports-4373586",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-30T15:26:36+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "A fact-checking organization discovered that numerous Indian media outlets and social media profiles published dozens of false reports and misleading content concerning the expected return of former Bangladeshi prime minister Sheikh Hasina. These fabricated stories relied on old footage, AI generation, and distorted facts, ultimately fueling public confusion and communal tensions.",
+ "words": 1692,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Hasina%27s%20return%20bid%20fake%20news.png",
+ "questions": [
+  {
+   "type": "vocabulary",
+   "question": "Based on the text, what does the word 'disinformation' mean?",
+   "evidence": "According to the report, several Indian media outlets presented old photos and videos, AI-generated content, distorted statements, and baseless claims as news.",
+   "show_evidence": true,
+   "options": [
+    "Accurate weather forecasts published by local newspapers",
+    "False information deliberately created and spread to deceive people",
+    "Scientific research papers reviewed by independent experts",
+    "Official government documents shared during diplomatic talks"
+   ],
+   "answer": 1,
+   "explanation": "Disinformation refers to false information that is purposely spread to mislead. Synonyms: misinformation, falsehood, deception. Example: The website was fined for publishing disinformation about the health crisis.",
+   "why_wrong": [
+    "Weather forecasts are factual reports, not false information.",
+    "",
+    "Scientific research papers are based on verified studies and evidence.",
+    "Official documents are authentic records rather than deceitful falsehoods."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did outlets like 'Sangbad Pratidin' and 'Times Now' use old footage or unrelated events in their reporting?",
+   "evidence": "In other words, multiple Indian media outlets were consistently involved in spreading disinformation on this issue.",
+   "show_evidence": false,
+   "options": [
+    "To promote cultural festivals and tourism opportunities across the border",
+    "To accurately document historical events that occurred decades ago in South Asia",
+    "To fulfill a legal requirement set by international broadcasting commissions",
+    "To construct fictional narratives and create confusion about Bangladesh's political and social situation"
+   ],
+   "answer": 3,
+   "explanation": "The outlets used old footage and false claims to build misleading narratives and cause confusion regarding political and social realities in Bangladesh.",
+   "why_wrong": [
+    "Promoting tourism or festivals is not mentioned or related to these fabricated political reports.",
+    "The footage was used deceptively to represent current events, not to document history.",
+    "International broadcasting commissions do not legally require the spread of fake news.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the impact of these false reports on bilateral relations and social harmony?",
+   "evidence": "Publishing such material without verification not only misleads the public but also puts the sensitive relationship between the two countries and communal harmony at risk.",
+   "show_evidence": true,
+   "options": [
+    "They strengthen trust and improve diplomatic ties between neighboring nations.",
+    "They endanger communal harmony and strain the sensitive relationship between the two countries.",
+    "They have no noticeable effect on public opinion or community relations.",
+    "They resolve ongoing political disputes and reduce tension among citizens."
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that unverified material risks harming communal harmony and the sensitive relationship between the two countries.",
+   "why_wrong": [
+    "False reports damage trust rather than strengthen it.",
+    "",
+    "The article notes they create public confusion and put harmony at risk, meaning they do have an effect.",
+    "They increase tension and fabricate conflict rather than resolve disputes."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role did social media profiles on X and Facebook play alongside mainstream Indian media?",
+   "evidence": "Alongside Indian media, certain identified Indian profiles on X and Facebook emerged as significant sources of this disinformation.",
+   "show_evidence": true,
+   "options": [
+    "They monitored online safety and removed harmful content related to political figures.",
+    "They acted as significant sources of disinformation, stitching together isolated events and spreading false narratives.",
+    "They served as official fact-checking bodies that corrected false claims made by politicians.",
+    "They provided live, verified broadcasts of government meetings and peaceful protests."
+   ],
+   "answer": 1,
+   "explanation": "The article explains that certain social media profiles functioned as major sources of disinformation by combining isolated incidents and spreading false claims.",
+   "why_wrong": [
+    "Instead of removing harmful content, these profiles actively generated and spread it.",
+    "",
+    "Rumor Scanner acted as the fact-checking organization, not the social media profiles.",
+    "The social media accounts spread unverified and fake videos rather than verified live broadcasts."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which Indian outlet published the highest number of disinformation items according to the investigation?",
+   "evidence": "Among the Indian outlets, ‘Zee 24 Ghanta’ published the most disinformation, with seven items.",
+   "show_evidence": true,
+   "options": [
+    "Sangbad Pratidin",
+    "Zee 24 Ghanta",
+    "Hindustan Times",
+    "Republic Bangla"
+   ],
+   "answer": 1,
+   "explanation": "The report specifies that 'Zee 24 Ghanta' published the most disinformation items, totaling seven.",
+   "why_wrong": [
+    "Sangbad Pratidin published five items.",
+    "",
+    "Hindustan Times published fewer items and was not listed as the highest.",
+    "Republic Bangla published six items, which was second."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "disinformation",
+   "pronunciation": "/ˌdɪsɪnfəˈmeɪʃn/",
+   "meaning": "False information that is intended to mislead, especially propaganda spread deliberately.",
+   "bengali": "অপপ্রচার",
+   "synonyms": [
+    "propaganda",
+    "falsehood",
+    "fabrication",
+    "distortion"
+   ],
+   "antonyms": [
+    "truth",
+    "facts",
+    "information",
+    "accuracy"
+   ],
+   "example": "The online campaign relied heavily on disinformation to confuse voters.",
+   "original": ""
+  },
+  {
+   "word": "oust",
+   "pronunciation": "/aʊst/",
+   "meaning": "To drive out or expel someone from a position or place, especially a position of power.",
+   "bengali": "ক্ষমতাচ্যুত করা",
+   "synonyms": [
+    "dethrone",
+    "depose",
+    "topple",
+    "remove"
+   ],
+   "antonyms": [
+    "install",
+    "appoint",
+    "restore",
+    "support"
+   ],
+   "example": "The citizens protested in the streets to oust the corrupt leader.",
+   "original": ""
+  },
+  {
+   "word": "speculative",
+   "pronunciation": "/ˈspɛkjʊlətɪv/",
+   "meaning": "Based on guesswork rather than on knowledge or proven facts.",
+   "bengali": "অনুমাননির্ভর",
+   "synonyms": [
+    "hypothetical",
+    "theoretical",
+    "conjectural",
+    "suppositional"
+   ],
+   "antonyms": [
+    "proven",
+    "factual",
+    "confirmed",
+    "certain"
+   ],
+   "example": "The journalist published a speculative article about the company's future plans.",
+   "original": "From late October, Indian media began publishing speculative reports about Sheikh Hasina’s return."
+  },
+  {
+   "word": "communal",
+   "pronunciation": "/ˈkɒmjʊnl/",
+   "meaning": "Relating to or engaged in conflict between different religious or ethnic communities.",
+   "bengali": "সাম্প্রদায়িক",
+   "synonyms": [
+    "sectarian",
+    "intercommunal",
+    "factional"
+   ],
+   "antonyms": [
+    "harmonious",
+    "secular",
+    "unified"
+   ],
+   "example": "Leaders urged citizens to maintain peace and avoid communal violence.",
+   "original": "These campaigns built one fabricated narrative after another on subjects ranging from Sheikh Hasina’s return to political conflict and the communal situation in Bangladesh."
+  },
+  {
+   "word": "fabricate",
+   "pronunciation": "/ˈfæbrɪkeɪt/",
+   "meaning": "To invent or concoct something false, typically with intent to deceive.",
+   "bengali": "জাল করা বা তৈরি করা",
+   "synonyms": [
+    "invent",
+    "forge",
+    "concoct",
+    "fake"
+   ],
+   "antonyms": [
+    "truth",
+    "verify",
+    "authenticate"
+   ],
+   "example": "The suspect tried to fabricate a story to hide his involvement.",
+   "original": ""
+  },
+  {
+   "word": "vandalize",
+   "pronunciation": "/ˈvændəlaɪz/",
+   "meaning": "To deliberately destroy or damage public or private property.",
+   "bengali": "ভাঙচুর করা",
+   "synonyms": [
+    "damage",
+    "destruct",
+    "wreck",
+    "deface"
+   ],
+   "antonyms": [
+    "repair",
+    "protect",
+    "restore",
+    "build"
+   ],
+   "example": "Unidentified vandals attempted to vandalize the community center overnight.",
+   "original": "Two days later, homes and establishments of Awami League leaders and activists were vandalized and set on fire in retaliation."
+  },
+  {
+   "word": "reverence",
+   "pronunciation": "/ˈrɛvərəns/",
+   "meaning": "Deep respect for someone or something.",
+   "bengali": "গভীর শ্রদ্ধা",
+   "synonyms": [
+    "respect",
+    "admiration",
+    "awe",
+    "veneration"
+   ],
+   "antonyms": [
+    "disrespect",
+    "scorn",
+    "contempt"
+   ],
+   "example": "The students bowed in reverence before their elderly teacher.",
+   "original": ""
+  }
+ ]
+}
