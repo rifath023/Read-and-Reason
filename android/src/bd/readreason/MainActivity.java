@@ -116,7 +116,12 @@ public class MainActivity extends Activity {
                 try {
                     JSONObject v = new JSONObject(text);
                     final int latest = v.getInt("versionCode");
-                    final String url = Ui.str(v, "url");
+                    // Copies installed by Google Play must update through Google Play.
+                    final boolean fromPlay = "com.android.vending".equals(
+                            getPackageManager().getInstallerPackageName(getPackageName()));
+                    final String url = fromPlay
+                            ? "https://play.google.com/store/apps/details?id=" + getPackageName()
+                            : Ui.str(v, "url");
                     int installed = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode;
                     if (latest <= installed || latest <= offered || !url.startsWith("https://")) return;
                     offered = latest;
@@ -124,7 +129,9 @@ public class MainActivity extends Activity {
                     new AlertDialog.Builder(MainActivity.this)
                             .setTitle("New version available")
                             .setMessage((notes.length() > 0 ? notes + "\n\n" : "")
-                                    + "Tap Update, download the APK and install it. Your scores will be kept.")
+                                    + (fromPlay ? "Tap Update to open Google Play."
+                                    : "Tap Update, then open the downloaded file and choose Install.")
+                                    + " Your scores will be kept.")
                             .setPositiveButton("Update", new DialogInterface.OnClickListener() {
                                 @Override public void onClick(DialogInterface d, int which) {
                                     try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); }

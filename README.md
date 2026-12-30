@@ -63,5 +63,5 @@ Keep `android/release.keystore` private and backed up: updates must be signed wi
 
 ## Releasing a new app version
 1. In `android/AndroidManifest.xml` raise `versionCode` (and `versionName`), then run `android/build.sh` with the same `release.keystore`.
-2. GitHub -> Releases -> Draft a new release, attach the APK, publish.
+2. GitHub -> Releases -> Draft a new release, attach the APK named exactly `ReadAndReason.apk`, publish.
 3. Last, set `versionCode` in `site/data/version.json` to the same number and add a short `notes` line.
