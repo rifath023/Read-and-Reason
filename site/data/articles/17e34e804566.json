@@ -1,0 +1,262 @@
+{
+ "id": "17e34e804566",
+ "title": "Greece set to become first EU country to ban social media for children under 15",
+ "url": "https://www.tbsnews.net/world/greece-set-become-first-eu-country-ban-social-media-children-under-15-1646851",
+ "source": "The Business Standard",
+ "author": "UNB/AP",
+ "published": "2026-12-30T11:45:00+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Greece is preparing to implement a nationwide social media restriction for children under 15 starting in January. While the government and some parents support the law to protect youths, experts warn it might push usage underground.",
+ "words": 330,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/07/22/social_media_ban.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article?",
+   "evidence": "Greece is set to become the first European Union country to introduce a nationwide ban on social media accounts for children under 15",
+   "show_evidence": true,
+   "options": [
+    "European countries are completely shutting down the internet for teenagers.",
+    "Greece is introducing a social media ban for children under 15.",
+    "Parents in Greece are protesting against digital technologies.",
+    "Social media companies are moving their headquarters to Greece."
+   ],
+   "answer": 1,
+   "explanation": "The article centers on Greece's new legislation restricting social media access for minors under 15.",
+   "why_wrong": [
+    "The article discusses restrictions on social media accounts, not a total shutdown of the internet.",
+    "",
+    "The text notes that some parents actually support the move, not protest it.",
+    "There is no mention of companies moving their headquarters."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What is the name of the application introduced by the government for age verification?",
+   "evidence": "The government has also introduced an application called Kids Wallet to verify users' ages",
+   "show_evidence": true,
+   "options": [
+    "Kids Wallet",
+    "Youth Portal",
+    "Age Checker EU",
+    "Safe Teen App"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly names the application introduced by the government as Kids Wallet.",
+   "why_wrong": [
+    "",
+    "Youth Portal is not mentioned in the text.",
+    "Age Checker EU is an invented name not found in the article.",
+    "Safe Teen App is not referenced anywhere in the passage."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'violating' mean in the context of the article?",
+   "evidence": "Companies violating the rules could face fines of up to 6% of their global revenue.",
+   "show_evidence": true,
+   "options": [
+    "Breaking the regulations",
+    "Following the guidelines",
+    "Promoting safety measures",
+    "Creating new accounts"
+   ],
+   "answer": 0,
+   "explanation": "In this context, violating means breaking or failing to obey rules. Synonyms: breaching, infringing, transgressing. Example: The company was fined for violating environmental laws.",
+   "why_wrong": [
+    "",
+    "Following guidelines means obeying rules, which is the opposite of violating them.",
+    "Promoting safety measures supports rules rather than breaking them.",
+    "Creating accounts is a normal action, not a rule-breaking offense."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why does psychiatrist Athanasios Kanellopoulos express concern about the ban?",
+   "evidence": "children could bypass age-verification systems and continue using the platforms secretly, potentially making it harder for them to seek adult assistance",
+   "show_evidence": true,
+   "options": [
+    "It will cause social media companies to go bankrupt immediately.",
+    "It forces all schools to close down nationwide.",
+    "It might force children to use platforms secretly and avoid asking for help.",
+    "It prevents parents from ever talking to their children again."
+   ],
+   "answer": 2,
+   "explanation": "The psychiatrist worries that secret usage will make children less likely to seek help when encountering online risks.",
+   "why_wrong": [
+    "The text mentions heavy fines, but not immediate bankruptcy for global tech giants.",
+    "School closures are not mentioned anywhere in the article.",
+    "",
+    "The text does not state that parents will stop talking to their children."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "What reason did Digital Governance Minister Dimitris Papastergiou give for the measure?",
+   "evidence": "children increasingly struggle to distinguish between their real-life experiences and the digital world",
+   "show_evidence": true,
+   "options": [
+    "Internet service providers asked for reduced bandwidth usage.",
+    "Schools requested the ban to improve classroom attendance rates.",
+    "Social media platforms refused to pay taxes to the Greek government.",
+    "Children have trouble telling real-life experiences apart from the digital world."
+   ],
+   "answer": 3,
+   "explanation": "The minister explicitly stated that children struggle to distinguish between real life and the digital world.",
+   "why_wrong": [
+    "Internet service providers and bandwidth are not referenced.",
+    "School attendance is never mentioned in the text.",
+    "Tax issues are not discussed in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which country plans to restrict social media accounts for children under 16 starting in May?",
+   "evidence": "Britain plans to restrict social media accounts for children under 16 from May",
+   "show_evidence": true,
+   "options": [
+    "France",
+    "Greece",
+    "Italy",
+    "Britain"
+   ],
+   "answer": 3,
+   "explanation": "The article states that Britain plans to implement restrictions for under-16s starting in May.",
+   "why_wrong": [
+    "France is pursuing an under-15 ban, not an under-16 ban starting in May.",
+    "Greece is introducing an under-15 ban taking effect on January 1.",
+    "Italy approved restrictions for children under 13.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What can be inferred about other European nations from the final paragraphs?",
+   "evidence": "Several other countries are considering similar measures.",
+   "show_evidence": true,
+   "options": [
+    "They are all completely banning the internet for adults as well.",
+    "Other European nations are also exploring or implementing youth social media restrictions.",
+    "Greece is the only country in Europe taking any action.",
+    "They have rejected any form of digital regulation entirely."
+   ],
+   "answer": 1,
+   "explanation": "The conclusion of the article lists multiple countries like Britain, France, and Italy considering or passing similar rules.",
+   "why_wrong": [
+    "The restrictions apply only to children, not adults.",
+    "",
+    "Greece is the first to do this specific ban, but others are considering similar measures.",
+    "Countries like France, Britain, and Italy are actively pursuing or approving similar regulations."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "nationwide",
+   "pronunciation": "/ˌneɪʃənˈwaɪd/",
+   "meaning": "Extending across or involving the whole nation",
+   "bengali": "সারাদেশব্যাপী",
+   "synonyms": [
+    "countrywide",
+    "statewide",
+    "national"
+   ],
+   "antonyms": [
+    "local",
+    "regional"
+   ],
+   "example": "The government announced a nationwide lockdown to control the disease.",
+   "original": "Greece is set to become the first European Union country to introduce a nationwide ban on social media accounts for children under 15"
+  },
+  {
+   "word": "verify",
+   "pronunciation": "/ˈverɪfaɪ/",
+   "meaning": "To prove or check that something is true or correct",
+   "bengali": "যাচাই করা",
+   "synonyms": [
+    "confirm",
+    "authenticate",
+    "validate"
+   ],
+   "antonyms": [
+    "disprove",
+    "invalidate"
+   ],
+   "example": "Please verify your email address before logging into the account.",
+   "original": "social media companies will be required to verify that account holders are at least 15 years old"
+  },
+  {
+   "word": "violate",
+   "pronunciation": "/ˈvaɪəleɪt/",
+   "meaning": "To break or fail to comply with a rule or law",
+   "bengali": "লঙ্ঘন করা",
+   "synonyms": [
+    "breach",
+    "infringe",
+    "transgress"
+   ],
+   "antonyms": [
+    "obey",
+    "comply",
+    "observe"
+   ],
+   "example": "Drivers who violate speed limits will face heavy fines.",
+   "original": "Companies violating the rules could face fines of up to 6% of their global revenue."
+  },
+  {
+   "word": "revenue",
+   "pronunciation": "/ˈrevənjuː/",
+   "meaning": "The total income produced by a given source",
+   "bengali": "রাজস্ব বা আয়",
+   "synonyms": [
+    "income",
+    "earnings",
+    "receipts"
+   ],
+   "antonyms": [
+    "expenditure",
+    "loss"
+   ],
+   "example": "The small business saw an increase in annual revenue this year.",
+   "original": "Companies violating the rules could face fines of up to 6% of their global revenue."
+  },
+  {
+   "word": "bypass",
+   "pronunciation": "/ˈbaɪpɑːs/",
+   "meaning": "To learn to avoid or go around an obstacle or rule",
+   "bengali": "এড়িয়ে যাওয়া",
+   "synonyms": [
+    "evade",
+    "circumvent",
+    "skip"
+   ],
+   "antonyms": [
+    "face",
+    "meet",
+    "obey"
+   ],
+   "example": "Tech-savvy students often find ways to bypass school internet filters.",
+   "original": "children could bypass age-verification systems and continue using the platforms secretly"
+  },
+  {
+   "word": "excessive",
+   "pronunciation": "/ɪkˈsesɪv/",
+   "meaning": "More than is necessary, normal, or desirable",
+   "bengali": "অত্যধিক",
+   "synonyms": [
+    "extreme",
+    "immoderate",
+    "redundant"
+   ],
+   "antonyms": [
+    "moderate",
+    "reasonable",
+    "scarce"
+   ],
+   "example": "Excessive consumption of sugar is harmful to health.",
+   "original": ""
+  }
+ ]
+}

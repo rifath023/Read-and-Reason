@@ -1,0 +1,270 @@
+{
+ "id": "6358f09fd572",
+ "title": "Criminal Zeesan arranged hideout in Savar for Boro Sazzad aide Borhan: Police",
+ "url": "https://www.thedailystar.net/news/crime-justice/news/criminal-zeesan-arranged-hideout-savar-boro-sazzad-aide-borhan-police-4373396",
+ "source": "The Daily Star",
+ "author": [
+  "Staff Correspondent",
+  "Chattogram"
+ ],
+ "published": "2026-12-30T11:43:14+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Police arrested an associate of a criminal gang in Savar who had been hiding following a murder in Chattogram. Authorities revealed that another notorious figure living abroad helped arrange the safehouse, and police have subsequently frozen significant bank funds linked to the gang's operations.",
+ "words": 438,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Shooter%20Borhan%20arrested.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the news article?",
+   "evidence": "Notorious criminal Zeesan Ahmed, known as Monti, arranged a rented house in Savar for Borhan Uddin",
+   "show_evidence": false,
+   "options": [
+    "An international investigation into banking fraud involving expatriates in the United Kingdom",
+    "The political background of a murdered leader from the Chattogram metropolitan unit",
+    "The arrest of a criminal aide in Savar and details of his gang's illegal financial and violent activities",
+    "The complete dismantling of a weapons stockpile located in a Savar neighborhood"
+   ],
+   "answer": 2,
+   "explanation": "The text mainly discusses the arrest of Borhan, who was hiding in Savar, and details his criminal operations, finances, and connections.",
+   "why_wrong": [
+    "The text mentions the UK only as where Zeesan is believed to be, not an international banking fraud investigation.",
+    "While Azad's murder is mentioned, the article focuses broadly on Borhan's crimes and finances rather than political background.",
+    "",
+    "Police are still searching for the weapons stockpile, so it has not been dismantled."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"evade\" mean as used in the text?",
+   "evidence": "to help him evade arrest, police said.",
+   "show_evidence": true,
+   "options": [
+    "To escape or avoid something unpleasant such as capture",
+    "To completely surrender to police authorities",
+    "To officially challenge a legal court document",
+    "To aggressively confront law enforcement officers"
+   ],
+   "answer": 0,
+   "explanation": "Evade means to escape or avoid, especially by cleverness or trickery. Synonyms include dodge, avoid, and elude. Antonyms include confront, face, and meet. Example: The thief managed to evade police for weeks before being caught.",
+   "why_wrong": [
+    "",
+    "Surrendering is the exact opposite of trying to avoid arrest.",
+    "Challenging a court document is not what evade means in this context.",
+    "Evading means running away or hiding, not aggressively confronting officers."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Borhan Uddin go into hiding according to the police?",
+   "evidence": "Borhan went into hiding after the December 9 shooting that killed Azadul Islam Azad",
+   "show_evidence": true,
+   "options": [
+    "Because his bank account in Chattogram was frozen by a court order",
+    "Because local traders in Reazuddin Bazar refused to pay extortion money",
+    "Because he wanted to travel abroad to meet criminal Zeesan Ahmed",
+    "Because of his involvement in a deadly December shooting incident"
+   ],
+   "answer": 3,
+   "explanation": "The text states that Borhan went into hiding following the December 9 shooting that killed Azadul Islam Azad.",
+   "why_wrong": [
+    "The bank accounts were frozen after his arrest, not the reason he initially went into hiding.",
+    "Traders were paying extortion money rather than causing him to hide.",
+    "He hid to escape arrest for crimes, not to travel to meet Zeesan.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Zeesan Ahmed and Boro Sazzad based on the article?",
+   "evidence": "Boro Sazzad had asked Zeesan to arrange accommodation for Borhan. The two criminals reportedly developed a close relationship while living abroad.",
+   "show_evidence": true,
+   "options": [
+    "They were arrested together during the joint police operation in Mogarkanda, Savar",
+    "They have severed all ties after Borhan was captured by law enforcement agencies",
+    "They maintain a cooperative criminal relationship despite currently operating from outside the country",
+    "They are fierce rivals who compete for control over the extortion networks in Chattogram"
+   ],
+   "answer": 2,
+   "explanation": "Sazzad asked Zeesan for a favor, showing they cooperate, and both are described as criminals living or operating abroad.",
+   "why_wrong": [
+    "Zeesan is believed to be in the UK and was not arrested in Savar with Borhan.",
+    "The text does not say they severed ties, but highlights their close relationship developed abroad.",
+    "",
+    "They are allies, not rivals, since Sazzad asked Zeesan for help."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the description \"the gang's think tank\" imply about Borhan Uddin?",
+   "evidence": "Borhan, who has technical qualifications and was considered the gang's think tank, frequently changed rented accommodation to avoid detection.",
+   "show_evidence": true,
+   "options": [
+    "He built mechanical weapons in a secret factory located near the Chattogram border",
+    "He provided strategic planning and intellectual support for the criminal group's operations",
+    "He managed the financial bank accounts but took no part in planning violent crimes",
+    "He was primarily responsible for manually collecting physical cash from local merchants"
+   ],
+   "answer": 1,
+   "explanation": "A 'think tank' in this context refers to a person who provides ideas, strategies, and intellectual guidance for an organization or gang.",
+   "why_wrong": [
+    "He had technical qualifications, but there is no mention of him building mechanical weapons.",
+    "",
+    "He was involved in planning and serious crimes, not just managing bank accounts.",
+    "Collecting physical cash was part of his duties, but the term 'think tank' specifically highlights his mental/planning role."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total criminal cases are filed against Borhan Uddin?",
+   "evidence": "He is accused in 15 cases.",
+   "show_evidence": true,
+   "options": [
+    "Five cases",
+    "Five hundred cases",
+    "Fifty cases",
+    "Fifteen cases"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that Borhan is accused in 15 cases.",
+   "why_wrong": [
+    "Five is incorrect; he was granted five days of remand, which is a different number.",
+    "Five hundred is completely unsupported by the text.",
+    "Fifty is not mentioned anywhere in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where was Borhan Uddin finally located and arrested by the police?",
+   "evidence": "Borhan was arrested from the rented house in Mogarkanda area of Savar on Monday night",
+   "show_evidence": true,
+   "options": [
+    "Near the Hathazari Police Station where the extortion case was filed",
+    "In a rented house located in the Mogarkanda area of Savar",
+    "Inside a commercial bank branch situated in Bayezid Bostami",
+    "At a press conference held by the Chattogram Superintendent of Police"
+   ],
+   "answer": 1,
+   "explanation": "The article states he was arrested from a rented house in the Mogarkanda area of Savar.",
+   "why_wrong": [
+    "The extortion case was filed at Hathazari Police Station, but he was arrested in Savar.",
+    "",
+    "The bank branch is where his joint account was held, not where he was arrested.",
+    "The press conference was where the SP spoke after the arrest."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "evade",
+   "pronunciation": "/ɪˈveɪd/",
+   "meaning": "To escape or avoid something, especially by cleverness",
+   "bengali": "এড়ানো বা ফাঁকি দেওয়া",
+   "synonyms": [
+    "avoid",
+    "escape",
+    "elude",
+    "dodge"
+   ],
+   "antonyms": [
+    "confront",
+    "face",
+    "meet"
+   ],
+   "example": "The clever suspect managed to evade the police for months.",
+   "original": "to help him evade arrest, police said."
+  },
+  {
+   "word": "notorious",
+   "pronunciation": "/nəʊˈtɔːriəs/",
+   "meaning": "Famous or well known, typically for some bad quality or deed",
+   "bengali": "কুখ্যাত",
+   "synonyms": [
+    "infamous",
+    "disreputable",
+    "ill-famed"
+   ],
+   "antonyms": [
+    "reputable",
+    "unknown",
+    "admirable"
+   ],
+   "example": "The notorious gang leader was finally captured by detectives.",
+   "original": "Notorious criminal Zeesan Ahmed, known as Monti, arranged a rented house"
+  },
+  {
+   "word": "extortion",
+   "pronunciation": "/ɪkˈstɔːʃn/",
+   "meaning": "The practice of obtaining something, especially money, through force or threats",
+   "bengali": "চাঁদাবাজি",
+   "synonyms": [
+    "blackmail",
+    "coercion",
+    "shakedown"
+   ],
+   "antonyms": [
+    "gift",
+    "donation",
+    "honesty"
+   ],
+   "example": "Local business owners complained to authorities about ongoing extortion.",
+   "original": "Borhan managed Sazzad's extortion network, collecting money from businessmen"
+  },
+  {
+   "word": "interrogation",
+   "pronunciation": "/ɪnˌterəˈɡeɪʃn/",
+   "meaning": "The action of interrogating or questioning someone aggressively",
+   "bengali": "জিজ্ঞাসাবাদ",
+   "synonyms": [
+    "questioning",
+    "examining",
+    "debriefing"
+   ],
+   "antonyms": [
+    "answer",
+    "silence",
+    "ignorance"
+   ],
+   "example": "The suspect remained silent during hours of police interrogation.",
+   "original": "The court granted police five days of remand for interrogation."
+  },
+  {
+   "word": "stockpile",
+   "pronunciation": "/ˈstɒkpaɪl/",
+   "meaning": "A large accumulated stock of goods or materials, especially weapons",
+   "bengali": "মজুত অস্ত্র বা সামগ্রী",
+   "synonyms": [
+    "store",
+    "hoard",
+    "reserve",
+    "supply"
+   ],
+   "antonyms": [
+    "lack",
+    "shortage",
+    "want"
+   ],
+   "example": "Law enforcement discovered a hidden weapons stockpile in the forest.",
+   "original": "Police are also searching for the gang's weapons stockpile"
+  },
+  {
+   "word": "coordinate",
+   "pronunciation": "/kəʊˈɔːdɪneɪt/",
+   "meaning": "To bring the different elements of a complex activity or organization into a harmonious relationship",
+   "bengali": "সমন্বয় করা",
+   "synonyms": [
+    "organize",
+    "manage",
+    "synchronize"
+   ],
+   "antonyms": [
+    "disorganize",
+    "confuse",
+    "scatter"
+   ],
+   "example": "Volunteers worked together to coordinate the relief effort effectively.",
+   "original": "used foreign numbers obtained through apps purchased with dollars, rather than a personal phone number, to coordinate extortion and killings."
+  }
+ ]
+}

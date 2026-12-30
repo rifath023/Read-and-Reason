@@ -1,0 +1,202 @@
+{
+ "id": "61a47011479c",
+ "title": "Bangladesh's year without a sporting hero",
+ "url": "https://www.thedailystar.net/sports/year-ender-2026/news/bangladeshs-year-without-sporting-hero-4373391",
+ "source": "The Daily Star",
+ "author": "Samsul Arefin Khan",
+ "published": "2026-12-30T11:25:42+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "Throughout 2026, Bangladeshi athletes delivered various individual highlights across multiple disciplines like cricket, football, and wushu. However, the lack of sustained excellence and major tournament victories meant that no single sportsperson emerged as a clear standout candidate for a year-end award.",
+ "words": 632,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Bangladesh%E2%80%99s%20Mystery%20Champion.png",
+ "questions": [
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'scrutiny' mean as used in the second paragraph?",
+   "evidence": "It calls for sustained excellence, performances that withstand scrutiny and, ideally, an impact on the team's fortunes.",
+   "show_evidence": true,
+   "options": [
+    "A sudden burst of unexpected energy",
+    "Careful examination or close inspection",
+    "Physical training and heavy workouts",
+    "Public celebration and loud cheering"
+   ],
+   "answer": 1,
+   "explanation": "Scrutiny means critical observation or examination. Synonyms: inspection, analysis, investigation. Antonyms: glance, oversight, ignore. Example: The financial records were placed under close scrutiny.",
+   "why_wrong": [
+    "This describes a sudden surge, not careful observation.",
+    "",
+    "Physical training involves exercise, which does not match the definition.",
+    "Public celebration relates to a festival or victory party, not examination."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why was Jinnat Akter's bronze medal win at the Asian Games considered insufficient for a major award?",
+   "evidence": "She was thus assured of bronze before winning a single bout, and subsequently lost 4-0 to China's Yu Di in the semifinal.",
+   "show_evidence": true,
+   "options": [
+    "She refused to participate in the final match against the Chinese opponent.",
+    "She competed in a weight category far below her actual body weight.",
+    "She cheated during the preliminary rounds and was later penalized by judges.",
+    "She secured the medal due to an opponent's disqualification without winning a bout."
+   ],
+   "answer": 3,
+   "explanation": "The text states she advanced because her opponent failed to make weight, assuring her a bronze before winning any matches.",
+   "why_wrong": [
+    "She lost the semifinal fairly, she did not refuse to participate.",
+    "Her opponent failed to make weight, not Jinnat herself.",
+    "There is no mention of cheating or being penalized by judges.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "What prevented Bonna Akter's impressive medal haul in archery from being considered a major sporting triumph?",
+   "evidence": "the absence of several leading Asian nations, including South Korea, India, China and Japan, limited the strength of the field.",
+   "show_evidence": true,
+   "options": [
+    "The tournament was held in Dhaka rather than an international venue.",
+    "Key powerhouses in Asian archery did not participate in the tournament.",
+    "Archery is not recognized as an official sport by the continental committee.",
+    "She failed to secure any gold medals in the individual category."
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly points out that top Asian nations like South Korea, India, China, and Japan were absent, making the competition weaker.",
+   "why_wrong": [
+    "The location of the tournament is not mentioned as the reason for the weak field.",
+    "",
+    "Archery is recognized and won medals here, so this is incorrect.",
+    "The text states she actually won two gold medals and a silver."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which country defeated Bangladesh in the semifinal of the SAFF Championship in football?",
+   "evidence": "Instead, a 1-0 semifinal defeat to Pakistan ended their campaign short of the final.",
+   "show_evidence": true,
+   "options": [
+    "India",
+    "China",
+    "South Korea",
+    "Pakistan"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that Bangladesh suffered a 1-0 semifinal defeat to Pakistan.",
+   "why_wrong": [
+    "India defeated the women's team in the final, but Pakistan beat the men's team in the semifinal.",
+    "China is mentioned in the wushu event, not football.",
+    "South Korea is mentioned as an absent nation in archery.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many athletes were part of Bangladesh's contingent at the Aichi-Nagoya Asian Games?",
+   "evidence": "Bangladesh's 260-member contingent, including 187 athletes, returned with just one bronze medal",
+   "show_evidence": true,
+   "options": [
+    "260 athletes",
+    "52 athletes",
+    "187 athletes",
+    "4 athletes"
+   ],
+   "answer": 2,
+   "explanation": "The text states the total contingent was 260 members, which included 187 athletes.",
+   "why_wrong": [
+    "260 is the total contingent size, which also included officials or staff alongside the 187 athletes.",
+    "52 refers to the weight category (52kg) of Jinnat Akter, not the number of athletes.",
+    "",
+    "4 refers to the score of the wushu semifinal match, not the number of athletes."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "standout",
+   "pronunciation": "/ˈstænd.aʊt/",
+   "meaning": "a person or thing that is much better than others",
+   "bengali": "outstanding person বা অসাধারণ কেউ",
+   "synonyms": [
+    "leader",
+    "star",
+    "phenom"
+   ],
+   "antonyms": [
+    "nobody",
+    "mediocrity"
+   ],
+   "example": "The young forward was the obvious standout player of the football tournament.",
+   "original": "It lacked a standout."
+  },
+  {
+   "word": "contingent",
+   "pronunciation": "/kənˈtɪn.dʒənt/",
+   "meaning": "a group of people representing an organization or country at a gathering",
+   "bengali": "প্রতিনিধিদল",
+   "synonyms": [
+    "delegation",
+    "group",
+    "body"
+   ],
+   "antonyms": [
+    "individual",
+    "loner"
+   ],
+   "example": "The Bangladeshi contingent arrived at the stadium with high hopes.",
+   "original": "Bangladesh's 260-member contingent, including 187 athletes, returned with just one bronze medal"
+  },
+  {
+   "word": "curtailed",
+   "pronunciation": "/kɜːˈteɪld/",
+   "meaning": "reduced in extent or quantity; imposed a restriction on",
+   "bengali": "সংক্ষিপ্ত করা বা খর্ব করা",
+   "synonyms": [
+    "shortened",
+    "restricted",
+    "cut"
+   ],
+   "antonyms": [
+    "extended",
+    "lengthened"
+   ],
+   "example": "Heavy rain curtailed the final day of the cricket match.",
+   "original": "Nahid Rana began the year strongly before injury curtailed his campaign."
+  },
+  {
+   "word": "bolstered",
+   "pronunciation": "/ˈbəʊl.stəd/",
+   "meaning": "supported or strengthened",
+   "bengali": "শক্তিশালী করা বা জোরদার করা",
+   "synonyms": [
+    "reinforced",
+    "boosted",
+    "strengthened"
+   ],
+   "antonyms": [
+    "weakened",
+    "undermined"
+   ],
+   "example": "The team was bolstered by the arrival of experienced players.",
+   "original": "Playing the SAFF Championship at home with a squad bolstered by expatriate talent"
+  },
+  {
+   "word": "pivotal",
+   "pronunciation": "/ˈpɪv.ə.təl/",
+   "meaning": "of crucial importance in relation to the development or success of something else",
+   "bengali": "কেন্দ্রীয় বা অত্যন্ত গুরুত্বপূর্ণ",
+   "synonyms": [
+    "crucial",
+    "vital",
+    "central"
+   ],
+   "antonyms": [
+    "insignificant",
+    "minor"
+   ],
+   "example": "Her advice played a pivotal role in shaping my career.",
+   "original": "playing a pivotal role in Bangladesh's historic Test victory over Australia"
+  }
+ ]
+}
