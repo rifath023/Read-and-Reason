@@ -1,0 +1,230 @@
+{
+ "id": "c3dea4923398",
+ "title": "2 inmates killed in Kushtia prison unrest, 1,000 prisoners named in case; jail officials transferred",
+ "url": "https://www.tbsnews.net/bangladesh/2-inmates-killed-kushtia-prison-unrest-1000-prisoners-named-case-jail-officials",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T17:45:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Recent violence and vandalism inside the Kushtia District Jail resulted in the deaths of two inmates and injuries to a guard. Consequently, authorities have filed a case against numerous prisoners and transferred several top jail officials.",
+ "words": 262,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/30/kushtia_jail.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary subject of the news report?",
+   "evidence": "A case has been filed over the deaths of two inmates during unrest, clashes and arson at Kushtia District Jail",
+   "show_evidence": true,
+   "options": [
+    "The opening of a new prison training centre in Rajshahi by the Ministry of Home Affairs",
+    "Legal actions and administrative transfers following deadly unrest at a district jail",
+    "An investigation into police brutality during a routine transfer of convicted criminals",
+    "A peaceful protest by prisoners demanding better living conditions in Kushtia"
+   ],
+   "answer": 1,
+   "explanation": "The article centers on the legal fallout and official transfers that occurred after deadly violence erupted inside the jail.",
+   "why_wrong": [
+    "The Rajshahi centre is only mentioned as the new workplace for the transferred superintendent, not the main focus.",
+    "",
+    "The text notes law enforcement opened fire to control a riot, not a routine transfer.",
+    "The text describes violent clashes, arson, and disorder, not a peaceful protest."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "What factor contributed to the severe overcrowding mentioned in the district police sources?",
+   "evidence": "Kushtia District Jail has a capacity of 600 inmates but is currently housing 1,861 prisoners, more than three times its designated capacity.",
+   "show_evidence": true,
+   "options": [
+    "The prison was holding more than three times the number of people it was built to hold.",
+    "Many inmates were transferred from Jashore Central Jail to empty out other facilities.",
+    "The facility had recently been downsized by the Ministry of Home Affairs to cut costs.",
+    "The jail superintendent refused to accept new prisoners sent by the local courts."
+   ],
+   "answer": 0,
+   "explanation": "The text directly contrasts the capacity of 600 with the actual number of 1,861 prisoners.",
+   "why_wrong": [
+    "",
+    "Jashore is only mentioned as the new assignment for the removed acting jailer.",
+    "There is no mention of the prison being intentionally downsized in the text.",
+    "The article does not state that the superintendent refused new prisoners."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why were senior jail officials most likely transferred following the incident?",
+   "evidence": "Following the incident, two senior officials of Kushtia District Jail were transferred on Tuesday (29 December) through separate orders",
+   "show_evidence": true,
+   "options": [
+    "To allow them to join the inmates who were released on bail earlier that week",
+    "Because they requested personal leave to escape the local police investigation",
+    "To address accountability and manage the aftermath of a major security failure",
+    "To promote them to higher government positions as a reward for their service"
+   ],
+   "answer": 2,
+   "explanation": "Reassigning top officials immediately after a deadly riot is a standard administrative response to a security breakdown.",
+   "why_wrong": [
+    "There is no mention of inmates being released on bail.",
+    "The text does not state that the officials requested leave or wanted to escape an investigation.",
+    "",
+    "The transfers occurred because of the deadly unrest, making a reward unlikely."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who filed the formal case at the Kushtia Model Police Station?",
+   "evidence": "Acting jailer Shilpi Akter filed the case with Kushtia Model Police Station yesterday afternoon",
+   "show_evidence": true,
+   "options": [
+    "Officer-in-Charge Zakir Hossain",
+    "Additional District Magistrate Zakir Hossain",
+    "Jail Superintendent Shariful Alam",
+    "Acting jailer Shilpi Akter"
+   ],
+   "answer": 3,
+   "explanation": "The report explicitly states that Acting jailer Shilpi Akter filed the case.",
+   "why_wrong": [
+    "Zakir Hossain is the Officer-in-Charge who confirmed the filing, not the person who filed it.",
+    "Zakir Hossain the Additional District Magistrate only confirmed the transfers.",
+    "Shariful Alam was the jail superintendent who got transferred.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the sentence regarding law enforcement opening fire imply about the severity of the situation?",
+   "evidence": "Law enforcement personnel opened fire to bring the situation under control, leaving two inmates dead and a prison guard injured.",
+   "show_evidence": true,
+   "options": [
+    "The police accidentally fired their weapons during a routine weapons inspection drill.",
+    "Guards used peaceful negotiation tactics to convince the prisoners to return to their cells.",
+    "Inmates attacked the police station outside the prison walls with heavy artillery.",
+    "The disturbance inside the prison was extreme enough to require lethal force to restore order."
+   ],
+   "answer": 3,
+   "explanation": "Opening fire causing fatalities indicates an extreme security emergency where standard control measures failed.",
+   "why_wrong": [
+    "The text states they opened fire to bring the situation under control during unrest, not a drill.",
+    "Opening fire involves lethal force, which is not a peaceful negotiation tactic.",
+    "The unrest happened inside the prison, and the text does not mention heavy artillery.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "inmate",
+   "pronunciation": "/ˈɪnmeɪt/",
+   "meaning": "a person confined to an institution such as a prison or hospital",
+   "bengali": "कैदी / বন্দी",
+   "synonyms": [
+    "prisoner",
+    "convict",
+    "captife",
+    "detainee"
+   ],
+   "antonyms": [
+    "guard",
+    "warden",
+    "free person",
+    "officer"
+   ],
+   "example": "Several inmates participated in the rehabilitation program offered by the facility.",
+   "original": "A case has been filed over the deaths of two inmates during unrest"
+  },
+  {
+   "word": "unrest",
+   "pronunciation": "/ʌnˈrɛst/",
+   "meaning": "a state of dissatisfaction, disturbance, and agitation, typically involving public demonstrations or violence",
+   "bengali": "অশান্তি / অস্থিরতা",
+   "synonyms": [
+    "turmoil",
+    "upheaval",
+    "disorder",
+    "rioting"
+   ],
+   "antonyms": [
+    "peace",
+    "tranquility",
+    "calm",
+    "harmony"
+   ],
+   "example": "Labor unrest at the factory resulted in a temporary halt to production.",
+   "original": "A case has been filed over the deaths of two inmates during unrest, clashes and arson"
+  },
+  {
+   "word": "arson",
+   "pronunciation": "/ˈɑːrsən/",
+   "meaning": "the criminal act of deliberately setting fire to property",
+   "bengali": "অগ্নিসংযোগ / নাশকতা",
+   "synonyms": [
+    "fire-raising",
+    "incendiarism"
+   ],
+   "antonyms": [
+    "firefighting",
+    "extinguishing"
+   ],
+   "example": "The abandoned warehouse was heavily damaged due to suspected arson.",
+   "original": "A case has been filed over the deaths of two inmates during unrest, clashes and arson"
+  },
+  {
+   "word": "capacity",
+   "pronunciation": "/kəˈpæsəti/",
+   "meaning": "the maximum amount that something can contain or hold",
+   "bengali": "ধার ধারণ ক্ষমতা",
+   "synonyms": [
+    "volume",
+    "extent",
+    "limit",
+    "space"
+   ],
+   "antonyms": [
+    "inadequacy",
+    "emptiness"
+   ],
+   "example": "The stadium reached full capacity hours before the concert started.",
+   "original": "Kushtia District Jail has a capacity of 600 inmates"
+  },
+  {
+   "word": "sabotage",
+   "pronunciation": "/ˈsæbətɑːʒ/",
+   "meaning": "deliberately destroy, damage, or obstruct something, especially for political or military advantage",
+   "bengali": "নাশকতা / অন্তর্ঘাত",
+   "synonyms": [
+    "vandalism",
+    "damage",
+    "disruption",
+    "wrecking"
+   ],
+   "antonyms": [
+    "construction",
+    "protection",
+    "repair",
+    "preservation"
+   ],
+   "example": "Workers found evidence of intentional sabotage on the railway tracks.",
+   "original": "A group of inmates arrested in various cases, including sabotage, allegedly created disorder"
+  },
+  {
+   "word": "superintendent",
+   "pronunciation": "/ˌsuːpərɪnˈtɛndənt/",
+   "meaning": "a person who has supervisory authority or manages an organization or department",
+   "bengali": "তত্ত্বাবধায়ক / সুপারিনটেনডেন্ট",
+   "synonyms": [
+    "supervisor",
+    "manager",
+    "director",
+    "administrator"
+   ],
+   "antonyms": [
+    "subordinate",
+    "worker",
+    "employee"
+   ],
+   "example": "The school superintendent announced new holiday dates for all teachers.",
+   "original": "Kushtia District Jail Superintendent Shariful Alam was transferred"
+  }
+ ]
+}

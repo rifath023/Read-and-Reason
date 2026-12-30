@@ -1,0 +1,223 @@
+{
+ "id": "f314b072be8b",
+ "title": "Nahid warns of street protests over plan to recruit 700 officers through special BCS",
+ "url": "https://www.thedailystar.net/news/politics/news/nahid-warns-street-protests-over-plan-recruit-700-officers-through-special-bcs-4373671",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-30T18:01:15+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Political leaders are expressing strong opposition to a government plan to hire 700 civil service officers through a simplified special examination rather than the standard competitive process. Critics argue this approach lacks transparency and could lead to politically biased appointments.",
+ "words": 309,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/NCP_web_0.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary concern of the National Citizen Party regarding the special BCS examination?",
+   "evidence": "Taking advantage of all this turmoil, the government is trying to recruit these 700 people on partisan grounds",
+   "show_evidence": true,
+   "options": [
+    "There are not enough vacant posts in the administration.",
+    "The total number of recruited officers is excessively high.",
+    "The examination process will take too long to complete.",
+    "The new officers might be recruited based on political bias."
+   ],
+   "answer": 3,
+   "explanation": "The text highlights the fear that the recruitment will happen on partisan grounds, meaning political favor rather than merit.",
+   "why_wrong": [
+    "The text acknowledges there are vacancies that need to be filled.",
+    "The number 700 is stated as a fact, not criticized as being too high.",
+    "The text mentions bypassing the long written exam, not that the process takes too long.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How does the proposed 52nd special BCS differ from a regular BCS examination in terms of testing?",
+   "evidence": "He said around 700 people would be recruited through multiple-choice questions and a viva voce, without a conventional written examination.",
+   "show_evidence": true,
+   "options": [
+    "It requires candidates to pass 1,200 marks across three different stages.",
+    "It skips the conventional written examination in favor of MCQs.",
+    "It includes a traditional long-form written test alongside a viva.",
+    "It evaluates candidates solely through an intelligence test and social media."
+   ],
+   "answer": 1,
+   "explanation": "The passage states the special BCS uses multiple-choice questions and a viva voce without a conventional written exam.",
+   "why_wrong": [
+    "The 1,200 marks across three stages belong to the regular BCS examination.",
+    "",
+    "The text explicitly says it is done without a conventional written examination.",
+    "Social media is only mentioned where someone posted a criticism, not as part of the test."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the timing of the government's recruitment announcement?",
+   "evidence": "Nahid, also the opposition chief whip, said the recruitment plan had largely escaped public attention amid recent events.",
+   "show_evidence": true,
+   "options": [
+    "It was thoroughly discussed by the public weeks before the circular.",
+    "It was announced during a time of distraction so people would not notice.",
+    "It was widely celebrated by citizens across all social media platforms.",
+    "It was intentionally delayed until after the general elections."
+   ],
+   "answer": 1,
+   "explanation": "The speaker notes that the plan escaped public attention amid recent events, implying it was hidden behind other distractions.",
+   "why_wrong": [
+    "The text states it largely escaped public attention, meaning it was not thoroughly discussed.",
+    "",
+    "Social media users actually expressed strong criticism, not celebration.",
+    "The text does not mention the timing in relation to general elections."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the meaning of the word 'expedite' as used by NCP leader Sarjis Alam?",
+   "evidence": "If necessary, they can expedite the regular BCS examination, and the process must be transparent",
+   "show_evidence": true,
+   "options": [
+    "To cancel an ongoing event due to a lack of funds",
+    "To evaluate something thoroughly with strict rules",
+    "To make a process happen more quickly or efficiently",
+    "To delay a procedure until a more convenient time"
+   ],
+   "answer": 2,
+   "explanation": "Expedite means to speed up an action or process. Synonyms: accelerate, hasten, quicken. Antonyms: delay, slow, retard. Example: The manager asked the team to expedite the delivery of the report.",
+   "why_wrong": [
+    "Expedite means to speed up, not to cancel.",
+    "While it involves a process, the core meaning is speed rather than evaluation.",
+    "",
+    "Expedite means to make faster, which is the opposite of delaying."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which government ministry amended the recruitment rules before the PSC issued the circular?",
+   "evidence": "The Public Service Commission (PSC) yesterday issued the circular for the 52nd special BCS after the Public Administration Ministry amended the recruitment rules on Monday.",
+   "show_evidence": true,
+   "options": [
+    "The Public Administration Ministry",
+    "The Ministry of Home Affairs",
+    "The Ministry of Finance",
+    "The Ministry of Education"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly names the Public Administration Ministry as the body that amended the rules on Monday.",
+   "why_wrong": [
+    "",
+    "Home Affairs is not mentioned in relation to amending these rules.",
+    "Finance is not mentioned in the text at all.",
+    "Education is not mentioned in the passage."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "turmoil",
+   "pronunciation": "/ˈtɜːmɔɪl/",
+   "meaning": "a state of great confusion, uncertainty, or disorder",
+   "bengali": "অস্থিরতা বা হট্টগোল",
+   "synonyms": [
+    "confusion",
+    "chaos",
+    "upheaval"
+   ],
+   "antonyms": [
+    "calm",
+    "peace",
+    "order"
+   ],
+   "example": "The sudden resignation of the CEO caused major turmoil within the company.",
+   "original": "Taking advantage of all this turmoil, the government is trying to recruit these 700 people on partisan grounds"
+  },
+  {
+   "word": "partisan",
+   "pronunciation": "/ˌpɑːtɪˈzæn/",
+   "meaning": "prejudiced in favor of a particular cause, party, or group",
+   "bengali": "দলীয় বা পক্ষপাতদুষ্ট",
+   "synonyms": [
+    "biased",
+    "sectarian",
+    "one-sided"
+   ],
+   "antonyms": [
+    "impartial",
+    "neutral",
+    "objective"
+   ],
+   "example": "Citizens often complain that the committee makes partisan decisions instead of fair ones.",
+   "original": "the government is trying to recruit these 700 people on partisan grounds"
+  },
+  {
+   "word": "vacancies",
+   "pronunciation": "/ˈveɪkənsiz/",
+   "meaning": "available job positions or unoccupied spaces",
+   "bengali": "শূন্যপদসমূহ",
+   "synonyms": [
+    "openings",
+    "positions",
+    "opportunities"
+   ],
+   "antonyms": [
+    "closures",
+    "fullness"
+   ],
+   "example": "There are several job vacancies in the marketing department this month.",
+   "original": "If there are vacancies in the administration that need to be filled urgently"
+  },
+  {
+   "word": "expedite",
+   "pronunciation": "/ˈekspədaɪt/",
+   "meaning": "make an action or process happen sooner or be accomplished more quickly",
+   "bengali": "দ্রুততর করা",
+   "synonyms": [
+    "accelerate",
+    "hasten",
+    "speed up"
+   ],
+   "antonyms": [
+    "delay",
+    "slow",
+    "hinder"
+   ],
+   "example": "We need to expedite the passport renewal process before our flight next week.",
+   "original": "If necessary, they can expedite the regular BCS examination"
+  },
+  {
+   "word": "transparent",
+   "pronunciation": "/trænzˈpærənt/",
+   "meaning": "open to public scrutiny; clear and honest without secrecy",
+   "bengali": "স্বচ্ছ",
+   "synonyms": [
+    "clear",
+    "open",
+    "straightforward"
+   ],
+   "antonyms": [
+    "opaque",
+    "secret",
+    "dishonest"
+   ],
+   "example": "The organization promised a transparent hiring process for all applicants.",
+   "original": "and the process must be transparent"
+  },
+  {
+   "word": "amended",
+   "pronunciation": "/əˈmendɪd/",
+   "meaning": "modified or changed for the better, or formally altered",
+   "bengali": "সংশোধিত",
+   "synonyms": [
+    "modified",
+    "revised",
+    "altered"
+   ],
+   "antonyms": [
+    "untouched",
+    "preserved"
+   ],
+   "example": "The parliament passed the amended law after hours of careful debate.",
+   "original": "after the Public Administration Ministry amended the recruitment rules on Monday"
+  }
+ ]
+}

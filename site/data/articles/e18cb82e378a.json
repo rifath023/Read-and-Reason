@@ -1,0 +1,201 @@
+{
+ "id": "e18cb82e378a",
+ "title": "Court rejects Morshedul Islam’s bail plea, sends him to jail after remand in July Uprising murder case",
+ "url": "https://www.tbsnews.net/bangladesh/court/court-rejects-morshedul-islams-bail-plea-sends-him-jail-after-remand-july-uprising",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T18:00:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A Dhaka court has ordered the imprisonment of former media chairman and filmmaker Morshedul Islam following a four-day police remand. He faces charges related to a teenager's death during the July Uprising after being arrested earlier in December.",
+ "words": 270,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/somoy_tv_morshedul.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "How long was Morshedul Islam placed on remand before being sent to jail?",
+   "evidence": "The following day, a court placed him on a four-day remand.",
+   "show_evidence": true,
+   "options": [
+    "Seven days",
+    "Five days",
+    "Four days",
+    "Two days"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that a court placed him on a four-day remand.",
+   "why_wrong": [
+    "Seven days is not supported by the article.",
+    "Five days is incorrect according to the text.",
+    "",
+    "Two days is not mentioned as the duration of the remand."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why was the murder case originally filed?",
+   "evidence": "filed over the killing of a teenager during the 2024 July Uprising.",
+   "show_evidence": true,
+   "options": [
+    "For violations of regulations at Dhaka Medical College Hospital",
+    "For financial irregularities at Somoy Television",
+    "Because of property disputes in Bashundhara Residential Area",
+    "Over the killing of a teenager during the 2024 July Uprising"
+   ],
+   "answer": 3,
+   "explanation": "The text states the case was filed over the killing of a teenager during the 2024 July Uprising.",
+   "why_wrong": [
+    "Hospital regulations are not the reason for the legal action.",
+    "Financial crimes are not mentioned anywhere in the article.",
+    "Property disputes are unrelated to the murder case described.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the lawyers representing Morshedul Islam in court?",
+   "evidence": "His lawyers, meanwhile, filed a bail petition.",
+   "show_evidence": true,
+   "options": [
+    "They agreed with the investigation officer's request to keep him in jail.",
+    "They refused to participate in the court hearing with the magistrate.",
+    "They helped the police find him in the Bashundhara Residential Area.",
+    "They attempted to secure his release from custody through legal means."
+   ],
+   "answer": 3,
+   "explanation": "By filing a bail petition, his lawyers were trying to get him released instead of being sent to jail.",
+   "why_wrong": [
+    "The police sought to keep him in jail, whereas his lawyers filed for bail against it.",
+    "The article states they participated and argued before the magistrate.",
+    "Police arrested him based on confidential information, not with the lawyers' help.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase \"clashes broke out\" suggest about the events on Bou Bazar Road?",
+   "evidence": "According to the case statement, clashes broke out between police and Awami League leaders and activists on Bou Bazar Road",
+   "show_evidence": true,
+   "options": [
+    "Sudden, violent conflicts started between opposing groups.",
+    "A peaceful meeting ended with celebratory handshakes.",
+    "A heavy rainstorm interrupted normal daily routines.",
+    "Traffic congestion delayed local transportation."
+   ],
+   "answer": 0,
+   "explanation": "The phrase \"broke out\" means something started suddenly, and \"clashes\" refers to violent confrontations.",
+   "why_wrong": [
+    "",
+    "Peaceful meetings do not match the idea of clashes.",
+    "Weather events are not described by this phrase.",
+    "Traffic issues are unrelated to violent clashes."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is listed as accused No. 56 in the murder case?",
+   "evidence": "Morshedul Islam is listed as accused No 56 in the case.",
+   "show_evidence": true,
+   "options": [
+    "Mohammad Amir Hossain",
+    "Md Arif",
+    "Advocate Kamrul Islam",
+    "Morshedul Islam"
+   ],
+   "answer": 3,
+   "explanation": "The text directly states that Morshedul Islam is accused No. 56.",
+   "why_wrong": [
+    "Mohammad Amir Hossain is the Investigation Officer.",
+    "Md Arif is the teenager who was killed, not an accused person.",
+    "Kamrul Islam is Morshedul's brother, not accused No. 56.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "remand",
+   "pronunciation": "/rɪˈmænd/",
+   "meaning": "The act of sending an accused person back into custody to await trial or further investigation",
+   "bengali": "রিম্যান্ড / হাজতে প্রেরণ",
+   "synonyms": [
+    "detention",
+    "custody"
+   ],
+   "antonyms": [
+    "release",
+    "acquittal"
+   ],
+   "example": "The judge placed the suspect on a three-day police remand.",
+   "original": "A Dhaka court has sent former Somoy Television chairman and film-maker Morshedul Islam to jail after the completion of his four-day remand"
+  },
+  {
+   "word": "confidential",
+   "pronunciation": "/ˌkɒnfɪˈdenʃl/",
+   "meaning": "Kept secret, private, or not intended for public knowledge",
+   "bengali": "গোপন",
+   "synonyms": [
+    "secret",
+    "private",
+    "classified"
+   ],
+   "antonyms": [
+    "public",
+    "open"
+   ],
+   "example": "She handled confidential documents with great care.",
+   "original": ""
+  },
+  {
+   "word": "petition",
+   "pronunciation": "/pəˈtɪʃn/",
+   "meaning": "A formal written request made to an official authority or court",
+   "bengali": "আবেদন / রিট",
+   "synonyms": [
+    "appeal",
+    "application",
+    "plea"
+   ],
+   "antonyms": [
+    "denial",
+    "refusal"
+   ],
+   "example": "The defense submitted a bail petition to the magistrate.",
+   "original": "His lawyers, meanwhile, filed a bail petition."
+  },
+  {
+   "word": "clashes",
+   "pronunciation": "/ˈklæʃɪz/",
+   "meaning": "Violent confrontations or fights between groups of people",
+   "bengali": "সংঘর্ষ",
+   "synonyms": [
+    "conflicts",
+    "skirmishes",
+    "battles"
+   ],
+   "antonyms": [
+    "agreements",
+    "peace"
+   ],
+   "example": "Severe clashes broke out near the university campus during the protest.",
+   "original": "According to the case statement, clashes broke out between police and Awami League leaders and activists on Bou Bazar Road"
+  },
+  {
+   "word": "investigation",
+   "pronunciation": "/ɪnˌvestɪˈɡeɪʃn/",
+   "meaning": "The action of examining facts or a crime systematically to learn the truth",
+   "bengali": "তদন্ত",
+   "synonyms": [
+    "inquiry",
+    "probe",
+    "examination"
+   ],
+   "antonyms": [
+    "ignorance",
+    "neglect"
+   ],
+   "example": "Police launched a thorough investigation into the robbery.",
+   "original": "Investigation Officer Sub-Inspector Mohammad Amir Hossain of Jatrabari Police Station sought an order to keep him in jail until the investigation is completed."
+  }
+ ]
+}
