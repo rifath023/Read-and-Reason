@@ -1,0 +1,258 @@
+{
+ "id": "0956f692dc77",
+ "title": "Army deployed in Khulna to curb terrorism, recover illegal arms",
+ "url": "https://www.tbsnews.net/bangladesh/law-order/army-deployed-khulna-curb-terrorism-recover-illegal-arms-1647206",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T17:05:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Military forces have been deployed alongside other law enforcement agencies in Khulna to tackle crime and confiscate unauthorized weapons. Additionally, local authorities have announced temporary bans on certain public gatherings and celebrations to maintain safety and order.",
+ "words": 267,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/30/khula_sena_1.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the military deployment and ongoing operations in Khulna?",
+   "evidence": "The army has been deployed in Khulna to curb terrorism, recover illegal arms and ensure public safety",
+   "show_evidence": true,
+   "options": [
+    "To organize cultural festivals and public music events",
+    "To reduce terrorism, gather illegal weapons, and protect citizens",
+    "To manage city elections and monitor voting stations",
+    "To assist with traffic congestion during evening rush hours"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states the army was deployed to curb terrorism, recover illegal arms, and ensure public safety.",
+   "why_wrong": [
+    "Cultural events are actually prohibited by the new police notice.",
+    "",
+    "Elections and voting stations are completely absent from the text.",
+    "Traffic management is not mentioned anywhere in the article."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"deployed\" mean as used in the opening sentence?",
+   "evidence": "The army has been deployed in Khulna to curb terrorism",
+   "show_evidence": true,
+   "options": [
+    "Dismissed from duty",
+    "Instructed to study",
+    "Relocated permanently",
+    "Positioned for action"
+   ],
+   "answer": 3,
+   "explanation": "Deployed means stationed or positioned for military action. Synonyms include stationed, positioned, and assigned. Example: The rescue team was deployed immediately after the storm.",
+   "why_wrong": [
+    "Dismissed means sent away, which is the opposite of being sent into action.",
+    "Studying has no relation to sending troops into an area for security.",
+    "The text mentions a specific operation, not a permanent relocation.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Which security forces and agencies are participating alongside the army in the joint operation?",
+   "evidence": "Members of the police, SRB, various intelligence agencies and other organisations are also taking part in the joint operation.",
+   "show_evidence": true,
+   "options": [
+    "Medical teams, forest rangers, and navy cadets",
+    "Fire service, coast guard, and traffic wardens",
+    "Police, SRB, and various intelligence agencies",
+    "Border guards, prison staff, and local volunteers"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly lists police, SRB, and intelligence agencies as participants in the joint operation.",
+   "why_wrong": [
+    "Medical teams and navy cadets do not appear in the text.",
+    "Fire services and coast guards are not mentioned as participants.",
+    "",
+    "Border guards and prison staff are not stated to be in the operation."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why did the Khulna Metropolitan Police Commissioner issue a public notice restricting celebrations and gatherings?",
+   "evidence": "to maintain law and order and ensure public safety.",
+   "show_evidence": true,
+   "options": [
+    "To encourage citizens to travel outside the city for holidays",
+    "To preserve public safety and keep order during specific hours",
+    "To raise funds for local law enforcement department projects",
+    "To permanently ban all forms of music throughout the district"
+   ],
+   "answer": 1,
+   "explanation": "The notice was specifically issued to maintain law and order and ensure public safety during the transition into the new year.",
+   "why_wrong": [
+    "Encouraging travel is unrelated to banning local celebrations.",
+    "",
+    "Raising funds is not mentioned anywhere in the passage.",
+    "The restrictions are temporary, not a permanent ban on all music."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When does the restriction on activities in the metropolitan area begin according to the police notice?",
+   "evidence": "from 5pm on 31 December to 6am on 1 January",
+   "show_evidence": true,
+   "options": [
+    "At 6:00 AM on December 30",
+    "At 5:00 PM on December 31",
+    "At noon on December 31",
+    "At midnight on January 1"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states the restrictions begin from 5pm on 31 December.",
+   "why_wrong": [
+    "December 30 is when the joint operation started, not when the restriction begins.",
+    "",
+    "Noon is not referenced as the start time in the article.",
+    "Midnight is not the starting time mentioned for the restrictions."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What specific items are law enforcement authorities searching for during their checks?",
+   "evidence": "searches were being conducted to recover illegal firearms, explosives and homemade bombs, including crude bombs.",
+   "show_evidence": true,
+   "options": [
+    "Counterfeit currency, documents, and forged passports",
+    "Smuggled food items, clothing, and commercial goods",
+    "Illegal firearms, explosives, and homemade or crude bombs",
+    "Stolen vehicles, bicycles, and personal electronic devices"
+   ],
+   "answer": 2,
+   "explanation": "The police source confirmed searches were conducted to find illegal firearms, explosives, and crude bombs.",
+   "why_wrong": [
+    "Counterfeit documents and passports do not appear in the text.",
+    "Smuggled food or commercial goods are not part of the operation.",
+    "",
+    "Vehicles and electronic devices are not mentioned in the search list."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which of the following activities is explicitly prohibited under the public notice?",
+   "evidence": "DJ parties, fireworks, firecrackers, sky lanterns and gas balloons will be prohibited.",
+   "show_evidence": true,
+   "options": [
+    "DJ parties and fireworks",
+    "Morning walks and exercise",
+    "Grocery shopping and banking",
+    "Using public bus services"
+   ],
+   "answer": 0,
+   "explanation": "The text lists DJ parties and fireworks among the banned items in the public notice.",
+   "why_wrong": [
+    "",
+    "Morning walks are not prohibited by the notice.",
+    "Grocery shopping and banking are not mentioned or restricted.",
+    "Public bus services are not restricted in the passage."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "deployed",
+   "pronunciation": "/dɪˈplɔɪd/",
+   "meaning": "stationed or organized troops or resources for a specific purpose",
+   "bengali": "মোতায়েন করা",
+   "synonyms": [
+    "stationed",
+    "positioned",
+    "assigned"
+   ],
+   "antonyms": [
+    "withdrawn",
+    "recalled"
+   ],
+   "example": "Extra police were deployed around the stadium for the big match.",
+   "original": "The army has been deployed in Khulna to curb terrorism"
+  },
+  {
+   "word": "curb",
+   "pronunciation": "/kɜːb/",
+   "meaning": "to control or restrain something harmful",
+   "bengali": "নিয়ন্ত্রণ করা",
+   "synonyms": [
+    "check",
+    "restrain",
+    "limit"
+   ],
+   "antonyms": [
+    "promote",
+    "encourage"
+   ],
+   "example": "The government introduced new policies to curb rising inflation.",
+   "original": "The army has been deployed in Khulna to curb terrorism"
+  },
+  {
+   "word": "patrolling",
+   "pronunciation": "/pəˈtrəʊlɪŋ/",
+   "meaning": "moving through an area at regular intervals to guard or inspect it",
+   "bengali": "টহল দেওয়া",
+   "synonyms": [
+    "guarding",
+    "inspecting",
+    "monitoring"
+   ],
+   "antonyms": [
+    "neglecting"
+   ],
+   "example": "Security guards are patrolling the perimeter of the factory all night.",
+   "original": "Army personnel were seen patrolling several areas of the city"
+  },
+  {
+   "word": "prohibited",
+   "pronunciation": "/prəˈhɪbɪtɪd/",
+   "meaning": "formally forbidden by law, rules, or authority",
+   "bengali": "নিষিদ্ধ",
+   "synonyms": [
+    "banned",
+    "forbidden",
+    "illegal"
+   ],
+   "antonyms": [
+    "allowed",
+    "permitted"
+   ],
+   "example": "Smoking is strictly prohibited inside the hospital building.",
+   "original": "DJ parties, fireworks, firecrackers, sky lanterns and gas balloons will be prohibited."
+  },
+  {
+   "word": "inconvenience",
+   "pronunciation": "/ˌɪnkənˈviːniəns/",
+   "meaning": "trouble or difficulty caused to someone's comfort or progress",
+   "bengali": "অসুবিধা",
+   "synonyms": [
+    "disturbance",
+    "trouble",
+    "hassle"
+   ],
+   "antonyms": [
+    "convenience",
+    "comfort"
+   ],
+   "example": "We apologize for any inconvenience caused by the train delay.",
+   "original": "any other activities causing public inconvenience or disturbance, will also be banned."
+  },
+  {
+   "word": "disclosed",
+   "pronunciation": "/dɪsˈkləʊzd/",
+   "meaning": "made known secret or new information to others",
+   "bengali": "প্রকাশ করা",
+   "synonyms": [
+    "revealed",
+    "divulged",
+    "shared"
+   ],
+   "antonyms": [
+    "concealed",
+    "hidden"
+   ],
+   "example": "The company finally disclosed its financial results to the public.",
+   "original": "she said details would be disclosed later."
+  }
+ ]
+}

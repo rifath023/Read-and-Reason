@@ -1,0 +1,245 @@
+{
+ "id": "bc374be1ea9a",
+ "title": "Public presence, business activity grow in Gopalganj on second day of Awami League's shutdown",
+ "url": "https://www.thedailystar.net/news/news/public-presence-business-activity-grow-gopalganj-second-day-awami-leagues-shutdown-4373571",
+ "source": "The Daily Star",
+ "author": [
+  "Our Correspondent",
+  "Gopalganj"
+ ],
+ "published": "2026-12-30T15:48:21+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Despite a political shutdown called by the banned Awami League in Gopalganj, local business activities and public movement increased on the second day. However, long-distance bus services remained suspended, causing travel difficulties for commuters.",
+ "words": 394,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-05/Gopalganj%20Map.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What was the overall situation in Gopalganj on the second day of the shutdown?",
+   "evidence": "Public presence and business activity increased in Gopalganj town today, the second day of the 48-hour shutdown called by the Awami League",
+   "show_evidence": true,
+   "options": [
+    "Complete closure of all economic activities and total absence of citizens.",
+    "Heavy violent clashes between military personnel and political activists.",
+    "Normal operation of all long-distance bus routes across the district.",
+    "Increase in public presence and business activity despite the ongoing shutdown."
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that public presence and business activity increased on the second day of the shutdown.",
+   "why_wrong": [
+    "The article mentions that more businesses and people were actually on the roads.",
+    "There is no mention of violent clashes in the provided text.",
+    "The text explicitly says that no long-distance buses operated until noon.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the cosmetics shop owner decide to open his business during the shutdown?",
+   "evidence": "I have suffered financial difficulties due to losses over the past month. So, I opened my shop despite the ongoing shutdown.",
+   "show_evidence": true,
+   "options": [
+    "He was ordered by the military to keep his store open all day.",
+    "He wanted to show his political support for the shutdown organizers.",
+    "He mistakenly believed that the shutdown had officially ended.",
+    "He experienced financial losses over the past month and needed sales."
+   ],
+   "answer": 3,
+   "explanation": "The shop owner states he opened because he suffered financial difficulties and losses over the past month, hoping for some sales.",
+   "why_wrong": [
+    "The text does not mention any military orders given to shop owners.",
+    "He opened due to financial need, not to show political support.",
+    "He opened despite the ongoing shutdown, knowing it was still happening.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the availability of local transport in the town?",
+   "evidence": "Rickshaws, battery-powered three-wheelers and Nasimons were also operating, while more ordinary people were seen on the roads.",
+   "show_evidence": true,
+   "options": [
+    "All forms of transportation, including cycle rickshaws, were completely banned.",
+    "Small local vehicles were running, allowing people to move around within the area.",
+    "Only private cars belonging to government officials were allowed on the streets.",
+    "Local transport was fully replaced by military vehicles carrying civilians."
+   ],
+   "answer": 1,
+   "explanation": "The text mentions that rickshaws, battery-powered three-wheelers, and Nasimons were operating, indicating local transport was available.",
+   "why_wrong": [
+    "The text explicitly states that rickshaws and other small vehicles were operating.",
+    "",
+    "There is no mention of private cars for government officials being the only transport.",
+    "Military vehicles were patrolling, but they were not replacing local transport for civilians."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'suspension' mean in the context of public transport?",
+   "evidence": "However, the suspension of public transport continued to cause hardship for long-distance travellers.",
+   "show_evidence": true,
+   "options": [
+    "A reduction in ticket prices for passengers.",
+    "An upgrade to faster and newer vehicles.",
+    "A temporary halt or pausing of operations.",
+    "A permanent cancellation and removal of services."
+   ],
+   "answer": 2,
+   "explanation": "Suspension means a temporary stop or pause. Synonyms: halt, pause, interruption. Example: The temporary suspension of flights lasted for two hours.",
+   "why_wrong": [
+    "The text does not discuss any changes in ticket prices.",
+    "The text describes a cause of hardship, not an upgrade.",
+    "",
+    "Bus services are expected to resume after the shutdown, so it is not permanent."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the author describe the military presence on the highways?",
+   "evidence": "A significant military presence was seen along the highways, with at least 30 military vehicles, including tanks, patrolling the area.",
+   "show_evidence": false,
+   "options": [
+    "Military helicopters were continuously landing near the launch terminal.",
+    "At least 30 military vehicles, including tanks, were patrolling the highways.",
+    "Only a few police officers were managing the traffic at intersections.",
+    "There were no security forces visible anywhere on the main roads."
+   ],
+   "answer": 1,
+   "explanation": "The sentence explicitly details that at least 30 military vehicles, including tanks, were seen patrolling.",
+   "why_wrong": [
+    "Helicopters are not mentioned anywhere in the provided article.",
+    "",
+    "The text mentions military vehicles and tanks, not just a few police officers.",
+    "The article directly contradicts this by highlighting a significant military presence."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "On what date did Happy Begum's father pass away?",
+   "evidence": "My father died on December 20.",
+   "show_evidence": true,
+   "options": [
+    "December 28",
+    "December 30",
+    "December 20",
+    "December 27"
+   ],
+   "answer": 2,
+   "explanation": "Happy Begum states directly in her interview that her father died on December 20.",
+   "why_wrong": [
+    "December 28 is not mentioned in relation to her father's death.",
+    "December 30 is not mentioned in the text.",
+    "",
+    "December 27 was the date she planned to return home."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much money did Alamin the rickshaw puller earn by the evening of the first day?",
+   "evidence": "I earned around Tk 600 by the evening.",
+   "show_evidence": true,
+   "options": [
+    "Tk 500",
+    "Tk 300",
+    "Tk 800",
+    "Tk 600"
+   ],
+   "answer": 3,
+   "explanation": "Alamin states that he earned around Tk 600 by the evening of the previous day.",
+   "why_wrong": [
+    "Tk 500 is lower than the amount he stated he earned.",
+    "Tk 300 is incorrect according to Alamin's statement.",
+    "Tk 800 is higher than the stated earnings.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "suspension",
+   "pronunciation": "/səˈspɛnʃən/",
+   "meaning": "the action of temporarily stopping something",
+   "bengali": "স্থগিতকরণ",
+   "synonyms": [
+    "halt",
+    "pause",
+    "interruption"
+   ],
+   "antonyms": [
+    "continuation",
+    "resumption"
+   ],
+   "example": "The temporary suspension of train services caused delays for commuters.",
+   "original": "However, the suspension of public transport continued to cause hardship for long-distance travellers."
+  },
+  {
+   "word": "patrolling",
+   "pronunciation": "/pəˈtrəʊlɪŋ/",
+   "meaning": "moving around an area to guard and supervise it",
+   "bengali": "টহল দেওয়া",
+   "synonyms": [
+    "guarding",
+    "monitoring",
+    "surveilling"
+   ],
+   "antonyms": [
+    "abandoning",
+    "neglecting"
+   ],
+   "example": "Police officers were patrolling the neighborhood to ensure safety.",
+   "original": "with at least 30 military vehicles, including tanks, patrolling the area."
+  },
+  {
+   "word": "makeshift",
+   "pronunciation": "/ˈmeɪkʃɪft/",
+   "meaning": "serving as a temporary substitute for something else",
+   "bengali": "অস্থায়ী",
+   "synonyms": [
+    "temporary",
+    "improvised",
+    "stopgap"
+   ],
+   "antonyms": [
+    "permanent",
+    "lasting"
+   ],
+   "example": "They built a makeshift shelter using plastic sheets and bamboo poles.",
+   "original": "The makeshift stage set up near the launch terminal in support of the blockade had also been removed."
+  },
+  {
+   "word": "hardship",
+   "pronunciation": "/ˈhɑːdʃɪp/",
+   "meaning": "severe suffering or deprivation",
+   "bengali": "দুর্ভোগ বা কষ্ট",
+   "synonyms": [
+    "difficulty",
+    "adversity",
+    "suffering"
+   ],
+   "antonyms": [
+    "comfort",
+    "ease"
+   ],
+   "example": "The economic crisis brought financial hardship to many families.",
+   "original": "However, the suspension of public transport continued to cause hardship for long-distance travellers."
+  },
+  {
+   "word": "anonymous",
+   "pronunciation": "/əˈnɒnɪməs/",
+   "meaning": "not identified by name; of unknown name",
+   "bengali": "নাম প্রকাশে অনিচ্ছুক",
+   "synonyms": [
+    "unnamed",
+    "incognito",
+    "unidentified"
+   ],
+   "antonyms": [
+    "named",
+    "identified"
+   ],
+   "example": "An anonymous donor gave a large sum of money to the hospital.",
+   "original": "A cosmetics shop owner in the Chowrangi area, who wished to remain anonymous, said public movement in the town had increased."
+  }
+ ]
+}

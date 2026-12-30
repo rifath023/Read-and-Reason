@@ -1,0 +1,207 @@
+{
+ "id": "70e3575ca305",
+ "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+ "url": "https://www.tbsnews.net/world/russian-attacks-trap-223-miners-ukraine-eve-new-years-truce-1647191",
+ "source": "The Business Standard",
+ "author": "Reuters",
+ "published": "2026-12-30T16:55:00+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Recent Russian military strikes across Ukraine have damaged energy infrastructure and left hundreds of miners trapped underground. The attacks occurred despite short-term holiday ceasefires negotiated internationally.",
+ "words": 393,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/30/5ea80102-ca0d-4d8b-b717-e61c3e4c99cb.png",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did the miners become trapped underground?",
+   "evidence": "An operation had been launched to reach and evacuate the miners, trapped by a power ​cut in the industrial city of Kryvyi Rih",
+   "show_evidence": true,
+   "options": [
+    "Severe flooding caused by heavy winter storms in the region",
+    "A planned maintenance shutdown of the industrial facilities",
+    "A loss of electricity resulting from enemy military strikes",
+    "A sudden collapse of the mine shafts caused by an earthquake"
+   ],
+   "answer": 2,
+   "explanation": "The evidence explicitly states they were trapped by a power cut caused by the attacks.",
+   "why_wrong": [
+    "There is no mention of flooding or storms in the text.",
+    "The text attributes the power loss to Russian attacks, not maintenance.",
+    "",
+    "There is no mention of an earthquake in the text."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Russia's motivation for targeting power systems during winter?",
+   "evidence": "Russia has been striking Ukraine's power system during the critical cold months in what Kyiv says is a deliberate campaign ​to harm civilians.",
+   "show_evidence": true,
+   "options": [
+    "To help engineers test new renewable energy generators",
+    "To comply with requests from international energy companies",
+    "To intentionally cause suffering and disrupt vital services",
+    "To provide more electricity to civilian homes and kindergartens"
+   ],
+   "answer": 2,
+   "explanation": "Hitting energy grids in critical cold months implies an intention to cause severe hardship to the population.",
+   "why_wrong": [
+    "The attacks are meant to damage, not test equipment for help.",
+    "The text states companies like DTEK struggled with outages, not requests.",
+    "",
+    "Striking power systems destroys electricity rather than providing it."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the text, what made repair work difficult for workers after the strikes?",
+   "evidence": "Repairs were hindered by continued air alerts and repeated attacks.",
+   "show_evidence": true,
+   "options": [
+    "Heavy traffic congestion in the center of Kyiv",
+    "The unwillingness of workers to fix the damaged grids",
+    "Ongoing air alerts and repeated military strikes",
+    "A severe shortage of tools provided by the government"
+   ],
+   "answer": 2,
+   "explanation": "The final sentence of the article explicitly states that repairs were hindered by continued air alerts and repeated attacks.",
+   "why_wrong": [
+    "Traffic is not mentioned as a hindrance to repairs.",
+    "Energy workers were actively trying to repair the aftermath.",
+    "",
+    "The text does not mention a shortage of tools."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "At what time was the truce scheduled to begin on Wednesday?",
+   "evidence": "President Volodymyr Zelenskiy had earlier ​warned of intelligence that ⁠Russian forces would launch strikes before the start of the truce at 2100 GMT on Wednesday",
+   "show_evidence": true,
+   "options": [
+    "1800 GMT",
+    "2359 GMT",
+    "2100 GMT",
+    "1200 GMT"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states the truce was set to start at 2100 GMT on Wednesday.",
+   "why_wrong": [
+    "1800 GMT is not mentioned in the text.",
+    "2359 GMT is not mentioned in the text.",
+    "",
+    "1200 GMT is not mentioned in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many regions besides the capital experienced emergency power cuts?",
+   "evidence": "The national power grid operator Ukrenergo said the Russian ‌attacks ⁠had caused emergency power cuts in the capital and nine other regions across the country.",
+   "show_evidence": true,
+   "options": [
+    "Nine regions",
+    "Twelve regions",
+    "Seven regions",
+    "Five regions"
+   ],
+   "answer": 0,
+   "explanation": "Ukrenergo reported emergency power cuts in the capital and nine other regions.",
+   "why_wrong": [
+    "",
+    "Twelve is incorrect according to the text.",
+    "Seven is incorrect according to the text.",
+    "Five is incorrect according to the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "evacuate",
+   "pronunciation": "/ɪˈvækju-eɪt/",
+   "meaning": "To remove people from a place of danger to a safer location",
+   "bengali": "নিরাপদে সরিয়ে নেওয়া",
+   "synonyms": [
+    "remove",
+    "clear",
+    "empty"
+   ],
+   "antonyms": [
+    "house",
+    "lodge",
+    "accept"
+   ],
+   "example": "The fire service had to evacuate the building quickly.",
+   "original": "An operation had been launched to reach and evacuate the miners, trapped by a power ​cut in the industrial city of Kryvyi Rih"
+  },
+  {
+   "word": "deliberate",
+   "pronunciation": "/dɪˈlɪbərət/",
+   "meaning": "Done consciously and intentionally",
+   "bengali": "সচেতন বা পরিকল্পিত",
+   "synonyms": [
+    "intentional",
+    "calculated",
+    "purposeful"
+   ],
+   "antonyms": [
+    "accidental",
+    "unintentional",
+    "inadvertent"
+   ],
+   "example": "She made a deliberate effort to improve her English writing.",
+   "original": "Russia has been striking Ukraine's power system during the critical cold months in what Kyiv says is a deliberate campaign ​to harm civilians."
+  },
+  {
+   "word": "aftermath",
+   "pronunciation": "/ˈɑːftəmæθ/",
+   "meaning": "The consequences or after-effects of a significant unpleasant event",
+   "bengali": "পরিণতি বা প্রতিক্রিয়া",
+   "synonyms": [
+    "after-effects",
+    "wake",
+    "result"
+   ],
+   "antonyms": [
+    "cause",
+    "origin",
+    "root"
+   ],
+   "example": "The town struggled to recover in the aftermath of the storm.",
+   "original": "Energy workers are working to repair the aftermath of a massive Russian attack"
+  },
+  {
+   "word": "ceasefire",
+   "pronunciation": "/ˈsiːsfaɪə(r)/",
+   "meaning": "An temporary stoppage of a war or armed conflict",
+   "bengali": "যুদ্ধবিরতি",
+   "synonyms": [
+    "truce",
+    "armistice",
+    "peace"
+   ],
+   "antonyms": [
+    "war",
+    "conflict",
+    "hostility"
+   ],
+   "example": "Both nations agreed to a brief ceasefire during the holidays.",
+   "original": "the second of three 48-hour ceasefires for Christmas and New Year's Day."
+  },
+  {
+   "word": "hindered",
+   "pronunciation": "/ˈhɪndəd/",
+   "meaning": "Created difficulties for someone or something, resulting in delay",
+   "bengali": "বাধাগ্রস্ত হওয়া",
+   "synonyms": [
+    "hampered",
+    "obstructed",
+    "impeded"
+   ],
+   "antonyms": [
+    "helped",
+    "assisted",
+    "facilitated"
+   ],
+   "example": "Their progress was hindered by heavy rain.",
+   "original": "Repairs were hindered by continued air alerts and repeated attacks."
+  }
+ ]
+}
