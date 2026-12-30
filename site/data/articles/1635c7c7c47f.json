@@ -1,0 +1,259 @@
+{
+ "id": "1635c7c7c47f",
+ "title": "Joint operation to proceed cautiously; forces to act based on situation",
+ "url": "https://www.tbsnews.net/bangladesh/law-order/joint-operation-proceed-cautiously-forces-act-based-situation-1647616",
+ "source": "The Business Standard",
+ "author": "Rashed Nizam",
+ "published": "2026-12-31T00:10:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Bangladeshi government is initiating a cautious, phased joint security operation involving multiple law enforcement agencies and the military. This decision follows recent deadly clashes and international attention, with officials aiming to target criminals and illegal weapons while avoiding further casualties.",
+ "words": 432,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/30/khula_sena_1.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary approach the government plans to take regarding the newly announced joint operation?",
+   "evidence": "the government has no immediate plans for a major crackdown, with law enforcement agencies opting for a phased approach based on the situation.",
+   "show_evidence": true,
+   "options": [
+    "An exclusive focus on corruption and tender manipulation nationwide",
+    "Immediate deployment of the army to take over all civil administrations",
+    "A rapid and aggressive nationwide crackdown against all political groups",
+    "A cautious, phased approach where forces act depending on circumstances"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that the government is not planning a major crackdown immediately and instead chooses a phased approach based on the situation.",
+   "why_wrong": [
+    "A lawyer suggested expanding to corruption, but the actual operation's primary approach is cautious and phased.",
+    "The text states the army will assist other agencies, not take over civil administrations.",
+    "The article explicitly mentions there are no plans for a major crackdown.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the article, under what specific circumstances will the joint forces intervene?",
+   "evidence": "joint forces will intervene only in response to attacks, violence or attempts to block roads.",
+   "show_evidence": true,
+   "options": [
+    "Only when responding to attacks, violence, or road blockages",
+    "Directly after receiving international media complaints",
+    "Whenever local citizens request military protection from crimes",
+    "Whenever they suspect political gatherings of any kind"
+   ],
+   "answer": 0,
+   "explanation": "Top officials specified that the joint forces would step in strictly when dealing with attacks, violence, or road blockages.",
+   "why_wrong": [
+    "",
+    "International media coverage puts pressure on the government, but does not dictate the direct intervention trigger.",
+    "The passage does not state that citizen requests trigger the intervention.",
+    "The text does not mention intervening at any political gathering unless violence or road blocks occur."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why is the administration adopting such a careful and restrained strategy for this security operation?",
+   "evidence": "The administration wants to avoid further deaths or allegations of human rights violations during the operation.",
+   "show_evidence": true,
+   "options": [
+    "Because neighboring countries requested a reduction in troop presence",
+    "Because the military refused to participate in large-scale raids",
+    "To save financial resources for upcoming national elections",
+    "To prevent additional casualties and accusations of human rights abuses"
+   ],
+   "answer": 3,
+   "explanation": "The article notes that recent casualties drew intense scrutiny, making the administration eager to avoid more deaths and human rights complaints.",
+   "why_wrong": [
+    "Neighboring countries requesting a troop reduction is not discussed in the article.",
+    "The text states the army is deployed and assisting, not refusing to participate.",
+    "Financial resources and elections are not mentioned in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"phased\" mean in the context of the law enforcement operation?",
+   "evidence": "law enforcement agencies opting for a phased approach based on the situation.",
+   "show_evidence": false,
+   "options": [
+    "Permanently cancelled due to public protest",
+    "Secretly planned without public knowledge",
+    "Conducted in stages or steps over time",
+    "Happening all at once with maximum force"
+   ],
+   "answer": 2,
+   "explanation": "\"Phased\" means carried out in steps or stages rather than all at once. Synonyms: staged, gradual, stepwise. Antonyms: sudden, abrupt, simultaneous. Example: The school introduced the new curriculum in a phased manner.",
+   "why_wrong": [
+    "The operation is proceeding cautiously, not cancelled.",
+    "The Home Minister publicly announced the operation.",
+    "",
+    "This describes a major crackdown, which the article says they are avoiding."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How is the role of the army described in relation to the other law enforcement agencies?",
+   "evidence": "The army will not launch operations independently but assist other agencies in maintaining law and order, they said.",
+   "show_evidence": true,
+   "options": [
+    "The army will take full command and operate completely independently.",
+    "The army will support other agencies in keeping law and order.",
+    "The army will focus exclusively on handling traffic and road blocks.",
+    "The army will only guard the national borders against external threats."
+   ],
+   "answer": 1,
+   "explanation": "The article clarifies that the military will not act independently, but will rather assist other agencies in maintaining order.",
+   "why_wrong": [
+    "The text explicitly says the army will not launch operations independently.",
+    "",
+    "While road blocking is a trigger for intervention, the army's role is general assistance, not traffic management.",
+    "The deployment is internal to keep domestic situations under control, not border guarding."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which initial districts were listed as having army personnel deployed?",
+   "evidence": "Army personnel have initially been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail.",
+   "show_evidence": true,
+   "options": [
+    "Jashore, Gopalganj, Khulna, Bagerhat and Narail",
+    "Only Gopalganj and Madaripur",
+    "Shariatpur, Madaripur, Kashiani, Lohagara and Benapole",
+    "Dhaka, Chattogram, Sylhet, Rajshahi and Barishal"
+   ],
+   "answer": 0,
+   "explanation": "The text lists Jashore, Gopalganj, Khulna, Bagerhat, and Narail as the initial deployment locations.",
+   "why_wrong": [
+    "",
+    "Gopalganj is listed among the five, but Madaripur is mentioned alongside clash locations and potential expansion areas.",
+    "Some of these are neighboring areas or clash sites, not the five initially listed deployment districts.",
+    "These major cities are not mentioned as initial deployment areas in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific targets, besides individuals involved in violence, are included in the operation?",
+   "evidence": "The operation would also target illegal firearms, explosives and improvised explosive devices (IEDs).",
+   "show_evidence": true,
+   "options": [
+    "Tax evaders and unregistered business owners",
+    "Counterfeit currency and illegal narcotics networks",
+    "Illegal firearms, explosives, and improvised explosive devices",
+    "Stolen vehicles and smuggled foreign electronics"
+   ],
+   "answer": 2,
+   "explanation": "The Home Minister stated that the operation aims to target illegal firearms, explosives, and IEDs.",
+   "why_wrong": [
+    "Tax evasion and business registrations are not discussed.",
+    "Counterfeit currency and narcotics are absent from the text.",
+    "",
+    "Stolen vehicles and electronics are not mentioned in the passage."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "crackdown",
+   "pronunciation": "/ˈkrækdaʊn/",
+   "meaning": "a severe enforcement of laws or suppression of actions",
+   "bengali": "কঠোর দমনপীড়ন",
+   "synonyms": [
+    "clampdown",
+    "suppression",
+    "enforcement"
+   ],
+   "antonyms": [
+    "leniency",
+    "relaxation"
+   ],
+   "example": "The city police announced a strict crackdown on illegal parking.",
+   "original": "the government has no immediate plans for a major crackdown"
+  },
+  {
+   "word": "phased",
+   "pronunciation": "/feɪst/",
+   "meaning": "carried out in stages or steps",
+   "bengali": "পর্যায়ক্রমে",
+   "synonyms": [
+    "staged",
+    "gradual",
+    "stepwise"
+   ],
+   "antonyms": [
+    "sudden",
+    "simultaneous"
+   ],
+   "example": "The company introduced the new safety rules in a phased manner.",
+   "original": "law enforcement agencies opting for a phased approach based on the situation."
+  },
+  {
+   "word": "intervene",
+   "pronunciation": "/ˌɪntərˈviːn/",
+   "meaning": "to come between so as to prevent or alter a result",
+   "bengali": "হস্তক্ষেপ করা",
+   "synonyms": [
+    "step in",
+    "mediate",
+    "intercede"
+   ],
+   "antonyms": [
+    "ignore",
+    "withdraw"
+   ],
+   "example": "Teachers had to intervene when the two students started arguing.",
+   "original": "joint forces will intervene only in response to attacks, violence or attempts to block roads."
+  },
+  {
+   "word": "vandalism",
+   "pronunciation": "/ˈvændəlɪzəm/",
+   "meaning": "action involving deliberate destruction of or damage to public or private property",
+   "bengali": "ভাঙচুর",
+   "synonyms": [
+    "property damage",
+    "destruction",
+    "defacement"
+   ],
+   "antonyms": [
+    "protection",
+    "preservation"
+   ],
+   "example": "Security cameras were installed to prevent vandalism in the park.",
+   "original": "Those involved in terrorism, attacks on law enforcement personnel, vandalism, arson and looting of government establishments will be brought to justice."
+  },
+  {
+   "word": "casualties",
+   "pronunciation": "/ˈkæʒuəltiz/",
+   "meaning": "people injured or killed in a war or accident",
+   "bengali": "হতাহত",
+   "synonyms": [
+    "victims",
+    "fatalities",
+    "losses"
+   ],
+   "antonyms": [
+    "survivors"
+   ],
+   "example": "The storm caused widespread property damage but fortunately resulted in no casualties.",
+   "original": "Law enforcement sources said the incidents have intensified pressure on the government over casualties and border security."
+  },
+  {
+   "word": "escalate",
+   "pronunciation": "/ˈeskəleɪt/",
+   "meaning": "to become or cause to become more intense or serious",
+   "bengali": "তীব্রতর হওয়া",
+   "synonyms": [
+    "intensify",
+    "increase",
+    "magnify"
+   ],
+   "antonyms": [
+    "decrease",
+    "de-escalate",
+    "reduce"
+   ],
+   "example": "The minor disagreement quickly threatened to escalate into a major dispute.",
+   "original": "The tense situation escalated into clashes and an exchange of gunfire."
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "5d9e762c7f2e",
+ "title": "Police Service Association condemns Kakrail attack, claims 41 personnel were injured",
+ "url": "https://www.tbsnews.net/bangladesh/police-service-association-condemns-kakrail-attack-claims-41-personnel-were-injured",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-31T00:10:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Bangladesh Police Service Association strongly condemned an attack on law enforcement officers during a clash in Dhaka's Kakrail area. The association reported that over forty personnel, including a high-ranking official, sustained injuries while trying to maintain order.",
+ "words": 259,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/27/bpsa.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the statement released by the Bangladesh Police Service Association?",
+   "evidence": "The Bangladesh Police Service Association has strongly condemned an attack on police personnel in the capital's Kakrail area on 28 December",
+   "show_evidence": true,
+   "options": [
+    "To explain the causes behind the vandalism of the Jatiya Party central office",
+    "To condemn the attack on police officers and report the number of injured personnel",
+    "To protest against government policies and poor working conditions",
+    "To announce new security measures for the upcoming political rallies in Dhaka"
+   ],
+   "answer": 1,
+   "explanation": "The article centers on the association's statement condemning the Kakrail attack and detailing the injuries of 41 police members.",
+   "why_wrong": [
+    "The association is reporting on the attack on its personnel, not explaining the political motives behind the party office vandalism.",
+    "",
+    "The statement focuses on condemning the attack on officers, not protesting government policies.",
+    "There is no mention of announcing new security measures for future rallies."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "Which word in the text means to officially and strongly declare something to be wrong or evil?",
+   "evidence": "The Bangladesh Police Service Association has strongly condemned an attack on police personnel",
+   "show_evidence": true,
+   "options": [
+    "Condemned",
+    "Disperse",
+    "Obstructed",
+    "Demolished"
+   ],
+   "answer": 0,
+   "explanation": "Condemned means to express complete disapproval of, typically in public. Synonyms: denounce, criticize, censure. Example sentence: The community strongly condemned the act of vandalism.",
+   "why_wrong": [
+    "",
+    "Disperse means to distribute or spread over a wide area.",
+    "Obstructed means to block or prevent the progress of something.",
+    "Demolished means to pull down or destroy completely."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the article, how did the police officers behave while facing the tense situation?",
+   "evidence": "police officers, including senior officials, were performing their duties with patience, restraint and professionalism amid a tense situation",
+   "show_evidence": true,
+   "options": [
+    "They reacted aggressively without waiting for orders from seniors.",
+    "They joined the protesters to voice their grievances publicly.",
+    "They acted with patience, restraint, and professional conduct.",
+    "They abandoned their posts immediately to avoid any physical danger."
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that officers performed their duties with patience, restraint, and professionalism during the tense situation.",
+   "why_wrong": [
+    "The text notes they showed patience and restraint, not aggression.",
+    "They were deployed to maintain law and order, not join protesters.",
+    "",
+    "They stayed on duty rather than abandoning their posts."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the reaction of the Police Service Association toward the attack on duty?",
+   "evidence": "The association described such attacks on police personnel on duty as a serious challenge to the country's existing laws",
+   "show_evidence": true,
+   "options": [
+    "They considered it a serious threat to national laws and lawful authority.",
+    "They felt it was purely an internal dispute within the police department.",
+    "They viewed it as a minor incident with no long-term legal consequences.",
+    "They believed it was a justified action by frustrated citizens."
+   ],
+   "answer": 0,
+   "explanation": "The association termed the attack a 'serious challenge to the country's existing laws', showing they viewed it as a major threat to lawful authority.",
+   "why_wrong": [
+    "",
+    "It involved outside protesters and party offices, not just an internal police dispute.",
+    "They called it a serious challenge, not a minor incident.",
+    "They condemned the attack, meaning they did not view it as justified."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the passage, what specific objects did the crowd throw that injured some of the police officers?",
+   "evidence": "Police said at least seven of their members were injured by brickbats thrown by the crowd.",
+   "show_evidence": true,
+   "options": [
+    "Sound grenades",
+    "Wooden batons",
+    "Brickbats",
+    "Tear gas canisters"
+   ],
+   "answer": 2,
+   "explanation": "The text states that at least seven members were injured by brickbats thrown by the crowd.",
+   "why_wrong": [
+    "Sound grenades were deployed by law enforcement officers.",
+    "Batons were used by the police during the clashes.",
+    "",
+    "Tear gas was used by the police to disperse protesters, not thrown by the crowd."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did the incident involving the attack on police personnel take place?",
+   "evidence": "an attack on police personnel in the capital's Kakrail area on 28 December",
+   "show_evidence": true,
+   "options": [
+    "On 25 December",
+    "On 28 December",
+    "On 31 December",
+    "On 30 December"
+   ],
+   "answer": 1,
+   "explanation": "The article specifies that the attack happened on 28 December in the Kakrail area.",
+   "why_wrong": [
+    "25 December is not mentioned in the text as the date of the attack.",
+    "",
+    "31 December is not referenced in relation to the event.",
+    "30 December is the date the statement was sent to the media."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total police personnel were reported injured and harassed during the Kakrail incident?",
+   "evidence": "saying 41 members, including a Dhaka Metropolitan Police (DMP) officer of the rank of joint commissioner, were injured and harassed.",
+   "show_evidence": true,
+   "options": [
+    "Twenty-eight personnel",
+    "Sixty-six personnel",
+    "Seven personnel",
+    "Forty-one personnel"
+   ],
+   "answer": 3,
+   "explanation": "The association stated that a total of 41 members were injured and harassed.",
+   "why_wrong": [
+    "28 is not the reported total of injured personnel.",
+    "66 is part of the street address (66 Pioneer Road) rather than a personnel count.",
+    "Seven is the number of officers injured specifically by brickbats, not the total.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Condemn",
+   "pronunciation": "/kənˈdem/",
+   "meaning": "To express complete disapproval of someone or something, typically in public.",
+   "bengali": "নিষ্কাষণ করা / তীব্র নিন্দা জানানো",
+   "synonyms": [
+    "denounce",
+    "criticize",
+    "censure"
+   ],
+   "antonyms": [
+    "praise",
+    "approve",
+    "commend"
+   ],
+   "example": "World leaders gathered to condemn the act of violence.",
+   "original": "The Bangladesh Police Service Association has strongly condemned an attack on police personnel"
+  },
+  {
+   "word": "Agitated",
+   "pronunciation": "/ˈædʒɪteɪtɪd/",
+   "meaning": "Feeling or appearing troubled, nervous, or angry.",
+   "bengali": "উত্তেজিত",
+   "synonyms": [
+    "flustered",
+    "upset",
+    "disturbed"
+   ],
+   "antonyms": [
+    "calm",
+    "peaceful",
+    "serene"
+   ],
+   "example": "The agitated customer demanded to speak with the store manager immediately.",
+   "original": "when a group of agitated people harassed and suddenly attacked police personnel"
+  },
+  {
+   "word": "Restraint",
+   "pronunciation": "/rɪˈstreɪnt/",
+   "meaning": "Measures intended to restrict or control someone or something; self-control.",
+   "bengali": "সংযম",
+   "synonyms": [
+    "self-control",
+    "moderation",
+    "discipline"
+   ],
+   "antonyms": [
+    "abandon",
+    "impulsiveness",
+    "excess"
+   ],
+   "example": "The security guards showed great restraint despite being provoked by the crowd.",
+   "original": "police officers, including senior officials, were performing their duties with patience, restraint and professionalism"
+  },
+  {
+   "word": "Obstruct",
+   "pronunciation": "/əbˈstrʌkt/",
+   "meaning": "To block or prevent something from happening or progressing.",
+   "bengali": "বাধা দেওয়া",
+   "synonyms": [
+    "block",
+    "impede",
+    "hinders"
+   ],
+   "antonyms": [
+    "aid",
+    "assist",
+    "facilitate"
+   ],
+   "example": "Fallen trees can obstruct traffic after a major storm.",
+   "original": "But the agitated crowd obstructed them in carrying out their official duties"
+  },
+  {
+   "word": "Disperse",
+   "pronunciation": "/dɪˈspɜːs/",
+   "meaning": "To distribute or spread over a wide area, or cause to go in different directions.",
+   "bengali": "ছত্রভঙ্গ করা / ছড়িয়ে দেওয়া",
+   "synonyms": [
+    "scatter",
+    "dissipate",
+    "break up"
+   ],
+   "antonyms": [
+    "gather",
+    "collect",
+    "assemble"
+   ],
+   "example": "The police used water cannons to disperse the unruly protesters.",
+   "original": "Police used tear gas, sound grenades and batons to disperse the protesters"
+  }
+ ]
+}

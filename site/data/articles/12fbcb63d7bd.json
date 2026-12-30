@@ -1,0 +1,241 @@
+{
+ "id": "12fbcb63d7bd",
+ "title": "Why agricultural success is not bringing prosperity to Bangladesh’s farmers",
+ "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-agricultural-success-not-bringing-prosperity-bangladeshs-farmers-4373786",
+ "source": "The Daily Star",
+ "author": [
+  "Mohammad Jahangir Alam",
+  "Ismat Ara Begum"
+ ],
+ "published": "2026-12-31T00:20:52+06:00",
+ "category": "Economy",
+ "difficulty": "Advanced",
+ "summary": "Despite significant increases in agricultural production and rice harvests in Bangladesh, farmers often struggle with low net profits due to soaring input costs, market disadvantages, and weak bargaining power. A large gap exists between cheap farm-gate prices and expensive retail prices, pointing to inefficiencies in the supply chain. Addressing these challenges requires better market access, affordable credit, and a shift in focus from mere production volume to true farmer profitability.",
+ "words": 3134,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/03_Woman_farmer_on_leased_land_cropped_0.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of the article regarding Bangladesh's agricultural sector?",
+   "evidence": "The country has become much better at producing food, but this has not always translated into higher incomes for farmers.",
+   "show_evidence": true,
+   "options": [
+    "High crop yields do not guarantee high profits for farmers facing rising costs and weak market power.",
+    "Vegetable farmers earn significantly more money than rice farmers due to stable market prices.",
+    "Government loans have completely solved the financial difficulties faced by small-scale food producers.",
+    "Increasing overall food production automatically guarantees financial prosperity for all farmers."
+   ],
+   "answer": 0,
+   "explanation": "The article explains that despite producing more food, farmers often remain poor because of high production expenses and low profitability.",
+   "why_wrong": [
+    "",
+    "Vegetable growers actually face sharp fluctuations and are often forced to sell cheaply.",
+    "The text notes that smallholders still struggle to obtain loans and formal credit.",
+    "This is directly contradicted by the article, which states production does not automatically mean higher profits."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, why do many small-scale farmers sell their crops immediately after harvesting?",
+   "evidence": "A farmer with little savings may have to borrow money before planting and sell the harvest immediately to repay the loan.",
+   "show_evidence": true,
+   "options": [
+    "Because modern storage facilities are universally free and available in every village.",
+    "Because they prefer to avoid storing crops to protect them from rainy weather.",
+    "Because government regulations legally forbid small farmers from storing rice.",
+    "Because debts and a lack of savings force them to settle loans and cash out quickly."
+   ],
+   "answer": 3,
+   "explanation": "Farmers with little savings must borrow before planting and therefore sell right away to pay off those financial obligations.",
+   "why_wrong": [
+    "The text mentions a lack of proper storage and expensive facilities, not free availability.",
+    "They sell quickly due to financial pressure, not personal preference about rain.",
+    "There is no mention of legal prohibitions against storing rice by small farmers.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the price difference between farm-gate prices and retail prices?",
+   "evidence": "Food has to be collected, sorted, transported, stored, processed and distributed. Each stage involves costs, and intermediaries connect farmers with consumers.",
+   "show_evidence": true,
+   "options": [
+    "Farmers intentionally set retail prices high to cover their household utility bills.",
+    "The entire price gap represents unfair exploitation and pure profit taken solely by greedy traders.",
+    "The gap is caused entirely by consumers demanding higher quality goods in urban supermarkets.",
+    "The price difference reflects necessary handling stages, transportation, and operational costs along the supply chain."
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that price differences should not be mistaken for pure profit, as collection, transport, and processing all involve legitimate costs.",
+   "why_wrong": [
+    "Farmers sell at low farm-gate prices and do not control the retail prices.",
+    "The article explicitly warns against mistaking these price differences for simple trader profits.",
+    "The text attributes the gap to supply chain stages like transport, storage, and processing, not consumer demands.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the Bangladesh Bureau of Statistics survey published in August 2026, what was the average annual income of small-scale food producers from covered agricultural activities?",
+   "evidence": "Yet their average annual income from the agricultural activities covered by the survey was Tk 33,639.",
+   "show_evidence": true,
+   "options": [
+    "Tk 33,639",
+    "Tk 27,901",
+    "Tk 129,956",
+    "Tk 78,286"
+   ],
+   "answer": 0,
+   "explanation": "The survey data explicitly reports Tk 33,639 as the average annual agricultural income for small-scale producers.",
+   "why_wrong": [
+    "",
+    "This was the average annual income for female-headed households of small-scale producers.",
+    "This was the average annual income for large-scale producers.",
+    "This figure represented the national average across all surveyed groups."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What total amount of farm loans was disbursed by scheduled banks during the 2024-25 fiscal year, according to Bangladesh Bank?",
+   "evidence": "Bangladesh Bank reported that scheduled banks disbursed Tk 37,833 crore in farm loans during the 2024–25 fiscal year.",
+   "show_evidence": true,
+   "options": [
+    "Tk 42,834 crore",
+    "Tk 37,833 crore",
+    "Tk 33,639 crore",
+    "Tk 59,690 crore"
+   ],
+   "answer": 1,
+   "explanation": "The article states that scheduled banks disbursed Tk 37,833 crore in farm loans during that fiscal year.",
+   "why_wrong": [
+    "This figure represents agricultural and non-farm rural credit combined, not just farm loans.",
+    "",
+    "This number refers to the average annual income of small-scale food producers in Taka.",
+    "This number is a combination of digits from the Paijam rice retail price mentioned in the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "contradiction",
+   "pronunciation": "/ˌkɒntrəˈdɪkʃn/",
+   "meaning": "a situation in which two things are completely different and cannot both be true or correct at the same time",
+   "bengali": "স্ববিরোধিতা",
+   "synonyms": [
+    "inconsistency",
+    "paradox",
+    "conflict"
+   ],
+   "antonyms": [
+    "consistency",
+    "harmony",
+    "agreement"
+   ],
+   "example": "There is a contradiction between his promise to help and his refusal to spend any money.",
+   "original": "This is the contradiction at the heart of Bangladesh’s agricultural progress."
+  },
+  {
+   "word": "profitability",
+   "pronunciation": "/ˌprɒfɪtəˈbɪləti/",
+   "meaning": "the ability of a business or activity to make a financial profit",
+   "bengali": "লাভজনকতা",
+   "synonyms": [
+    "gainfulness",
+    "lucrativeness",
+    "yield"
+   ],
+   "antonyms": [
+    "unprofitability",
+    "loss",
+    "deficit"
+   ],
+   "example": "The store owner focused on improving the profitability of her shop by cutting unnecessary expenses.",
+   "original": "This is the difference between productivity and profitability."
+  },
+  {
+   "word": "mechanisation",
+   "pronunciation": "/ˌmɛkənaɪˈzeɪʃən/",
+   "meaning": "the introduction of machines or automatic devices into a process, activity, or place",
+   "bengali": "যান্ত্রিকীকরণ",
+   "synonyms": [
+    "automation",
+    "industrialization"
+   ],
+   "antonyms": [
+    "manual labor",
+    "handwork"
+   ],
+   "example": "Greater mechanisation on the farm helped workers finish harvesting much faster.",
+   "original": "Improved crop varieties, irrigation, fertiliser, mechanisation and better farming practices have helped raise production."
+  },
+  {
+   "word": "intermediary",
+   "pronunciation": "/ˌɪntəˈmiːdiəri/",
+   "meaning": "a person or organization that acts as a link between people in order to try to bring about an agreement or deal",
+   "bengali": "মধ্যস্থতাকারী",
+   "synonyms": [
+    "middleman",
+    "broker",
+    "agent"
+   ],
+   "antonyms": [
+    "direct seller",
+    "consumer"
+   ],
+   "example": "Farmers often rely on an intermediary to transport and sell their crops in city markets.",
+   "original": "Each stage involves costs, and intermediaries connect farmers with consumers."
+  },
+  {
+   "word": "fluctuation",
+   "pronunciation": "/ˌflʌktʃuˈeɪʃən/",
+   "meaning": "an irregular rising and falling in number or amount; a ongoing change",
+   "bengali": "উত্থান-পতন",
+   "synonyms": [
+    "variation",
+    "instability",
+    "swing"
+   ],
+   "antonyms": [
+    "stability",
+    "steadiness",
+    "fixity"
+   ],
+   "example": "Sudden weather changes cause a sharp fluctuation in vegetable prices every season.",
+   "original": "Vegetable growers can face particularly sharp fluctuations in input costs and selling prices."
+  },
+  {
+   "word": "disburse",
+   "pronunciation": "/dɪsˈbɜːs/",
+   "meaning": "to pay out money from a fund, especially when authorized",
+   "bengali": "বিতরণ করা",
+   "synonyms": [
+    "pay out",
+    "allocate",
+    "distribute"
+   ],
+   "antonyms": [
+    "collect",
+    "gather",
+    "withhold"
+   ],
+   "example": "The bank will disburse the business loan after checking all the required documents.",
+   "original": "Bangladesh Bank reported that scheduled banks disbursed Tk 37,833 crore in farm loans during the 2024–25 fiscal year."
+  },
+  {
+   "word": "collateral",
+   "pronunciation": "/kəˈlætərəl/",
+   "meaning": "something pledged as security for repayment of a loan, to be forfeited in the event of a default",
+   "bengali": "জামানত",
+   "synonyms": [
+    "security",
+    "guarantee",
+    "pledge"
+   ],
+   "antonyms": [
+    "unsecured"
+   ],
+   "example": "Many small farmers fail to get bank loans because they lack proper land documents to use as collateral.",
+   "original": "Some lack formal land documents or collateral."
+  }
+ ]
+}
