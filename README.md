@@ -57,5 +57,11 @@ Only with the newspaper's written permission: in `config.json` set that source's
 (10 older articles per run). Empty the field to remove it again. The text stays in git history.
 
 ## Android app
-`android/` loads the live site. Build with `android/build.sh` after raising `versionCode`.
+`android/` is a native app that reads `site/data` from the live site and saves it for offline reading.
+Build with `android/build.sh` after raising `versionCode`.
 Keep `android/release.keystore` private and backed up: updates must be signed with it.
+
+## Releasing a new app version
+1. In `android/AndroidManifest.xml` raise `versionCode` (and `versionName`), then run `android/build.sh` with the same `release.keystore`.
+2. GitHub -> Releases -> Draft a new release, attach the APK, publish.
+3. Last, set `versionCode` in `site/data/version.json` to the same number and add a short `notes` line.
