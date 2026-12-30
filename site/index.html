@@ -76,7 +76,7 @@ const cards=list=>list.map((a,i)=>`<a class="card ${i===0&&a.image?'lead':'row'}
 
 function home(){
   const sel=(k,label)=>`<select data-k="${k}" aria-label="${label}"><option value="">${label}: all</option>${[...new Set(index.map(a=>a[k]))].map(v=>`<option ${filter[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select> `;
-  $.innerHTML='<div class="filters">'+sel('category','Topic')+sel('source','Paper')+sel('difficulty','Level')+'</div>'+cards(index.filter(a=>Object.entries(filter).every(([k,v])=>!v||a[k]===v)).slice(0,60));
+  $.innerHTML='<div class="filters">'+sel('category','Topic')+sel('source','Paper')+sel('difficulty','Level')+'</div>'+cards(index.filter(a=>Object.entries(filter).every(([k,v])=>!v||a[k]===v)).slice(0,250));
   $.querySelectorAll('select').forEach(s=>s.onchange=()=>{filter[s.dataset.k]=s.value;home()});
 }
 function daily(){
