@@ -7,13 +7,42 @@
   "verify_answers": true,
   "keep_articles": 500,
   "sources": [
-    {"name": "Dhaka Tribune", "enabled": true,
-     "feeds": ["https://www.dhakatribune.com/feed/business", "https://www.dhakatribune.com/feed"]},
-    {"name": "The Daily Star", "enabled": true,
-     "feeds": ["https://www.thedailystar.net/frontpage/rss.xml"]},
-    {"name": "The Business Standard", "enabled": true,
-     "feeds": ["https://www.tbsnews.net/googlenews.xml"]},
-    {"name": "The Financial Express", "enabled": true,
-     "feeds": ["https://thefinancialexpress.com.bd/feed"]}
+    {
+      "name": "Dhaka Tribune",
+      "enabled": true,
+      "feeds": [
+        "https://www.dhakatribune.com/feed/business",
+        "https://www.dhakatribune.com/feed"
+      ],
+      "home": "https://www.dhakatribune.com/",
+      "full_text_permission": ""
+    },
+    {
+      "name": "The Daily Star",
+      "enabled": true,
+      "feeds": [
+        "https://www.thedailystar.net/frontpage/rss.xml"
+      ],
+      "home": "https://www.thedailystar.net/",
+      "full_text_permission": ""
+    },
+    {
+      "name": "The Business Standard",
+      "enabled": true,
+      "feeds": [
+        "https://www.tbsnews.net/googlenews.xml"
+      ],
+      "home": "https://www.tbsnews.net/",
+      "full_text_permission": ""
+    },
+    {
+      "name": "The Financial Express",
+      "enabled": true,
+      "feeds": [
+        "https://thefinancialexpress.com.bd/feed"
+      ],
+      "home": "https://thefinancialexpress.com.bd/",
+      "full_text_permission": ""
+    }
   ]
 }

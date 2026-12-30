@@ -139,6 +139,74 @@ def lead_image(html, page_url):
     return url if url.startswith("https://") else ""
 
 
+def blocks(html):
+    """The article as [{"t": "p"|"h"|"li"|"q", "x": text}], keeping paragraph order.
+    Used only for publishers that have given permission to reproduce their text."""
+    body = extract(html)[0]
+    if not body:
+        return []  # paywalled or unreadable
+    soup = BeautifulSoup(html, "html.parser")
+    for junk in soup(["script", "style", "nav", "aside", "footer", "header", "figure", "form"]):
+        junk.decompose()
+    groups = {}
+    for p in (soup.find("article") or soup).find_all("p"):
+        groups.setdefault(id(p.parent), []).append(p)
+    if not groups:
+        return [{"t": "p", "x": x.strip()} for x in body.split("\n") if x.strip()]
+    box = max(groups.values(), key=lambda g: sum(len(p.get_text()) for p in g))[0].parent
+    kinds = {"p": "p", "h2": "h", "h3": "h", "h4": "h", "li": "li", "blockquote": "q"}
+    out = []
+    for el in box.find_all(list(kinds)):
+        if el.find_parent(["li", "blockquote"]):
+            continue
+        text = " ".join(el.get_text().split())
+        if text:
+            out.append({"t": kinds[el.name], "x": text})
+    return out
+
+
+def article_links(html, home):
+    """Story links on a newspaper's front page: same site, long hyphenated address."""
+    host = urlsplit(home).netloc.replace("www.", "")
+    out = {}
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        url = clean_url(urljoin(home, a["href"]))
+        parts = urlsplit(url)
+        title = " ".join(a.get_text(" ").split())
+        if (parts.netloc.replace("www.", "") == host and parts.path.count("-") >= 4
+                and len(title.split()) >= 4 and not re.search(r"/(videos?|photos?|gallery|tags?)/", parts.path)):
+            out.setdefault(url, {"url": url, "title": title, "published": None, "author": None})
+    return list(out.values())[:40]
+
+
+def discover(home):
+    """Backup when the listed feeds give nothing: the publisher's own sitemaps and feed
+    links, then the story links on its front page."""
+    found, feeds = [], []
+    try:
+        if not allowed(home):
+            return []
+        r = requests.get(urljoin(home, "/robots.txt"), headers={"User-Agent": UA}, timeout=30)
+        if r.ok:
+            maps = re.findall(r"(?im)^sitemap:\s*(\S+)", r.text)
+            feeds += [m for m in maps if "news" in m.lower()][:3]
+        page = get(home).text
+        for tag in BeautifulSoup(page, "html.parser").find_all("link", type="application/rss+xml", href=True):
+            feeds.append(urljoin(home, tag["href"]))
+    except requests.RequestException as e:
+        log.warning("cannot read %s (%s)", home, e)
+        return []
+    for feed in feeds[:5]:
+        try:
+            if allowed(feed):
+                found += parse_feed(get(feed).content)
+        except (requests.RequestException, ET.ParseError) as e:
+            log.warning("discovered feed failed %s (%s)", feed, e)
+        if any(i["published"] for i in found):
+            return found
+    return article_links(page, home)
+
+
 def same_story(title, titles):
     t = title.lower()
     return any(difflib.SequenceMatcher(None, t, o.lower()).ratio() > 0.85 for o in titles)
@@ -159,6 +227,9 @@ def collect(cfg, state, now):
                 items += parse_feed(get(feed).content)
             except (requests.RequestException, ET.ParseError) as e:
                 log.warning("%s: feed failed %s (%s)", src["name"], feed, e)
+        if not items and src.get("home"):
+            items = discover(src["home"])
+            log.info("%s: backup discovery found %d links", src["name"], len(items))
         working += bool(items)
         fresh = {}
         for it in items:
@@ -297,6 +368,32 @@ def save(path, obj):
     tmp.replace(path)
 
 
+def permitted(cfg):
+    """Sources whose written permission to reproduce articles is recorded in config.json."""
+    return {s["name"] for s in cfg["sources"] if str(s.get("full_text_permission", "")).strip()}
+
+
+def sync_full_text(cfg, index, limit=10):
+    """Add text to older articles once permission arrives; remove it if permission is withdrawn."""
+    ok = permitted(cfg)
+    for a in index:
+        path = DATA / "articles" / f"{a['id']}.json"
+        record = load(path, None)
+        if record is None:
+            continue
+        if a["source"] not in ok:
+            if record.pop("body", None) is not None:
+                save(path, record)
+        elif "body" not in record and limit > 0:
+            limit -= 1
+            try:
+                if allowed(a["url"]):
+                    record["body"] = blocks(get(a["url"]).text)
+                    save(path, record)
+            except requests.RequestException as e:
+                log.warning("full text not fetched %s (%s)", a["url"], e)
+
+
 def run(cfg, now=None):
     now = now or datetime.now(timezone.utc)
     index = load(DATA / "index.json", [])
@@ -324,6 +421,10 @@ def run(cfg, now=None):
                 log.info("too short or not readable: %s", url)
                 state["failed"][url] = state["failed"].get(url, 0) + 1
                 continue
+            when = published or it["published"]
+            if not when or now - when > timedelta(hours=cfg["max_age_hours"]):
+                state["seen"][url] = now.isoformat()  # old or undated page, not news
+                continue
             tried += 1
             quiz = make_quiz(it["title"], body, cfg["verify_answers"])
         except QuotaExhausted as e:
@@ -336,14 +437,15 @@ def run(cfg, now=None):
             errors += 1
             continue
         aid = hashlib.sha1(url.encode()).hexdigest()[:12]
-        when = published or it["published"]
         meta = {"id": aid, "title": it["title"], "url": url, "source": it["source"],
                 "author": author or it["author"], "published": when.isoformat() if when else None,
                 "category": quiz["category"], "difficulty": quiz["difficulty"],
                 "summary": quiz["summary"], "words": len(body.split()), "image": lead_image(html, url)}
-        # The article body is deliberately never saved.
-        save(DATA / "articles" / f"{aid}.json",
-             dict(meta, questions=quiz["questions"], vocabulary=quiz["vocabulary"]))
+        # Full text is saved only for publishers that gave permission (see config.json).
+        record = dict(meta, questions=quiz["questions"], vocabulary=quiz["vocabulary"])
+        if it["source"] in permitted(cfg):
+            record["body"] = blocks(html)
+        save(DATA / "articles" / f"{aid}.json", record)
         index.insert(0, meta)
         state["seen"][url] = now.isoformat()
         state["failed"].pop(url, None)
@@ -352,6 +454,7 @@ def run(cfg, now=None):
     for old in index[cfg["keep_articles"]:]:
         (DATA / "articles" / f"{old['id']}.json").unlink(missing_ok=True)
     index = index[:cfg["keep_articles"]]
+    sync_full_text(cfg, index)
     cutoff = (now - timedelta(days=30)).isoformat()
     state["seen"] = {u: t for u, t in state["seen"].items() if t > cutoff}
     save(DATA / "index.json", index)

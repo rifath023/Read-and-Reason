@@ -59,5 +59,29 @@ class Tests(unittest.TestCase):
             stored = (Path(d) / "articles" / f"{index[0]['id']}.json").read_text()
             self.assertNotIn("Sentence number 5", stored)
 
+class NewTests(unittest.TestCase):
+    def test_front_page_links(self):
+        html = ('<a href="/news/bank-raises-rate-to-fight-inflation-12">Bank raises rate to fight inflation</a>'
+                '<a href="/videos/a-b-c-d-e">A video about many things</a><a href="/about">About us page here</a>')
+        links = p.article_links(html, "https://www.x.test/")
+        self.assertEqual([l["url"] for l in links], ["https://www.x.test/news/bank-raises-rate-to-fight-inflation-12"])
+
+    def test_full_text_needs_permission_and_keeps_paragraphs(self):
+        page = f"<article><h2>Part one</h2><p>{BODY}</p><p>Second paragraph.</p></article>"
+        self.assertEqual([b["t"] for b in p.blocks(page)], ["h", "p", "p"])
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(p, "DATA", Path(d)), \
+             mock.patch.object(p, "allowed", lambda u: True), \
+             mock.patch.object(p, "get", lambda u: mock.Mock(text=page)):
+            path = Path(d) / "articles" / "1.json"
+            index = [{"id": "1", "source": "Test", "url": "https://x.test/a"}]
+            p.save(path, {"id": "1"})
+            p.sync_full_text({"sources": [{"name": "Test"}]}, index)
+            self.assertNotIn("body", p.load(path, {}))
+            p.sync_full_text({"sources": [{"name": "Test", "full_text_permission": "email 1 Jan"}]}, index)
+            self.assertEqual(len(p.load(path, {})["body"]), 3)
+            p.sync_full_text({"sources": [{"name": "Test"}]}, index)
+            self.assertNotIn("body", p.load(path, {}))
+
+
 if __name__ == "__main__":
     unittest.main()

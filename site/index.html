@@ -39,6 +39,17 @@ blockquote{margin:10px 0;background:var(--soft);border-radius:0 12px 12px 0;bord
 .score{text-align:center}.ring{width:130px;height:130px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0)}
 .ring b{width:102px;height:102px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.6rem}
 meter{width:100%;height:12px}summary{cursor:pointer;font-weight:700;padding:8px 0}
+/* reading page and polish */
+header{position:relative;overflow:hidden}header::after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-60px;top:-110px;background:#ffffff17}
+a.row{transition:transform .15s,box-shadow .15s}a.row:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0b2e1f24}
+main{position:relative;z-index:1}.lead{display:block;color:var(--ink);text-decoration:none;padding:0;overflow:hidden}.lead .thumb{width:100%;height:auto;aspect-ratio:16/9;border-radius:0;font-size:3rem}.lead .text{padding:14px 16px 16px}.lead h3{font-size:1.3rem}.lead p{font-size:.95rem}
+.article{padding:0;overflow:hidden}.article .inner{padding:18px}.article h1{margin:8px 0}.hero{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.source{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;border-top:1px solid var(--line);margin-top:12px;padding-top:12px;font-size:.85rem}.source b{color:var(--accent)}
+.steps{display:flex;gap:8px;margin:16px 0}.steps a{flex:1;text-align:center;font-weight:700;font-size:.85rem;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px;color:var(--accent)}
+.summary{background:var(--soft);border:1px dashed var(--accent);box-shadow:none}.summary h2{font:700 .8rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 6px}.summary p{margin:0}
+.reading h2,.quizhead{border-left:5px solid var(--accent);padding-left:10px;font-size:1.3rem}.reading .body{font:1.12rem/1.85 Georgia,"Noto Serif",serif}.reading .body .bq{border-left:4px solid var(--line);padding-left:12px}
+.reading .btn{margin-top:12px}
+@media(min-width:760px){.article h1{font-size:2.1rem}.article .inner{padding:24px}}
 </style>
 </head>
 <body>
@@ -60,7 +71,7 @@ const article=id=>demo&&id===demo.id?demo:json(`data/articles/${encodeURICompone
 
 const tags=a=>`<span class="tag">${esc(a.category)}</span><span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span>`;
 const thumb=a=>/^(https:|data:image\/svg)/.test(a.image||'')?`<img src="${esc(a.image)}" alt="" loading="lazy" onerror="this.remove()">`:'';
-const cards=list=>list.map(a=>`<a class="card row" href="#/a/${esc(a.id)}"><div class="thumb" aria-hidden="true">📰${thumb(a)}</div>
+const cards=list=>list.map((a,i)=>`<a class="card ${i===0&&a.image?'lead':'row'}" href="#/a/${esc(a.id)}"><div class="thumb" aria-hidden="true">📰${thumb(a)}</div>
 <div class="text"><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><div class="meta">${esc(a.source)} · <span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span></div></div></a>`).join('')||'<div class="card">Nothing here yet.</div>';
 
 function home(){
@@ -85,14 +96,23 @@ async function vocab(){
 }
 async function page(id){
   const a=await article(id);
-  $.innerHTML=`<div class="card">${tags(a)}<h1>${esc(a.title)}</h1><div class="meta">${esc(a.source)} · ${esc(when(a.published))}${a.author?' · '+esc(a.author):''}</div>
-  <p>${esc(a.summary)}</p></div>
-  ${a.demo?`<div class="card">${a.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`:`<div class="card"><b>Step 1.</b> Read the full article on ${esc(a.source)}, then come back.<br><a class="btn primary wide" target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">Read the original article ↗</a></div>`}
-  <h2>Quiz</h2><div id="result" aria-live="polite"></div><div class="bar" role="progressbar" aria-label="Questions answered"><div><i></i></div></div><form>${a.questions.map((q,i)=>`<div class="card"><fieldset><legend><span class="num">${i+1}</span>${esc(q.question)}</legend>
+  const hero=thumb(a).replace('<img','<img class="hero"');
+  const paper=esc(a.source), link=a.demo?'':`<a target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">Original article ↗</a>`;
+  const text=a.demo?a.text.map(t=>({t:'p',x:t})):a.body;
+  const reading=text?.length
+    ?`<div class="body">${text.map(b=>b.t==='h'?`<h3>${esc(b.x)}</h3>`:b.t==='li'?`<p>• ${esc(b.x)}</p>`:b.t==='q'?`<p class="bq">${esc(b.x)}</p>`:`<p>${esc(b.x)}</p>`).join('')}</div>${a.demo?'':`<p class="meta">Full text from ${paper}, reproduced with permission.</p>${link}`}`
+    :`<p>The complete article is on ${paper}'s own page, with its original paragraphs and photos. Read it there, then come back for the quiz.</p><a class="btn primary wide" target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">📖 Read the full article on ${paper}</a>`;
+  $.innerHTML=`<article class="card article">${hero}<div class="inner">${tags(a)}<h1>${esc(a.title)}</h1>
+  <div class="source"><b>${paper}</b><span>${a.published?esc(when(a.published)):'Date not stated'}</span>${a.author?`<span>By ${esc(a.author)}</span>`:''}${link}</div></div></article>
+  <div class="steps"><a href="#" data-go="read">① Read</a><a href="#" data-go="quiz">② Take the quiz</a></div>
+  <section class="card summary"><h2>✨ AI summary · not the original article</h2><p>${esc(a.summary)}</p></section>
+  <section class="card reading" id="read"><h2>${text?.length?'Full article':'Original article'}</h2>${reading}</section>
+  <h2 class="quizhead" id="quiz">Quiz · ${a.questions.length} questions</h2><div id="result" aria-live="polite"></div><div class="bar" role="progressbar" aria-label="Questions answered"><div><i></i></div></div><form>${a.questions.map((q,i)=>`<div class="card"><fieldset><legend><span class="num">${i+1}</span>${esc(q.question)}</legend>
   ${q.show_evidence?`<blockquote>${esc(q.evidence)}</blockquote>`:''}
   ${q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}" required><span>${esc(o)}</span></label>`).join('')}
   </fieldset><div class="why"></div></div>`).join('')}<button class="primary wide">Submit answers</button></form>
   <h2>Vocabulary</h2><details><summary>Show words (best after the quiz)</summary>${a.vocabulary.map(word).join('')}</details>`;
+  $.querySelectorAll('[data-go]').forEach(x=>x.onclick=e=>{e.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:'smooth'})});
   const form=$.querySelector('form');
   form.onchange=()=>{$.querySelector('.bar i').style.width=100*form.querySelectorAll(':checked').length/a.questions.length+'%'};
   form.onsubmit=e=>{
@@ -127,7 +147,8 @@ async function route(){
   scrollTo(0,0);
 }
 (async()=>{
-  try{index=await json('data/index.json')}catch{}
+  try{index=await json('data/index.json')}catch{$.innerHTML='<div class="card">Could not load the news. Check your internet, then refresh.</div>';return}
+  index.sort((a,b)=>(Date.parse(b.published)||0)-(Date.parse(a.published)||0));
   if(!index.length)try{demo=await json('demo.json');index=[demo]}catch{}
   onhashchange=route;route();
 })();
