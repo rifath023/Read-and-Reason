@@ -65,13 +65,13 @@ public class MainActivity extends Activity {
 
         LinearLayout nav = new LinearLayout(this);
         nav.setBackgroundColor(Ui.CARD);
-        nav.setPadding(dp(4), dp(6), dp(4), dp(6));
+        nav.setPadding(dp(4), dp(8), dp(4), dp(8));
         for (int i = 0; i < 4; i++) {
             final int n = i;
-            tabs[i] = Ui.text(this, TABS[i], 12, Ui.MUTE);
+            tabs[i] = Ui.text(this, TABS[i], 13, Ui.MUTE);
             tabs[i].setGravity(17);
             tabs[i].setTypeface(Typeface.DEFAULT_BOLD);
-            tabs[i].setPadding(0, dp(4), 0, dp(4));
+            tabs[i].setPadding(0, dp(7), 0, dp(7));
             tabs[i].setOnClickListener(new View.OnClickListener() {
                 @Override public void onClick(View v) { tab = n; show(); }
             });
