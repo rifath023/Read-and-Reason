@@ -1,0 +1,230 @@
+{
+ "id": "5adb2ce184d6",
+ "title": "Chattogram Customs to shift 22 more units to WTC from 10 Jan",
+ "url": "https://www.tbsnews.net/economy/chattogram-customs-shift-22-more-units-wtc-10-jan-1647136",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T15:40:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Chattogram Customs is moving more of its offices to the World Trade Center to clear space for building a new headquarters. This second phase of relocation involves dozens of operational and administrative branches.",
+ "words": 457,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/06/04/ctg_customs.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary reason for Chattogram Customs relocating several units to the World Trade Center?",
+   "evidence": "construction under the Customs Modernization and Infrastructure Development (CMID) Project progresses at its existing premises",
+   "show_evidence": true,
+   "options": [
+    "To permanently close down unnecessary administrative sections",
+    "To permanently move headquarters out of the port area",
+    "To reduce the high rental costs of the old office building",
+    "To accommodate construction work at their current location"
+   ],
+   "answer": 3,
+   "explanation": "The article states that units are being moved because construction under the CMID project is progressing at their existing premises.",
+   "why_wrong": [
+    "The text notes that operations are meant to keep running during construction, not close down.",
+    "The move is temporary until the new office building construction is completed.",
+    "There is no mention of high rental costs causing the move; it is due to construction.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When are the 22 units scheduled to begin their operations at the World Trade Center?",
+   "evidence": "units scheduled to begin operations at the WTC at 9am on 10 January",
+   "show_evidence": true,
+   "options": [
+    "1 December",
+    "8 January",
+    "10 January",
+    "9 January"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly mentions that the units are scheduled to begin operations at the WTC at 9am on 10 January.",
+   "why_wrong": [
+    "1 December was part of the initial expected timeline for the first phase, not the start date for these 22 units.",
+    "8 January is when the second phase of relocation takes place, not when operations begin.",
+    "",
+    "9 January is also part of the relocation dates, not the start of operations."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What effect might the relocation have on traders and agents in the short term?",
+   "evidence": "relocation could initially create logistical and coordination challenges, potentially causing inconvenience and delays in service delivery.",
+   "show_evidence": true,
+   "options": [
+    "All international trade will be completely suspended for a month",
+    "Business owners will permanently stop using C&F agents",
+    "Traders will receive faster approvals due to modern facilities",
+    "Service delivery might face temporary delays and inconvenience"
+   ],
+   "answer": 3,
+   "explanation": "Officials warned that the move could create logistical challenges, causing inconvenience and delays in service delivery.",
+   "why_wrong": [
+    "The article mentions steps are taken to keep operations running, not suspend trade entirely.",
+    "There is no indication that businesses will stop using C&F agents.",
+    "The text warns of delays, not faster approvals initially.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'relocate' mean in the context of this article?",
+   "evidence": "Customs House, Chattogram, will relocate another 22 operational and administrative units to the World Trade Center",
+   "show_evidence": false,
+   "options": [
+    "To hire new employees for office tasks",
+    "To move to a new place of work",
+    "To close down a business permanently",
+    "To upgrade computer software"
+   ],
+   "answer": 1,
+   "explanation": "Relocate means to move to a new place and establish one's business or work there. Synonyms include transfer, shift, and move. Example: The company decided to relocate its headquarters to Dhaka.",
+   "why_wrong": [
+    "It means moving existing units, not hiring new staff.",
+    "",
+    "The units are moving temporarily, not closing permanently.",
+    "It refers to moving physical offices, not upgrading software."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Who owns the World Trade Center where the customs units are being shifted?",
+   "evidence": "The Customs House is operating from the WTC, owned by the Chittagong Chamber of Commerce and Industry (CCCI)",
+   "show_evidence": true,
+   "options": [
+    "The National Board of Revenue",
+    "The Chittagong Chamber of Commerce and Industry",
+    "The Bangladesh Bank",
+    "The Chattogram Port Authority"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly specifies that the WTC is owned by the Chittagong Chamber of Commerce and Industry (CCCI).",
+   "why_wrong": [
+    "The National Board of Revenue is connected to customs, but does not own the WTC.",
+    "",
+    "Bangladesh Bank is mentioned as a recipient of the order, not the owner.",
+    "The port authority receives copies of the order, but does not own the WTC."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which of the following departments is specifically mentioned to be moving in the second phase?",
+   "evidence": "Manifest Clearing Department (MCD), Port and ICD Branch, Audit, Refund, Staffing, Post Clearance Audit (PCA) Branch-1",
+   "show_evidence": true,
+   "options": [
+    "The Manifest Clearing Department (MCD)",
+    "The central currency printing branch",
+    "The primary construction engineering team",
+    "Only the shipping and C&F agent representatives"
+   ],
+   "answer": 0,
+   "explanation": "The Manifest Clearing Department (MCD) is explicitly listed among the units moving in the second phase.",
+   "why_wrong": [
+    "",
+    "There is no mention of a currency printing branch.",
+    "Construction workers are not listed among the customs units moving into the WTC offices.",
+    "Representative organisations are sent copies of the order, not moving into the WTC."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "relocate",
+   "pronunciation": "/riːˈləʊkeɪt/",
+   "meaning": "To move to a new place and establish one's business or operation there",
+   "bengali": "স্থানান্তর করা",
+   "synonyms": [
+    "transfer",
+    "shift",
+    "move"
+   ],
+   "antonyms": [
+    "stay",
+    "remain"
+   ],
+   "example": "The factory plans to relocate to the outskirts of the city next year.",
+   "original": "Customs House, Chattogram, will relocate another 22 operational and administrative units to the World Trade Center"
+  },
+  {
+   "word": "premises",
+   "pronunciation": "/ˈpremɪsɪz/",
+   "meaning": "A house or building, together with its land and gardens, occupied by a business",
+   "bengali": "প্রাঙ্গণ / ভবন",
+   "synonyms": [
+    "property",
+    "building",
+    "site"
+   ],
+   "antonyms": [],
+   "example": "Smoking is strictly prohibited inside the office premises.",
+   "original": "construction under the Customs Modernization and Infrastructure Development (CMID) Project progresses at its existing premises"
+  },
+  {
+   "word": "logistical",
+   "pronunciation": "/ləˈdʒɪstɪkl/",
+   "meaning": "Relating to the careful organization of a complex activity involving many people and supplies",
+   "bengali": "রসদ সংক্রান্ত / ব্যবস্থাপনা বিষয়ক",
+   "synonyms": [
+    "operational",
+    "organizational",
+    "planning"
+   ],
+   "antonyms": [],
+   "example": "Organizing the international conference presented major logistical challenges.",
+   "original": "Customs officials have warned that the relocation could initially create logistical and coordination challenges"
+  },
+  {
+   "word": "cooperation",
+   "pronunciation": "/kəʊˌɒpəˈreɪʃn/",
+   "meaning": "The process of working together to the same end",
+   "bengali": "সহযোগিতা",
+   "synonyms": [
+    "collaboration",
+    "assistance",
+    "teamwork"
+   ],
+   "antonyms": [
+    "obstruction",
+    "conflict"
+   ],
+   "example": "The project's success depends on the full cooperation of all members.",
+   "original": ""
+  },
+  {
+   "word": "uninterrupted",
+   "pronunciation": "/ˌʌnɪntəˈrʌptɪd/",
+   "meaning": "Not interrupted or disturbed; continuing without stopping",
+   "bengali": "অবিচ্ছিন্ন / বাধাহীন",
+   "synonyms": [
+    "continuous",
+    "constant",
+    "ongoing"
+   ],
+   "antonyms": [
+    "broken",
+    "intermittent"
+   ],
+   "example": "She worked for three hours in uninterrupted silence.",
+   "original": "Staff members have also been instructed to take necessary measures to ensure uninterrupted services"
+  },
+  {
+   "word": "directive",
+   "pronunciation": "/dəˈrektɪv/",
+   "meaning": "An official instruction or order",
+   "bengali": "নির্দেশিকা",
+   "synonyms": [
+    "order",
+    "command",
+    "instruction"
+   ],
+   "antonyms": [],
+   "example": "The manager issued a strict directive regarding punctuality.",
+   "original": ""
+  }
+ ]
+}

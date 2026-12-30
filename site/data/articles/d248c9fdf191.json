@@ -1,0 +1,206 @@
+{
+ "id": "d248c9fdf191",
+ "title": "Political instability, lack of open-air events hit New Year bookings in Cox's Bazar",
+ "url": "https://www.tbsnews.net/bangladesh/political-instability-lack-open-air-events-hit-new-year-bookings-coxs-bazar-1647161",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-30T16:05:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Hotel bookings in Cox's Bazar have dropped below 40% for the New Year due to political unrest and restrictions on outdoor events. Despite this, some tourists have still arrived, boosting local businesses and leading hotels to plan indoor celebrations.",
+ "words": 565,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/30/whatsapp_image_2026-12-30_at_1.54.51_pm.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary reason behind the lower advance hotel bookings in Cox's Bazar for the New Year?",
+   "evidence": "Political instability, coupled with the absence of open-air New Year celebrations, has hit hotel bookings in Cox's Bazar",
+   "show_evidence": true,
+   "options": [
+    "High hotel prices and poor transport services",
+    "Political instability and no open-air events",
+    "Short school holidays and strict exams",
+    "Heavy rainfall and rough sea conditions"
+   ],
+   "answer": 1,
+   "explanation": "The text directly states that political instability and the lack of open-air celebrations have caused the drop in bookings.",
+   "why_wrong": [
+    "Hotel pricing and transport are not cited as reasons for low bookings.",
+    "",
+    "School holidays were actually mentioned as a reason some families visited.",
+    "There is no mention of weather problems affecting bookings."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How do current advance bookings compare to previous years according to tourism businesses?",
+   "evidence": "advance bookings at hotels and motels stood at 70–80% or higher during New Year celebrations in previous years",
+   "show_evidence": true,
+   "options": [
+    "They remain exactly the same as past years",
+    "They are significantly lower than before",
+    "They are completely unavailable this season",
+    "They are higher than they used to be"
+   ],
+   "answer": 1,
+   "explanation": "Previous years saw 70-80% or higher bookings, whereas current advance reservations are standing below 40%.",
+   "why_wrong": [
+    "They have decreased significantly, not stayed the same.",
+    "",
+    "Bookings are low, but not completely unavailable.",
+    "Bookings dropped below 40%, so they are not higher."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the businesses near the beach despite low advance hotel bookings?",
+   "evidence": "The growing presence of tourists has also revived beachside businesses, increasing demand for recreational services.",
+   "show_evidence": true,
+   "options": [
+    "They are only selling items to local residents",
+    "They are experiencing a revival due to visiting tourists",
+    "They are suffering from a complete lack of customers",
+    "They have closed down due to strict security rules"
+   ],
+   "answer": 1,
+   "explanation": "Although advance bookings were low, the actual presence of tourists at the beach helped revive nearby businesses and increased customer demand.",
+   "why_wrong": [
+    "Tourists, not just local residents, increased demand.",
+    "",
+    "Shops saw an increase in customers because of visiting tourists.",
+    "Security rules affected outdoor events, not caused businesses to close down."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'stipulated' most closely mean in the context of the article?",
+   "evidence": "These events are being organised in compliance with the stipulated conditions",
+   "show_evidence": true,
+   "options": [
+    "Ignored completely",
+    "Specified or demanded",
+    "Removed entirely",
+    "Suggested casually"
+   ],
+   "answer": 1,
+   "explanation": "Stipulated means demanded or specified as part of an agreement. Synonyms: specified, stated, designated. Antonyms: implied, unstated. Example sentence: The library has stipulated rules that everyone must follow.",
+   "why_wrong": [
+    "The text says organisers must comply, meaning the rules are not ignored.",
+    "",
+    "The conditions were set, not removed.",
+    "It means required conditions, not casual suggestions."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific items are strictly prohibited by the administration during the celebrations?",
+   "evidence": "The administration will also take a strict stance against the use of sky lanterns and fireworks during the celebrations.",
+   "show_evidence": true,
+   "options": [
+    "Sky lanterns and fireworks",
+    "Cameras and mobile phones",
+    "Plastic bottles and bags",
+    "Musical instruments and speakers"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly mentions that the administration takes a strict stance against sky lanterns and fireworks.",
+   "why_wrong": [
+    "",
+    "Cameras and phones are not mentioned as banned items.",
+    "Plastic items are not discussed in relation to the celebrations.",
+    "Musical instruments are used in indoor concerts, not banned."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "instability",
+   "pronunciation": "/ˌɪnstəˈbɪləti/",
+   "meaning": "The state of being unstable; lack of stability or calmness.",
+   "bengali": "অস্থিরতা",
+   "synonyms": [
+    "uncertainty",
+    "volatility",
+    "insecurity"
+   ],
+   "antonyms": [
+    "stability",
+    "security",
+    "calmness"
+   ],
+   "example": "Political instability often negatively affects tourism and business growth.",
+   "original": "Political instability, coupled with the absence of open-air New Year celebrations, has hit hotel bookings"
+  },
+  {
+   "word": "revived",
+   "pronunciation": "/rɪˈvaɪvd/",
+   "meaning": "Gave new life or energy to something; brought back to activity.",
+   "bengali": "পুনরুজ্জীবিত করা",
+   "synonyms": [
+    "restored",
+    "resurrected",
+    "renewed"
+   ],
+   "antonyms": [
+    "ruined",
+    "destroyed",
+    "killed"
+   ],
+   "example": "The sudden rain revived the dry plants in the garden.",
+   "original": "The growing presence of tourists has also revived beachside businesses"
+  },
+  {
+   "word": "stipulated",
+   "pronunciation": "/ˈstɪpjuleɪtɪd/",
+   "meaning": "Specified as a condition of an agreement.",
+   "bengali": "নির্ধারিত",
+   "synonyms": [
+    "specified",
+    "stated",
+    "demanded"
+   ],
+   "antonyms": [
+    "implied",
+    "unstated",
+    "suggested"
+   ],
+   "example": "We must complete the project within the stipulated time frame.",
+   "original": "These events are being organised in compliance with the stipulated conditions"
+  },
+  {
+   "word": "surveillance",
+   "pronunciation": "/sɜːˈveɪləns/",
+   "meaning": "Close observation, especially of a suspected spy or criminal.",
+   "bengali": "নজরদারি",
+   "synonyms": [
+    "monitoring",
+    "observation",
+    "watch"
+   ],
+   "antonyms": [
+    "neglect",
+    "ignorance"
+   ],
+   "example": "The police increased surveillance around the shopping mall for safety.",
+   "original": "Tourist Police have intensified surveillance along the beach to ensure visitors' safety."
+  },
+  {
+   "word": "insufficient",
+   "pronunciation": "/ˌɪnsəˈfɪʃnt/",
+   "meaning": "Not enough; lacking adequacy for a purpose.",
+   "bengali": "অপর্যাপ্ত",
+   "synonyms": [
+    "inadequate",
+    "deficient",
+    "scant"
+   ],
+   "antonyms": [
+    "sufficient",
+    "adequate",
+    "ample"
+   ],
+   "example": "The supply of water was insufficient for all the campers.",
+   "original": "he said the number of personnel was insufficient considering the volume of tourists"
+  }
+ ]
+}
