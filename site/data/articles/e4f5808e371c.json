@@ -1,0 +1,285 @@
+{
+ "id": "e4f5808e371c",
+ "title": "Bus services resume in Khulna; train services remain suspended",
+ "url": "https://www.thedailystar.net/news/transport/news/bus-services-resume-khulna-train-services-remain-suspended-4373481",
+ "source": "The Daily Star",
+ "author": [
+  "Our Correspondent",
+  "Khulna"
+ ],
+ "published": "2026-12-30T13:35:16+06:00",
+ "category": "National Affairs",
+ "difficulty": "Beginner",
+ "summary": "Bus operations in Khulna have started again following a brief three-day halt caused by security issues. Meanwhile, railway services remain paused until the end of the month, creating heavy crowds at bus terminals.",
+ "words": 252,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/khulna.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the current status of transportation in Khulna according to the article?",
+   "evidence": "Bus services from Khulna to different destinations have resumed after three days as tensions eased today, but train services remain suspended",
+   "show_evidence": true,
+   "options": [
+    "Both bus and train services are operating normally.",
+    "Train services are running, but buses remain closed.",
+    "All forms of public transportation are completely halted.",
+    "Bus services have resumed, but trains are still suspended."
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that buses are running again, while trains are still not operating.",
+   "why_wrong": [
+    "This is incorrect because train services are still suspended.",
+    "This contradicts the headline and first paragraph which say buses resumed and trains are suspended.",
+    "This is wrong because buses have already resumed their services.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "For how many days were the bus services disrupted?",
+   "evidence": "Bus services from Khulna to different destinations have resumed after three days as tensions eased today",
+   "show_evidence": true,
+   "options": [
+    "Around four days",
+    "Exactly two days",
+    "Precisely three days",
+    "Nearly five days"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly mentions that bus services resumed after three days.",
+   "why_wrong": [
+    "The article mentions three days, not four.",
+    "The text specifies three days, not two.",
+    "",
+    "The duration given in the text is three days, not five."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"resumed\" mean in the context of the article?",
+   "evidence": "Bus services from Khulna to different destinations have resumed after three days",
+   "show_evidence": true,
+   "options": [
+    "Delayed for a short moment",
+    "Changed to a new route",
+    "Stopped permanently",
+    "Started again after a pause"
+   ],
+   "answer": 3,
+   "explanation": "Resumed means to begin again after an interruption. Synonyms: restarted, recommenced. Example: The match resumed after the rain stopped.",
+   "why_wrong": [
+    "A short delay is not what resumed implies; it means starting again after being stopped.",
+    "Resuming refers to restarting an activity, not changing its route.",
+    "This means terminated or ended, which is the opposite.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the transport operators initially stop running buses on December 26?",
+   "evidence": "Initially, buses travelling through Gopalganj stopped operating following unrest triggered by a blockade enforced by the Awami League",
+   "show_evidence": true,
+   "options": [
+    "A lack of available passengers and tickets",
+    "Unrest and blockades causing security concerns",
+    "Severe weather conditions and heavy fog",
+    "Maintenance work on the Padma Bridge"
+   ],
+   "answer": 1,
+   "explanation": "The text explains that the disruption began due to unrest and blockades that raised security worries.",
+   "why_wrong": [
+    "Passenger pressure happened later due to suspended trains, not as the initial cause of bus halts.",
+    "",
+    "Weather is not mentioned anywhere as the cause of the disruption.",
+    "The Padma Bridge is mentioned as a route, not as a reason for maintenance closures."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What effect did the continued suspension of train services have on bus terminals?",
+   "evidence": "train services remain suspended, putting additional pressure on bus counters",
+   "show_evidence": true,
+   "options": [
+    "Transport owners decided to lower their ticket prices.",
+    "Bus counters faced higher passenger pressure and crowding.",
+    "More advance tickets became easily available for everyone.",
+    "Bus counters became empty with very few travelers."
+   ],
+   "answer": 1,
+   "explanation": "Since trains are not running, people rely more on buses, creating extra pressure and crowds at the counters.",
+   "why_wrong": [
+    "Ticket prices are not discussed in the article.",
+    "",
+    "The text notes that advance tickets were unavailable at several counters.",
+    "The article states passenger pressure was high, not low."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following describes the situation at the Sonadanga Bus Terminal during the visit?",
+   "evidence": "A visit to Sonadanga Bus Terminal and several transport counters in Khulna today found buses operating on all routes.",
+   "show_evidence": true,
+   "options": [
+    "All buses were parked and no drivers were present.",
+    "The terminal was completely closed to the public.",
+    "Only a few local buses were allowed to leave.",
+    "Buses were actively operating across all routes."
+   ],
+   "answer": 3,
+   "explanation": "The sentence specifies that the visit found buses operating on all routes.",
+   "why_wrong": [
+    "This is false because the article states buses were operating.",
+    "The terminal was open and operating, not closed.",
+    "The text says buses were operating on all routes, not just a few local ones.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Until what date have the train services on several routes been suspended?",
+   "evidence": "train services on several routes, including Khulna-Dhaka, had been suspended until December 31 for security reasons.",
+   "show_evidence": true,
+   "options": [
+    "Until December 26",
+    "Until December 28",
+    "Until December 31",
+    "Until January 1"
+   ],
+   "answer": 2,
+   "explanation": "The station master stated that train services are suspended until December 31.",
+   "why_wrong": [
+    "December 26 is when the disruptions originally started.",
+    "December 28 is not mentioned in relation to the end of train suspension.",
+    "",
+    "January 1 is not mentioned in the text as the resumption date."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "resumed",
+   "pronunciation": "/rɪˈzuːmd/",
+   "meaning": "started again after a pause or interruption",
+   "bengali": "পুনরায় শুরু হওয়া",
+   "synonyms": [
+    "restarted",
+    "recommenced",
+    "reopened"
+   ],
+   "antonyms": [
+    "stopped",
+    "halted",
+    "paused"
+   ],
+   "example": "The electricity supply resumed after a brief outage.",
+   "original": "Bus services from Khulna to different destinations have resumed after three days"
+  },
+  {
+   "word": "suspended",
+   "pronunciation": "/səˈspɛndɪd/",
+   "meaning": "temporarily stopped or paused",
+   "bengali": "স্থগিত",
+   "synonyms": [
+    "halted",
+    "paused",
+    "stopped"
+   ],
+   "antonyms": [
+    "continued",
+    "resumed",
+    "proceeded"
+   ],
+   "example": "Classes were suspended due to heavy snowfall.",
+   "original": "train services remain suspended, putting additional pressure on bus counters."
+  },
+  {
+   "word": "tensions",
+   "pronunciation": "/ˈtɛnʃnz/",
+   "meaning": "a state of strained relations or anxiety",
+   "bengali": "উত্তেজনা",
+   "synonyms": [
+    "strain",
+    "hostility",
+    "unease"
+   ],
+   "antonyms": [
+    "calm",
+    "peace",
+    "relaxation"
+   ],
+   "example": "Local leaders held a meeting to reduce political tensions.",
+   "original": "Bus services from Khulna to different destinations have resumed after three days as tensions eased today"
+  },
+  {
+   "word": "disrupted",
+   "pronunciation": "/dɪsˈrʌptɪd/",
+   "meaning": "interrupted or prevented from continuing normally",
+   "bengali": "ব্যাহত",
+   "synonyms": [
+    "interrupted",
+    "disturbed",
+    "upset"
+   ],
+   "antonyms": [
+    "organized",
+    "regulated",
+    "smooth"
+   ],
+   "example": "The storm severely disrupted traffic flow in the city.",
+   "original": "Bus services on several routes from Khulna were disrupted from December 26"
+  },
+  {
+   "word": "unrest",
+   "pronunciation": "/ʌnˈrɛst/",
+   "meaning": "a state of dissatisfaction, disturbance, or public agitation",
+   "bengali": "অশান্তি",
+   "synonyms": [
+    "turmoil",
+    "disorder",
+    "agitation"
+   ],
+   "antonyms": [
+    "harmony",
+    "peace",
+    "stability"
+   ],
+   "example": "The factory workers showed unrest over low wages.",
+   "original": "Initially, buses travelling through Gopalganj stopped operating following unrest triggered by a blockade"
+  },
+  {
+   "word": "blockade",
+   "pronunciation": "/blɒˈkeɪd/",
+   "meaning": "an act or means of sealing off a place to prevent goods or people from entering or leaving",
+   "bengali": "অবরোধ",
+   "synonyms": [
+    "barricade",
+    "siege",
+    "blockage"
+   ],
+   "antonyms": [
+    "opening",
+    "clearance",
+    "passage"
+   ],
+   "example": "Protesters set up a blockade on the main highway.",
+   "original": "following unrest triggered by a blockade enforced by the Awami League"
+  },
+  {
+   "word": "relying",
+   "pronunciation": "/rɪˈlaɪɪŋ/",
+   "meaning": "depending on with full trust or confidence",
+   "bengali": "নির্ভর করা",
+   "synonyms": [
+    "depending",
+    "counting",
+    "banking"
+   ],
+   "antonyms": [
+    "distrusting",
+    "doubting"
+   ],
+   "example": "Many commuters are now relying on bicycles to get to work.",
+   "original": "With train services yet to resume, passengers are increasingly relying on road transport"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "fa52a9693394",
+ "title": "PM urges all to pledge to protect independence, sovereignty at any cost",
+ "url": "https://www.tbsnews.net/bangladesh/pm-urges-all-pledge-protect-independence-sovereignty-any-cost-1647061",
+ "source": "The Business Standard",
+ "author": "BSS",
+ "published": "2026-12-30T13:40:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Prime Minister Tarique Rahman urged citizens to safeguard the nation's sovereignty during a commemorative event. The gathering, held in the capital, also featured a winter clothing distribution initiative for vulnerable populations.",
+ "words": 340,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/30/pm_clothing_distribution.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What primary appeal did the Prime Minister make during the event?",
+   "evidence": "Prime Minister Tarique Rahman today (30 December) called upon all to take a pledge to protect the country's independence and sovereignty at any cost",
+   "show_evidence": true,
+   "options": [
+    "To vote for the BNP Chairperson in the upcoming national election",
+    "To protect the country's independence and sovereignty at any cost",
+    "To establish new educational institutions and hospitals across the capital",
+    "To immediately join a winter clothing distribution programme in Mirpur"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that the Prime Minister called upon everyone to pledge to protect independence and sovereignty.",
+   "why_wrong": [
+    "There is no mention of voting or upcoming elections in the text.",
+    "",
+    "While education is mentioned as part of past contributions, establishing new institutions was not his appeal.",
+    "The clothing distribution was the venue and event, not the primary appeal of his speech."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Begum Khaleda Zia's past political role based on the article?",
+   "evidence": "Even while in the opposition, Begum Khaleda Zia worked to protect the country's independence and sovereignty and keep the progress of democracy uninterrupted",
+   "show_evidence": true,
+   "options": [
+    "She opposed educational reforms and employment generation initiatives.",
+    "She remained active in national affairs and democratic continuity even out of power.",
+    "She completely retired from public service after losing her executive position.",
+    "She focused exclusively on winter clothing distribution throughout her career."
+   ],
+   "answer": 1,
+   "explanation": "The text states that even in the opposition, she worked to protect independence and keep democracy uninterrupted, showing ongoing involvement.",
+   "why_wrong": [
+    "The text praises her contributions to education and employment, meaning she did not oppose them.",
+    "",
+    "She remained politically active and concerned with the country even while in the opposition.",
+    "Winter clothing distribution was an event held to mark her anniversary, not her career focus."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Whose first death anniversary was being marked by the programmes mentioned in the text?",
+   "evidence": "marking the first death anniversary of former Prime Minister and BNP Chairperson Begum Khaleda Zia.",
+   "show_evidence": true,
+   "options": [
+    "A local community leader in Mirpur",
+    "Shaheed President Ziaur Rahman",
+    "Begum Khaleda Zia",
+    "Prime Minister Tarique Rahman"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states the events marked the first death anniversary of former Prime Minister Begum Khaleda Zia.",
+   "why_wrong": [
+    "Local community leaders are not the subject of this memorial anniversary.",
+    "Ziaur Rahman is mentioned as her spouse/predecessor in ideology, but this is her death anniversary.",
+    "",
+    "Tarique Rahman is the current Prime Minister speaking at the event, not the deceased."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'distressed' mean in the context of the winter clothing distribution?",
+   "evidence": "addressing a winter clothing distribution programme for distressed and cold-hit people",
+   "show_evidence": true,
+   "options": [
+    "Suffering from extreme poverty, hardship, or difficult living conditions",
+    "Confused about the schedule of government welfare programmes",
+    "Feeling extremely angry and annoyed about local political changes",
+    "Physically exhausted from participating in long sports tournaments"
+   ],
+   "answer": 0,
+   "explanation": "Distressed means suffering from anxiety, sorrow, or poverty. Synonyms: troubled, needy, suffering. Example: The charity provided food to distressed families after the storm.",
+   "why_wrong": [
+    "",
+    "It refers to vulnerable, needy people rather than those experiencing mental confusion.",
+    "It refers to people suffering from hardship and cold, not political anger.",
+    "It describes people in need due to weather and poverty, not sports exhaustion."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the passage, what did Begum Khaleda Zia do regarding various sectors while in office?",
+   "evidence": "He said she had made contributions to various sectors, including education, healthcare, women's empowerment and employment generation.",
+   "show_evidence": true,
+   "options": [
+    "She made contributions to education, healthcare, women's empowerment, and employment.",
+    "She privatized all educational institutions and medical facilities in the capital.",
+    "She focused solely on infrastructure development while ignoring social sectors.",
+    "She reduced government spending on healthcare and education to save money."
+   ],
+   "answer": 0,
+   "explanation": "The sentence directly lists education, healthcare, women's empowerment, and employment generation as areas of her contributions.",
+   "why_wrong": [
+    "",
+    "There is no mention of privatization of institutions in the provided text.",
+    "The text explicitly lists social sectors like education and health, contradicting the idea that she ignored them.",
+    "The text states she made positive contributions, not that she reduced government spending."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where did the Prime Minister hand over winter clothes during the morning inauguration?",
+   "evidence": "at the T&T playground of Rajdhani High School in the capital.",
+   "show_evidence": true,
+   "options": [
+    "At a conference hall near the national parliament",
+    "At the T&T playground of Rajdhani High School",
+    "At the Government Bangla College playground in Mirpur",
+    "Inside the main office of the BNP Chairperson"
+   ],
+   "answer": 1,
+   "explanation": "The text states he inaugurated the programme at the T&T playground of Rajdhani High School.",
+   "why_wrong": [
+    "A conference hall near the parliament is not mentioned anywhere in the article.",
+    "",
+    "The Bangla College playground was where he gave his speech later, not the morning inauguration site.",
+    "The text does not mention the BNP Chairperson's main office as a distribution venue."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrəti/",
+   "meaning": "supreme power or authority of a state to govern itself",
+   "bengali": "সার্বৌম্বত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The nation fought bravely to defend its sovereignty against foreign invaders.",
+   "original": "protect the country's independence and sovereignty at any cost"
+  },
+  {
+   "word": "pledge",
+   "pronunciation": "/plɛdʒ/",
+   "meaning": "a solemn promise or undertaking",
+   "bengali": "প্রতিজ্ঞা",
+   "synonyms": [
+    "oath",
+    "vow",
+    "commitment"
+   ],
+   "antonyms": [
+    "breach",
+    "break"
+   ],
+   "example": "The students took a pledge to keep their school clean and green.",
+   "original": "take a pledge to protect the country's independence"
+  },
+  {
+   "word": "distressed",
+   "pronunciation": "/dɪˈstrɛst/",
+   "meaning": "suffering from severe anxiety, sorrow, or poverty",
+   "bengali": "দুর্দস্থ / মর্মহত",
+   "synonyms": [
+    "needy",
+    "troubled",
+    "suffering"
+   ],
+   "antonyms": [
+    "comfortable",
+    "prosperous"
+   ],
+   "example": "The NGO distributed blankets to distressed families living on the streets.",
+   "original": "winter clothing distribution programme for distressed and cold-hit people"
+  },
+  {
+   "word": "inaugurate",
+   "pronunciation": "/ɪˈnɔːɡjʊreɪt/",
+   "meaning": "to begin or introduce a system, policy, or event officially",
+   "bengali": "উদ্বোধন করা",
+   "synonyms": [
+    "launch",
+    "start",
+    "initiate"
+   ],
+   "antonyms": [
+    "conclude",
+    "terminate"
+   ],
+   "example": "The mayor will inaugurate the new public library this Saturday.",
+   "original": "the Prime Minister inaugurated a daylong winter clothing distribution programme"
+  },
+  {
+   "word": "uninterrupted",
+   "pronunciation": "/ˌʌnɪntəˈrʌptɪd/",
+   "meaning": "not interrupted or disturbed; continuing without stopping",
+   "bengali": "অব্যাহত / অন্তর্যায়হীন",
+   "synonyms": [
+    "continuous",
+    "ongoing",
+    "unbroken"
+   ],
+   "antonyms": [
+    "broken",
+    "intermittent"
+   ],
+   "example": "The city enjoyed five years of uninterrupted economic growth.",
+   "original": "keep the progress of democracy uninterrupted"
+  },
+  {
+   "word": "welfare",
+   "pronunciation": "/ˈwɛlfɛə/",
+   "meaning": "the health, happiness, and fortunes of a person or group",
+   "bengali": "কল্যাণ",
+   "synonyms": [
+    "well-being",
+    "benefit",
+    "prosperity"
+   ],
+   "antonyms": [
+    "harm",
+    "misery"
+   ],
+   "example": "The local council works tirelessly for the welfare of community residents.",
+   "original": "worked for the welfare of people from all walks of life"
+  }
+ ]
+}

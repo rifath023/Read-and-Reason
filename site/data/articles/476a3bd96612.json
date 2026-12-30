@@ -1,0 +1,219 @@
+{
+ "id": "476a3bd96612",
+ "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+ "url": "https://www.thedailystar.net/business/global-economy/news/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-4373486",
+ "source": "The Daily Star",
+ "author": "Reuters",
+ "published": "2026-12-30T13:36:31+06:00",
+ "category": "Technology",
+ "difficulty": "Intermediate",
+ "summary": "India's central bank has directed financial institutions to conduct mandatory cyberattack simulations to address rising risks from advanced artificial intelligence. This step comes in response to a significant surge in reported digital security incidents and financial losses across the country's banking sector.",
+ "words": 532,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/cyberattack_0.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the central bank's recent advisory to financial institutions?",
+   "evidence": "India's central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences",
+   "show_evidence": true,
+   "options": [
+    "To test and strengthen their defences against simulated cyberattack scenarios",
+    "To replace existing payment infrastructures with new international networks",
+    "To reduce the total number of banking employees working on security",
+    "To permanently suspend all digital banking services until further notice"
+   ],
+   "answer": 0,
+   "explanation": "The article states that the central bank asked banks to simulate cyberattack scenarios specifically to test their defences.",
+   "why_wrong": [
+    "",
+    "The text mentions covering key payment infrastructure, but not replacing it.",
+    "There is no mention of reducing security employees.",
+    "Suspending digital banking services happened to one bank due to an attack, not as a purpose of the advisory."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the RBI's view on smaller banks regarding cybersecurity?",
+   "evidence": "The RBI believes that many banks, especially smaller ones, are not fully in compliance with existing cyber guidelines",
+   "show_evidence": true,
+   "options": [
+    "Smaller banks may need extra push to ensure they meet minimum safeguards.",
+    "Smaller banks are entirely exempt from all central bank security directives.",
+    "Smaller banks possess the most advanced AI tools available in the country.",
+    "Smaller banks have completely eliminated all digital fraud risks already."
+   ],
+   "answer": 0,
+   "explanation": "The text notes the RBI believes smaller banks are not fully in compliance and wants to ensure minimum compliance, implying they need oversight.",
+   "why_wrong": [
+    "",
+    "The directive applies to banks generally to ensure compliance, with specific concern for smaller ones.",
+    "The text says hackers use advanced AI tools, not that smaller banks possess them.",
+    "The article mentions attacks on small lenders, showing risks still exist."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Within how many days must banks submit their test results to the central bank?",
+   "evidence": "Banks must submit the results to the central bank within 10 days of completing the tests",
+   "show_evidence": true,
+   "options": [
+    "Within six months of the annual budget",
+    "Within 10 days of completing the tests",
+    "Within 24 hours of any cyberattack incident",
+    "Within 30 days of receiving the advisory"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that submission must happen within 10 days of completing the tests.",
+   "why_wrong": [
+    "Six months is not mentioned in relation to test submissions.",
+    "",
+    "There is no mention of a 24-hour reporting rule for incidents in this context.",
+    "The text specifies 10 days after completing tests, not 30 days from receiving."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is the purpose of 'honeypots' as mentioned in the passage?",
+   "evidence": "use 'honeypots' — decoy systems designed to lure hackers and monitor their activities",
+   "show_evidence": true,
+   "options": [
+    "To process high-value instant transfers across national borders",
+    "To store customer passwords securely in an encrypted cloud vault",
+    "To attract hackers and keep track of what they are doing",
+    "To distribute financial compensation to victims of digital fraud"
+   ],
+   "answer": 2,
+   "explanation": "The text defines honeypots as decoy systems designed to lure hackers and monitor their activities.",
+   "why_wrong": [
+    "Payment transfers are handled by systems like IMPS and RTGS, not honeypots.",
+    "They are decoy systems for hackers, not password storage vaults.",
+    "",
+    "They monitor hackers, they do not distribute compensation."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many cyber incidents were reported by RBI-regulated firms this year compared to last year?",
+   "evidence": "RBI-regulated firms reported 384 cyber incidents this year — more than double last year's total",
+   "show_evidence": true,
+   "options": [
+    "More than 900 million incidents involving high-value transfers",
+    "384 incidents, which is more than double last year's total",
+    "Only two dozen incidents across all major commercial lenders",
+    "Exact same number of incidents as reported in the previous year"
+   ],
+   "answer": 1,
+   "explanation": "The passage clearly states that 384 incidents were reported this year, which is more than double the previous year.",
+   "why_wrong": [
+    "900 million rupees was the amount stolen, not the number of incidents.",
+    "",
+    "Two dozen refers to the number of scenarios to simulate, not incidents.",
+    "The text says it is more than double, not the same."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "simulate",
+   "pronunciation": "/ˈsɪmjuleɪt/",
+   "meaning": "To imitate the operations of a real process or system",
+   "bengali": "অনুকরণ করা",
+   "synonyms": [
+    "replicate",
+    "mimic",
+    "model"
+   ],
+   "antonyms": [
+    "actualize",
+    "realize"
+   ],
+   "example": "The pilot used a computer program to simulate emergency landing conditions.",
+   "original": "India's central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios"
+  },
+  {
+   "word": "advisory",
+   "pronunciation": "/ədˈvaɪzəri/",
+   "meaning": "An official announcement or recommendation providing professional advice",
+   "bengali": "পরামর্শমূলক বিজ্ঞপ্তি",
+   "synonyms": [
+    "bulletin",
+    "notice",
+    "directive"
+   ],
+   "antonyms": [
+    "disregard",
+    "silence"
+   ],
+   "example": "The government issued a weather advisory warning citizens about the heavy storm.",
+   "original": ""
+  },
+  {
+   "word": "vulnerabilities",
+   "pronunciation": "/ˌvʌlnərəˈbɪlətiz/",
+   "meaning": "Weaknesses or flaws that leave a system open to attack",
+   "bengali": "দুর্বলতা",
+   "synonyms": [
+    "flaws",
+    "weaknesses",
+    "susceptibilities"
+   ],
+   "antonyms": [
+    "strengths",
+    "secures",
+    "fortresses"
+   ],
+   "example": "Ethical hackers help companies find vulnerabilities before malicious actors exploit them.",
+   "original": ""
+  },
+  {
+   "word": "mandated",
+   "pronunciation": "/ˈmændeɪtɪd/",
+   "meaning": "Required by law or an official authority",
+   "bengali": "বাধ্যতামূলক",
+   "synonyms": [
+    "required",
+    "compulsory",
+    "obligatory"
+   ],
+   "antonyms": [
+    "optional",
+    "voluntary"
+   ],
+   "example": "Wearing seatbelts is mandated by traffic laws for all vehicle passengers.",
+   "original": ""
+  },
+  {
+   "word": "compliance",
+   "pronunciation": "/kəmˈplaɪəns/",
+   "meaning": "The act of obeying an order, rule, or request",
+   "bengali": "অনুবর্তিতা / প্রতিপালন",
+   "synonyms": [
+    "obedience",
+    "observance",
+    "conformance"
+   ],
+   "antonyms": [
+    "defiance",
+    "violation"
+   ],
+   "example": "Strict compliance with safety regulations prevents workplace accidents.",
+   "original": ""
+  },
+  {
+   "word": "decoy",
+   "pronunciation": "/ˈdiːkɔɪ/",
+   "meaning": "A thing or person used to lure someone into a trap",
+   "bengali": "ফাঁদ পাতার জন্য প্রলোভন বা টোপ",
+   "synonyms": [
+    "bait",
+    "lure",
+    "trap"
+   ],
+   "antonyms": [
+    "deterrent"
+   ],
+   "example": "Police used a decoy vehicle to catch the car thieves in the neighborhood.",
+   "original": ""
+  }
+ ]
+}
