@@ -1,0 +1,239 @@
+{
+ "id": "ebdfc214bd96",
+ "title": "Capital Market: Major developments in 2026, outlook for 2027",
+ "url": "https://thefinancialexpress.com.bd/stock/capital-market-major-developments-in-2026-outlook-for-2027",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T05:06:47+00:00",
+ "category": "Business",
+ "difficulty": "Advanced",
+ "summary": "The article outlines various regulatory reforms and policy shifts implemented by Bangladesh's securities regulator throughout 2026 to improve market transparency and corporate governance. It also examines the outlook for 2027, highlighting that successful market growth will depend on proper enforcement and broader economic improvements.",
+ "words": 765,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_ae9d0c0a0713145a034a394da3ba5b4f.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did the securities regulator remove the remaining floor prices on BEXIMCO and Islami Bank in June?",
+   "evidence": "restoring market-based price discovery after prolonged restrictions had distorted trading activities.",
+   "show_evidence": true,
+   "options": [
+    "To permanently ban trading activities for poorly performing financial institutions",
+    "To restore market-based price discovery after prolonged restrictions had distorted trading",
+    "To artificially inflate share prices for newly listed multinational companies",
+    "To comply with international regulations regarding foreign exchange reserves"
+   ],
+   "answer": 1,
+   "explanation": "The article explains that the removal of floor prices was done to restore market-based price discovery after prolonged restrictions had distorted trading activities.",
+   "why_wrong": [
+    "The text does not mention banning trading activities for these institutions.",
+    "",
+    "Floor prices distort trading and were removed, not used to artificially inflate share prices.",
+    "International foreign exchange regulations are not mentioned in the text."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the primary market regarding IPOs before the end of 2026?",
+   "evidence": "IPO drought ends after 30 months",
+   "show_evidence": true,
+   "options": [
+    "The primary market was experiencing record-breaking growth and high IPO numbers.",
+    "All companies were required to use direct listing instead of standard IPOs.",
+    "Retail investors refused to participate in any new public offerings.",
+    "There was a prolonged period where very few or no IPOs were approved."
+   ],
+   "answer": 3,
+   "explanation": "An 'IPO drought' refers to a dry spell or a prolonged period without new initial public offerings, which ended after 30 months.",
+   "why_wrong": [
+    "A drought indicates a lack of IPOs, not record-breaking growth.",
+    "Direct listing was introduced as an alternative, but standard IPOs were not banned.",
+    "The text mentions general investors waiting for lottery allocation, not refusing to participate.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'autonomy' mean in the context of greater autonomy for stock exchanges?",
+   "evidence": "A major regulatory shift came on July 1, when the BSEC restored the authority of the stock exchanges to determine important trading parameters independently.",
+   "show_evidence": true,
+   "options": [
+    "Freedom to make decisions independently without outside control",
+    "The obligation to merge with foreign financial institutions",
+    "Strict supervision and control by a central government body",
+    "A financial penalty imposed for failing to meet disclosure rules"
+   ],
+   "answer": 0,
+   "explanation": "Autonomy means freedom from external control or independence. Synonyms include independence, self-governance, and sovereignty. Antonyms include dependence and subjugation. Example: The university gained full autonomy to set its own academic programs.",
+   "why_wrong": [
+    "",
+    "Merging with foreign institutions is not related to the definition of autonomy.",
+    "That is the opposite of autonomy, representing strict control.",
+    "A financial penalty describes a fine, not autonomy."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to market analysts, what is required alongside regulatory reforms to restore investor confidence?",
+   "evidence": "Market analysts believe regulatory reforms alone will not be sufficient to restore investor confidence unless enforcement is strengthened and market misconduct is addressed effectively.",
+   "show_evidence": true,
+   "options": [
+    "An immediate increase in the minimum margin loan requirement to Tk 10 lakh",
+    "Complete elimination of all taxes on capital gains and dividends",
+    "Mandatory conversion of all mutual funds into open-end funds immediately",
+    "Strengthened enforcement and effective addressing of market misconduct"
+   ],
+   "answer": 3,
+   "explanation": "The final sentence of the text states that regulatory reforms alone are insufficient unless enforcement is strengthened and market misconduct is addressed effectively.",
+   "why_wrong": [
+    "The margin loan requirement was reduced to Tk 3 lakh, not increased.",
+    "Taxes are not mentioned in the text.",
+    "Mutual fund conversion is optional, subject to unitholder approval and requirements, not mandatory.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the minimum investment requirement for obtaining margin loans after the rule change?",
+   "evidence": "Among the changes, the minimum investment requirement for obtaining margin loans was reduced to Tk 3 lakh from Tk 5 lakh.",
+   "show_evidence": true,
+   "options": [
+    "Tk 1 million",
+    "Tk 3 million",
+    "Tk 5 lakh",
+    "Tk 3 lakh"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that the minimum investment requirement for obtaining margin loans was reduced to Tk 3 lakh from Tk 5 lakh.",
+   "why_wrong": [
+    "Tk 1 million is the new minimum investment requirement for the SME board.",
+    "Tk 3 million was the previous minimum requirement for the SME board.",
+    "Tk 5 lakh was the previous requirement before it was reduced.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which institution issued the country's first-ever Orange Bond approved in 2026?",
+   "evidence": "Among the notable approvals was SAJIDA Foundation’s Tk 1.58 billion Orange Bond, designed to mobilise funds for projects promoting women’s economic empowerment and social development.",
+   "show_evidence": true,
+   "options": [
+    "Dhaka Stock Exchange",
+    "BRAC Bank",
+    "Bangladesh Securities and Exchange Commission",
+    "SAJIDA Foundation"
+   ],
+   "answer": 3,
+   "explanation": "The text identifies SAJIDA Foundation as the issuer of the country's first-ever Orange Bond.",
+   "why_wrong": [
+    "The Dhaka Stock Exchange is the bourse, not the issuer of the Orange Bond.",
+    "BRAC Bank issued a green bond, not an orange bond.",
+    "The BSEC is the regulatory commission that approved the bond, not the issuer.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "transparency",
+   "pronunciation": "/trænzˈpærənsi/",
+   "meaning": "The quality of being open and honest, allowing all information to be easily seen and understood.",
+   "bengali": "স্বচ্ছতা",
+   "synonyms": [
+    "openness",
+    "clarity",
+    "candor"
+   ],
+   "antonyms": [
+    "opacity",
+    "secrecy"
+   ],
+   "example": "Corporate transparency is essential for building long-term trust with investors.",
+   "original": ""
+  },
+  {
+   "word": "governance",
+   "pronunciation": "/ˈɡʌvərnəns/",
+   "meaning": "The action or manner of governing an organization or system.",
+   "bengali": "শাসনব্যবস্থা",
+   "synonyms": [
+    "administration",
+    "management",
+    "regulation"
+   ],
+   "antonyms": [
+    "anarchy",
+    "mismanagement"
+   ],
+   "example": "Strong corporate governance helps prevent financial fraud and mismanagement.",
+   "original": ""
+  },
+  {
+   "word": "autonomy",
+   "pronunciation": "/ɔːˈtɒnəmi/",
+   "meaning": "The right or condition of self-government or independence.",
+   "bengali": "স্বায়ত্তশাসন",
+   "synonyms": [
+    "independence",
+    "self-reliance",
+    "sovereignty"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The regional office was granted full autonomy over its daily operations.",
+   "original": "A major regulatory shift came on July 1, when the BSEC restored the authority of the stock exchanges to determine important trading parameters independently."
+  },
+  {
+   "word": "distorted",
+   "pronunciation": "/dɪˈstɔːtɪd/",
+   "meaning": "Pulled or twisted out of shape; misrepresented or impaired.",
+   "bengali": "বিকারগ্রস্ত বা বিকৃত",
+   "synonyms": [
+    "warped",
+    "skewed",
+    "deformed"
+   ],
+   "antonyms": [
+    "accurate",
+    "undistorted"
+   ],
+   "example": "Unfair market practices distorted the true value of the company's shares.",
+   "original": ""
+  },
+  {
+   "word": "aggregate",
+   "pronunciation": "/ˈæɡrɪɡət/",
+   "meaning": "Formed or calculated by the combination of several separate elements; a total.",
+   "bengali": "সামগ্রিক বা মোট",
+   "synonyms": [
+    "total",
+    "combined",
+    "sum"
+   ],
+   "antonyms": [
+    "individual",
+    "separate"
+   ],
+   "example": "The companies raised an aggregate sum of ten million dollars.",
+   "original": "The three companies will raise an aggregate of Tk 4.40 billion from the market."
+  },
+  {
+   "word": "mobilise",
+   "pronunciation": "/ˈməʊbəlaɪz/",
+   "meaning": "To bring together or collect stock, funds, or people for a specific purpose.",
+   "bengali": "সংহত করা",
+   "synonyms": [
+    "rally",
+    "marshal",
+    "gather"
+   ],
+   "antonyms": [
+    "demobilize",
+    "disperse"
+   ],
+   "example": "The NGO worked hard to mobilise resources for community development projects.",
+   "original": ""
+  }
+ ]
+}

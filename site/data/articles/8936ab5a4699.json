@@ -1,0 +1,249 @@
+{
+ "id": "8936ab5a4699",
+ "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+ "url": "https://www.tbsnews.net/worldbiz/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-1647841",
+ "source": "The Business Standard",
+ "author": "Reuters",
+ "published": "2026-12-31T11:45:00+06:00",
+ "category": "Technology",
+ "difficulty": "Advanced",
+ "summary": "Recent records reveal that Chinese semiconductor manufacturers heavily depend on foreign machinery and technical assistance, highlighting a major weakness as strict new United States export regulations approach. This reliance makes it difficult for China to maintain existing equipment or easily switch to domestic alternatives, potentially slowing its progress in artificial intelligence.",
+ "words": 844,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/17/us_china_semiconductor.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed regarding China's semiconductor sector in the article?",
+   "evidence": "Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporate records show, exposing a vulnerability in Beijing's semiconductor self-sufficiency drive",
+   "show_evidence": true,
+   "options": [
+    "China has successfully replaced all foreign semiconductor machinery with advanced domestic alternatives.",
+    "Foreign equipment makers are cutting off all business with China voluntarily without any new US legislation.",
+    "China depends heavily on foreign equipment and technical support, exposing vulnerabilities as new US curbs approach.",
+    "Chinese chipmakers plan to completely stop producing artificial intelligence chips due to high costs."
+   ],
+   "answer": 2,
+   "explanation": "The article's opening highlights that Chinese chipmakers still rely on foreign machinery and expertise, creating weaknesses as US restrictions loom.",
+   "why_wrong": [
+    "The article explicitly states China faces severe difficulties in replacing foreign machinery.",
+    "The restrictions are driven by upcoming US legislation and existing allied rules, not voluntary total cutoffs by foreign makers.",
+    "",
+    "The text says new rules could hold Beijing back in the AI race, not that they will stop producing chips entirely."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "Based on the text, what does the word \"vulnerability\" most closely mean?",
+   "evidence": "exposing a vulnerability in Beijing's semiconductor self-sufficiency drive as sweeping new US export curbs loom.",
+   "show_evidence": true,
+   "options": [
+    "An impenetrable defense system protecting critical industries",
+    "A permanent financial surplus gained from international trade",
+    "An advanced technological breakthrough in manufacturing",
+    "A state of being exposed to harm, attack, or weakness"
+   ],
+   "answer": 3,
+   "explanation": "Vulnerability means a weakness that makes something open to damage or attack. Synonyms: weakness, susceptibility, fragility. Antonyms: strength, security, resilience. Example sentence: The outdated software created a major vulnerability in the company's network.",
+   "why_wrong": [
+    "This is the opposite of vulnerability, describing strong protection.",
+    "Vulnerability relates to weakness or exposure, not financial surpluses.",
+    "A technological breakthrough represents a strength, not an exposure to risk.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why are the replacement costs for imported Dutch machinery in China soaring?",
+   "evidence": "Western technology restrictions prevented the appraisers from obtaining price quotations directly from equipment manufacturers",
+   "show_evidence": true,
+   "options": [
+    "Because Western technology restrictions prevented appraisers from getting direct price quotes from makers.",
+    "Because Chinese domestic factories are producing too many spare parts and flooding the market.",
+    "Because inflation in the Netherlands has driven up the manufacturing cost of silicon wafers.",
+    "Because the Dutch government subsidizes the export of all semiconductor manufacturing systems."
+   ],
+   "answer": 0,
+   "explanation": "The text explains that Western technology restrictions stopped appraisers from acquiring direct price quotes from equipment makers, pushing up replacement cost estimates.",
+   "why_wrong": [
+    "",
+    "The text notes component shortages and scarce spare parts, not an overproduction of parts.",
+    "The soaring replacement cost is attributed to technology restrictions and appraisal difficulties, not general Dutch inflation.",
+    "The text does not mention Dutch government subsidies for exports."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the domestic market for maintaining foreign machinery in China?",
+   "evidence": "Jiangsu Domo Semiconductor, whose servicing customers include SMIC and Jita, obtains scarce spare parts by dismantling second-hand machinery",
+   "show_evidence": true,
+   "options": [
+    "It has completely eliminated the need for foreign technical expertise in Chinese chip factories.",
+    "It is fully funded and officially operated by the United States Department of Commerce.",
+    "It thrives because local firms must find creative ways to salvage parts and service restricted foreign gear.",
+    "It focuses exclusively on manufacturing brand-new ASML lithography machines from scratch."
+   ],
+   "answer": 2,
+   "explanation": "Because foreign support and parts are restricted, local servicing firms like Jiangsu Domo emerge to salvage parts from second-hand machines and hire former foreign staff.",
+   "why_wrong": [
+    "The text states that factories remain vulnerable and rely on foreign expertise, so the need has not been eliminated.",
+    "The servicing market is a domestic Chinese response, not operated by the US Department of Commerce.",
+    "",
+    "The article notes China is expected to produce only five domestic lithography machines this year amid shortages, far from manufacturing them from scratch."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to corporate disclosures, what percentage of the global market for specific wafer-coating and developing machines did Tokyo Electron account for in 2025?",
+   "evidence": "Japan's Tokyo Electron accounted in 2025 for 91% of the global market for machines that coat silicon wafers",
+   "show_evidence": true,
+   "options": [
+    "81 percent",
+    "51 percent",
+    "60 percent",
+    "91 percent"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that Tokyo Electron accounted for 91% of the global market for those specific machines in 2025.",
+   "why_wrong": [
+    "This percentage does not match the figure provided in the text.",
+    "This percentage does not match the figure provided in the text.",
+    "This percentage does not match the figure provided in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many ASML immersion lithography machines did Chinese-owned chip factories import between 2012 and early 2026, based on a Washington-based study?",
+   "evidence": "imported about 343 ASML immersion lithography machines between 2012 and early 2026",
+   "show_evidence": true,
+   "options": [
+    "About 516 machines",
+    "About 198 machines",
+    "About 821 machines",
+    "About 343 machines"
+   ],
+   "answer": 3,
+   "explanation": "A study by the Center for Technology & Statecraft cited in the article estimates that Chinese-owned chip factories imported about 343 such machines during this period.",
+   "why_wrong": [
+    "This number refers to the original book cost in yuan of a specific SMIC machine.",
+    "This number refers to a machine model series, not the imported quantity.",
+    "This number refers to the estimated replacement cost in yuan of a machine.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Vulnerability",
+   "pronunciation": "/ˌvʌlnərəˈbɪləti/",
+   "meaning": "The quality or state of being exposed to the possibility of being attacked or harmed.",
+   "bengali": "ঝুঁকি বা দুর্বলতা",
+   "synonyms": [
+    "weakness",
+    "susceptibility",
+    "fragility",
+    "defenselessness"
+   ],
+   "antonyms": [
+    "strength",
+    "security",
+    "resilience",
+    "protection"
+   ],
+   "example": "The cybersecurity audit revealed a major vulnerability in the online banking system.",
+   "original": "exposing a vulnerability in Beijing's semiconductor self-sufficiency drive as sweeping new US export curbs loom."
+  },
+  {
+   "word": "Curbs",
+   "pronunciation": "/kɜːrbz/",
+   "meaning": "Restraints or limits placed on something.",
+   "bengali": "নিয়ন্ত্রণ বা নিষেধাজ্ঞা",
+   "synonyms": [
+    "restrictions",
+    "limitations",
+    "controls",
+    "constraints"
+   ],
+   "antonyms": [
+    "freedoms",
+    "allowances",
+    "expansions",
+    "deregulations"
+   ],
+   "example": "The government introduced new curbs on vehicle emissions to improve air quality.",
+   "original": "exposing a vulnerability in Beijing's semiconductor self-sufficiency drive as sweeping new US export curbs loom."
+  },
+  {
+   "word": "Appraisers",
+   "pronunciation": "/əˈpreɪzərz/",
+   "meaning": "Experts who assess or estimate the monetary value of something.",
+   "bengali": "মূল্যায়নকারী",
+   "synonyms": [
+    "evaluators",
+    "assessors",
+    "valuers",
+    "estimators"
+   ],
+   "antonyms": [],
+   "example": "Real estate appraisers determined the market value of the commercial building.",
+   "original": "Appraisers estimated its replacement cost at 821 million yuan ($123 million) as of August 2025"
+  },
+  {
+   "word": "Dismantling",
+   "pronunciation": "/dɪsˈmæntəlɪŋ/",
+   "meaning": "Taking a machine or structure apart piece by piece.",
+   "bengali": "খুলে ফেলা বা ভেঙে ফেলা",
+   "synonyms": [
+    "disassembling",
+    "taking apart",
+    "stripping",
+    "demolishing"
+   ],
+   "antonyms": [
+    "assembling",
+    "building",
+    "constructing",
+    "putting together"
+   ],
+   "example": "Engineers spent hours dismantling the broken motor to find the faulty gear.",
+   "original": "obtains scarce spare parts by dismantling second-hand machinery and employs former staff"
+  },
+  {
+   "word": "Yields",
+   "pronunciation": "/jiːldz/",
+   "meaning": "The amount of useful or profitable output produced in an agricultural or industrial process.",
+   "bengali": "উৎপাদন মাত্রা বা ফলন",
+   "synonyms": [
+    "output",
+    "production",
+    "returns",
+    "harvests"
+   ],
+   "antonyms": [
+    "losses",
+    "wastes"
+   ],
+   "example": "Upgrading the factory machinery improved overall production yields significantly.",
+   "original": "an inability to repair or replace components could reduce machine performance, lower production yields or halt machines altogether."
+  },
+  {
+   "word": "Scarcely",
+   "pronunciation": "/ˈskɛərsli/",
+   "meaning": "Hardly or barely; only to a small extent.",
+   "bengali": "কদাচিৎ বা প্রায় নয়",
+   "synonyms": [
+    "hardly",
+    "barely",
+    "rarely",
+    "infrequently"
+   ],
+   "antonyms": [
+    "abundantly",
+    "plentifully",
+    "frequently"
+   ],
+   "example": "The factory had scarcely enough raw material to finish the weekly order.",
+   "original": "obtains scarce spare parts by dismantling second-hand machinery"
+  }
+ ]
+}

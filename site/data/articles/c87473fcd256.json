@@ -1,0 +1,245 @@
+{
+ "id": "c87473fcd256",
+ "title": "Bangladesh to contest US proposal for up to 18 per cent tariff",
+ "url": "https://thefinancialexpress.com.bd/trade/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T02:26:40+00:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh plans to submit a formal response opposing a proposed US tariff following an investigation into manufacturing sectors. Officials discussed economic data and recent reforms to argue that the country does not have unfair structural excess capacity.",
+ "words": 436,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_1703e9e928fcaea191380f80fcfe57e9.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary action Bangladesh is taking regarding the United States Trade Representative announcement?",
+   "evidence": "The commerce ministry will file its position paper online with the United States Trade Representative",
+   "show_evidence": true,
+   "options": [
+    "Increasing export taxes on all goods shipped to America",
+    "Stopping bilateral trade discussions until rates are lowered",
+    "Submitting a position paper to contest the proposed tariff",
+    "Filing a formal complaint with the World Trade Organization"
+   ],
+   "answer": 2,
+   "explanation": "The article states that the commerce ministry will file a position paper to oppose the proposed tariff by the deadline.",
+   "why_wrong": [
+    "The text mentions contesting a US tariff proposal, not increasing export taxes.",
+    "The article mentions discussions and meetings, not stopping bilateral trade talks.",
+    "",
+    "The text mentions filing a paper with the USTR, not a formal WTO complaint."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does Bangladesh argue that the US assessment of structural excess production capacity is unreasonable?",
+   "evidence": "Based on this data, it is not reasonable to treat industrialisation, comparative advantage, and bilateral trade dynamics as evidence of structural excess production capacity",
+   "show_evidence": true,
+   "options": [
+    "Because the country consistently runs an overall merchandise trade deficit",
+    "Because merchandise exports far exceed the global average percentage",
+    "Because total consumption is extremely low compared to other nations",
+    "Because manufacturing accounts for more than half of the national GDP"
+   ],
+   "answer": 0,
+   "explanation": "The text points out that Bangladesh ran a consistent merchandise trade deficit, which contradicts the idea of unfair excess production.",
+   "why_wrong": [
+    "",
+    "The article notes merchandise exports are 11.5 percent against a global average of 21.6 percent, which is lower.",
+    "The text states consumption is 68.8 percent, but does not describe it as extremely low compared globally in that context.",
+    "The article states manufacturing is 21.9 percent of GDP, which is not more than half."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Bangladesh's participation in the initial US investigation compared to other economies?",
+   "evidence": "Of the 16 economies investigated, all except Bangladesh and China held discussions with the US during the probe",
+   "show_evidence": true,
+   "options": [
+    "Bangladesh did not engage in talks with the US during the initial investigation phase",
+    "Bangladesh led the group of sixteen nations in challenging the American findings",
+    "Bangladesh completed all required hearings with the US embassy in Washington",
+    "Bangladesh was the only nation selected by the USTR for a Section 301 probe"
+   ],
+   "answer": 0,
+   "explanation": "The evidence notes that all investigated economies except Bangladesh and China held discussions during the probe, meaning Bangladesh did not take part then.",
+   "why_wrong": [
+    "",
+    "The text does not state that Bangladesh led the group of sixteen nations.",
+    "The public hearing begins later in January 2027, so those hearings were not completed yet.",
+    "The article says 16 economies were investigated, so Bangladesh was not the only one."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"rebuttal\" most closely mean in the context of the article?",
+   "evidence": "The rebuttal will also cite cuts in cash incentives on exports, labour law reforms, wage hikes",
+   "show_evidence": false,
+   "options": [
+    "A formal counterargument or refutation against a claim",
+    "A public invitation to attend an upcoming hearing",
+    "A detailed financial report detailing tax exemptions",
+    "An official agreement signed by government ministers"
+   ],
+   "answer": 0,
+   "explanation": "Rebuttal means a counterargument. Synonyms include refutation, denial, and response. Example: Her rebuttal effectively disproved the false accusations.",
+   "why_wrong": [
+    "",
+    "It is an argumentative response, not a public hearing invitation.",
+    "It is a counterargument, not a financial tax report.",
+    "It refers to an opposing argument, not a signed agreement."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When is the deadline for filing written comments with the United States Trade Representative?",
+   "evidence": "The commerce ministry will file its position paper online with the United States Trade Representative (USTR) by January 5, 2027",
+   "show_evidence": true,
+   "options": [
+    "January 25, 2027",
+    "November 25, 2027",
+    "December 22, 2026",
+    "January 5, 2027"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly gives January 5, 2027, as the deadline for written comments.",
+   "why_wrong": [
+    "January 25 is when the public hearing begins.",
+    "November 25 is when the USTR proposed the tariff.",
+    "December 22 is the date of the inter-ministerial meeting.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the total value of Bangladesh's merchandise trade deficit in the 2025-26 fiscal year according to the meeting minutes?",
+   "evidence": "The gap reached $27.29 billion in the 2025-26 fiscal year",
+   "show_evidence": true,
+   "options": [
+    "$27.29 billion",
+    "$18.00 billion",
+    "68.8 billion",
+    "21.9 billion"
+   ],
+   "answer": 0,
+   "explanation": "The text directly specifies that the trade deficit gap reached $27.29 billion in the specified fiscal year.",
+   "why_wrong": [
+    "",
+    "$18.00 billion does not appear in the text as the trade deficit.",
+    "68.8 percent represents the consumption share of GDP, not the trade deficit.",
+    "21.9 percent represents the manufacturing share of GDP."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "contest",
+   "pronunciation": "/kənˈtest/",
+   "meaning": "to oppose or challenge something formally",
+   "bengali": "প্রতিদ্বন্দ্বিতা করা / বিরোধিতা করা",
+   "synonyms": [
+    "challenge",
+    "oppose",
+    "dispute"
+   ],
+   "antonyms": [
+    "accept",
+    "support",
+    "agree"
+   ],
+   "example": "The union decided to contest the new company policy at the tribunal.",
+   "original": ""
+  },
+  {
+   "word": "rebuttal",
+   "pronunciation": "/rɪˈbʌtəl/",
+   "meaning": "a formal expression of disagreement or counterargument",
+   "bengali": "খণ্ডন / প্রতিবাদের জবাব",
+   "synonyms": [
+    "refutation",
+    "response",
+    "denial"
+   ],
+   "antonyms": [
+    "confirmation",
+    "admission",
+    "concession"
+   ],
+   "example": "The lawyer prepared a strong rebuttal against the prosecution's claims.",
+   "original": "The rebuttal will also cite cuts in cash incentives on exports, labour law reforms"
+  },
+  {
+   "word": "deficit",
+   "pronunciation": "/ˈdefɪsɪt/",
+   "meaning": "the amount by which something, especially an amount of money, is too small",
+   "bengali": "ঘাটতি",
+   "synonyms": [
+    "shortfall",
+    "loss",
+    "inadequacy"
+   ],
+   "antonyms": [
+    "surplus",
+    "excess",
+    "profit"
+   ],
+   "example": "The government is trying to reduce the national budget deficit this year.",
+   "original": "Bangladesh had run an overall merchandise trade deficit consistently between 2021 and 2025."
+  },
+  {
+   "word": "exemption",
+   "pronunciation": "/ɪɡˈzempʃən/",
+   "meaning": "the action of freeing or state of being free from an obligation or liability",
+   "bengali": "রেহাই / অব্যাহতি",
+   "synonyms": [
+    "exception",
+    "immunity",
+    "release"
+   ],
+   "antonyms": [
+    "liability",
+    "requirement",
+    "obligation"
+   ],
+   "example": "Certain small businesses qualified for a tax exemption.",
+   "original": "It would be charged over and above the existing Most Favoured Nation (MFN) rates, with exemptions for certain items"
+  },
+  {
+   "word": "unanimously",
+   "pronunciation": "/juːˈnænɪməsli/",
+   "meaning": "without opposition; with the agreement of all people involved",
+   "bengali": "সর্বসম্মতিক্রমে",
+   "synonyms": [
+    "accordantly",
+    "collectively",
+    "consentiently"
+   ],
+   "antonyms": [
+    "dividedly",
+    "disagreed",
+    "contentiously"
+   ],
+   "example": "The board voted unanimously to approve the new building project.",
+   "original": ""
+  },
+  {
+   "word": "consolidating",
+   "pronunciation": "/kənˈsɒlɪdeɪtɪŋ/",
+   "meaning": "combining a number of things into a single more effective or coherent whole",
+   "bengali": "একত্রিত করা / সুসংহত করা",
+   "synonyms": [
+    "combining",
+    "merging",
+    "integrating"
+   ],
+   "antonyms": [
+    "separating",
+    "dividing",
+    "scattering"
+   ],
+   "example": "She spent the morning consolidating reports from different departments.",
+   "original": "will jointly prepare the position paper after consolidating stakeholders' feedback."
+  }
+ ]
+}
