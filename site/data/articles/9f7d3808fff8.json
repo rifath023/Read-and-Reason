@@ -1,0 +1,234 @@
+{
+ "id": "9f7d3808fff8",
+ "title": "Silicon River 2026: Engineering Bangladesh's innovation economy",
+ "url": "https://www.tbsnews.net/features/panorama/silicon-river-2026-engineering-bangladeshs-innovation-economy-1648606",
+ "source": "The Business Standard",
+ "author": "Muhammad Mustafa Hussain, M. A. Jabbar",
+ "published": "2027-01-01T02:30:00+06:00",
+ "category": "Technology",
+ "difficulty": "Advanced",
+ "summary": "The article discusses Bangladesh's strategic roadmap for building a domestic semiconductor industry and innovation ecosystem by 2026. It highlights concurrent development strategies, institutional frameworks, workforce training, and global partnerships aimed at making semiconductors a major economic growth engine.",
+ "words": 1993,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/01/08_panorama_semiconductor_copy.png",
+ "questions": [
+  {
+   "type": "vocabulary",
+   "question": "Which of the following best defines the word 'periphery' as used in the opening paragraph?",
+   "evidence": "What does it actually take to build a semiconductor industry in a country that has historically remained at the periphery of the global technology economy?",
+   "show_evidence": true,
+   "options": [
+    "An outer boundary or edge, distant from the central point",
+    "A rapidly growing and dominant market segment",
+    "A temporary state of financial bankruptcy",
+    "The central controlling authority or core leadership"
+   ],
+   "answer": 0,
+   "explanation": "Periphery means the outer limits or edge of an area. Synonyms include edge, fringe, margin. Antonyms include center, core. Example: They lived on the periphery of the city.",
+   "why_wrong": [
+    "",
+    "The text contrasts this position with being a central participant.",
+    "Periphery relates to spatial or systemic position, not financial status.",
+    "This refers to the core, which is the opposite of periphery."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does the strategy reject the traditional sequential approach to technological development?",
+   "evidence": "Bangladesh cannot afford to spend a decade developing its workforce, another decade establishing infrastructure and yet another decade developing international industrial relationships",
+   "show_evidence": true,
+   "options": [
+    "Because the government prefers focusing only on agricultural technology",
+    "Because international partners refuse to work with infrastructure projects",
+    "Because the country lacks any engineering graduates entirely",
+    "Because sequential development takes too long and the nation cannot afford that timeline"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that Bangladesh cannot afford to spend decades sequentially on workforce, infrastructure, and international relationships.",
+   "why_wrong": [
+    "The text discusses semiconductors and tech innovation, not agriculture.",
+    "The text highlights active engagement with numerous international technology companies.",
+    "The text states that Bangladesh produces thousands of engineering graduates annually.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the role of international tech companies like GlobalFoundries and SanDisk in this initiative?",
+   "evidence": "These engagements vary in maturity, encompassing education, research, equipment initiatives, recruitment opportunities and prospective industrial partnerships.",
+   "show_evidence": true,
+   "options": [
+    "They are setting up factories that replace all local startup initiatives.",
+    "They are taking over complete political control of Bangladesh's academic institutions.",
+    "They provide multifaceted support including research guidance, recruitment, and partnerships.",
+    "They are exclusively providing monetary donations without any technical collaboration."
+   ],
+   "answer": 2,
+   "explanation": "The article describes engagements varying from research portfolio recommendations to recruitment and prospective industrial partnerships, showing multifaceted collaboration.",
+   "why_wrong": [
+    "Local startups and microhubs are a core part of the simultaneous strategy.",
+    "There is no mention of taking over political control.",
+    "",
+    "They provide research, recruitment, and partnerships, not just cash donations."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What function do the four complementary strategies serve for the country's development?",
+   "evidence": "Instead, we are advancing these capabilities simultaneously, initially at manageable scales, and progressively integrating them.",
+   "show_evidence": true,
+   "options": [
+    "They eliminate the need for any collaboration with non-resident Bangladeshis.",
+    "They restrict technological innovation strictly to government-owned enterprises.",
+    "They ensure that all infrastructure is fully completed before any education begins.",
+    "They provide a way to advance multiple technological capabilities simultaneously at manageable scales."
+   ],
+   "answer": 3,
+   "explanation": "The strategies underpin advancing capabilities simultaneously at manageable scales and integrating them progressively.",
+   "why_wrong": [
+    "Non-resident Bangladeshis are listed as a principal stakeholder in the institutional architecture.",
+    "The framework involves industry, academia, and students alongside government.",
+    "The text emphasizes developing physical and digital infrastructure concurrently with other steps.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific investment and ownership structure is outlined for PRAGATI-2?",
+   "evidence": "Its proposed Tk45 lakh investment structure allocates 50% ownership to designers, 45% to investors and 5% to the Student Branch.",
+   "show_evidence": true,
+   "options": [
+    "Tk45 lakh investment structure allocating 50% to designers, 45% to investors, and 5% to the Student Branch",
+    "Tk25 crore allocation split equally among all university branches",
+    "Tk34.25 crore training budget reserved exclusively for foreign companies",
+    "Tk24.6 lakh fellowship allocation divided among 18 international fellows"
+   ],
+   "answer": 0,
+   "explanation": "The text specifies that PRAGATI-2 has a Tk45 lakh investment structure dividing ownership among designers, investors, and the Student Branch.",
+   "why_wrong": [
+    "",
+    "Tk25 crore is the allocation for the STAR Facility at BUET.",
+    "The SICIP programme budget is Tk34.25 crore for professional training.",
+    "Tk24.6 lakh is the fellowship allocation for CREST 2027 fellows."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Periphery",
+   "pronunciation": "/pəˈrɪfəri/",
+   "meaning": "The outer limits or edge of an area or object.",
+   "bengali": "প্রান্তদেশ বা পরিধি",
+   "synonyms": [
+    "edge",
+    "margin",
+    "border",
+    "fringe"
+   ],
+   "antonyms": [
+    "center",
+    "core",
+    "middle"
+   ],
+   "example": "The factory was built on the periphery of the industrial town.",
+   "original": "What does it actually take to build a semiconductor industry in a country that has historically remained at the periphery of the global technology economy?"
+  },
+  {
+   "word": "Ecosystem",
+   "pronunciation": "/ˈiːkəʊsɪstəm/",
+   "meaning": "A complex network or interconnected system.",
+   "bengali": "বাস্তুতন্ত্র বা পারস্পরিক সংযুক্ত ব্যবস্থা",
+   "synonyms": [
+    "network",
+    "framework",
+    "environment"
+   ],
+   "antonyms": [],
+   "example": "A thriving startup ecosystem encourages young entrepreneurs to build new products.",
+   "original": ""
+  },
+  {
+   "word": "Proprietary",
+   "pronunciation": "/prəˈpraɪətəri/",
+   "meaning": "Relating to an owner or ownership, or legally protected as intellectual property.",
+   "bengali": "স্বত্বাধিকারী বা স্বত্বযুক্ত",
+   "synonyms": [
+    "patented",
+    "exclusive",
+    "private"
+   ],
+   "antonyms": [
+    "public",
+    "generic",
+    "unprotected"
+   ],
+   "example": "The company developed proprietary software that gave them a competitive advantage.",
+   "original": "The third is creating proprietary technologies, products, services and globally recognised Bangladeshi brands."
+  },
+  {
+   "word": "Circulation",
+   "pronunciation": "/ˌsɜːkjʊˈleɪʃən/",
+   "meaning": "The continuous movement or exchange of something through a system.",
+   "bengali": "সঞ্চালন বা আবর্তন",
+   "synonyms": [
+    "flow",
+    "movement",
+    "transfer"
+   ],
+   "antonyms": [
+    "stagnation",
+    "blockage"
+   ],
+   "example": "Talent circulation ensures that knowledge and expertise are shared globally.",
+   "original": ""
+  },
+  {
+   "word": "Architecture",
+   "pronunciation": "/ˈɑːkɪtektʃə/",
+   "meaning": "The conceptual structure and logical organization of a system or framework.",
+   "bengali": "কাঠামো বা নকশা",
+   "synonyms": [
+    "structure",
+    "design",
+    "framework"
+   ],
+   "antonyms": [
+    "disorder",
+    "chaos"
+   ],
+   "example": "The new institutional architecture improved coordination among government departments.",
+   "original": "Silicon River has progressively evolved from a strategic initiative into an architecture for national technological development."
+  },
+  {
+   "word": "Tangible",
+   "pronunciation": "/ˈtændʒɪbəl/",
+   "meaning": "Clear, definite, and real; capable of being touched or perceptibly observed.",
+   "bengali": "মূর্ত বা বাস্তব",
+   "synonyms": [
+    "concrete",
+    "palpable",
+    "real",
+    "actual"
+   ],
+   "antonyms": [
+    "intangible",
+    "abstract",
+    "vague"
+   ],
+   "example": "The research project produced tangible results within the first six months.",
+   "original": "The first batch of SICIP trainees has already successfully completed its training, marking a tangible milestone in Bangladesh's semiconductor workforce development."
+  },
+  {
+   "word": "Commercialisation",
+   "pronunciation": "/kəˌmɜːʃəlaɪˈzeɪʃən/",
+   "meaning": "The process of managing or introducing something to the market for profit.",
+   "bengali": "বাণিজ্যিকীকরণ",
+   "synonyms": [
+    "monetization",
+    "market exploitation"
+   ],
+   "antonyms": [],
+   "example": "University research labs often partner with corporations to speed up commercialisation.",
+   "original": "PRAGATI-2 is being pursued with commercialisation in mind."
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "6dc13cb4356d",
+ "title": "President, PM call for harmony, unity in New Year messages",
+ "url": "https://thefinancialexpress.com.bd/national/president-pm-call-for-harmony-unity-in-new-year-messages",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T18:17:37+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The country's top leaders issued separate New Year messages emphasizing national unity, political stability, and economic progress. They encouraged citizens to overcome past divisions and work together for a democratic and prosperous future.",
+ "words": 280,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187923/img-9810.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed by both leaders in their New Year statements?",
+   "evidence": "both leaders stressed national unity, the rule of law and public welfare, while setting out hopes for political stability and economic progress",
+   "show_evidence": true,
+   "options": [
+    "The need for national unity, the rule of law, and economic progress",
+    "The celebration of festivals with extreme caution and high spending",
+    "The immediate closure of major state institutions and businesses",
+    "The complete elimination of all political parties from the country"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that both leaders stressed national unity, the rule of law, and public welfare while hoping for stability and progress.",
+   "why_wrong": [
+    "",
+    "The text mentions celebrating responsibly, but high spending and caution are not the main focus of both messages.",
+    "They called for stronger state institutions, not their closure.",
+    "The leaders talked about differing views and democracy, not eliminating political parties."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What kind of environment did the President suggest citizens should create instead of conflict?",
+   "evidence": "Warning against hatred and conflict, he called for an atmosphere of mutual trust, harmony and tolerance.",
+   "show_evidence": true,
+   "options": [
+    "An environment of strict isolation and closed borders",
+    "An environment of mutual trust, harmony, and tolerance",
+    "An environment of absolute silence and social inactivity",
+    "An environment of suspicion, division, and constant rivalry"
+   ],
+   "answer": 1,
+   "explanation": "The President explicitly called for an atmosphere of mutual trust, harmony, and tolerance as a counter to hatred and conflict.",
+   "why_wrong": [
+    "Isolation and closed borders are unrelated to the text's focus on internal harmony.",
+    "",
+    "Social inactivity is not mentioned or implied by the call for harmony.",
+    "Suspicion and division are the opposite of what the President requested."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'harmony' most closely mean in the context of the leaders' messages?",
+   "evidence": "He called for an atmosphere of mutual trust, harmony and tolerance.",
+   "show_evidence": false,
+   "options": [
+    "Strict adherence to financial regulations",
+    "Peaceful agreement and cooperative existence",
+    "Competitive rivalry between different groups",
+    "Loud musical performances during festivals"
+   ],
+   "answer": 1,
+   "explanation": "Harmony means living or working together peacefully without fighting. Synonyms: accord, peace, unity. Example: The community lived in harmony despite their diverse backgrounds.",
+   "why_wrong": [
+    "Financial regulations are unrelated to this social term.",
+    "",
+    "Rivalry causes conflict, which contradicts the idea of harmony.",
+    "It refers to social relations, not musical performances."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the Premier's appeal, what should replace hostility among citizens?",
+   "evidence": "Urging people to welcome differing views and replace hostility with dialogue and empathy",
+   "show_evidence": true,
+   "options": [
+    "Silence and complete indifference to national issues",
+    "Aggressive debates and legal punishments for critics",
+    "Financial incentives for political supporters only",
+    "Dialogue and empathy among people with differing views"
+   ],
+   "answer": 3,
+   "explanation": "The Premier urged people to replace hostility with dialogue and empathy while welcoming differing views.",
+   "why_wrong": [
+    "Silence and indifference do not match the call for active dialogue.",
+    "Aggressive debates promote hostility rather than replacing it.",
+    "Financial incentives for supporters are not mentioned in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which specific economic factors did the President call for to support stability?",
+   "evidence": "He called for economic stability, control of inflation, higher investment and production, improved security and job creation.",
+   "show_evidence": true,
+   "options": [
+    "Higher taxes, reduced production, and foreign debt",
+    "Lower wages, fewer investments, and market closures",
+    "Privatization of all schools and hospitals nationwide",
+    "Control of inflation, higher investment, and job creation"
+   ],
+   "answer": 3,
+   "explanation": "The text lists control of inflation, higher investment, and job creation as part of the President's economic goals.",
+   "why_wrong": [
+    "Higher taxes and reduced production contradict the stated goals.",
+    "Lower wages and fewer investments run counter to progress and stability.",
+    "Privatization of schools and hospitals is not mentioned in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What core elements did the Premier state should be at the center of a democratic state?",
+   "evidence": "with democracy, justice and human rights at its core",
+   "show_evidence": true,
+   "options": [
+    "Military power, secrecy, and strict censorship",
+    "Wealth accumulation, luxury, and rapid urbanization",
+    "Foreign alliances, trade tariffs, and border security",
+    "Democracy, justice, and human rights"
+   ],
+   "answer": 3,
+   "explanation": "The Premier explicitly stated the goal was a welfare-oriented democratic state with democracy, justice, and human rights at its core.",
+   "why_wrong": [
+    "Military power and censorship are not mentioned as core democratic elements.",
+    "Wealth accumulation and urbanization are not part of this core list.",
+    "Foreign alliances and trade tariffs are outside the scope of the stated core values.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "harmony",
+   "pronunciation": "/ˈhɑːməni/",
+   "meaning": "a situation in which there is peace and agreement",
+   "bengali": "সম্প্রীতি",
+   "synonyms": [
+    "accord",
+    "peace",
+    "unity"
+   ],
+   "antonyms": [
+    "conflict",
+    "discord"
+   ],
+   "example": "Different communities can live in harmony if they respect each other's traditions.",
+   "original": "He called for an atmosphere of mutual trust, harmony and tolerance."
+  },
+  {
+   "word": "prosperity",
+   "pronunciation": "/prɒˈspɛrɪti/",
+   "meaning": "the state of being successful and having a lot of money",
+   "bengali": "সমৃদ্ধি",
+   "synonyms": [
+    "affluence",
+    "wealth",
+    "success"
+   ],
+   "antonyms": [
+    "poverty",
+    "destitution"
+   ],
+   "example": "Education is often the key to long-term economic prosperity for a nation.",
+   "original": "Both leaders expressed hope that 2027 would bring happiness, good health, peace and prosperity"
+  },
+  {
+   "word": "inflation",
+   "pronunciation": "/ɪnˈfleɪʃən/",
+   "meaning": "a general increase in prices and fall in the purchasing value of money",
+   "bengali": "মূল্যস্ফীতি",
+   "synonyms": [
+    "price hike",
+    "cost escalation"
+   ],
+   "antonyms": [
+    "deflation"
+   ],
+   "example": "The government is trying to control inflation to help middle-class families.",
+   "original": "He called for economic stability, control of inflation, higher investment and production"
+  },
+  {
+   "word": "cohesion",
+   "pronunciation": "/kəʊˈhiːʒən/",
+   "meaning": "the act or state of sticking together tightly, especially in a society",
+   "bengali": "সংহতি",
+   "synonyms": [
+    "unity",
+    "bond",
+    "solidarity"
+   ],
+   "antonyms": [
+    "fragmentation",
+    "disunity"
+   ],
+   "example": "Community centers help build social cohesion among neighbors.",
+   "original": "with questions of democratic institutions, social cohesion and economic stability still demanding attention."
+  },
+  {
+   "word": "empathy",
+   "pronunciation": "/ˈɛmpəθi/",
+   "meaning": "the ability to understand and share the feelings of another",
+   "bengali": "সহানুভূতি",
+   "synonyms": [
+    "compassion",
+    "understanding",
+    "sympathy"
+   ],
+   "antonyms": [
+    "apathy",
+    "indifference"
+   ],
+   "example": "Good leaders show empathy towards the struggles of ordinary citizens.",
+   "original": "Urging people to welcome differing views and replace hostility with dialogue and empathy"
+  },
+  {
+   "word": "transparent",
+   "pronunciation": "/trænzˈpærənt/",
+   "meaning": "open to public scrutiny; easy to see through or understand",
+   "bengali": "স্বচ্ছ",
+   "synonyms": [
+    "open",
+    "clear",
+    "frank"
+   ],
+   "antonyms": [
+    "opaque",
+    "secretive"
+   ],
+   "example": "Citizens demand a transparent system where all government expenses are published.",
+   "original": "He called for stronger state institutions, good governance and a transparent, accountable system"
+  },
+  {
+   "word": "resolve",
+   "pronunciation": "/rɪˈzɒlv/",
+   "meaning": "firm determination to do something",
+   "bengali": "দৃঢ়সংকল্প",
+   "synonyms": [
+    "determination",
+    "resolution",
+    "firmness"
+   ],
+   "antonyms": [
+    "hesitation",
+    "weakness"
+   ],
+   "example": "The team showed great resolve in overcoming unexpected challenges.",
+   "original": "Past bitterness and divisions must be left behind as we unite with renewed resolve"
+  }
+ ]
+}
