@@ -1,0 +1,257 @@
+{
+ "id": "36bcdc672f00",
+ "title": "Women’s League begins with old questions and familiar concerns",
+ "url": "https://www.thedailystar.net/sports/football/news/womens-league-begins-old-questions-and-familiar-concerns-4374281",
+ "source": "The Daily Star",
+ "author": "Sports Reporter",
+ "published": "2026-12-31T11:20:00+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "The new season of the Women's Football League starts with familiar organizational problems, including team withdrawals and lack of sponsorship. However, strong squads assembled by a couple of newcomers point to a competitive title race between a few dominant teams.",
+ "words": 567,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Arks%20Academy.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did Farashganj Sporting Club decide to withdraw from the league?",
+   "evidence": "Farashganj’s withdrawal, meanwhile, followed repeated changes to the players’ pool system, which several clubs alleged were intended to benefit a particular team.",
+   "show_evidence": true,
+   "options": [
+    "Changes to the players' pool prevented them from recruiting desired players.",
+    "The Bangladesh Football Federation banned them from playing.",
+    "They won the championship last season and wanted a break.",
+    "They ran out of financial support from their main title sponsor."
+   ],
+   "answer": 0,
+   "explanation": "The text explains that Farashganj failed to recruit their preferred players because of repeated pool changes, leading them to withdraw to protect their reputation.",
+   "why_wrong": [
+    "",
+    "The federation did not ban them; they pulled out themselves.",
+    "Rajshahi Stars were the defending champions, not Farashganj.",
+    "The article says the tournament lacks a title sponsor, but doesn't attribute Farashganj's pull-out to this."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'revolve' mean in the context of the sentence 'the title race is likely to revolve around two clubs'?",
+   "evidence": "On the field, the title race is likely to revolve around two clubs, with newcomers Arks Academy and Chandpur Sporting Club assembling strong squads.",
+   "show_evidence": true,
+   "options": [
+    "To be mainly centered or focused on specific entities",
+    "To cancel matches due to bad weather conditions",
+    "To spin physically around a central point like a wheel",
+    "To rotate players between different teams frequently"
+   ],
+   "answer": 0,
+   "explanation": "In this context, 'revolve' means to focus or center around. Synonyms include center, focus, and pivot. Example sentence: The entire discussion will revolve around the new budget proposal.",
+   "why_wrong": [
+    "",
+    "It has nothing to do with canceling matches.",
+    "This is the literal physical meaning, not the contextual one.",
+    "Players are not being rotated between teams in this definition."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the competitiveness of the league based on the text?",
+   "evidence": "the gulf between them and the rest could once again produce the one-sided scorelines that have undermined the league’s competitiveness.",
+   "show_evidence": true,
+   "options": [
+    "All participating teams have identical squads filled with national players.",
+    "Only a couple of teams are strong, creating a large skill gap with others.",
+    "The standard of play has improved drastically compared to last year.",
+    "Every team has an equal chance of winning the championship."
+   ],
+   "answer": 1,
+   "explanation": "The text notes a 'gulf' or large gap between the strong newcomers and the rest, which leads to one-sided scorelines.",
+   "why_wrong": [
+    "Teams have vastly different roster strengths, not identical squads.",
+    "",
+    "The article suggests standards and competitiveness remain undermined by old concerns.",
+    "The text mentions a gulf between the top teams and the rest, so not every team has an equal chance."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many teams are participating in the current edition of the league after the recent withdrawal?",
+   "evidence": "The pull-out has reduced the competition to 10 teams, forcing the Bangladesh Football Federation (BFF) to revise the fixture from 55 to 45 matches",
+   "show_evidence": true,
+   "options": [
+    "Fifteen teams",
+    "Ten teams",
+    "Eight teams",
+    "Twelve teams"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that the withdrawal reduced the competition to 10 teams.",
+   "why_wrong": [
+    "Fifteen is not supported by the text.",
+    "",
+    "Eight is the edition number, not the team count.",
+    "Twelve is not mentioned as the team count."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the coordinator, why did Farashganj refuse to participate?",
+   "evidence": "So the team management decided not to participate in the league because we don’t want to ruin our reputation by forming a poor team",
+   "show_evidence": true,
+   "options": [
+    "They were afraid of losing their sponsorship money.",
+    "They disagreed with the tournament's start date.",
+    "They felt the travel distance to the stadium was too far.",
+    "They wanted to avoid damaging their reputation with a weak squad."
+   ],
+   "answer": 3,
+   "explanation": "The coordinator explicitly stated they chose not to participate because they did not want to ruin their reputation by fielding a poor team.",
+   "why_wrong": [
+    "Sponsorship loss is not the reason given by the coordinator.",
+    "The start date is not cited as their reason for refusal.",
+    "Travel distance is never mentioned in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which of the following teams is mentioned as the defending champion that did not enrol for this edition?",
+   "evidence": "while defending champions Rajshahi Stars did not even enrol for the eighth edition.",
+   "show_evidence": true,
+   "options": [
+    "Arks Academy",
+    "Farashganj Sporting Club",
+    "Rajshahi Stars",
+    "Chandpur Sporting Club"
+   ],
+   "answer": 2,
+   "explanation": "The text identifies Rajshahi Stars as the defending champions who did not enrol.",
+   "why_wrong": [
+    "Arks Academy is a newcomer.",
+    "Farashganj was last season's runners-up, not champions.",
+    "",
+    "Chandpur Sporting Club is also a newcomer."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "dog",
+   "pronunciation": "/dɔːɡ/",
+   "meaning": "To trouble or pursue constantly; to plague",
+   "bengali": "পিছু ধাওয়া করা বা কষ্ট দেওয়া",
+   "synonyms": [
+    "plague",
+    "trouble",
+    "burden",
+    "beset"
+   ],
+   "antonyms": [
+    "help",
+    "aid",
+    "benefit",
+    "comfort"
+   ],
+   "example": "Persistent injuries continued to dog his professional career.",
+   "original": "old questions and familiar concerns continue to dog the competition"
+  },
+  {
+   "word": "withdrawal",
+   "pronunciation": "/wɪðˈdrɔːəl/",
+   "meaning": "The act of removing oneself from an organization, competition, or position",
+   "bengali": "প্রত্যাহার",
+   "synonyms": [
+    "pull-out",
+    "retreat",
+    "departure",
+    "exit"
+   ],
+   "antonyms": [
+    "entry",
+    "joining",
+    "participation",
+    "arrival"
+   ],
+   "example": "The sudden withdrawal of the main investor caused financial panic.",
+   "original": "Farashganj’s withdrawal, meanwhile, followed repeated changes"
+  },
+  {
+   "word": "forfeit",
+   "pronunciation": "/ˈfɔːfɪt/",
+   "meaning": "The loss of a right or game as a penalty for wrongdoing or failure",
+   "bengali": "বাজেয়াপ্তকরণ বা ম্যাচ হেরে যাওয়া ঘোষণা",
+   "synonyms": [
+    "giveup",
+    "surrender",
+    "loss",
+    "yielding"
+   ],
+   "antonyms": [
+    "claim",
+    "keep",
+    "retain",
+    "win"
+   ],
+   "example": "Arriving late to the match resulted in an automatic forfeit.",
+   "original": "with Farashganj’s scheduled games to be treated as forfeits."
+  },
+  {
+   "word": "revolve",
+   "pronunciation": "/rɪˈvɒlv/",
+   "meaning": "To center around or focus primarily on a particular subject or entity",
+   "bengali": "কেন্দ্রীভূত হওয়া",
+   "synonyms": [
+    "center",
+    "focus",
+    "pivot",
+    "hinge"
+   ],
+   "antonyms": [
+    "deviate",
+    "stray",
+    "wander",
+    "disconnect"
+   ],
+   "example": "Most of her daily activities revolve around studying for exams.",
+   "original": "the title race is likely to revolve around two clubs"
+  },
+  {
+   "word": "gulf",
+   "pronunciation": "/ɡʌlf/",
+   "meaning": "A deep wide gap or significant difference between people or groups",
+   "bengali": "বিশাল ব্যবধান",
+   "synonyms": [
+    "gap",
+    "chasm",
+    "abyss",
+    "separation"
+   ],
+   "antonyms": [
+    "bridge",
+    "closure",
+    "connection",
+    "union"
+   ],
+   "example": "There remains a huge gulf in experience between the two candidates.",
+   "original": "the gulf between them and the rest could once again produce"
+  },
+  {
+   "word": "undermine",
+   "pronunciation": "/ˌʌndəˈmaɪn/",
+   "meaning": "To damage or weaken someone or something gradually",
+   "bengali": "দুর্বল করা বা ক্ষতি করা",
+   "synonyms": [
+    "weaken",
+    "sabotage",
+    "impair",
+    "damage"
+   ],
+   "antonyms": [
+    "strengthen",
+    "support",
+    "boost",
+    "enhance"
+   ],
+   "example": "Constant criticism can seriously undermine a child's confidence.",
+   "original": "that have undermined the league’s competitiveness."
+  }
+ ]
+}

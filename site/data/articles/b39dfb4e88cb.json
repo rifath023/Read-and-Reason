@@ -1,0 +1,270 @@
+{
+ "id": "b39dfb4e88cb",
+ "title": "Jamais Vu: When your own face starts looking like a stranger’s",
+ "url": "https://www.thedailystar.net/rising-stars/news/jamais-vu-when-your-own-face-starts-looking-strangers-4373521",
+ "source": "The Daily Star",
+ "author": "Sumat Saqlayen",
+ "published": "2026-12-31T11:02:05+06:00",
+ "category": "Other",
+ "difficulty": "Intermediate",
+ "summary": "The article explores the psychological phenomenon known as jamais vu, where familiar things temporarily feel completely foreign, and how this relates to looking at our own faces. It discusses how mirrors, photographs, and social media can distort our self-perception and encourage constant evaluation. Ultimately, it suggests that recognition and true familiarity are different, and stepping away from digital self-scrutiny can help us just exist.",
+ "words": 814,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/jamais%20vu.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of the article regarding self-perception?",
+   "evidence": "Jamais vu reminds us that recognition is not simply a matter of retrieving information from memory. Something can be known without feeling familiar",
+   "show_evidence": true,
+   "options": [
+    "Mirrors and phone cameras always show us an accurate representation of what others see.",
+    "People should stop taking photographs of themselves entirely to improve mental health.",
+    "Constant scrutiny can make even our own familiar faces temporarily feel strange and foreign.",
+    "Our brains process the faces of strangers in the exact same way they process our own faces."
+   ],
+   "answer": 2,
+   "explanation": "The text explains how intense scrutiny or looking at reflections can trigger jamais vu, making our very familiar faces feel momentarily strange and disconnected.",
+   "why_wrong": [
+    "The text points out that mirrors reverse features and phone cameras can distort proportions, so they do not show an exact, objective view.",
+    "The author suggests looking away occasionally, but does not claim people should completely stop taking photos.",
+    "",
+    "The article explicitly states that our brains process and recognise our own faces differently from other familiar people."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, what does the French term 'jamais vu' mean?",
+   "evidence": "Its lesser-known antonym, jamais vu , is French for “never seen”. It defines that feeling of something perfectly familiar seeming foreign.",
+   "show_evidence": true,
+   "options": [
+    "The exact scientific process of processing a friend's face over your own.",
+    "The eerie sensation that an unfamiliar moment has somehow happened before.",
+    "The permanent loss of memory regarding a word you have written many times.",
+    "The feeling of something perfectly familiar suddenly seeming foreign and strange."
+   ],
+   "answer": 3,
+   "explanation": "The article defines jamais vu as meaning 'never seen' and describing the sensation where a completely familiar thing suddenly feels foreign.",
+   "why_wrong": [
+    "That refers to facial processing studies, not the translation or definition of the term jamais vu.",
+    "That definition describes déjà vu, not jamais vu.",
+    "The article states that participants had not forgotten the meanings of words during the study.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why does the author mention that we cannot observe our own faces directly?",
+   "evidence": "Unlike the faces of other people, we cannot observe ourselves directly. We experience our appearance through reflections and representations.",
+   "show_evidence": true,
+   "options": [
+    "To explain why psychologists find it impossible to study self-face perception in laboratories.",
+    "To prove that human beings are physically incapable of ever recognizing their own reflections.",
+    "To argue that human eyes are biologically flawed compared to modern camera lenses.",
+    "To show that our perception of our own appearance is always mediated by mirrors, screens, or photos."
+   ],
+   "answer": 3,
+   "explanation": "The author highlights this to explain that because we rely on mirrors, photos, and screens, our view of ourselves is always altered or indirect.",
+   "why_wrong": [
+    "Psychologists do study self-face perception, as mentioned in the eye-tracking studies cited in the text.",
+    "We do recognize our reflections, but they can occasionally trigger feelings of jamais vu or feel distorted.",
+    "The text discusses camera distortion, but not the biological flaws of human eyes.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "In the context of the article, what does the word 'scrutinise' most closely mean?",
+   "evidence": "Both experiences invite us to consider how familiarity can become distorted when we scrutinise something too intensely.",
+   "show_evidence": true,
+   "options": [
+    "To examine or inspect something very closely and thoroughly with great care.",
+    "To glance at something casually without paying attention to any specific details.",
+    "To permanently forget or erase a memory from your conscious mind.",
+    "To alter or edit digital images using filters on social media platforms."
+   ],
+   "answer": 0,
+   "explanation": "Scrutinise means to examine something very closely. Synonyms include inspect, study, and analyze. Antonyms include glance, ignore, and overlook. Example: She paused to scrutinize the painting for any hidden brushstrokes.",
+   "why_wrong": [
+    "",
+    "That is the opposite of scrutinising, which involves close inspection.",
+    "Scrutinising relates to looking closely, not forgetting.",
+    "While social media involves reviewing images, scrutinise specifically means to inspect closely, not just to apply digital filters."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the study published in Memory, around what fraction of participants experienced strange sensations during the trials?",
+   "evidence": "Around two-thirds experienced strange sensations in roughly one-third of the trials, typically after approximately 30 repetitions or one minute.",
+   "show_evidence": true,
+   "options": [
+    "Around two-thirds of the participants",
+    "All of the participants without exception",
+    "Roughly one-third of the participants",
+    "A small minority of about ten percent"
+   ],
+   "answer": 0,
+   "explanation": "The text clearly states that around two-thirds of the participants experienced strange sensations.",
+   "why_wrong": [
+    "",
+    "The text says around two-thirds, not all participants.",
+    "One-third refers to the trials in which they felt strange sensations, not the fraction of participants.",
+    "Ten percent is a random figure not supported by the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Based on Lee's eye-tracking study, where did participants show a preference for fixing their gaze when looking at their own faces?",
+   "evidence": "An eye-tracking study by Lee, for instance, found that participants fixated more and longer on their own faces, with a preference for the mouth region.",
+   "show_evidence": true,
+   "options": [
+    "On the forehead and hair",
+    "On the nose region",
+    "On the mouth region",
+    "On the eyes and eyebrows"
+   ],
+   "answer": 2,
+   "explanation": "The study by Lee found that participants had a preference for looking at the mouth region when viewing their own faces.",
+   "why_wrong": [
+    "The forehead and hair are not mentioned as the primary focus area.",
+    "The text notes that when seeing a friend or an unfamiliar face, participants focused on the nose region instead.",
+    "",
+    "The eyes and eyebrows are mentioned earlier as features people notice, but Lee's study specifically found a preference for the mouth region."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "uncanny",
+   "pronunciation": "/ʌnˈkæni/",
+   "meaning": "strange or mysterious, especially in an unsettling way",
+   "bengali": "অদ্ভুত / রহস্যময়",
+   "synonyms": [
+    "eerie",
+    "unnatural",
+    "creepy",
+    "bizarre"
+   ],
+   "antonyms": [
+    "ordinary",
+    "familiar",
+    "natural",
+    "normal"
+   ],
+   "example": "There was an uncanny silence in the empty house before the lights flickered.",
+   "original": "There is something uncanny about looking at your face and suddenly feeling as though you have never seen it before."
+  },
+  {
+   "word": "fleeting",
+   "pronunciation": "/ˈfliːtɪŋ/",
+   "meaning": "lasting for a very short time",
+   "bengali": "ক্ষণস্থায়ী",
+   "synonyms": [
+    "brief",
+    "short-lived",
+    "transient",
+    "passing"
+   ],
+   "antonyms": [
+    "enduring",
+    "permanent",
+    "lasting",
+    "eternal"
+   ],
+   "example": "She caught a fleeting glimpse of the bird before it flew into the dense trees.",
+   "original": ""
+  },
+  {
+   "word": "inhabit",
+   "pronunciation": "/ɪnˈhæbɪt/",
+   "meaning": "to live in or occupy a space or body",
+   "bengali": "বাস করা / ধারণ করা",
+   "synonyms": [
+    "occupy",
+    "reside in",
+    "dwell in",
+    "populous"
+   ],
+   "antonyms": [
+    "abandon",
+    "vacate",
+    "leave",
+    "desert"
+   ],
+   "example": "Various unique species of wildlife inhabit the deep rainforest.",
+   "original": "How can you inhabit a body your entire life, and not quite recognise it?"
+  },
+  {
+   "word": "antonym",
+   "pronunciation": "/ˈæntənɪm/",
+   "meaning": "a word opposite in meaning to another",
+   "bengali": "বিপরীতার্থক শব্দ",
+   "synonyms": [
+    "opposite",
+    "counterterm"
+   ],
+   "antonyms": [
+    "synonym"
+   ],
+   "example": "The word 'cold' is a common antonym for the word 'hot'.",
+   "original": "Its lesser-known antonym, jamais vu , is French for “never seen”."
+  },
+  {
+   "word": "peculiar",
+   "pronunciation": "/pɪˈkjuːliər/",
+   "meaning": "strange or odd; unusual",
+   "bengali": "অস্বাভাবিক / অদ্ভুত",
+   "synonyms": [
+    "strange",
+    "odd",
+    "unusual",
+    "curious"
+   ],
+   "antonyms": [
+    "ordinary",
+    "normal",
+    "conventional",
+    "usual"
+   ],
+   "example": "He noticed a peculiar smell coming from the chemistry laboratory.",
+   "original": "In a study published in Memory , researchers asked participants to repeatedly write words until they began to feel peculiar."
+  },
+  {
+   "word": "distort",
+   "pronunciation": "/dɪˈstɔːrt/",
+   "meaning": "to pull or twist out of shape; to misrepresent",
+   "bengali": "বিকৃত করা",
+   "synonyms": [
+    "warp",
+    "deform",
+    "twist",
+    "skew"
+   ],
+   "antonyms": [
+    "straighten",
+    "accurately represent",
+    "preserve"
+   ],
+   "example": "Funhouse mirrors can easily distort your reflection to make you look taller or wider.",
+   "original": ""
+  },
+  {
+   "word": "preoccupied",
+   "pronunciation": "/priːˈɒkjʊpaɪd/",
+   "meaning": "engrossed in thought to the exclusion of other things",
+   "bengali": "মগ্ন / চিন্তিত",
+   "synonyms": [
+    "absorbed",
+    "immersed",
+    "consumed",
+    "distracted"
+   ],
+   "antonyms": [
+    "inattentive",
+    "unconcerned",
+    "mindful of surroundings"
+   ],
+   "example": "She was so preoccupied with her upcoming exams that she forgot to eat dinner.",
+   "original": ""
+  }
+ ]
+}
