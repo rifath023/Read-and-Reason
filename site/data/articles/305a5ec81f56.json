@@ -1,0 +1,235 @@
+{
+ "id": "305a5ec81f56",
+ "title": "Alauddin Arif, Sirajul Islam elected CRAB president, general secretary",
+ "url": "https://www.thedailystar.net/news/news/alauddin-arif-sirajul-islam-elected-crab-president-general-secretary-4374726",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-31T22:13:14+06:00",
+ "category": "National Affairs",
+ "difficulty": "Beginner",
+ "summary": "The Crime Reporters Association of Bangladesh recently held its annual leadership election at the Dhaka Reporters Unity. Members cast their votes to select new office bearers, including a president and general secretary, who will serve a one-year term.",
+ "words": 337,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/CRAB_PresidentSecy.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main topic of this news article?",
+   "evidence": "Alauddin Arif of Daily Amar Desh and Sirajul Islam of Daily Jugantor have been elected president and general secretary",
+   "show_evidence": true,
+   "options": [
+    "The resignation of several senior journalists in Dhaka",
+    "The annual general meeting of Dhaka Reporters Unity",
+    "The election results of the Crime Reporters Association of Bangladesh",
+    "A seminar on crime reporting held in Segunbagicha"
+   ],
+   "answer": 2,
+   "explanation": "The article primarily discusses who won the various posts in the recent CRAB election.",
+   "why_wrong": [
+    "The text reports elections and victories, not resignations.",
+    "The voting took place at DRU, but the election itself was for CRAB.",
+    "",
+    "There is no mention of a seminar in the article."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How long is the term of office for the newly elected CRAB committee?",
+   "evidence": "elected president and general secretary, respectively, of the Crime Reporters Association of Bangladesh (CRAB) for a one-year term.",
+   "show_evidence": true,
+   "options": [
+    "A three-year term",
+    "A two-year term",
+    "A six-month term",
+    "A one-year term"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that the elected leaders will serve for a one-year term.",
+   "why_wrong": [
+    "Three years is not supported by the article.",
+    "Two years is incorrect based on the text.",
+    "Six months is not mentioned in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Where did the voting for the CRAB election take place?",
+   "evidence": "The results were announced on Thursday night following voting at the Shafiqul Kabir Auditorium of Dhaka Reporters Unity (DRU)",
+   "show_evidence": true,
+   "options": [
+    "At a hotel in Segunbagicha",
+    "At the Amar Desh office",
+    "At the National Press Club",
+    "At the Shafiqul Kabir Auditorium of DRU"
+   ],
+   "answer": 3,
+   "explanation": "The article specifies that voting occurred at the Shafiqul Kabir Auditorium of Dhaka Reporters Unity.",
+   "why_wrong": [
+    "A hotel is not mentioned as the voting venue.",
+    "Amar Desh is just the workplace of the elected president.",
+    "The National Press Club is not mentioned in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Ismail Hossain Imu, Dipu Sikder, Khandaker Hanif Raja, and Sheikh Kalimullah Nayan?",
+   "evidence": "All four were elected unopposed.",
+   "show_evidence": true,
+   "options": [
+    "They decided to withdraw their candidacies before the voting started.",
+    "They received the lowest number of votes among all candidates.",
+    "They faced no rival candidates for their respective positions.",
+    "They were appointed by the election commission instead of members."
+   ],
+   "answer": 2,
+   "explanation": "Being elected unopposed means there were no other candidates running against them, so an election vote was not needed for their posts.",
+   "why_wrong": [
+    "They won their positions without opposition, not withdrew.",
+    "They were not voted on because they had no opponents.",
+    "",
+    "They were elected by default due to no opposition, not appointed directly by the commission."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'secured' mean in the context of this election report?",
+   "evidence": "Sarwar Alam of Desh Rupantor secured 51 votes",
+   "show_evidence": true,
+   "options": [
+    "Hidden from view",
+    "Lost or misplaced",
+    "Protected from danger",
+    "Gained or achieved"
+   ],
+   "answer": 3,
+   "explanation": "In this context, secured means successfully obtained or achieved a certain number of votes. Synonyms: obtained, gained, acquired. Example: She secured first place in the competition.",
+   "why_wrong": [
+    "Hiding votes makes no sense in an election.",
+    "Losing is the opposite of achieving a total.",
+    "Protection from physical danger does not fit the context of counting votes.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total registered voters cast their ballots in the election?",
+   "evidence": "Of the 302 registered voters, 283 cast their ballots.",
+   "show_evidence": true,
+   "options": [
+    "283 voters",
+    "119 voters",
+    "302 voters",
+    "157 voters"
+   ],
+   "answer": 0,
+   "explanation": "The text states that 283 out of 302 registered voters cast their ballots.",
+   "why_wrong": [
+    "",
+    "119 is the vote count for the winning presidential candidate.",
+    "302 is the total number of registered voters, not the number who cast ballots.",
+    "157 is the vote count for the vice-president."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Why does the author mention the media organizations (such as Daily Amar Desh and Daily Jugantor) alongside the candidates' names?",
+   "evidence": "Alauddin Arif of Daily Amar Desh and Sirajul Islam of Daily Jugantor have been elected",
+   "show_evidence": true,
+   "options": [
+    "To indicate which newspapers supported the election financially",
+    "To advertise the newspapers that have the highest circulation",
+    "To show which newspapers sponsored the election event",
+    "To identify the professional affiliation or workplace of each candidate"
+   ],
+   "answer": 3,
+   "explanation": "Journalists are usually identified by their employing news organization to provide professional context to readers.",
+   "why_wrong": [
+    "Financial support is not mentioned.",
+    "Circulation size is not discussed in the article.",
+    "The newspapers did not sponsor the election based on the text.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ballot",
+   "pronunciation": "/ˈbælət/",
+   "meaning": "a process of voting, in writing or typically in secret",
+   "bengali": "ভোট",
+   "synonyms": [
+    "vote",
+    "poll",
+    "suffrage"
+   ],
+   "antonyms": [],
+   "example": "Every eligible citizen should cast a ballot in the national election.",
+   "original": "Of the 302 registered voters, 283 cast their ballots."
+  },
+  {
+   "word": "defeat",
+   "pronunciation": "/dɪˈfiːt/",
+   "meaning": "win a victory over someone in a contest or battle",
+   "bengali": "পরাজিত করা",
+   "synonyms": [
+    "beat",
+    "conquer",
+    "overcome"
+   ],
+   "antonyms": [
+    "lose to",
+    "surrender"
+   ],
+   "example": "Our local team hopes to defeat the champions in the final match.",
+   "original": "defeating Zia Khan of Bangla Vision, who received 91."
+  },
+  {
+   "word": "unopposed",
+   "pronunciation": "/ˌʌnəˈpəʊzd/",
+   "meaning": "not competing against any other person",
+   "bengali": "প্রতিদ্বন্দ্বীহীন",
+   "synonyms": [
+    "uncontested",
+    "alone"
+   ],
+   "antonyms": [
+    "contested",
+    "opposed"
+   ],
+   "example": "The committee chairperson was re-elected unopposed for another term.",
+   "original": "All four were elected unopposed."
+  },
+  {
+   "word": "chair",
+   "pronunciation": "/tʃeə(r)/",
+   "meaning": "act as chairperson of a meeting or organization",
+   "bengali": "সভাপতিত্ব করা",
+   "synonyms": [
+    "preside over",
+    "lead",
+    "manage"
+   ],
+   "antonyms": [],
+   "example": "The senior professor agreed to chair the academic committee meeting.",
+   "original": "Senior journalist Abu Taher chaired the election commission"
+  },
+  {
+   "word": "secure",
+   "pronunciation": "/sɪˈkjʊə(r)/",
+   "meaning": "to obtain or achieve something, especially with difficulty",
+   "bengali": "অর্জন করা",
+   "synonyms": [
+    "obtain",
+    "gain",
+    "acquire"
+   ],
+   "antonyms": [
+    "lose",
+    "forfeit"
+   ],
+   "example": "The young scientist worked hard to secure funding for her research.",
+   "original": "Sarwar Alam of Desh Rupantor secured 51 votes"
+  }
+ ]
+}

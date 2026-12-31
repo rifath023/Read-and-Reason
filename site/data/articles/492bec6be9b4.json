@@ -1,0 +1,255 @@
+{
+ "id": "492bec6be9b4",
+ "title": "Bangladesh’s foreign aid commitments rise to $2.95b in 5 months",
+ "url": "https://thefinancialexpress.com.bd/economy/bangladeshs-foreign-aid-commitments-rise-to-295b-in-5-months-disbursement-falls-31pc",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T15:27:10+00:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "This article discusses the financial trends in Bangladesh regarding foreign aid during the first five months of the fiscal year. While total aid commitments from foreign partners increased significantly, the actual money disbursed to the country decreased. Additionally, the government's debt repayment obligations grew higher during the same timeframe.",
+ "words": 446,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187912/doller-tk.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the text, what was the primary driver behind the increase in foreign aid commitments?",
+   "evidence": "The increase was driven entirely by project assistance, as no commitments were recorded under the food assistance category during either period.",
+   "show_evidence": true,
+   "options": [
+    "A massive surge in emergency food assistance funding from international donors",
+    "An unexpected reduction in the interest rates applied to previous foreign loans",
+    "Private sector investments made by domestic business leaders in rural areas",
+    "Project assistance, since there were no commitments recorded for food assistance"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that project assistance drove the increase entirely because food assistance had no recorded commitments.",
+   "why_wrong": [
+    "The text explicitly notes that no commitments were recorded under the food assistance category.",
+    "The text discusses loan amounts and debt servicing, but does not mention changing interest rates.",
+    "The text focuses on foreign aid and government debt, not private sector domestic investments.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be logically inferred about the country's foreign currency situation based on the reported debt-servicing figures?",
+   "evidence": "Meanwhile, the country’s debt-servicing obligations increased during the period, putting additional pressure on foreign currency payments.",
+   "show_evidence": true,
+   "options": [
+    "The government had more foreign currency available because debt payments became cheaper.",
+    "International lenders forgave a large portion of the outstanding principal and interest.",
+    "Foreign currency reserves expanded rapidly due to a decrease in external debt repayments.",
+    "Rising principal and interest payments created a heavier financial burden on foreign currency reserves."
+   ],
+   "answer": 3,
+   "explanation": "The text explains that rising debt-servicing obligations put additional pressure on foreign currency payments.",
+   "why_wrong": [
+    "Debt payments increased, meaning they became more expensive, not cheaper.",
+    "The text reports an increase in payments, not any forgiveness of debt by lenders.",
+    "Debt repayments increased rather than decreased, which would reduce available reserves.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'disbursement' mean as used in the article?",
+   "evidence": "However, the actual disbursement of foreign aid declined by nearly 31 per cent.",
+   "show_evidence": true,
+   "options": [
+    "The accumulation of public debt",
+    "The payment or delivery of funds",
+    "The creation of new development plans",
+    "The official cancellation of agreements"
+   ],
+   "answer": 1,
+   "explanation": "Disbursement means the act of paying out money. Synonyms: payout, expenditure, release. Example: The bank announced the disbursement of funds for the new bridge project.",
+   "why_wrong": [
+    "Accumulation refers to gathering or collecting, whereas disbursement is paying out.",
+    "",
+    "Creation of plans is planning, not the actual release or payout of funds.",
+    "Cancellation refers to ending an agreement, not paying out funds."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the passage, how did loan disbursement perform compared to grant disbursement?",
+   "evidence": "The figures indicate that grant disbursement remained almost unchanged, increasing slightly by around 1 per cent, while loan disbursement fell by approximately 33.2 per cent.",
+   "show_evidence": true,
+   "options": [
+    "Both grant disbursement and loan disbursement experienced identical growth rates.",
+    "Loans increased significantly while grants dropped to zero during the period.",
+    "Grants stayed nearly flat with a slight rise, whereas loans fell by over thirty percent.",
+    "Grant disbursement rose sharply by 33 percent while loans stayed completely flat."
+   ],
+   "answer": 2,
+   "explanation": "The text notes that grants increased slightly by about 1 percent while loans fell by approximately 33.2 percent.",
+   "why_wrong": [
+    "The two categories moved in opposite directions: grants increased slightly while loans fell sharply.",
+    "Grants stayed nearly unchanged and loans fell, rather than loans increasing and grants dropping.",
+    "",
+    "Grants rose by about 1 percent, not 33 percent, and loans fell rather than staying flat."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much total foreign assistance did Bangladesh receive between July and November of FY2026-27?",
+   "evidence": "Bangladesh received a total of $1.35 billion in foreign assistance between July and November of FY2026-27",
+   "show_evidence": true,
+   "options": [
+    "2.02 billion dollars",
+    "1.95 billion dollars",
+    "2.95 billion dollars",
+    "1.35 billion dollars"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that Bangladesh received a total of $1.35 billion in foreign assistance during those five months.",
+   "why_wrong": [
+    "2.02 billion dollars is the total amount paid in debt servicing during the period.",
+    "1.95 billion dollars was the amount received in the previous fiscal year's corresponding period.",
+    "2.95 billion dollars refers to total commitments, not the amount actually received.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the total amount paid for external debt servicing during July-November of FY2026-27?",
+   "evidence": "Bangladesh paid a total of $2.02 billion in principal and interest against its external debt during July-November of FY2026-27",
+   "show_evidence": true,
+   "options": [
+    "1.30 billion dollars",
+    "2.02 billion dollars",
+    "0.71 billion dollars",
+    "1.89 billion dollars"
+   ],
+   "answer": 1,
+   "explanation": "The text specifies that the total external debt payment was $2.02 billion.",
+   "why_wrong": [
+    "1.30 billion dollars represents only the principal repayment portion.",
+    "",
+    "0.71 billion dollars represents only the interest payment portion.",
+    "1.89 billion dollars was the debt-servicing payment in the previous fiscal year."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "commitment",
+   "pronunciation": "/kəˈmɪtmənt/",
+   "meaning": "an official promise or agreement to give financial support",
+   "bengali": "প্রতিশ্রুতি",
+   "synonyms": [
+    "pledge",
+    "promise",
+    "assurance"
+   ],
+   "antonyms": [
+    "withdrawal",
+    "denial"
+   ],
+   "example": "The international community made a major financial commitment to support local education.",
+   "original": "total commitments stood at $2.95 billion, compared with $1.99 bllion during the same period"
+  },
+  {
+   "word": "disbursement",
+   "pronunciation": "/dɪsˈbɜːsmənt/",
+   "meaning": "the payment of money from a fund",
+   "bengali": "অর্থ ছাড় বা বিতরণ",
+   "synonyms": [
+    "payout",
+    "expenditure",
+    "payment"
+   ],
+   "antonyms": [
+    "collection",
+    "retention"
+   ],
+   "example": "The government awaited the official disbursement of funds before starting construction.",
+   "original": "However, the actual disbursement of foreign aid declined by nearly 31 per cent."
+  },
+  {
+   "word": "provisional",
+   "pronunciation": "/prəˈvɪʒənl/",
+   "meaning": "arranged or existing for the present, possibly to be changed later",
+   "bengali": "সাময়িক",
+   "synonyms": [
+    "temporary",
+    "interim",
+    "tentative"
+   ],
+   "antonyms": [
+    "permanent",
+    "definitive"
+   ],
+   "example": "The school released a provisional schedule for exams next month.",
+   "original": "According to the provisional monthly report on foreign assistance for July to November 2026"
+  },
+  {
+   "word": "amount",
+   "pronunciation": "/əˈmaʊnt/",
+   "meaning": "a quantity of something, typically the total of a thing or things",
+   "bengali": "পরিমাণ",
+   "synonyms": [
+    "quantity",
+    "sum",
+    "total"
+   ],
+   "antonyms": [
+    "fraction",
+    "piece"
+   ],
+   "example": "A large amount of rain fell during the monsoon season.",
+   "original": "grant commitments amounted to $0.09 billion and loan commitments stood at $1.89 billion"
+  },
+  {
+   "word": "substantial",
+   "pronunciation": "/səbˈstænʃl/",
+   "meaning": "of considerable importance, size, or worth",
+   "bengali": "উল্লেখযোগ্য বা যথেষ্ট",
+   "synonyms": [
+    "considerable",
+    "significant",
+    "large"
+   ],
+   "antonyms": [
+    "insignificant",
+    "slight"
+   ],
+   "example": "There was a substantial improvement in his test scores after extra study.",
+   "original": "loan commitments also registered a substantial increase, indicating a higher volume"
+  },
+  {
+   "word": "obligation",
+   "pronunciation": "/ˌɒblɪˈɡeɪʃn/",
+   "meaning": "a duty or commitment to pay a debt or follow a rule",
+   "bengali": "দায়বদ্ধতা",
+   "synonyms": [
+    "duty",
+    "responsibility",
+    "liability"
+   ],
+   "antonyms": [
+    "freedom",
+    "choice"
+   ],
+   "example": "Paying monthly rent is a legal obligation for every tenant.",
+   "original": "Meanwhile, the country’s debt-servicing obligations increased during the period"
+  },
+  {
+   "word": "repayment",
+   "pronunciation": "/riːˈpeɪmənt/",
+   "meaning": "the action of paying back money borrowed",
+   "bengali": "পরিশোধ",
+   "synonyms": [
+    "payback",
+    "settlement"
+   ],
+   "antonyms": [
+    "borrowing",
+    "taking"
+   ],
+   "example": "The bank agreed to give the family more time for loan repayment.",
+   "original": "principal repayment increased by around 7.3 per cent, while interest payments rose"
+  }
+ ]
+}

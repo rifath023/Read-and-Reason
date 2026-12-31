@@ -1,0 +1,237 @@
+{
+ "id": "cf165efe9f12",
+ "title": "Foreign investors' retreat continues, share in DSE turnover falls to 3%",
+ "url": "https://www.tbsnews.net/economy/stocks/foreign-investors-retreat-continues-share-dse-turnover-falls-3-1648521",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-31T22:05:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Overseas investors kept reducing their involvement in Bangladesh's premier stock exchange throughout the year due to several economic worries. Although overall participation dropped, certain well-known companies still managed to draw new foreign capital.",
+ "words": 340,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/09/07/bank_profit_downwards.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the text, what does the word 'retreat' mean in this context?",
+   "evidence": "Foreign investors continued to retreat from Bangladesh's stock market in 2026",
+   "show_evidence": true,
+   "options": [
+    "A strategic withdrawal of funds and participation",
+    "A sudden conference held by financial analysts",
+    "A permanent closure of all brokerage houses",
+    "A physical vacation taken by overseas traders"
+   ],
+   "answer": 0,
+   "explanation": "In this economic context, retreating means pulling money out and reducing participation in the stock market.",
+   "why_wrong": [
+    "",
+    "It does not refer to a meeting or conference of financial analysts.",
+    "It describes pulling funds, not the permanent closure of all brokerage houses.",
+    "It has nothing to do with taking a physical vacation."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why did some specific blue-chip stocks still attract foreign investment despite the general withdrawal?",
+   "evidence": "Despite the overall withdrawal, some traditionally foreign-favoured blue-chip stocks attracted fresh investment during the year.",
+   "show_evidence": true,
+   "options": [
+    "Because certain reliable companies remained attractive to overseas buyers.",
+    "Because the government forced foreign brokers to buy them.",
+    "Because the US dollar became completely worthless globally.",
+    "Because all other sectors were completely banned from foreign trading."
+   ],
+   "answer": 0,
+   "explanation": "Certain traditionally favored companies managed to draw new capital even when overall foreign participation fell.",
+   "why_wrong": [
+    "",
+    "There is no mention of the government forcing brokers to buy specific stocks.",
+    "The US dollar strengthening is noted, not becoming worthless.",
+    "The text does not state that other sectors were banned from foreign trading."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role do MSCI index reviews and capital market reforms play according to EBL Securities?",
+   "evidence": "EBL Securities expects the resumption of MSCI index reviews and ongoing capital market reforms to enhance Bangladesh's market visibility and help drive a gradual recovery",
+   "show_evidence": true,
+   "options": [
+    "They are predicted to permanently ban all foreign investors from trading activities.",
+    "They will completely eliminate the need for corporate governance and stable exchange rates.",
+    "They will instantly double the share price of every listed company on the exchange.",
+    "They are expected to increase market visibility and help portfolio investment recover gradually."
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that these reviews and reforms will enhance visibility and drive a gradual recovery.",
+   "why_wrong": [
+    "They are meant to improve market visibility, not ban foreign investors.",
+    "The brokerage actually says restoring confidence requires good corporate governance, not eliminating it.",
+    "They are expected to help recovery, not instantly double every single share price.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "In which month did foreign investors' share of total turnover reach its peak?",
+   "evidence": "Their share of total turnover peaked at 5.9% in May, followed by 4.9% in February.",
+   "show_evidence": true,
+   "options": [
+    "In the month of December",
+    "In the month of February",
+    "In the month of September",
+    "In the month of May"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that market participation peaked at 5.9% in May.",
+   "why_wrong": [
+    "December dropped to 2.4%, which was the lowest at the end of the year.",
+    "February saw 4.9%, which was the second highest, not the peak.",
+    "September stood at 4.1%, which is lower than the peak.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which company experienced the largest decline in foreign shareholding?",
+   "evidence": "On the other hand, Olympic Industries witnessed the largest decline in foreign shareholding at 5.5%",
+   "show_evidence": true,
+   "options": [
+    "Prime Bank",
+    "Square Pharmaceuticals",
+    "BRAC Bank",
+    "Olympic Industries"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly names Olympic Industries as having the largest decline at 5.5%.",
+   "why_wrong": [
+    "Prime Bank experienced a 4.3% decline, which is smaller than the largest.",
+    "Square Pharmaceuticals also experienced a reduction, but not the largest.",
+    "BRAC Bank saw a 3.9% reduction.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'subdued' as used in the article?",
+   "evidence": "domestic macroeconomic uncertainties, concerns over depreciation of the taka and subdued corporate earnings",
+   "show_evidence": true,
+   "options": [
+    "Depressed, weak, or restrained in performance",
+    "Extremely loud and disruptive during trading hours",
+    "Excited and rapidly growing in every financial sector",
+    "Hidden from public view by regulatory authorities"
+   ],
+   "answer": 0,
+   "explanation": "Subdued means quiet, restrained, or weak. Synonyms: muted, depressed, subdued. Example: The company reported subdued profits due to high inflation.",
+   "why_wrong": [
+    "",
+    "It refers to weak earnings performance, not being loud.",
+    "Excited and rapidly growing is the opposite of subdued.",
+    "It describes the financial results, not something hidden from public view."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "turnover",
+   "pronunciation": "/ˈtɜːnˌəʊvə/",
+   "meaning": "the total amount of goods or shares exchanged or sold in a particular period",
+   "bengali": "লেনদেনের পরিমাণ",
+   "synonyms": [
+    "trading volume",
+    "sales",
+    "revenue"
+   ],
+   "antonyms": [
+    "stagnation"
+   ],
+   "example": "The stock exchange recorded high daily turnover yesterday.",
+   "original": ""
+  },
+  {
+   "word": "depreciation",
+   "pronunciation": "/dɪˌpriːʃiˈeɪʃən/",
+   "meaning": "a reduction in the value of an asset or currency over time",
+   "bengali": "অবমূল্যায়ন",
+   "synonyms": [
+    "devaluation",
+    "decline",
+    "drop"
+   ],
+   "antonyms": [
+    "appreciation"
+   ],
+   "example": "Currency depreciation makes imported goods much more expensive.",
+   "original": "reflecting persistent concerns over the country's economic outlook, currency depreciation and weak corporate earnings."
+  },
+  {
+   "word": "outpaced",
+   "pronunciation": "/aʊtˈpeɪst/",
+   "meaning": "went faster, grew quicker, or exceeded something else",
+   "bengali": "অতিক্রম করা বা পেছনে ফেলে দেওয়া",
+   "synonyms": [
+    "surpassed",
+    "exceeded",
+    "outstripped"
+   ],
+   "antonyms": [
+    "lagged",
+    "trailed"
+   ],
+   "example": "Demand for the new smartphone outpaced the company's manufacturing capacity.",
+   "original": "foreign investors' selling significantly outpaced their fresh investments throughout the year"
+  },
+  {
+   "word": "fluctuations",
+   "pronunciation": "/ˌflʌktʃuˈeɪʃənz/",
+   "meaning": "irregular rising and falling numbers or amounts",
+   "bengali": "উত্থান-পতন",
+   "synonyms": [
+    "variations",
+    "swings",
+    "changes"
+   ],
+   "antonyms": [
+    "stability",
+    "steadiness"
+   ],
+   "example": "Market fluctuations made investors hesitant to buy shares.",
+   "original": "Monthly data showed significant fluctuations in foreign investors' market participation."
+  },
+  {
+   "word": "subdued",
+   "pronunciation": "/səbˈdjuːd/",
+   "meaning": "quiet, restrained, or lower in intensity and performance",
+   "bengali": "ম্রিয়মাণ বা দুর্বল",
+   "synonyms": [
+    "muted",
+    "suppressed",
+    "weak"
+   ],
+   "antonyms": [
+    "vibrant",
+    "robust",
+    "strong"
+   ],
+   "example": "The restaurant experienced subdued customer traffic on Monday.",
+   "original": "concerns over depreciation of the taka and subdued corporate earnings"
+  },
+  {
+   "word": "governance",
+   "pronunciation": "/ˈɡʌvənəns/",
+   "meaning": "the action or manner of governing an organization or corporation",
+   "bengali": "সুশাসন বা ব্যবস্থাপনা",
+   "synonyms": [
+    "management",
+    "administration",
+    "leadership"
+   ],
+   "antonyms": [
+    "mismanagement"
+   ],
+   "example": "Good corporate governance helps build trust among shareholders.",
+   "original": "improved corporate governance, political clarity and consistent regulatory policies."
+  }
+ ]
+}
