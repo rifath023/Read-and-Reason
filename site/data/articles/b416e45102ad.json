@@ -1,0 +1,273 @@
+{
+ "id": "b416e45102ad",
+ "title": "BB sells $445m in three days, but remittance dollar rate stays above Tk126",
+ "url": "https://www.tbsnews.net/economy/banking/bb-sells-445m-three-days-remittance-dollar-rate-stays-above-tk126-1647731",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-31T11:30:00+06:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "The central bank of Bangladesh has sold a significant amount of US dollars from its reserves to commercial banks to handle government payments. However, the exchange rate for remittances remains high due to strong payment demands and a persistent current account deficit.",
+ "words": 311,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/10/27/image-90440-1666873321.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article regarding Bangladesh Bank's recent actions?",
+   "evidence": "Bangladesh Bank (BB) has sold $445 million from foreign exchange reserves to commercial banks over three consecutive days",
+   "show_evidence": true,
+   "options": [
+    "Selling millions from reserves while remittance dollar rates remain high",
+    "Stopping all private-sector letter of credit payments to save foreign reserves",
+    "Reducing the current account balance deficit to zero within three days",
+    "Purchasing $6.5 billion from commercial banks to stabilize the local currency"
+   ],
+   "answer": 0,
+   "explanation": "The text highlights that Bangladesh Bank sold $445 million in three days, yet the remittance dollar rate stayed above Tk126.",
+   "why_wrong": [
+    "",
+    "The article states the bank is prioritizing government payments while private LC payments add to demand, not stopping them.",
+    "The text mentions a $2 billion deficit, not reducing it to zero.",
+    "Purchasing $6.5 billion happened in the past under a different governor, not recently."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much foreign exchange did Bangladesh Bank sell to commercial banks over three consecutive days?",
+   "evidence": "Bangladesh Bank (BB) has sold $445 million from foreign exchange reserves to commercial banks over three consecutive days",
+   "show_evidence": true,
+   "options": [
+    "$445 million",
+    "$2 billion",
+    "$6.5 billion",
+    "$125 million"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that Bangladesh Bank sold $445 million over three consecutive days.",
+   "why_wrong": [
+    "",
+    "$2 billion refers to the current account balance deficit.",
+    "$6.5 billion is the amount bought by the central bank after a governor took office in August 2024.",
+    "$125 million was the specific amount sold yesterday, not the total over three days."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why is the central bank selling dollars from its foreign exchange reserves according to the text?",
+   "evidence": "to meet government LC payment obligations amid mounting demand",
+   "show_evidence": true,
+   "options": [
+    "To meet government letter of credit payment obligations amid high demand",
+    "To replace exchange houses with direct central bank remittance services",
+    "To lower the price of imported goods for general consumers permanently",
+    "To help commercial banks increase their private savings accounts"
+   ],
+   "answer": 0,
+   "explanation": "A senior BB official stated that the central bank is selling dollars to meet government LC payment obligations.",
+   "why_wrong": [
+    "",
+    "The article mentions commercial banks buying from exchange houses, not replacing them.",
+    "While lowering import costs is a goal of containing the exchange rate, the direct reason for these sales is meeting government LC obligations.",
+    "The text does not mention helping commercial banks increase private savings accounts."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What effect does a weaker local currency (taka) have on the economy, based on the central bank's concerns?",
+   "evidence": "as a weaker taka raises import costs and adds to inflationary pressure",
+   "show_evidence": true,
+   "options": [
+    "It decreases import costs and reduces overall inflation",
+    "It increases import costs and adds to inflationary pressure",
+    "It stops commercial banks from purchasing remittance dollars",
+    "It eliminates the current account balance deficit entirely"
+   ],
+   "answer": 1,
+   "explanation": "The text explains that a weaker taka raises import costs and adds to inflationary pressure.",
+   "why_wrong": [
+    "This is the exact opposite of what a weaker currency does according to the text.",
+    "",
+    "A weaker taka does not stop commercial banks from purchasing remittance dollars.",
+    "The text links the deficit to the dollar rate staying elevated, not to the effects of a weaker taka."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'elevated' most closely mean in the context of the sentence: 'The dollar rate was likely to remain elevated as long as the deficit persisted'?",
+   "evidence": "The dollar rate was likely to remain elevated as long as the deficit persisted",
+   "show_evidence": false,
+   "options": [
+    "Ignored by the market",
+    "Decreased to a safe level",
+    "Completely fixed or frozen",
+    "Raised or higher than normal"
+   ],
+   "answer": 3,
+   "explanation": "Meaning: lifted up or higher than normal. Synonyms: high, increased, heightened. Antonyms: lowered, reduced. Example sentence: House prices remained elevated despite government efforts to cool the market.",
+   "why_wrong": [
+    "The text shows market participants are very aware of the high rate.",
+    "Decreased is the antonym of elevated.",
+    "Elevated means high, not frozen or fixed.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What factor does a senior commercial bank official link to the persistence of the high dollar rate?",
+   "evidence": "The current account balance under the balance of payments was in a $2 billion deficit.",
+   "show_evidence": true,
+   "options": [
+    "A massive surplus in the country's annual trade budget",
+    "A current account balance deficit of $2 billion",
+    "An oversupply of foreign exchange reserves in private banks",
+    "The immediate resignation of the central bank governor"
+   ],
+   "answer": 1,
+   "explanation": "The official stated that the current account balance was in a $2 billion deficit and the rate would remain high as long as it persisted.",
+   "why_wrong": [
+    "The text mentions a deficit, not a surplus.",
+    "",
+    "The text discusses a dollar shortage and high demand, not an oversupply.",
+    "There is no mention of the governor resigning."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did Ahsan H Mansur take office as the BB governor, according to the article?",
+   "evidence": "after Ahsan H Mansur took office as BB governor in August 2024",
+   "show_evidence": true,
+   "options": [
+    "Yesterday afternoon",
+    "In August 2024",
+    "Over the past two months",
+    "In late 2022"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly states he took office in August 2024.",
+   "why_wrong": [
+    "Yesterday is when specific dollar sales and remittance rates were recorded.",
+    "",
+    "The past two months is when the dollar rate started rising again.",
+    "Late 2022 is mentioned as a previous period of dollar shortage."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "remittance",
+   "pronunciation": "/rɪˈmɪtəns/",
+   "meaning": "money sent home by workers living abroad",
+   "bengali": "প্রবাসীদের পাঠানো অর্থ",
+   "synonyms": [
+    "funds",
+    "transfers",
+    "money sent"
+   ],
+   "antonyms": [],
+   "example": "Many families rely heavily on the remittance sent by relatives working overseas.",
+   "original": "Yet banks continue to buy remittance dollars at more than Tk126 each."
+  },
+  {
+   "word": "mounting",
+   "pronunciation": "/ˈmaʊntɪŋ/",
+   "meaning": "growing larger or increasing steadily",
+   "bengali": "ক্রমবর্ধমান",
+   "synonyms": [
+    "increasing",
+    "growing",
+    "rising"
+   ],
+   "antonyms": [
+    "decreasing",
+    "diminishing"
+   ],
+   "example": "The company faced mounting pressure from shareholders to improve profits.",
+   "original": "to meet government LC payment obligations amid mounting demand."
+  },
+  {
+   "word": "elevated",
+   "pronunciation": "/ˈelɪveɪtɪd/",
+   "meaning": "higher than normal level",
+   "bengali": "উন্নত বা উঁচুতে অবস্থিত",
+   "synonyms": [
+    "raised",
+    "heightened",
+    "high"
+   ],
+   "antonyms": [
+    "lowered",
+    "reduced"
+   ],
+   "example": "Pollution levels remained elevated throughout the winter season.",
+   "original": "The dollar rate was likely to remain elevated as long as the deficit persisted"
+  },
+  {
+   "word": "persisted",
+   "pronunciation": "/pərˈsɪstɪd/",
+   "meaning": "continued to exist over a period",
+   "bengali": "অব্যাহত থাকা",
+   "synonyms": [
+    "continued",
+    "lasted",
+    "endured"
+   ],
+   "antonyms": [
+    "stopped",
+    "ceased"
+   ],
+   "example": "The rainy weather persisted for an entire week without a single break.",
+   "original": "as long as the deficit persisted, he said"
+  },
+  {
+   "word": "contain",
+   "pronunciation": "/kənˈteɪn/",
+   "meaning": "to keep something under control or within limits",
+   "bengali": "নিয়ন্ত্রণ করা",
+   "synonyms": [
+    "control",
+    "check",
+    "restrain"
+   ],
+   "antonyms": [
+    "release",
+    "free"
+   ],
+   "example": "The government took emergency steps to contain the outbreak of the disease.",
+   "original": "the central bank sells dollars from reserves to contain the exchange rate"
+  },
+  {
+   "word": "surged",
+   "pronunciation": "/sɜːrdʒd/",
+   "meaning": "increased suddenly and greatly",
+   "bengali": "হঠাৎ বৃদ্ধি পাওয়া",
+   "synonyms": [
+    "jumped",
+    "spiked",
+    "soared"
+   ],
+   "antonyms": [
+    "plunged",
+    "dropped"
+   ],
+   "example": "Electricity consumption surged during the hottest week of the summer.",
+   "original": "when commercial banks faced a dollar shortage and prices surged."
+  },
+  {
+   "word": "volatility",
+   "pronunciation": "/ˌvɑːləˈtɪləti/",
+   "meaning": "liability to change rapidly and unpredictably",
+   "bengali": "অস্থিরতা",
+   "synonyms": [
+    "instability",
+    "fluctuation",
+    "unpredictability"
+   ],
+   "antonyms": [
+    "stability",
+    "steadiness"
+   ],
+   "example": "Stock market volatility makes investors nervous about their retirement funds.",
+   "original": "following a prolonged period of volatility."
+  }
+ ]
+}

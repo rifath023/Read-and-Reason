@@ -1,0 +1,241 @@
+{
+ "id": "29254cefb89e",
+ "title": "MTB holds Annual Risk Conference 2026 in Dhaka",
+ "url": "https://www.tbsnews.net/economy/corporates/mtb-holds-annual-risk-conference-2026-dhaka-1647831",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-31T11:35:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Mutual Trust Bank recently hosted a hybrid conference in Dhaka focusing on banking risks, sustainable growth, and regulatory expectations. Bank executives and central bank officials discussed strategies for managing challenges while expanding operations responsibly.",
+ "words": 255,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/31/31st_dec_pr_9.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What was the primary focus of the conference held by Mutual Trust Bank?",
+   "evidence": "held its Annual Risk Conference 2026 at MTB Tower in Dhaka to discuss emerging banking risks, regulatory expectations and priorities for sustainable growth.",
+   "show_evidence": true,
+   "options": [
+    "Celebrating the successful expansion of small and medium enterprises",
+    "Reviewing the financial performance of branches across the country",
+    "Announcing new leadership positions within the central bank",
+    "Discussing emerging banking risks and sustainable growth priorities"
+   ],
+   "answer": 3,
+   "explanation": "The text states the conference was held to discuss emerging banking risks, regulatory expectations, and sustainable growth priorities.",
+   "why_wrong": [
+    "The text mentions expanding lending to SMEs, but celebration of their expansion is not the event's focus.",
+    "Reviewing general branch financial performance is not cited as the main focus.",
+    "There is no mention of announcing new leadership positions within the central bank.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where was the Annual Risk Conference 2026 physically located?",
+   "evidence": "held its Annual Risk Conference 2026 at MTB Tower in Dhaka",
+   "show_evidence": true,
+   "options": [
+    "MTB Tower in Dhaka",
+    "A branch office in a rural area",
+    "Bangladesh Bank headquarters",
+    "An international convention center"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly notes the event took place at MTB Tower in Dhaka.",
+   "why_wrong": [
+    "",
+    "Rural branch offices are not mentioned as the venue.",
+    "The central bank officials attended, but the venue was MTB Tower.",
+    "An international convention center is not stated in the text."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Syed Mahbubur Rahman urge employees to promptly report risks and irregularities?",
+   "evidence": "Rahman said sustainable growth depended on how well staff across the bank identified and reported risks.",
+   "show_evidence": true,
+   "options": [
+    "Because the central bank threatened to close branches immediately",
+    "Because employees needed to compete for annual performance bonuses",
+    "Because sustainable growth relies on staff identifying and reporting risks",
+    "Because the bank was facing a severe financial crisis at the time"
+   ],
+   "answer": 2,
+   "explanation": "Rahman explicitly stated that sustainable growth depends on how well staff identify and report risks.",
+   "why_wrong": [
+    "Threats of branch closures by the central bank are not mentioned in the text.",
+    "Employee competition for annual performance bonuses is not discussed.",
+    "",
+    "A severe financial crisis is not stated as the reason for his urging."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'emerging' most closely mean in the context of the article?",
+   "evidence": "to discuss emerging banking risks, regulatory expectations and priorities for sustainable growth.",
+   "show_evidence": true,
+   "options": [
+    "Newly developing or appearing",
+    "Permanently disappearing",
+    "Completely unrelated",
+    "Previously solved"
+   ],
+   "answer": 0,
+   "explanation": "Emerging means starting to appear or develop. Meaning: developing, rising, upcoming. Example: The company is focusing on emerging markets in Asia.",
+   "why_wrong": [
+    "",
+    "Permanently disappearing is the opposite of emerging.",
+    "Completely unrelated does not fit the definition of things coming into view.",
+    "Previously solved refers to past matters, not new or developing ones."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the involvement of Bangladesh Bank officials in the event?",
+   "evidence": "It brought together the bank's senior management, officials from branches across the country and representatives of Bangladesh Bank",
+   "show_evidence": true,
+   "options": [
+    "Central bank representatives attended only as passive listeners without speaking.",
+    "Regulators actively engaged with bank officials to discuss risk management and supervision.",
+    "Bangladesh Bank officials took over the leadership roles of the conference.",
+    "The central bank organized the entire event independently of the commercial bank."
+   ],
+   "answer": 1,
+   "explanation": "The text notes they discussed risk-based supervision and exchanged views, showing active engagement between regulators and bank officials.",
+   "why_wrong": [
+    "They actively discussed topics like risk-based supervision, so they were not just passive listeners.",
+    "",
+    "They did not take over leadership roles; MTB leaders chaired the event.",
+    "MTB held the conference, not Bangladesh Bank independently."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to Chowdhury Akhtar Asif, what two things need to be balanced while expanding SME lending?",
+   "evidence": "stressed the importance of diversifying the bank's portfolio and managing risk as it expands lending to small and medium enterprises (SMEs).",
+   "show_evidence": true,
+   "options": [
+    "Merging with the central bank and reducing staff members",
+    "Halting all lending and focusing only on internal audits",
+    "Diversifying the portfolio and managing risk",
+    "Decreasing branch numbers and increasing interest rates"
+   ],
+   "answer": 2,
+   "explanation": "Asif stressed diversifying the portfolio and managing risk as lending to SMEs expands.",
+   "why_wrong": [
+    "Merging with the central bank is not stated.",
+    "Halting all lending goes against the idea of expanding lending to SMEs.",
+    "",
+    "Decreasing branch numbers and increasing interest rates are not mentioned."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who coordinated the Annual Risk Conference 2026?",
+   "evidence": "Tahmina Zaman Khan, head of the Risk Management Division and Sustainable Finance Department, coordinated the event.",
+   "show_evidence": true,
+   "options": [
+    "Tahmina Zaman Khan",
+    "MD Abul Kalam Azad",
+    "Syed Mahbubur Rahman",
+    "Usman Rashed Muyeen"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly identifies Tahmina Zaman Khan as the coordinator of the event.",
+   "why_wrong": [
+    "",
+    "MD Abul Kalam Azad is a Bangladesh Bank official who attended.",
+    "Syed Mahbubur Rahman chaired the conference.",
+    "Usman Rashed Muyeen co-chaired the conference."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hybrid",
+   "pronunciation": "/ˈhaɪbbrɪd/",
+   "meaning": "combining two different elements or formats",
+   "bengali": "হাইব্রিড / মিশ্রিত",
+   "synonyms": [
+    "combined",
+    "mixed",
+    "blended"
+   ],
+   "antonyms": [
+    "uniform",
+    "single"
+   ],
+   "example": "Our office uses a hybrid model of working from home and the office.",
+   "original": "The conference was held in a hybrid format under the theme 'Innovation with Integrity: Managing Risk for Sustainable Success'."
+  },
+  {
+   "word": "integrity",
+   "pronunciation": "/ˈɪntɛɡˈʁɪti/",
+   "meaning": "the quality of being honest and having strong moral principles",
+   "bengali": "সত্যনিষ্ঠা / নৈতিকতা",
+   "synonyms": [
+    "honesty",
+    "uprightness",
+    "probity"
+   ],
+   "antonyms": [
+    "dishonesty",
+    "corruption"
+   ],
+   "example": "Leaders must act with integrity to gain the trust of their team members.",
+   "original": "The conference was held in a hybrid format under the theme 'Innovation with Integrity: Managing Risk for Sustainable Success'."
+  },
+  {
+   "word": "promptly",
+   "pronunciation": "/ˈοpɒmptli/",
+   "meaning": "with little or no delay; immediately",
+   "bengali": "তৎক্ষণাৎ / শীগ্রই",
+   "synonyms": [
+    "immediately",
+    "instantly",
+    "quickly"
+   ],
+   "antonyms": [
+    "slowly",
+    "later"
+   ],
+   "example": "Please reply to the customer email promptly.",
+   "original": "He urged employees to report risks, irregularities and emerging concerns promptly."
+  },
+  {
+   "word": "diversify",
+   "pronunciation": "/daɪˈvɜːsɚɪ/",
+   "meaning": "to enlarge or vary the range of products or fields of operation",
+   "bengali": "বৈচিত্র্যময় করা",
+   "synonyms": [
+    "expand",
+    "vary",
+    "broaden"
+   ],
+   "antonyms": [
+    "concentrate",
+    "narrow"
+   ],
+   "example": "Farmers are learning to diversify their crops to increase their income.",
+   "original": "Chowdhury Akhtar Asif, additional managing director and chief business officer, stressed the importance of diversifying the bank's portfolio"
+  },
+  {
+   "word": "supervision",
+   "pronunciation": "/ˈsuːpəˈvˌtʃən/",
+   "meaning": "the action of supervising someone or something",
+   "bengali": "তত্ত্বাবধান / নিয়ন্ত্রণ",
+   "synonyms": [
+    "oversight",
+    "management",
+    "surveillance"
+   ],
+   "antonyms": [
+    "neglect"
+   ],
+   "example": "Children need adult supervision while swimming in the pool.",
+   "original": "Bangladesh Bank officials from the Banking Supervision Department 8 included Director MD Abul Kalam Azad"
+  }
+ ]
+}
