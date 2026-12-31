@@ -1,0 +1,219 @@
+{
+ "id": "35e42e874b4c",
+ "title": "Murad’s maiden five-for sinks Fortune",
+ "url": "https://www.thedailystar.net/sports/cricket/news/murads-maiden-five-sinks-fortune-4374496",
+ "source": "The Daily Star",
+ "author": "Sports Reporter",
+ "published": "2026-12-31T17:07:54+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "A left-arm spinner destroyed the opposing batting lineup with a five-wicket haul during a local T20 cricket match. His stellar bowling performance restricted the batting team to a low total, allowing his squad to easily chase down the target.",
+ "words": 270,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Murad.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "How many runs did Hasan Murad concede while taking his five wickets?",
+   "evidence": "The left-arm spinner returned figures of five for 12 as Fortune were bowled out for 110",
+   "show_evidence": true,
+   "options": [
+    "48 runs",
+    "18 runs",
+    "10 runs",
+    "12 runs"
+   ],
+   "answer": 3,
+   "explanation": "The text states that the spinner returned figures of five for 12, meaning he gave away 12 runs.",
+   "why_wrong": [
+    "48 runs is the score made by Mohammad Naim.",
+    "18 runs is the score of Najmul Hossain Shanto.",
+    "10 runs is not mentioned in relation to his bowling figures.",
+    ""
+   ]
+  },
+  {
+   "type": "main_idea",
+   "question": "What was the primary reason for Fortune's defeat in the match?",
+   "evidence": "Fortune coach Mohammad Salahuddin was critical of his side’s batting performance, insisting that the pitch had little to do with the collapse.",
+   "show_evidence": true,
+   "options": [
+    "Bad weather conditions",
+    "A poor and difficult pitch",
+    "A sudden batting collapse",
+    "Slow fielding by Citizens Bank"
+   ],
+   "answer": 2,
+   "explanation": "The article highlights how a sudden collapse of wickets led to a low total, which was confirmed by the coach blaming the batting.",
+   "why_wrong": [
+    "Weather conditions are not mentioned in the text at all.",
+    "The coach explicitly stated there was no problem with the wicket.",
+    "",
+    "Fielding issues are not mentioned as a reason for the outcome."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"emphatic\" mean as used in the first paragraph?",
+   "evidence": "Hasan Murad’s maiden five-wicket haul set up an emphatic eight-wicket victory for Citizens Bank",
+   "show_evidence": true,
+   "options": [
+    "Accidental and lucky",
+    "Uncertain and narrow",
+    "Clear and forceful",
+    "Doubtful and delayed"
+   ],
+   "answer": 2,
+   "explanation": "Emphatic means clear, decisive, and forceful. Synonyms include decisive, clear-cut, and resounding. Example: She secured an emphatic victory in the chess tournament.",
+   "why_wrong": [
+    "Accidental implies luck, whereas the win was earned by skill.",
+    "Uncertain means not definite, which is the opposite of emphatic.",
+    "",
+    "Doubtful means uncertain, which does not fit a clear victory."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Why does the author mention Shabbir Rahman's contribution?",
+   "evidence": "Only Shabbir Rahman offered any significant resistance, striking 33 off 26 balls to help Fortune reach 110.",
+   "show_evidence": true,
+   "options": [
+    "To prove that the pitch was actually very difficult",
+    "To show he was the only batter who tried",
+    "To explain how Fortune reached a triple-digit score",
+    "To highlight the best bowling figures of the match"
+   ],
+   "answer": 2,
+   "explanation": "His score of 33 runs was crucial in helping his team cross 100 runs after a massive collapse.",
+   "why_wrong": [
+    "The coach stated the pitch was not the problem.",
+    "Other batters scored runs too, though fewer.",
+    "",
+    "His contribution was with the bat, not bowling."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many overs were left when Citizens Bank secured their victory?",
+   "evidence": "Citizens Bank cruise home with 9.2 overs to spare.",
+   "show_evidence": true,
+   "options": [
+    "9.2 overs",
+    "12.4 overs",
+    "7.5 overs",
+    "5.2 overs"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that Citizens Bank won with 9.2 overs to spare.",
+   "why_wrong": [
+    "",
+    "12.4 overs is incorrect based on the article.",
+    "7.5 overs does not match the text.",
+    "5.2 overs is not mentioned anywhere in the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "maiden",
+   "pronunciation": "/ˈmeɪdən/",
+   "meaning": "first or earliest",
+   "bengali": "প্রথম",
+   "synonyms": [
+    "first",
+    "inaugural",
+    "earliest"
+   ],
+   "antonyms": [
+    "final",
+    "latest"
+   ],
+   "example": "The young fast bowler claimed his maiden wicket in international cricket.",
+   "original": "Hasan Murad’s maiden five-wicket haul set up an emphatic"
+  },
+  {
+   "word": "emphatic",
+   "pronunciation": "/ɪmˈfætɪk/",
+   "meaning": "clear and decisive",
+   "bengali": "সুস্পষ্ট",
+   "synonyms": [
+    "decisive",
+    "clear-cut",
+    "forceful"
+   ],
+   "antonyms": [
+    "uncertain",
+    "weak"
+   ],
+   "example": "The team celebrated an emphatic win after dominating the final match.",
+   "original": "set up an emphatic eight-wicket victory for Citizens Bank"
+  },
+  {
+   "word": "collapse",
+   "pronunciation": "/kəˈlæps/",
+   "meaning": "a sudden failure or breakdown",
+   "bengali": "ধসে পড়া",
+   "synonyms": [
+    "breakdown",
+    "failure",
+    "implosion"
+   ],
+   "antonyms": [
+    "rise",
+    "recovery"
+   ],
+   "example": "Poor communication led to the sudden collapse of the business project.",
+   "original": "Murad triggered a dramatic collapse in the seventh over"
+  },
+  {
+   "word": "significant",
+   "pronunciation": "/sɪɡˈnɪfɪkənt/",
+   "meaning": "sufficiently great or important to be worthy of attention",
+   "bengali": "গুরুত্বপূর্ণ",
+   "synonyms": [
+    "notable",
+    "meaningful",
+    "substantial"
+   ],
+   "antonyms": [
+    "insignificant",
+    "trivial"
+   ],
+   "example": "There was a significant improvement in her test scores this month.",
+   "original": "Only Shabbir Rahman offered any significant resistance"
+  },
+  {
+   "word": "comprehensive",
+   "pronunciation": "/ˌkɒmprɪˈhensɪv/",
+   "meaning": "complete; including all or nearly all elements or aspects",
+   "bengali": "ব্যাপক",
+   "synonyms": [
+    "thorough",
+    "complete",
+    "extensive"
+   ],
+   "antonyms": [
+    "partial",
+    "incomplete"
+   ],
+   "example": "The manager gave a comprehensive report on the yearly sales.",
+   "original": "as they secured a comprehensive victory."
+  },
+  {
+   "word": "insist",
+   "pronunciation": "/ɪnˈsɪst/",
+   "meaning": "demand something forcefully, not accepting refusal",
+   "bengali": "জালাজালি করা / দৃঢ়ভাবে বলা",
+   "synonyms": [
+    "maintain",
+    "assert",
+    "certify"
+   ],
+   "antonyms": [
+    "deny",
+    "acquiesce"
+   ],
+   "example": "She would insist on paying for dinner despite our protests.",
+   "original": "insisting that the pitch had little to do with the collapse."
+  }
+ ]
+}

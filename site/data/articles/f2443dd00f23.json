@@ -1,0 +1,230 @@
+{
+ "id": "f2443dd00f23",
+ "title": "HSC supplementary exams record 65.47pc pass rate",
+ "url": "https://thefinancialexpress.com.bd/national/hsc-supplementary-exams-pass-rate-6547pc-231829-students-pass",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T09:21:31+00:00",
+ "category": "Education",
+ "difficulty": "Beginner",
+ "summary": "The recent Higher Secondary Certificate supplementary examination results have been officially published, showing the total number of successful candidates and top grades. Students can now check their outcomes through multiple platforms including online portals and text messages.",
+ "words": 339,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_a7ec1b6695833829705b641ec534182d.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "When were the supplementary exam results officially announced?",
+   "evidence": "The results were officially announced on Thursday at 2:30 pm at the International Mother Language Institute auditorium",
+   "show_evidence": true,
+   "options": [
+    "October 31 at 5:00 pm",
+    "December 15 at noon",
+    "Thursday at 2:30 pm",
+    "Friday at 10:00 am"
+   ],
+   "answer": 2,
+   "explanation": "The text clearly states the exact day and time the results were made public.",
+   "why_wrong": [
+    "October 31 is the date the previous regular results were published.",
+    "December 15 is when the exams ended, not when results were announced.",
+    "",
+    "Friday is not mentioned as the day of the announcement."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How can students receive their results using a standard mobile phone?",
+   "evidence": "To do so, one must send an SMS to the number 16140.",
+   "show_evidence": true,
+   "options": [
+    "By texting a specific code format to the number 16140",
+    "By waiting for a phone call from their respective college",
+    "By calling the education ministry hotline directly",
+    "By downloading a mobile application from the web"
+   ],
+   "answer": 0,
+   "explanation": "The article explains the SMS method, requiring a specific text format sent to 16140.",
+   "why_wrong": [
+    "",
+    "Waiting for a phone call is not listed as a result method.",
+    "A ministry hotline is not mentioned in the text.",
+    "A mobile application is not referenced for checking results."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the students who registered for the supplementary exams?",
+   "evidence": "Among the students who failed, 422,905 became eligible to take supplementary examinations in one or two subjects.",
+   "show_evidence": true,
+   "options": [
+    "They achieved a GPA of 5.00 in their first attempt and wanted higher marks",
+    "They had previously failed in one or two subjects during the regular exams",
+    "They were studying in primary schools under different education boards",
+    "They missed the regular exam dates due to severe illness or travel"
+   ],
+   "answer": 1,
+   "explanation": "The text notes that students who failed became eligible, implying the supplementary candidates had previously failed.",
+   "why_wrong": [
+    "Students with top GPA 5.00 did not fail or need supplementary exams.",
+    "",
+    "These are higher secondary (HSC) students, not primary school students.",
+    "The text attributes eligibility to failing subjects, not missing exams."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many education boards conducted the supplementary examinations?",
+   "evidence": "This year, the supplementary examinations were conducted under the country’s 11 education boards.",
+   "show_evidence": true,
+   "options": [
+    "20 education boards",
+    "15 education boards",
+    "11 education boards",
+    "5 education boards"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that the exams were conducted under the country's 11 education boards.",
+   "why_wrong": [
+    "The number 20 is not mentioned in the text.",
+    "The number 15 is not mentioned in the text.",
+    "",
+    "The number five does not appear as the count of education boards."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is the purpose of the website address provided in the article?",
+   "evidence": "Educational institutions can access the results by visiting the Education Board’s website",
+   "show_evidence": true,
+   "options": [
+    "To pay the college tuition fees for the upcoming semester",
+    "To register students for upcoming university admission tests",
+    "To download official textbook PDFs for all grade levels",
+    "To allow students and institutions to look up examination outcomes"
+   ],
+   "answer": 3,
+   "explanation": "The URL is provided so that both schools and individual students can check their exam results.",
+   "why_wrong": [
+    "Tuition fee payment is not mentioned anywhere in the passage.",
+    "University admissions are not linked to this board website address.",
+    "Downloading textbooks is not the purpose of this result portal.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "supplementary",
+   "pronunciation": "/ˌsʌp.ləˈmen.tər.i/",
+   "meaning": "provided in addition to something else in order to improve or complete it",
+   "bengali": "পরিপূরক / অতিরিক্ত",
+   "synonyms": [
+    "additional",
+    "extra",
+    "complementary"
+   ],
+   "antonyms": [
+    "primary",
+    "basic"
+   ],
+   "example": "She took a supplementary test to improve her grade in mathematics.",
+   "original": ""
+  },
+  {
+   "word": "auditorium",
+   "pronunciation": "/ˌɔː.dɪˈtɔːri.əm/",
+   "meaning": "the part of a theatre, concert hall, or other public building in which the audience sits",
+   "bengali": "শ্রবণকক্ষ / মিলনায়তন",
+   "synonyms": [
+    "hall",
+    "assembly room",
+    "theater"
+   ],
+   "antonyms": [],
+   "example": "The school meeting was held in the large auditorium.",
+   "original": "The results were officially announced on Thursday at 2:30 pm at the International Mother Language Institute auditorium in Dhaka’s Segunbagicha."
+  },
+  {
+   "word": "eligible",
+   "pronunciation": "/ˈel.ɪ.dʒə.bəl/",
+   "meaning": "having the right to do or obtain something through satisfying the appropriate conditions",
+   "bengali": "উপযুক্ত / যোগ্য",
+   "synonyms": [
+    "qualified",
+    "entitled",
+    "permitted"
+   ],
+   "antonyms": [
+    "ineligible",
+    "disqualified"
+   ],
+   "example": "Only registered members are eligible to vote in the election.",
+   "original": "Among the students who failed, 422,905 became eligible to take supplementary examinations in one or two subjects."
+  },
+  {
+   "word": "participated",
+   "pronunciation": "/pɑːˈtɪs.ɪ.peɪ.tɪd/",
+   "meaning": "took part in an action or endeavor",
+   "bengali": "অংশগ্রহণ করেছিল",
+   "synonyms": [
+    "joined",
+    "competed",
+    "engaged"
+   ],
+   "antonyms": [
+    "abstained",
+    "sat out"
+   ],
+   "example": "All the students eagerly participated in the annual sports day.",
+   "original": "Out of 363,594 students who participated, 231,829 have passed, resulting in a pass rate of 65.47 per cent."
+  },
+  {
+   "word": "announced",
+   "pronunciation": "/əˈnaʊnst/",
+   "meaning": "made a public and typically formal declaration about a fact, occurrence, or intention",
+   "bengali": "ঘোষণা করা হয়েছিল",
+   "synonyms": [
+    "declared",
+    "proclaimed",
+    "released"
+   ],
+   "antonyms": [
+    "concealed",
+    "withheld"
+   ],
+   "example": "The company announced its new project plans during the morning meeting.",
+   "original": "The results were officially announced on Thursday at 2:30 pm at the International Mother Language Institute auditorium"
+  },
+  {
+   "word": "registered",
+   "pronunciation": "/ˈredʒ.ɪ.sterd/",
+   "meaning": "entered details of someone or something on an official list or record",
+   "bengali": "নিবন্ধিত",
+   "synonyms": [
+    "enrolled",
+    "signed up",
+    "recorded"
+   ],
+   "antonyms": [
+    "unregistered",
+    "canceled"
+   ],
+   "example": "Hundreds of participants registered for the workshop ahead of time.",
+   "original": "A total of 361,952 students registered for the exams, which took place from December 1 to 15."
+  },
+  {
+   "word": "candidates",
+   "pronunciation": "/ˈkæn.dɪ.deɪts/",
+   "meaning": "a person who applies for a job or is nominated for election, or takes an examination",
+   "bengali": "প্রার্থী",
+   "synonyms": [
+    "examinees",
+    "applicants",
+    "test-takers"
+   ],
+   "antonyms": [],
+   "example": "The examination hall was filled with nervous candidates.",
+   "original": "Out of 1,240,798 total candidates, 646,685 passed and 594,113 failed."
+  }
+ ]
+}

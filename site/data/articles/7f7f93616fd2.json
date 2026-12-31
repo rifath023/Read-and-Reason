@@ -1,0 +1,265 @@
+{
+ "id": "7f7f93616fd2",
+ "title": "BGB making all-out efforts to rescue abducted BGB member: DG",
+ "url": "https://www.tbsnews.net/bangladesh/bgb-making-all-out-efforts-rescue-abducted-bgb-member-dg-1648236",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2026-12-31T17:00:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Director General of Border Guard Bangladesh announced that comprehensive efforts are underway to rescue an abducted BGB member. During a passing-out parade, he also shared expansion plans, including large-scale recruitments, new battalions, and technological upgrades to strengthen the border security force.",
+ "words": 498,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/31/bgb_chief1.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the BGB Director General's statements regarding the ongoing situation in the Chittagong Hill Tracts?",
+   "evidence": "Border Guard Bangladesh (BGB) was making all-out efforts to rescue Lance Naik Mofazzal, who was abducted by the Kuki-Chin National Front (KNF)",
+   "show_evidence": true,
+   "options": [
+    "Celebrating the completion of training for the 105th recruit batch in Chattogram",
+    "Highlighting the active measures being taken to secure the release of a captured soldier",
+    "Detailing plans to recruit twenty thousand new members over the next two years",
+    "Announcing the establishment of three new battalions in different districts"
+   ],
+   "answer": 1,
+   "explanation": "The article's main headline and opening paragraphs emphasize the Director General's announcement about rescuing the abducted BGB member.",
+   "why_wrong": [
+    "The passing-out parade was the venue for his speech, but the urgent situation of the abducted soldier took precedence.",
+    "",
+    "Recruitment plans are mentioned as a separate future goal, not the primary focus of the urgent rescue announcement.",
+    "Establishing new battalions is an institutional plan rather than the main focus of the opening address."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "Based on the text, what does the word \"abducted\" mean?",
+   "evidence": "Lance Naik Mofazzal, who was abducted by the Kuki-Chin National Front (KNF)",
+   "show_evidence": true,
+   "options": [
+    "Kidnapped or captured illegally by a group",
+    "Transferred secretly to another military camp",
+    "Rescued safely from a dangerous operational zone",
+    "Promoted to a higher rank within the force"
+   ],
+   "answer": 0,
+   "explanation": "In this context, abducted means taken away illegally by force. Synonyms include kidnapped and seized. Example: The businessman was abducted for ransom.",
+   "why_wrong": [
+    "",
+    "A transfer is an official administrative reassignment handled internally by the force.",
+    "The text discusses efforts to rescue him after this event, meaning he is still missing or held captive.",
+    "Promotion is a career advancement and unrelated to being captured by an outside group."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "According to the passage, how does the government intend to improve the BGB's institutional capacity?",
+   "evidence": "The government was providing overall support for strengthening the BGB's institutional capacity, developing infrastructure and adding modern weapons and equipment",
+   "show_evidence": true,
+   "options": [
+    "By relying entirely on foreign volunteers for border patrol duties",
+    "By reducing the total number of operational battalions across the country",
+    "By developing infrastructure and introducing modern weapons and equipment",
+    "By shortening the basic training period for new recruits to twelve weeks"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that the government supports strengthening capacity through infrastructure development and the addition of modern weapons and equipment.",
+   "why_wrong": [
+    "There is no mention of relying on foreign volunteers in the passage.",
+    "The text mentions establishing new battalions rather than reducing them.",
+    "",
+    "The training period specified in the text is 24 weeks, not twelve."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the future operational strength of the BGB based on the announced recruitment plan?",
+   "evidence": "the BGB planned to recruit 20,000 new members within the next one and a half to two years",
+   "show_evidence": true,
+   "options": [
+    "The training period for future batches will be extended to two full years.",
+    "All existing battalions will be permanently dissolved and replaced by new recruits.",
+    "The BGB will stop recruiting women and focus exclusively on male soldiers.",
+    "The force expects to significantly expand its overall manpower and operational capacity."
+   ],
+   "answer": 3,
+   "explanation": "Planning to add 20,000 new members directly indicates an intentional effort to grow the force's manpower and operational capacity.",
+   "why_wrong": [
+    "The text specifies batches of 5,000 recruits undergoing a 24-week basic training, with no mention of a two-year training period.",
+    "The text states that new battalions are being added alongside existing operations, not replacing them.",
+    "The current batch includes female recruits, and there is no indication that female recruitment will stop.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total recruits completed their basic training in the 105th batch?",
+   "evidence": "A total of 746 recruits, including 729 men and 17 women, completed their 24-week basic training",
+   "show_evidence": true,
+   "options": [
+    "20,000 recruits",
+    "746 recruits",
+    "5,000 recruits",
+    "817 recruits"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that a total of 746 recruits completed the 24-week basic training.",
+   "why_wrong": [
+    "20,000 is the total planned recruitment target over the next two years.",
+    "",
+    "5,000 is the target number of recruits for each upcoming individual batch.",
+    "817 refers to the number of BGB members who sacrificed their lives during the Liberation War."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What core principles did the BGB chief urge the newly recruited soldiers to uphold?",
+   "evidence": "urged them to uphold the BGB's four core principles — morale, brotherhood, discipline and efficiency",
+   "show_evidence": true,
+   "options": [
+    "Honesty, bravery, loyalty and independence",
+    "Morale, brotherhood, discipline and efficiency",
+    "Courage, caution, neutrality and public service",
+    "Speed, stealth, secrecy and tactical superiority"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly lists morale, brotherhood, discipline, and efficiency as the four core principles of the BGB.",
+   "why_wrong": [
+    "Although honesty is mentioned in the following phrase, the complete four-word list does not match.",
+    "",
+    "While honesty and professionalism are mentioned later, this specific combination of four principles is incorrect.",
+    "These terms are not mentioned in the passage as BGB core principles."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which district is mentioned as the location for one of the three new BGB battalions being established?",
+   "evidence": "establishing three new battalions in Thanchi of Bandarban, Bhurungamari of Kurigram and Meherpur district",
+   "show_evidence": true,
+   "options": [
+    "Bandarban district",
+    "Chattogram district",
+    "Sylhet district",
+    "Satkania district"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly mentions Thanchi in Bandarban as one of the locations for the three new battalions.",
+   "why_wrong": [
+    "",
+    "Chattogram is where the training centre and college are located, not one of the new battalion sites.",
+    "Sylhet is not mentioned anywhere in the provided text article.",
+    "Satkania is a location within Chattogram district where the parade ground is situated."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "abducted",
+   "pronunciation": "/æbˈdʌktɪd/",
+   "meaning": "Taken away illegally by force; kidnapped",
+   "bengali": "অপহৃত",
+   "synonyms": [
+    "kidnapped",
+    "captured",
+    "seized",
+    "taken"
+   ],
+   "antonyms": [
+    "released",
+    "freed",
+    "returned"
+   ],
+   "example": "The businessman was abducted on his way home from work.",
+   "original": "Lance Naik Mofazzal, who was abducted by the Kuki-Chin National Front (KNF)"
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "The authority of a state to govern itself or another state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy",
+    "freedom"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation",
+    "captivity"
+   ],
+   "example": "The nation is prepared to defend its sovereignty against any external threat.",
+   "original": "took the oath to protect the country's borders and sovereignty at the ceremony"
+  },
+  {
+   "word": "battalion",
+   "pronunciation": "/bəˈtæliən/",
+   "meaning": "A large body of troops ready for battle, typically commanded by a lieutenant colonel",
+   "bengali": "ব্যাটালিয়ন",
+   "synonyms": [
+    "regiment",
+    "unit",
+    "force",
+    "corps"
+   ],
+   "antonyms": [],
+   "example": "The new military battalion was deployed to the border region.",
+   "original": "The BGB director general said the process of establishing three new battalions in Thanchi"
+  },
+  {
+   "word": "surveillance",
+   "pronunciation": "/sɜːˈveɪləns/",
+   "meaning": "Close observation, especially of a suspected spy or criminal",
+   "bengali": "নজরদারি",
+   "synonyms": [
+    "monitoring",
+    "observation",
+    "inspection",
+    "vigilance"
+   ],
+   "antonyms": [
+    "negligence",
+    "ignorance"
+   ],
+   "example": "Advanced surveillance cameras were installed around the perimeter fence.",
+   "original": "enhanced through the introduction of modern surveillance equipment and other necessary technologies"
+  },
+  {
+   "word": "professionalism",
+   "pronunciation": "/prəˈfeʃənəlɪzəm/",
+   "meaning": "The competence or skill expected of a professional",
+   "bengali": "পেশাদারিত্ব",
+   "synonyms": [
+    "expertise",
+    "competence",
+    "proficiency",
+    "skill"
+   ],
+   "antonyms": [
+    "amateurism",
+    "incompetence"
+   ],
+   "example": "She handled the difficult client meeting with admirable professionalism.",
+   "original": "discharge their duties with professionalism, dedication and honesty"
+  },
+  {
+   "word": "rigorous",
+   "pronunciation": "/ˈrɪɡərəs/",
+   "meaning": "Extremely thorough, exhaustive, or accurate",
+   "bengali": "কঠোর",
+   "synonyms": [
+    "strict",
+    "severe",
+    "harsh",
+    "demanding"
+   ],
+   "antonyms": [
+    "easy",
+    "gentle",
+    "lax"
+   ],
+   "example": "Athletes must go through rigorous physical training before competing.",
+   "original": "After completing 24 weeks of rigorous training, the 746 recruits formally embarked"
+  }
+ ]
+}
