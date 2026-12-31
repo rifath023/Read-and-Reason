@@ -1,0 +1,241 @@
+{
+ "id": "ba8783f3587c",
+ "title": "DMP launches 15-day drive to hunt down suspected saboteurs in Dhaka",
+ "url": "https://www.thedailystar.net/news/news/dmp-launches-15-day-drive-hunt-down-suspected-saboteurs-dhaka-4374346",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2026-12-31T13:48:30+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Dhaka Metropolitan Police has initiated a fifteen-day special operation across the capital to apprehend suspected criminals and saboteurs fleeing security crackdowns in other regions. Authorities have deployed numerous checkpoints and patrol teams, while also addressing recent issues regarding mob violence and assaults on law enforcement officers.",
+ "words": 312,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/DMP%20logo.webp",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the special drive launched by the Dhaka Metropolitan Police?",
+   "evidence": "The Dhaka Metropolitan Police (DMP) has launched a 15-day special drive to arrest criminals and suspected saboteurs who may have taken shelter in Dhaka",
+   "show_evidence": true,
+   "options": [
+    "To regulate traffic during the New Year's Eve celebrations",
+    "To arrest criminals and suspected saboteurs seeking refuge in the capital",
+    "To investigate corruption charges against high-ranking government officials",
+    "To provide training sessions for newly recruited detective branch officers"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly states that the fifteen-day drive is meant to hunt down and arrest criminals and suspected saboteurs who might have taken shelter in Dhaka.",
+   "why_wrong": [
+    "Traffic regulation is not mentioned as the main purpose of the security drive.",
+    "",
+    "Corruption charges are completely unrelated to the content of the article.",
+    "Police training is not discussed anywhere in the text."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the police decide to step up security measures in Dhaka at this specific time?",
+   "evidence": "We have intelligence information that, following operations in different places after the 28th [December], many saboteurs are trying to take shelter in Dhaka.",
+   "show_evidence": true,
+   "options": [
+    "An international conference was scheduled to take place at the Gulshan-2 intersection",
+    "The government ordered a permanent curfew starting from the end of December",
+    "The local residents demanded increased police patrols due to rising street crime",
+    "They received intelligence that saboteurs were attempting to hide in the city after operations elsewhere"
+   ],
+   "answer": 3,
+   "explanation": "According to the police commissioner, intelligence reports indicated that saboteurs were trying to take shelter in Dhaka following operations elsewhere.",
+   "why_wrong": [
+    "An international conference is not mentioned in the text at all.",
+    "A permanent curfew is not mentioned or implied in the text.",
+    "The passage attributes the action to intelligence about saboteurs, not local resident demands.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "Based on the text, what does the word 'intensified' mean?",
+   "evidence": "We have, therefore, stepped up security, launched block raids and intensified operational activities",
+   "show_evidence": false,
+   "options": [
+    "Delayed until a later date",
+    "Made weaker or less frequent",
+    "Made stronger or more intense",
+    "Cancelled due to bad weather"
+   ],
+   "answer": 2,
+   "explanation": "Intensified means to become or make more intense or sharp. Synonyms include heightened, boosted, and increased. Example: The school intensified its security measures after the warning.",
+   "why_wrong": [
+    "Postponing activities is not the meaning of the word.",
+    "This describes the exact opposite of making activities stronger.",
+    "",
+    "Cancellation is incorrect as the activities were increased, not stopped."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the police response to mob violence based on the commissioner's statements?",
+   "evidence": "We will not tolerate mob culture under any circumstances. Those who engage in such activities will face strict action.",
+   "show_evidence": true,
+   "options": [
+    "The police plan to ignore mob incidents to avoid public conflict",
+    "The police will take strict legal action against those involved in mob violence",
+    "The police have decided to legalize certain forms of street protests",
+    "The police encourage citizens to form mobs to help maintain law and order"
+   ],
+   "answer": 1,
+   "explanation": "The commissioner explicitly states that mob culture will not be tolerated under any circumstances and those involved will face strict action and legal procedures.",
+   "why_wrong": [
+    "Ignoring incidents contradicts the commissioner's statement about not tolerating mob culture.",
+    "",
+    "Legalizing street protests is not stated or suggested in the text.",
+    "The text clearly shows opposition to mob culture, not encouragement."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many checkpoints have been set up across the capital as part of the security measures?",
+   "evidence": "More than 200 checkpoints have been set up across the capital",
+   "show_evidence": true,
+   "options": [
+    "Exactly 15 checkpoints",
+    "More than 200 checkpoints",
+    "Over 400 checkpoints",
+    "Around 100 checkpoints"
+   ],
+   "answer": 1,
+   "explanation": "The text directly states that more than 200 checkpoints have been established across the capital.",
+   "why_wrong": [
+    "15 refers to the duration of the special drive in days, not the number of checkpoints.",
+    "",
+    "400 refers to the number of mobile and motorcycle patrol teams, not checkpoints.",
+    "100 is an incorrect number not found in the text."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role do the Detective Branch (DB) and Special Branch (SB) play during this 15-day period?",
+   "evidence": "plainclothes teams from the Detective Branch (DB) and Special Branch (SB) are operating round the clock",
+   "show_evidence": true,
+   "options": [
+    "They are managing traffic signals near the Gulshan-2 intersection",
+    "They are leading the New Year's Eve cultural celebration committees",
+    "They are working continuously in plainclothes to support security operations",
+    "They are negotiating with the leaders of the mob violence groups"
+   ],
+   "answer": 2,
+   "explanation": "The article mentions that plainclothes teams from the DB and SB are operating round the clock to maintain security.",
+   "why_wrong": [
+    "Traffic management is not mentioned as a duty for the DB and SB.",
+    "Cultural celebrations are mentioned as an upcoming event, but not managed by these branches.",
+    "",
+    "Negotiations with mob leaders are not mentioned in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did the special security drive officially begin?",
+   "evidence": "The special drive began last night and will continue for 15 days, he said.",
+   "show_evidence": true,
+   "options": [
+    "Next week after the New Year holiday",
+    "Early this morning during the press conference",
+    "On the 28th of December last year",
+    "Last night before the commissioner spoke today"
+   ],
+   "answer": 3,
+   "explanation": "The commissioner stated at the press conference that the special drive began last night.",
+   "why_wrong": [
+    "The drive started immediately, not next week.",
+    "The press conference took place today, but the drive began last night.",
+    "Operations elsewhere began around the 28th, but the special drive started the night before the press conference.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "saboteur",
+   "pronunciation": "/ˈsæbətɜːr/",
+   "meaning": "a person who engages in sabotage or deliberately destroys property",
+   "bengali": "নাশকতাকারী",
+   "synonyms": [
+    "subversive",
+    "destroyer",
+    "militant"
+   ],
+   "antonyms": [
+    "protector",
+    "builder",
+    "defender"
+   ],
+   "example": "The security guards managed to catch the saboteur near the power plant.",
+   "original": "arrest criminals and suspected saboteurs who may have taken shelter in Dhaka"
+  },
+  {
+   "word": "checkpoint",
+   "pronunciation": "/ˈtʃɛk.pɔɪnt/",
+   "meaning": "a barrier or place where travellers are inspected",
+   "bengali": "চেকপোস্ট বা তল্লাশি কেন্দ্র",
+   "synonyms": [
+    "barrier",
+    "control point",
+    "inspection post"
+   ],
+   "antonyms": [],
+   "example": "Vehicles were thoroughly checked at every checkpoint along the highway.",
+   "original": "More than 200 checkpoints have been set up across the capital"
+  },
+  {
+   "word": "intensify",
+   "pronunciation": "/ɪnˈtɛnsɪfaɪ/",
+   "meaning": "to become or make more intense or sharp",
+   "bengali": "তীব্রতর করা",
+   "synonyms": [
+    "boost",
+    "heighten",
+    "escalate"
+   ],
+   "antonyms": [
+    "reduce",
+    "decrease",
+    "lessen"
+   ],
+   "example": "The authorities decided to intensify patrols after the recent incidents.",
+   "original": "stepped up security, launched block raids and intensified operational activities"
+  },
+  {
+   "word": "deploy",
+   "pronunciation": "/dɪˈplɔɪ/",
+   "meaning": "to bring into effective action or move troops into position",
+   "bengali": "মোতায়েন করা",
+   "synonyms": [
+    "station",
+    "position",
+    "send out"
+   ],
+   "antonyms": [
+    "withdraw",
+    "recall"
+   ],
+   "example": "Additional police officers were deployed to manage the large crowd.",
+   "original": "over 400 mobile and motorcycle patrol teams have been deployed"
+  },
+  {
+   "word": "assault",
+   "pronunciation": "/əˈsɔːlt/",
+   "meaning": "a physical attack on someone",
+   "bengali": "আক্রমণ বা হামলা",
+   "synonyms": [
+    "attack",
+    "strike",
+    "battery"
+   ],
+   "antonyms": [
+    "defense",
+    "protection"
+   ],
+   "example": "The police officer filed a report regarding the sudden assault.",
+   "original": "police personnel were allegedly assaulted by a mob"
+  }
+ ]
+}

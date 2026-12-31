@@ -1,0 +1,214 @@
+{
+ "id": "c6e242dc63ee",
+ "title": "41 deaths linked to law enforcement, 1 enforced disappearance reported in 2026: ASK",
+ "url": "https://www.tbsnews.net/bangladesh/41-deaths-linked-law-enforcement-1-enforced-disappearance-reported-2026-ask-1647981",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2026-12-31T13:45:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "An annual report by human rights organization Ain o Salish Kendra (ASK) highlights dozens of deaths linked to law enforcement and an enforced disappearance in Bangladesh. The article details specific cases of alleged torture and custody deaths, family struggles for justice, and demands from rights defenders for impartial investigations.",
+ "words": 747,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/05/enforced_disappearance.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the text, why did the High Court direct authorities on 12 July regarding Miraj Sheikh?",
+   "evidence": "On 12 July, the High Court directed the authorities to locate Miraj and produce him before the court within 15 days.",
+   "show_evidence": true,
+   "options": [
+    "To question him about stealing money from a district police officer",
+    "To witness his official release from the Harbaria Coast Guard Station",
+    "To locate him and produce him before the court after a writ petition was filed",
+    "To sentence him for possessing illegal firearms in a public place"
+   ],
+   "answer": 2,
+   "explanation": "His father filed a writ petition, which prompted the High Court to direct authorities to find and produce him.",
+   "why_wrong": [
+    "Stealing money was the allegation against Md Yunus Fakir.",
+    "The Coast Guard denied detaining him, so they did not release him officially.",
+    "",
+    "He was not accused of possessing illegal firearms in the text; that was Shamsuzzaman Dablu."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the official response regarding Shamsuzzaman Dablu's death in custody?",
+   "evidence": "Following the incident, the camp commander and all military personnel involved in the operation were withdrawn, and a high-level investigation committee was formed.",
+   "show_evidence": true,
+   "options": [
+    "The military personnel were immediately promoted for their efficient operation.",
+    "The authorities completely ignored the incident without taking any action.",
+    "The family decided to drop all charges and accept the official version of events.",
+    "The authorities treated the allegations seriously enough to withdraw personnel and form an investigation committee."
+   ],
+   "answer": 3,
+   "explanation": "The withdrawal of personnel and formation of a high-level investigation committee indicate that the authorities took the incident seriously.",
+   "why_wrong": [
+    "They were withdrawn, not promoted.",
+    "They did not ignore it, as personnel were withdrawn and a committee was formed.",
+    "The text does not state that the family dropped charges.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many deaths linked to law enforcement custody and operations were recorded by ASK between January and December 2026?",
+   "evidence": "At least 41 deaths linked to law enforcement custody and operations were recorded in Bangladesh between January and December 2026",
+   "show_evidence": true,
+   "options": [
+    "More than 100 deaths",
+    "Exactly 30 deaths",
+    "Only 8 deaths",
+    "At least 41 deaths"
+   ],
+   "answer": 3,
+   "explanation": "The report explicitly states that at least 41 deaths were recorded.",
+   "why_wrong": [
+    "The text does not state over 100 deaths.",
+    "The number mentioned in the text is 41, not 30.",
+    "Eight is the number of deaths after arrest, part of the total 41.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Read this sentence from the article: 'The rights organisation stressed that authorities must protect the lives, safety and dignity of people in custody...' What is the main point of this statement?",
+   "evidence": "The rights organisation stressed that authorities must protect the lives, safety and dignity of people in custody",
+   "show_evidence": true,
+   "options": [
+    "Authorities have a clear duty to safeguard the well-being and basic rights of detained people.",
+    "Human rights groups want to abolish law enforcement agencies entirely.",
+    "Detained individuals should be denied legal assistance and communication.",
+    "Law enforcement has no responsibility for individuals once they are arrested."
+   ],
+   "answer": 0,
+   "explanation": "The sentence emphasizes the obligation of authorities to ensure safety, dignity, and protection for those who are in custody.",
+   "why_wrong": [
+    "",
+    "The text calls for investigations and accountability, not the abolition of agencies.",
+    "The text advocates for access to legal assistance and communication, not denying them.",
+    "The statement argues the exact opposite—that authorities must protect them."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is Imtiaz Hossain Rocky?",
+   "evidence": "Rocky is the plaintiff in the ongoing murder case over his brother's death.",
+   "show_evidence": true,
+   "options": [
+    "A Coast Guard officer stationed in Mongla upazila",
+    "The younger brother of Ishtiaq Hossain Jony and plaintiff in his murder case",
+    "A supervisor at a police officers' mess in Pirojpur",
+    "The general secretary of the Jibannagar municipal BNP unit"
+   ],
+   "answer": 1,
+   "explanation": "The article identifies Rocky as the younger brother of Ishtiaq Hossain Jony, who died in police custody in 2014, and the plaintiff in the murder case.",
+   "why_wrong": [
+    "He is not a Coast Guard officer.",
+    "",
+    "That was Md Yunus Fakir.",
+    "That was Shamsuzzaman Dablu."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "allegation",
+   "pronunciation": "/ˌælɪˈɡeɪʃən/",
+   "meaning": "a claim or assertion that someone has done something illegal or wrong, typically one made without proof",
+   "bengali": "অভিযোগ",
+   "synonyms": [
+    "claim",
+    "accusation",
+    "charge"
+   ],
+   "antonyms": [
+    "proof",
+    "defense"
+   ],
+   "example": "The police are investigating the allegation of theft made by the store owner.",
+   "original": "while one allegation of enforced disappearance was documented"
+  },
+  {
+   "word": "detain",
+   "pronunciation": "/dɪˈteɪn/",
+   "meaning": "to keep someone in official custody, typically for questioning about a crime",
+   "bengali": "আটক করা",
+   "synonyms": [
+    "hold",
+    "arrest",
+    "confine"
+   ],
+   "antonyms": [
+    "release",
+    "liberate"
+   ],
+   "example": "Security guards will detain anyone caught trying to enter the restricted area.",
+   "original": "A Coast Guard member initially told the family that Miraj had been detained for questioning"
+  },
+  {
+   "word": "impartial",
+   "pronunciation": "/ɪmˈpɑːʃəl/",
+   "meaning": "treating all rivals or disputants equally; fair and just",
+   "bengali": "নিরপেক্ষ",
+   "synonyms": [
+    "neutral",
+    "fair",
+    "unbiased"
+   ],
+   "antonyms": [
+    "biased",
+    "partial"
+   ],
+   "example": "An impartial judge is essential for a fair trial.",
+   "original": "His family has demanded his safe return and an independent and impartial investigation into his disappearance."
+  },
+  {
+   "word": "autopsy",
+   "pronunciation": "/ˈɔːtɒpsi/",
+   "meaning": "a post-mortem examination to discover the cause of death",
+   "bengali": "ময়নাতদন্ত",
+   "synonyms": [
+    "post-mortem",
+    "necropsy"
+   ],
+   "antonyms": [],
+   "example": "Doctors performed an autopsy to determine exactly how the victim died.",
+   "original": "which were also identified during an autopsy conducted at Chuadanga Sadar Hospital on 13 January."
+  },
+  {
+   "word": "plaintiff",
+   "pronunciation": "/ˈpleɪntɪf/",
+   "meaning": "a person who brings a case against another in a court of law",
+   "bengali": "বাদী",
+   "synonyms": [
+    "claimant",
+    "complainant",
+    "accuser"
+   ],
+   "antonyms": [
+    "defendant"
+   ],
+   "example": "The plaintiff presented strong evidence against the company.",
+   "original": "Rocky is the plaintiff in the ongoing murder case over his brother's death."
+  },
+  {
+   "word": "dignity",
+   "pronunciation": "/ˈdɪɡnɪti/",
+   "meaning": "the state or quality of being worthy of honor or respect",
+   "bengali": "মর্যাদা",
+   "synonyms": [
+    "self-respect",
+    "honor",
+    "pride"
+   ],
+   "antonyms": [
+    "dishonor",
+    "humiliation"
+   ],
+   "example": "Every human being deserves to be treated with basic dignity.",
+   "original": "The rights organisation stressed that authorities must protect the lives, safety and dignity of people in custody"
+  }
+ ]
+}

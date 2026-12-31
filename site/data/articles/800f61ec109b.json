@@ -1,0 +1,259 @@
+{
+ "id": "800f61ec109b",
+ "title": "DMP launches 15-day drive against saboteurs hiding in city",
+ "url": "https://thefinancialexpress.com.bd/national/dmp-launches-15-day-drive-to-flush-out-saboteurs-hiding-in-dhaka",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2026-12-31T07:11:31+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Dhaka Metropolitan Police have initiated a special 15-day campaign to track down saboteurs and troublemakers who are attempting to hide in the capital following crackdowns in other areas. Authorities have implemented strict security measures across the city and pledged a zero-tolerance policy toward mob violence and unlawful activities.",
+ "words": 330,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_83b2009bbc6a04259deb75ca03df7561.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the 15-day drive launched by the DMP?",
+   "evidence": "Intelligence suggests troublemakers facing crackdowns elsewhere are trying to lie low in Dhaka.",
+   "show_evidence": true,
+   "options": [
+    "To train new detective branch members in patrol techniques",
+    "To apprehend saboteurs seeking refuge in the capital",
+    "To investigate financial crimes committed by local business owners",
+    "To manage traffic congestion during New Year celebrations"
+   ],
+   "answer": 1,
+   "explanation": "The article states that intelligence suggests troublemakers are trying to hide in Dhaka and that the sweep targets these individuals.",
+   "why_wrong": [
+    "Training new members is not the goal of this security sweep.",
+    "",
+    "Financial crimes are not discussed in the text.",
+    "Traffic management is not mentioned as the purpose of the drive."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did the special police drive officially begin?",
+   "evidence": "The drive began on Wednesday night, with block raids in crime-prone areas",
+   "show_evidence": true,
+   "options": [
+    "On December 28",
+    "On Thursday afternoon",
+    "On Tuesday morning",
+    "On Wednesday night"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly mentions that the drive began on Wednesday night with block raids.",
+   "why_wrong": [
+    "December 28 is when a previous incident and outside operations occurred.",
+    "Thursday was when the news conference was held.",
+    "Tuesday morning is not mentioned in relation to the start of the drive.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"holed up\" mean in the context of the article?",
+   "evidence": "places where suspects could be holed up",
+   "show_evidence": true,
+   "options": [
+    "Traveling quickly through highway checkpoints",
+    "Hiding or taking shelter in a secure place",
+    "Gathering openly for public celebrations",
+    "Working hard on a construction project"
+   ],
+   "answer": 1,
+   "explanation": "Holed up means hiding or staying in a hidden place. Synonyms include concealed, sequestered, and stashed. Example: The fugitive was holed up in an abandoned warehouse.",
+   "why_wrong": [
+    "Traveling through checkpoints is the opposite of hiding.",
+    "",
+    "Gathering openly contradicts the idea of hiding.",
+    "Construction work is unrelated to hiding from police."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "How do police handle individuals who are handed over to them by a mob?",
+   "evidence": "Officers first check whether a suspect faces any case or has links to sabotage before showing them arrested",
+   "show_evidence": true,
+   "options": [
+    "They immediately send every suspect to court without questioning",
+    "They investigate their background and legal status before making an arrest",
+    "They release them instantly if they pay a small fine",
+    "They hand them over to vigilante groups for further punishment"
+   ],
+   "answer": 1,
+   "explanation": "The passage explains that officers check for existing cases or sabotage links before formally showing suspects arrested and sending them to court.",
+   "why_wrong": [
+    "They do not send every suspect without checking their background first.",
+    "",
+    "Fines are not mentioned in the text.",
+    "They do not give suspects to vigilante groups."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase \"zero tolerance\" imply about the police approach to mob culture?",
+   "evidence": "The commissioner promised “zero tolerance” and very tough action against those involved in mob culture.",
+   "show_evidence": true,
+   "options": [
+    "Police will gradually reduce their patrol numbers over time",
+    "Police will negotiate peacefully with leaders of the mob",
+    "Police will ignore minor offenses committed by large crowds",
+    "Police will take extremely strict action against anyone involved"
+   ],
+   "answer": 3,
+   "explanation": "Zero tolerance combined with very tough action means authorities will be extremely strict and not permit such behavior at all.",
+   "why_wrong": [
+    "Reducing patrol numbers contradicts the heavy security deployment.",
+    "Negotiation is not indicated by the promise of tough action.",
+    "Ignoring minor offenses contradicts zero tolerance.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many mobile and motorcycle patrols were deployed by the police?",
+   "evidence": "Over 400 mobile and motorcycle patrols",
+   "show_evidence": true,
+   "options": [
+    "Exactly 200 units",
+    "More than 400 patrols",
+    "Roughly 50 officers",
+    "Fewer than 150 vehicles"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly lists \"Over 400 mobile and motorcycle patrols\" under the security breakdown.",
+   "why_wrong": [
+    "200 refers to the number of checkposts, not mobile patrols.",
+    "",
+    "50 officers is not supported by the numbers provided.",
+    "Fewer than 150 contradicts the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "saboteur",
+   "pronunciation": "/ˈsæbətɔː(r)/",
+   "meaning": "a person who engages in sabotage",
+   "bengali": "স্বেচ্ছায় ক্ষতিসাধক",
+   "synonyms": [
+    "subversive",
+    "destroyer",
+    "militant"
+   ],
+   "antonyms": [
+    "builder",
+    "defender",
+    "protector"
+   ],
+   "example": "The security guards caught a saboteur trying to damage the power plant.",
+   "original": ""
+  },
+  {
+   "word": "crackdown",
+   "pronunciation": "/ˈkrækˌdall/",
+   "meaning": "a series of severe measures to enforce laws or restrict undesirable behavior",
+   "bengali": "কটোর অভ্যান",
+   "synonyms": [
+    "clampdown",
+    "enforcement",
+    "suppression"
+   ],
+   "antonyms": [
+    "leniency",
+    "relaxation",
+    "pardon"
+   ],
+   "example": "The city announced a major crackdown on illegal parking.",
+   "original": "Intelligence suggests troublemakers facing crackdowns elsewhere are trying to lie low in Dhaka."
+  },
+  {
+   "word": "sweep",
+   "pronunciation": "/swiːp/",
+   "meaning": "a thorough search or cleaning operation",
+   "bengali": "মন্দানী বা রেড",
+   "synonyms": [
+    "search",
+    "raid",
+    "operation"
+   ],
+   "antonyms": [
+    "neglect",
+    "omission"
+   ],
+   "example": "Police conducted a sweep of the neighborhood to find the missing property.",
+   "original": "Driving the news : The sweep is already under way."
+  },
+  {
+   "word": "hideout",
+   "pronunciation": "/ˈhaɪdʊʊt/",
+   "meaning": "a place where someone hides, especially a fugitive",
+   "bengali": "লুকানোর জায়গা",
+   "synonyms": [
+    "refuge",
+    "sanctuary",
+    "retreat"
+   ],
+   "antonyms": [
+    "exposure",
+    "open place"
+   ],
+   "example": "Detectives discovered the thieves' hideout in an abandoned barn.",
+   "original": "Many have sought hideouts in the capital since operations outside it after Dec 28"
+  },
+  {
+   "word": "deploy",
+   "pronunciation": "/dɪˈplɔɪ/",
+   "meaning": "bring into effective action",
+   "bengali": "মায়দানে নামানো",
+   "synonyms": [
+    "position",
+    "station",
+    "stationing"
+   ],
+   "antonyms": [
+    "withdraw",
+    "recall"
+   ],
+   "example": "The government decided to deploy more troops to the border.",
+   "original": "plainclothes members of the Detective Branch (DB) and Special Branch (SB) are deployed in different areas."
+  },
+  {
+   "word": "vow",
+   "pronunciation": "/vaʊ/",
+   "meaning": "a solemn promise",
+   "bengali": "প্রতিজ্ঞা করা",
+   "synonyms": [
+    "promise",
+    "pledge",
+    "swear"
+   ],
+   "antonyms": [
+    "break",
+    "renounce"
+   ],
+   "example": "The mayor made a vow to improve public transportation.",
+   "original": "The DMP chief vowed to prevent any repeat of the December 28 attempted sabotage."
+  },
+  {
+   "word": "enmity",
+   "pronunciation": "/ˈenməti/",
+   "meaning": "the state or feeling of being actively opposed or hostile",
+   "bengali": "শত্রুতা",
+   "synonyms": [
+    "hostility",
+    "animosity",
+    "antagonism"
+   ],
+   "antonyms": [
+    "friendship",
+    "harmony",
+    "amity"
+   ],
+   "example": "Years of enmity between the two families finally came to an end.",
+   "original": "Innocent people turned in over personal or previous enmity are being freed through due legal process"
+  }
+ ]
+}
