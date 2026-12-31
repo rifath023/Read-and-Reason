@@ -8,6 +8,7 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.content.Intent;
 import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
@@ -27,7 +28,13 @@ public class MainActivity extends Activity {
     private final TextView[] tabs = new TextView[4];
     private PullRefresh content;
     private TextView notice;
-    private boolean loading, articleWords;
+    private boolean loading, articleWords, savedOnly, showFilters;
+    private View header;
+    private View screen;
+    private static final int NIGHT = 0xFF0B120F, MINT = 0xFF6EE7A8, ORANGE = 0xFFE8630A;
+    private String currentId;      // the story on screen, so it stays after refresh or return
+    private int chipsAt;
+    private long latestTapped;
     private static int offered;   // newest version already offered since the app started
     private int tab;
 
@@ -39,8 +46,10 @@ public class MainActivity extends Activity {
 
         LinearLayout root = Ui.column(this);
         root.setBackgroundColor(Ui.BG);
+        screen = root;
 
         LinearLayout header = new LinearLayout(this);
+        this.header = header;
         header.setBackgroundColor(Ui.GREEN);
         header.setGravity(16);
         header.setPadding(dp(16), dp(12), dp(10), dp(12));
@@ -72,7 +81,6 @@ public class MainActivity extends Activity {
         root.addView(content, new LinearLayout.LayoutParams(-1, 0, 1));
 
         LinearLayout nav = new LinearLayout(this);
-        nav.setBackgroundColor(Ui.CARD);
         nav.setPadding(dp(4), dp(8), dp(4), dp(8));
         for (int i = 0; i < 4; i++) {
             final int n = i;
@@ -81,13 +89,27 @@ public class MainActivity extends Activity {
             tabs[i].setTypeface(Typeface.DEFAULT_BOLD);
             tabs[i].setPadding(0, dp(7), 0, dp(7));
             tabs[i].setOnClickListener(new View.OnClickListener() {
-                @Override public void onClick(View v) { tab = n; articleWords = false; show(); }
+                @Override public void onClick(View v) {
+                    tab = n;
+                    articleWords = false;
+                    long now = android.os.SystemClock.uptimeMillis();
+                    boolean twice = n == 0 && now - latestTapped < 450;   // double tap on Latest
+                    latestTapped = n == 0 && !twice ? now : 0;
+                    if (twice) currentId = null;                          // back to the newest story
+                    show();
+                    if (twice) reload();
+                }
             });
             nav.addView(tabs[i], new LinearLayout.LayoutParams(0, -2, 1));
         }
         root.addView(nav);
         setContentView(root);
 
+        if (state != null) {
+            currentId = state.getString("story");
+            savedOnly = state.getBoolean("saved");
+            chosen[0] = state.getString("topic");
+        }
         parse(Data.saved(this, "index.json"));   // saved news appears at once
         show();
         reload();
@@ -185,6 +207,9 @@ public class MainActivity extends Activity {
     @Override protected void onSaveInstanceState(Bundle out) {
         super.onSaveInstanceState(out);
         out.putInt("tab", tab);
+        out.putString("story", currentId);
+        out.putBoolean("saved", savedOnly);
+        out.putString("topic", chosen[0]);
     }
 
     @Override public void onBackPressed() {
@@ -194,10 +219,14 @@ public class MainActivity extends Activity {
     }
 
     private void show() {
+        // the bottom bar has no background of its own: it takes the colour of the screen behind it
+        boolean night = tab == 0 && cardsView();
+        screen.setBackgroundColor(night ? NIGHT : Ui.BG);
         for (int i = 0; i < 4; i++) {
-            tabs[i].setTextColor(i == tab ? Ui.GREEN : Ui.MUTE);
-            tabs[i].setBackground(i == tab ? Ui.shape(this, Ui.SOFT, 14, 0) : null);
+            tabs[i].setTextColor(i == tab ? (night ? MINT : Ui.GREEN) : (night ? 0xB0FFFFFF : Ui.MUTE));
         }
+        // the full-screen cards have no app header
+        header.setVisibility(tab == 0 && cardsView() ? View.GONE : View.VISIBLE);
         if (tab == 0) latest();
         else if (tab == 1) practice();
         else if (tab == 2 && articleWords) words();
@@ -207,13 +236,44 @@ public class MainActivity extends Activity {
         else progress();
     }
 
-    // ---------- latest ----------
+    // ---------- latest: topic buttons, then swipeable cards or the compact list ----------
+    private boolean cardsView() { return getSharedPreferences("feed", 0).getBoolean("cards", true); }
+
     private void latest() {
-        LinearLayout page = Ui.column(this);
+        final boolean cards = cardsView();
+        LinearLayout page = Ui.column(this);      // holds the controls, and the list in list mode
+
+        final HorizontalScrollView chips = new HorizontalScrollView(this);
+        chips.setHorizontalScrollBarEnabled(false);
+        LinearLayout row = new LinearLayout(this);
+        row.setPadding(dp(10), dp(8), dp(10), dp(2));
+        if (cards) {
+            TextView more = pill("⚙ Filters", showFilters || chosen[1] != null || chosen[2] != null);
+            more.setOnClickListener(new View.OnClickListener() {
+                @Override public void onClick(View v) { showFilters = !showFilters; show(); }
+            });
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-2, -2);
+            p.rightMargin = dp(8);
+            row.addView(more, p);
+        }
+        chip(row, "All", !savedOnly && chosen[0] == null, false, null);
+        chip(row, "🔖 Saved", savedOnly, true, null);
+        TreeSet<String> topics = new TreeSet<String>();
+        for (JSONObject a : index) topics.add(Ui.str(a, FILTERS[0]));
+        for (String topic : topics) chip(row, topic, !savedOnly && topic.equals(chosen[0]), false, topic);
+        chips.addView(row);
+        chips.setOnScrollChangeListener(new View.OnScrollChangeListener() {
+            @Override public void onScrollChange(View v, int x, int y, int oldX, int oldY) { chipsAt = x; }
+        });
+        chips.post(new Runnable() {
+            @Override public void run() { chips.scrollTo(chipsAt, 0); }
+        });
+        page.addView(chips);
+
         LinearLayout bar = new LinearLayout(this);
-        bar.setPadding(dp(8), dp(6), dp(8), 0);
-        final ListView list = newsList(filtered());
-        for (int i = 0; i < 3; i++) {
+        bar.setPadding(dp(8), 0, dp(10), 0);
+        bar.setGravity(16);
+        for (int i = 1; i < 3; i++) {
             final int f = i;
             final List<String> options = new ArrayList<String>();
             TreeSet<String> values = new TreeSet<String>();
@@ -228,25 +288,294 @@ public class MainActivity extends Activity {
                     String value = pos == 0 ? null : options.get(pos);
                     if (TextUtils.equals(value, chosen[f])) return;
                     chosen[f] = value;
-                    ((NewsAdapter) list.getAdapter()).set(filtered());
+                    currentId = null;
+                    show();
                 }
                 @Override public void onNothingSelected(AdapterView<?> p) { }
             });
             bar.addView(s, new LinearLayout.LayoutParams(0, dp(48), 1));
         }
-        page.addView(bar);
-        page.addView(list, new LinearLayout.LayoutParams(-1, 0, 1));
-        content.setContent(page, list);
+        TextView mode = Ui.text(this, cards ? "☰ List" : "▭ Cards", 13, Ui.INK);
+        mode.setTypeface(Typeface.DEFAULT_BOLD);
+        mode.setPadding(dp(14), dp(8), dp(14), dp(8));
+        mode.setBackground(Ui.shape(this, Ui.CARD, 20, Ui.LINE));
+        mode.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                getSharedPreferences("feed", 0).edit().putBoolean("cards", !cardsView()).apply();
+                show();
+            }
+        });
+        bar.addView(mode);
+        if (cards) {
+            bar.setBackground(Ui.shape(this, 0xF2FFFFFF, 16, 0));
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-1, -2);
+            p.setMargins(dp(10), dp(4), dp(10), 0);
+            if (showFilters) page.addView(bar, p);
+        } else {
+            page.addView(bar);
+        }
+
+        List<JSONObject> stories = filtered();
+        View area, scrolling;
+        if (stories.isEmpty()) {
+            TextView none = Ui.text(this, savedOnly ? "No bookmarks here yet.\nTap Save on a story to keep it."
+                    : "Nothing here yet.", 16, cards ? Ui.CARD : Ui.MUTE);
+            none.setGravity(17);
+            area = scrolling = none;
+        } else if (cards) {
+            area = scrolling = feed(stories);
+        } else {
+            area = scrolling = newsList(stories);
+        }
+        if (cards) {
+            FrameLayout stage = new FrameLayout(this);
+            stage.setBackgroundColor(NIGHT);
+            stage.addView(area, new FrameLayout.LayoutParams(-1, -1));
+            stage.addView(page, new FrameLayout.LayoutParams(-1, -2));
+            content.setContent(stage, scrolling);
+        } else {
+            page.addView(area, new LinearLayout.LayoutParams(-1, 0, 1));
+            content.setContent(page, scrolling);
+        }
+    }
+
+    private TextView pill(String label, boolean on) {
+        boolean dark = cardsView();
+        TextView t = Ui.text(this, label, 13, dark ? (on ? 0xFF06281B : Ui.CARD) : (on ? Ui.CARD : Ui.INK));
+        t.setTypeface(Typeface.DEFAULT_BOLD);
+        t.setPadding(dp(14), dp(8), dp(14), dp(8));
+        t.setBackground(Ui.shape(this, dark ? (on ? MINT : 0x99000000) : (on ? Ui.GREEN : Ui.CARD), 20,
+                on ? 0 : dark ? 0x40FFFFFF : Ui.LINE));
+        return t;
+    }
+
+    private void chip(LinearLayout row, String label, boolean on, final boolean saved, final String topic) {
+        TextView t = pill(label, on);
+        t.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                savedOnly = saved;
+                if (!saved) chosen[0] = topic;
+                currentId = null;
+                show();
+            }
+        });
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-2, -2);
+        p.rightMargin = dp(8);
+        row.addView(t, p);
     }
 
     private List<JSONObject> filtered() {
         List<JSONObject> out = new ArrayList<JSONObject>();
-        for (JSONObject a : index) {
+        for (JSONObject a : savedOnly ? Bookmarks.all(this) : index) {
             boolean ok = true;
-            for (int i = 0; i < 3; i++) ok &= chosen[i] == null || chosen[i].equals(Ui.str(a, FILTERS[i]));
+            for (int i = savedOnly ? 1 : 0; i < 3; i++) ok &= chosen[i] == null || chosen[i].equals(Ui.str(a, FILTERS[i]));
             if (ok && out.size() < 250) out.add(a);
         }
         return out;
+    }
+
+    private Pager feed(final List<JSONObject> stories) {
+        int start = 0;
+        for (int i = 0; i < stories.size(); i++) if (Ui.str(stories.get(i), "id").equals(currentId)) start = i;
+        final Pager[] pager = new Pager[1];
+        pager[0] = new Pager(this, new Pager.Pages() {
+            @Override public int count() { return stories.size() + 1; }   // the last page says "all caught up"
+            @Override public View create(int i) {
+                if (i < stories.size()) return story(stories.get(i), i, stories.size());
+                LinearLayout end = Ui.column(MainActivity.this);
+                end.setGravity(17);
+                end.setPadding(dp(32), dp(16), dp(32), dp(16));
+                end.setBackgroundColor(NIGHT);
+                TextView done = Ui.heading(MainActivity.this, "You're all caught up 🎉", 22);
+                done.setTextColor(Ui.CARD);
+                done.setGravity(17);
+                Ui.add(end, done, 0);
+                TextView note = Ui.text(MainActivity.this, "Summaries and questions are AI-generated and can contain"
+                        + " mistakes. Articles belong to their publishers.", 14, 0xB3FFFFFF);
+                note.setGravity(17);
+                Ui.add(end, note, 10);
+                Ui.add(end, Ui.button(MainActivity.this, "Back to the first story", new View.OnClickListener() {
+                    @Override public void onClick(View v) { pager[0].first(); }
+                }), 18);
+                return end;
+            }
+            @Override public void shown(int i) {
+                // the first story is not remembered, so a refresh there shows the newest one
+                currentId = i > 0 && i < stories.size() ? Ui.str(stories.get(i), "id") : null;
+            }
+        }, start);
+        return pager[0];
+    }
+
+    /** A full-screen story: photo on top fading into dark, words below, actions on the right. */
+    private View story(final JSONObject a, int i, int total) {
+        boolean small = getResources().getConfiguration().screenHeightDp < 700;
+        FrameLayout card = new FrameLayout(this);
+        card.setBackgroundColor(NIGHT);
+
+        LinearLayout back = Ui.column(this);
+        FrameLayout picture = new FrameLayout(this);
+        picture.setBackgroundColor(0xFF14352A);
+        TextView icon = Ui.text(this, "📰", 40, Ui.MUTE);
+        icon.setGravity(17);
+        picture.addView(icon, new FrameLayout.LayoutParams(-1, -1));
+        ImageView image = new ImageView(this);
+        image.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        picture.addView(image, new FrameLayout.LayoutParams(-1, -1));
+        View fade = new View(this);
+        fade.setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[] {0x000B120F, 0x000B120F, 0xCC0B120F, NIGHT}));
+        picture.addView(fade, new FrameLayout.LayoutParams(-1, -1));
+        back.addView(picture, new LinearLayout.LayoutParams(-1, 0, 68));
+        back.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 32));
+        card.addView(back, new FrameLayout.LayoutParams(-1, -1));
+        Data.image(this, Ui.str(a, "image"), image, getResources().getDisplayMetrics().widthPixels);
+
+        // words sit at the bottom on a dark panel, with the actions just above them
+        final LinearLayout foot = Ui.column(this);
+        foot.setGravity(80);
+        final LinearLayout side = Ui.column(this);
+        side.setGravity(android.view.Gravity.RIGHT);
+        final View fadeIn = new View(this);
+        fadeIn.setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[] {0x000B120F, 0xEE0B120F}));
+        LinearLayout panel = Ui.column(this);
+        panel.setBackgroundColor(0xEE0B120F);
+        panel.setPadding(dp(16), dp(4), dp(16), dp(8));
+
+        LinearLayout words = Ui.column(this);
+        LinearLayout tags = new LinearLayout(this);
+        tags.setGravity(16);
+        TextView tag = Ui.text(this, Ui.str(a, "category") + " · " + Ui.str(a, "difficulty"), 12, 0xFF3D2C00);
+        tag.setTypeface(Typeface.DEFAULT_BOLD);
+        tag.setSingleLine();
+        tag.setPadding(dp(10), dp(3), dp(10), dp(3));
+        tag.setBackground(Ui.shape(this, 0xFFFFE9A8, 8, 0));
+        tags.addView(tag);
+        int length = a.optInt("words");
+        TextView place = Ui.text(this, (length > 0 ? Math.max(1, Math.round(length / 200f)) + " min read · " : "")
+                + (i + 1) + " of " + total, 12, 0xC0FFFFFF);
+        place.setPadding(dp(8), 0, 0, 0);
+        tags.addView(place);
+        words.addView(tags);
+        final TextView title = Ui.text(this, Ui.str(a, "title"), small ? 18 : 21, Ui.CARD);
+        title.setTypeface(Typeface.DEFAULT_BOLD);
+        Ui.add(words, title, 8);
+        Ui.add(words, Ui.text(this, Ui.str(a, "source") + " · " + Ui.date(Ui.str(a, "published")), 12, 0xC0FFFFFF), 4);
+        Ui.add(words, Ui.text(this, "✨ AI SUMMARY", 11, MINT), small ? 4 : 8);
+        final TextView intro = Ui.text(this, Ui.str(a, "summary"), small ? 13 : 14, 0xE0FFFFFF);
+        intro.setLineSpacing(0, 1.12f);
+        Ui.add(words, intro, 2);
+        words.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { open(Ui.str(a, "id")); }
+        });
+        panel.addView(words);
+
+        TextView read = Ui.button(this, "Read Full Article  →", new View.OnClickListener() {
+            @Override public void onClick(View v) { open(Ui.str(a, "id"), "read"); }
+        });
+        read.setTextSize(15);
+        read.setBackground(Ui.shape(this, ORANGE, 12, 0));
+        LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(-2, -2);
+        rp.topMargin = dp(small ? 8 : 12);
+        panel.addView(read, rp);
+        final TextView hint;
+        if (!small) {
+            hint = Ui.text(this, "⌃\nSwipe up for next news", 12, 0xB0FFFFFF);
+            hint.setGravity(17);
+            hint.setLineSpacing(0, 0.9f);
+            Ui.add(panel, hint, 6);
+        } else {
+            hint = null;
+        }
+
+        boolean kept = Bookmarks.has(this, Ui.str(a, "id"));
+        final TextView mark = action(side, kept ? "ic_bookmark_on" : "ic_bookmark", kept ? "Saved" : "Save");
+        ((View) mark.getParent()).setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                boolean on = Bookmarks.toggle(MainActivity.this, a);
+                mark.setText(on ? "Saved" : "Save");
+                ((ImageView) ((ViewGroup) v).getChildAt(0)).setImageResource(drawable(on ? "ic_bookmark_on" : "ic_bookmark"));
+            }
+        });
+        ((View) action(side, "ic_quiz", "Quiz").getParent()).setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { open(Ui.str(a, "id"), "quiz"); }
+        });
+        ((View) action(side, "ic_share", "Share").getParent()).setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { share(a); }
+        });
+
+        LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(-1, -2);
+        sp.setMargins(0, dp(small ? 52 : 58), dp(6), 0);
+        foot.addView(side, sp);
+        foot.addView(fadeIn, new LinearLayout.LayoutParams(-1, dp(32)));
+        foot.addView(panel, new LinearLayout.LayoutParams(-1, -2));
+
+        // Every word of the headline and summary is shown: long stories get smaller text until
+        // they fit. With very large system fonts the card scrolls instead.
+        ScrollView scroll = new ScrollView(this) {
+            private int step;
+
+            @Override protected void onMeasure(int width, int height) {
+                super.onMeasure(width, height);
+                while (step < 8 && foot.getMeasuredHeight() > getMeasuredHeight()) {
+                    step++;
+                    float density = getResources().getDisplayMetrics().scaledDensity;
+                    title.setTextSize(Math.max(15, title.getTextSize() / density - 1));
+                    intro.setTextSize(Math.max(12, intro.getTextSize() / density - 0.5f));
+                    if (step == 2 && hint != null) hint.setVisibility(View.GONE);
+                    if (step == 4) sideBySide(side);
+                    super.onMeasure(width, height);
+                }
+            }
+        };
+        scroll.setTag("scroll");
+        scroll.setFillViewport(true);
+        scroll.addView(foot);
+        card.addView(scroll, new FrameLayout.LayoutParams(-1, -1));
+        return card;
+    }
+
+    /** Puts the three action buttons in one row, to leave more room for the words. */
+    private void sideBySide(LinearLayout side) {
+        side.setOrientation(LinearLayout.HORIZONTAL);
+        for (int i = 0; i < side.getChildCount(); i++) {
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(dp(60), -2);
+            side.getChildAt(i).setLayoutParams(p);
+        }
+    }
+
+    private int drawable(String name) { return getResources().getIdentifier(name, "drawable", getPackageName()); }
+
+    /** A round icon button with its name below; returns the name's view. */
+    private TextView action(LinearLayout column, String icon, String label) {
+        boolean small = getResources().getConfiguration().screenHeightDp < 700;
+        LinearLayout item = Ui.column(this);
+        item.setGravity(1);
+        item.setFocusable(true);
+        item.setContentDescription(label);
+        ImageView round = new ImageView(this);
+        round.setImageResource(drawable(icon));
+        round.setPadding(dp(11), dp(11), dp(11), dp(11));
+        round.setBackground(Ui.shape(this, 0xB0000000, 24, 0));
+        int size = dp(small ? 40 : 46);
+        item.addView(round, new LinearLayout.LayoutParams(size, size));
+        TextView name = Ui.text(this, label, 11, Ui.CARD);
+        name.setTypeface(Typeface.DEFAULT_BOLD);
+        name.setGravity(17);
+        item.addView(name, new LinearLayout.LayoutParams(-1, -2));
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(dp(60), -2);
+        p.topMargin = dp(small ? 4 : 10);
+        column.addView(item, p);
+        return name;
+    }
+
+    private void share(JSONObject a) {
+        String original = Ui.str(a, "url");
+        String text = Ui.str(a, "title") + "\n\nQuiz: https://rifath023.github.io/Read-and-Reason/#/a/" + Ui.str(a, "id")
+                + (original.length() > 0 ? "\nOriginal (" + Ui.str(a, "source") + "): " + original : "");
+        startActivity(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain")
+                .putExtra(Intent.EXTRA_SUBJECT, Ui.str(a, "title")).putExtra(Intent.EXTRA_TEXT, text), "Share story"));
     }
 
     // ---------- news rows: picture on the left, headline and a short line on the right ----------
@@ -263,8 +592,11 @@ public class MainActivity extends Activity {
         return list;
     }
 
-    private void open(String id) {
-        startActivity(new Intent(this, ArticleActivity.class).putExtra("id", id));
+    private void open(String id) { open(id, null); }
+
+    /** start is "read", "quiz" or null for the top of the article screen. */
+    private void open(String id, String start) {
+        startActivity(new Intent(this, ArticleActivity.class).putExtra("id", id).putExtra("start", start));
     }
 
     private static final class Row { ImageView image; TextView title, line, meta; }

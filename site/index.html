@@ -12,9 +12,9 @@ a{color:var(--accent)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;line-heigh
 header{background:linear-gradient(135deg,#06402d,#0b7a55 65%,#17a673);color:#fff;padding:18px 16px 46px;border-radius:0 0 28px 28px}
 header div{max-width:720px;margin:auto}header b{font:700 1.45rem Georgia,"Noto Serif",serif;display:block}header span{opacity:.85;font-size:.92rem}
 main{max-width:752px;margin:-28px auto 0;padding:0 16px}footer{max-width:752px;margin:24px auto;padding:0 16px;text-align:center}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--bg);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
 nav a{flex:1;max-width:160px;text-align:center;text-decoration:none;color:var(--mute);font-size:.75rem;font-weight:600;border-radius:14px;padding:4px}
-nav a i{display:block;font-style:normal;font-size:1.25rem;line-height:1.5}nav a[aria-current]{background:var(--soft);color:var(--accent)}
+nav a i{display:block;font-style:normal;font-size:1.25rem;line-height:1.5}nav a[aria-current]{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
 .meta{color:var(--mute);font-size:.82rem}
 .tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 10px;margin:0 6px 4px 0;background:var(--soft);color:var(--accent)}
@@ -57,6 +57,51 @@ main{position:relative;z-index:1}.lead{display:block;color:var(--ink);text-decor
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:40;background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;max-width:90vw}
 input[type=search],input:not([type]){font:inherit;flex:1;min-width:0;padding:10px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .row2{display:flex;gap:8px;margin-top:10px}.card.good{background:var(--good)}.card.bad{background:var(--bad)}form select{width:100%;margin-top:8px}
+/* Swipe & Discover */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.chips button{flex:none;padding:6px 14px;border-radius:99px;font-size:.82rem}
+.chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.tools{display:flex;gap:8px}.tools select{padding:6px 8px}.tools button{flex:none;padding:6px 14px;border-radius:99px;font-size:.82rem}
+.feeding{overflow:hidden;padding-bottom:0;background:#0b120f}
+.feeding header,.feeding footer{display:none}
+.feeding main{margin:0 auto;padding:0;max-width:480px}
+.stage{position:relative}
+.top{position:absolute;left:0;right:0;top:0;z-index:3;padding:10px 10px 18px;background:linear-gradient(#000a,#0000);pointer-events:none}
+.top>*{pointer-events:auto}
+.stage .chips button{background:#0007;border-color:#ffffff30;color:#fff}
+.stage .chips button[aria-pressed=true]{background:#6ee7a8;border-color:#6ee7a8;color:#06281b}
+.stage .tools[hidden]{display:none}
+.feed{overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior-y:contain;scrollbar-width:none}
+.slide{height:100%;scroll-snap-align:start;scroll-snap-stop:always}
+.story{position:relative;height:100%;overflow:hidden;background:#0b120f;color:#fff;display:flex;flex-direction:column}
+.story .pic{position:absolute;left:0;right:0;top:0;height:68%;background:#14352a;display:grid;place-items:center;font-size:3rem}
+.story .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b120f00 45%,#0b120fd0 80%,#0b120f)}
+.story .scroll{position:relative;flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column}
+.story .foot{margin-top:auto}
+.story .panel{padding:24px 16px 6px;background:linear-gradient(#0b120f00,#0b120fee 24px)}
+.story .line{font-size:.78rem;color:#ffffffc0}
+.pill{display:inline-block;background:#ffe9a8;color:#3d2c00;font-weight:700;font-size:.75rem;border-radius:8px;padding:2px 10px;margin-right:8px}
+.story h3{font:700 1.3rem/1.3 system-ui,sans-serif;margin:8px 0 4px}.story h3 a{color:#fff;text-decoration:none}
+.story p{margin:4px 0 0;font-size:.92rem;line-height:1.45;color:#ffffffe0}
+.story .label{display:block;color:#6ee7a8;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.go{display:inline-block;margin-top:12px;background:#e8630a;color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:10px 20px}
+.hint{text-align:center;font-size:.75rem;color:#ffffffb0;line-height:1.2;margin-top:8px}
+.side{display:flex;flex-direction:column;gap:10px;align-items:center;width:54px;margin:56px 8px 0 auto}
+.side a,.side button{width:54px;background:none;border:0;padding:0;color:#fff;font:600 .7rem system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.side i{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 2px;border-radius:50%;background:#000a}
+.side svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.side [aria-pressed=true] i{color:#6ee7a8}.side [aria-pressed=true] path{fill:currentColor}
+.end{height:100%;margin:0;border:0;border-radius:0;background:#0b120f;color:#fff;display:grid;place-content:center;text-align:center}.end .meta{color:#ffffffb0}
+.stage>.feed>.card{margin:0;border:0;border-radius:0;height:100%;display:grid;place-content:center;text-align:center}
+.arrows{display:none;position:fixed;right:max(12px,calc(50vw - 320px));bottom:100px;flex-direction:column;gap:8px;z-index:6}
+@media(min-width:640px){.arrows{display:flex}}
+/* longer stories get smaller text so that all of it fits; fit() adds these one at a time */
+.s1 h3{font-size:1.15rem}.s1 p{font-size:.86rem}
+.s2 h3{font-size:1.05rem}.s2 p{font-size:.8rem;line-height:1.4}.s2 .hint{display:none}.s2 .go{margin-top:6px;padding:7px 16px}
+.story.s3 .side{flex-direction:row;width:auto;justify-content:flex-end;margin-top:52px}.s3 .side i{width:36px;height:36px}
+.story.s4 h3{font-size:.95rem;margin:4px 0 2px}.story.s4 p{font-size:.74rem}
+.feeding nav{background:transparent}.feeding nav a{color:#ffffffb0}.feeding nav a[aria-current]{color:#6ee7a8}
 </style>
 </head>
 <body>
@@ -75,6 +120,10 @@ const history_=()=>{try{return JSON.parse(localStorage.getItem('rr')||'[]')}catc
 const record=r=>{try{localStorage.setItem('rr',JSON.stringify([r,...history_()].slice(0,300)))}catch{}};
 const json=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u);return r.json()};
 let index=[],demo=null,filter={category:'',source:'',difficulty:''};
+const read_=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const write_=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+let view=read_('rr_view','cards'),savedOnly=false,current='',chipsAt=0,tools=false;
+const bookmarks=()=>read_('rr_saved',[]);
 const article=id=>demo&&id===demo.id?demo:json(`data/articles/${encodeURIComponent(id)}.json`);
 
 const tags=a=>`<span class="tag">${esc(a.category)}</span><span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span>`;
@@ -82,10 +131,79 @@ const thumb=a=>/^(https:|data:image\/svg)/.test(a.image||'')?`<img src="${esc(a.
 const cards=list=>list.map((a,i)=>`<a class="card ${i===0&&a.image?'lead':'row'}" href="#/a/${esc(a.id)}"><div class="thumb" aria-hidden="true">📰${thumb(a)}</div>
 <div class="text"><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><div class="meta">${esc(a.source)} · <span class="tag ${esc(a.difficulty)}">${esc(a.difficulty)}</span></div></div></a>`).join('')||'<div class="card">Nothing here yet.</div>';
 
+const shown=()=>(savedOnly?bookmarks():index).filter(a=>Object.entries(filter).every(([k,v])=>!v||(savedOnly&&k==='category')||a[k]===v)).slice(0,250);
+const icon=d=>`<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg></i>`;
+const MARK='M6 3h12v18l-6-4-6 4z',QUIZ='M8 4H5v17h14V4h-3M8 2.5h8v4H8zM8.5 13.5l2.5 2.5 4.5-5',SHARE='M8.6 10.5l6.8-4M8.6 13.5l6.8 4M6 9.5a2.5 2.5 0 1 0 .01 0M18 2.5a2.5 2.5 0 1 0 .01 0M18 16.5a2.5 2.5 0 1 0 .01 0';
+const slide=(a,i,n,marked)=>`<section class="slide" data-id="${esc(a.id)}" aria-label="Story ${i+1} of ${n}"><article class="story">
+<div class="pic">📰${thumb(a)}</div><div class="scroll"><div class="foot"><div class="side"><button type="button" data-mark aria-pressed="${marked}">${icon(MARK)}<span>${marked?'Saved':'Save'}</span></button>
+<a href="#/a/${esc(a.id)}/quiz">${icon(QUIZ)}Quiz</a><button type="button" data-share>${icon(SHARE)}Share</button></div><div class="panel"><div class="words"><span class="pill">${esc(a.category)} · ${esc(a.difficulty)}</span><span class="line">${a.words?Math.max(1,Math.round(a.words/200))+' min read · ':''}${i+1} of ${n}</span>
+<h3><a href="#/a/${esc(a.id)}">${esc(a.title)}</a></h3><div class="line">${esc(a.source)} · ${a.published?esc(when(a.published)):'Date not stated'}</div>
+<p><span class="label">✨ AI summary</span> ${esc(a.summary)}</p></div>
+${/^https?:/.test(a.url||'')?`<a class="go" target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">Read Full Article →</a>`:`<a class="go" href="#/a/${esc(a.id)}/read">Read Full Article →</a>`}
+<div class="hint">⌃<br>Swipe up for next news</div></div></div></div>
+</article></section>`;
+
+function toast_(t){const n=document.querySelector('.toast');if(!n)return alert(t);n.textContent=t;n.hidden=false;setTimeout(()=>n.hidden=true,2500)}
+async function share(a){
+  const url=location.href.split('#')[0]+'#/a/'+a.id, text=a.title+(a.url?`\nOriginal (${a.source}): ${a.url}`:'');
+  try{
+    if(navigator.share)await navigator.share({title:a.title,text,url});
+    else{await navigator.clipboard.writeText(text+'\nQuiz: '+url);toast_('Link copied.')}
+  }catch(e){if(e.name!=='AbortError')toast_('Could not share on this browser.')}
+}
+function fit(){
+  const feed=$.querySelector('.feed');if(!feed)return;
+  const keep=feed.querySelector(`[data-id="${CSS.escape(current)}"]`);
+  feed.style.height=Math.max(320,innerHeight-(feed.getBoundingClientRect().top+scrollY)-document.querySelector('nav').offsetHeight)+'px';
+  feed.querySelectorAll('.story').forEach(el=>{
+    const box=el.querySelector('.scroll');el.classList.remove('s1','s2','s3','s4');
+    box.style.overflowY='auto';
+    for(let n=1;n<=4&&box.scrollHeight>box.clientHeight+1;n++)el.classList.add('s'+n);
+    if(box.scrollHeight<=box.clientHeight+1)box.style.overflowY='hidden';   // nothing to scroll: swipes turn the page
+  });
+  if(keep)feed.scrollTop=keep.offsetTop-feed.offsetTop;
+}
+const step=d=>{const f=$.querySelector('.feed');if(f)f.scrollBy({top:d*f.clientHeight,behavior:'smooth'})};
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{
+  if(!$.querySelector('.feed')||e.target.matches('select,input,textarea'))return;
+  const d=e.key==='ArrowDown'||e.key==='PageDown'?1:e.key==='ArrowUp'||e.key==='PageUp'?-1:0;
+  if(d){e.preventDefault();step(d)}
+});
 function home(){
-  const sel=(k,label)=>`<select data-k="${k}" aria-label="${label}"><option value="">${label}: all</option>${[...new Set(index.map(a=>a[k]))].map(v=>`<option ${filter[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select> `;
-  $.innerHTML='<div class="filters">'+sel('category','Topic')+sel('source','Paper')+sel('difficulty','Level')+'</div>'+cards(index.filter(a=>Object.entries(filter).every(([k,v])=>!v||a[k]===v)).slice(0,250));
-  $.querySelectorAll('select').forEach(s=>s.onchange=()=>{filter[s.dataset.k]=s.value;home()});
+  const sel=(k,label)=>`<select data-k="${k}" aria-label="${label}"><option value="">${label}: all</option>${[...new Set(index.map(a=>a[k]))].map(v=>`<option ${filter[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select>`;
+  const chip=(label,on,data)=>`<button type="button" aria-pressed="${on}" ${data}>${label}</button>`;
+  const list=shown(),cardsView=view==='cards';
+  const more=cardsView?chip('⚙ Filters',tools||!!(filter.source||filter.difficulty),'data-tools'):'';
+  const bar=`<div class="chips" role="group" aria-label="Topic">${more}${chip('All',!savedOnly&&!filter.category,'data-c=""')}${chip('🔖 Saved',savedOnly,'data-saved')}${[...new Set(index.map(a=>a.category))].sort().map(c=>chip(esc(c),!savedOnly&&filter.category===c,`data-c="${esc(c)}"`)).join('')}</div>
+  <div class="tools"${cardsView&&!tools?' hidden':''}>${sel('source','Paper')}${sel('difficulty','Level')}<button type="button" data-view>${cardsView?'☰ List':'▭ Cards'}</button></div>`;
+  const empty=savedOnly?'No bookmarks here yet. Tap Save on a story to keep it.':'Nothing here yet.';
+  document.body.classList.toggle('feeding',cardsView);
+  if(cardsView){
+    const marked=new Set(bookmarks().map(a=>a.id));
+    $.innerHTML=`<div class="stage"><div class="top">${bar}</div><div class="feed">${list.length?list.map((a,i)=>slide(a,i,list.length,marked.has(a.id))).join('')+`<section class="slide"><div class="card end"><h2>You're all caught up 🎉</h2><p class="meta">Summaries and questions are AI-generated and can contain mistakes.<br>Articles belong to their publishers.</p><button type="button" data-top>Back to the first story</button></div></section>`:`<div class="card">${empty}</div>`}</div></div>
+    <div class="arrows"><button type="button" data-step="-1" aria-label="Previous story">↑</button><button type="button" data-step="1" aria-label="Next story">↓</button></div>`;
+  }else $.innerHTML=bar+(list.length?cards(list):`<div class="card">${empty}</div>`);
+  const redraw=()=>{current='';home()};
+  const chips=$.querySelector('.chips');chips.scrollLeft=chipsAt;chips.onscroll=()=>chipsAt=chips.scrollLeft;
+  $.querySelectorAll('select').forEach(s=>s.onchange=()=>{filter[s.dataset.k]=s.value;redraw()});
+  chips.querySelectorAll('button').forEach(x=>x.onclick=()=>{
+    if(x.dataset.tools!==undefined){tools=!tools;const t=$.querySelector('.tools');t.hidden=!tools;x.setAttribute('aria-pressed',tools||!!(filter.source||filter.difficulty));return}savedOnly=x.dataset.saved!==undefined;if(!savedOnly)filter.category=x.dataset.c;redraw()});
+  $.querySelector('[data-view]').onclick=()=>{view=cardsView?'list':'cards';write_('rr_view',view);home()};
+  const feed=$.querySelector('.feed');if(!feed)return;
+  fit();
+  feed.onscroll=()=>{const el=feed.children[Math.round(feed.scrollTop/feed.clientHeight)];if(el)current=el.dataset.id||''};
+  $.querySelectorAll('[data-step]').forEach(x=>x.onclick=()=>step(+x.dataset.step));
+  const top=$.querySelector('[data-top]');if(top)top.onclick=()=>feed.scrollTo({top:0,behavior:'smooth'});
+  feed.querySelectorAll('.slide[data-id]').forEach(el=>{
+    const a=list.find(x=>x.id===el.dataset.id),mark=el.querySelector('[data-mark]');
+    el.querySelector('[data-share]').onclick=()=>share(a);
+    mark.onclick=()=>{
+      const all=bookmarks(),on=!all.some(x=>x.id===a.id);
+      if(!write_('rr_saved',on?[a,...all]:all.filter(x=>x.id!==a.id)))return toast_('This browser is not allowing bookmarks.');
+      mark.setAttribute('aria-pressed',on);mark.querySelector('span').textContent=on?'Saved':'Save';
+    };
+  });
 }
 function daily(){
   const done=new Set(history_().map(h=>h.id));
@@ -149,16 +267,31 @@ function progress(){
   ${h.map(x=>`<div class="card"><a href="#/a/${esc(x.id)}">${esc(x.title)}</a><div class="meta">${x.score}/${x.total} · ${esc(when(x.at))}</div></div>`).join('')}`:'<p>Take a quiz to see your scores here.</p>'}`;
 }
 async function route(){
-  const [,p,id]=location.hash.split('/');
+  const [,p,id,go]=location.hash.split('/');
+  document.body.classList.remove('feeding');
   window.rrArticle=null;
   document.querySelectorAll('nav a').forEach(x=>x.getAttribute('href')==='#/'+(p==='a'?'':p==='wordquiz'||p==='articlewords'?'vocab':p||'')?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
   try{await(p==='a'?page(id):p==='daily'?daily():p==='vocab'?Vocab.list():p==='wordquiz'?Vocab.practice():p==='articlewords'?vocab():p==='history'?progress():home())}
   catch{$.innerHTML='<p>Sorry, this page could not be loaded.</p>'}
-  scrollTo(0,0);
+  scrollTo(0,0);fit();
+  if(p==='a'&&go)document.getElementById(go)?.scrollIntoView();
 }
+const byDate=list=>list.sort((a,b)=>(Date.parse(b.published)||0)-(Date.parse(a.published)||0));
+/* double tap on Latest: fetch the newest list and go back to the first story */
+let tapped=0,reloading=false;
+document.querySelector('nav a[href="#/"]').addEventListener('click',async()=>{
+  const now=Date.now(),twice=now-tapped<450;tapped=twice?0:now;
+  if(!twice||reloading)return;
+  reloading=true;toast_('Loading the latest news…');
+  try{
+    index=byDate(await json('data/index.json'));current='';
+    if(!location.hash.split('/')[1]){home();toast_('Latest news loaded.')}
+  }catch{toast_('No connection. Showing saved news.')}
+  reloading=false;
+});
 (async()=>{
   try{index=await json('data/index.json')}catch{$.innerHTML='<div class="card">Could not load the news. Check your internet, then refresh.</div>';return}
-  index.sort((a,b)=>(Date.parse(b.published)||0)-(Date.parse(a.published)||0));
+  byDate(index);
   if(!index.length)try{demo=await json('demo.json');index=[demo]}catch{}
   onhashchange=route;route();
 })();

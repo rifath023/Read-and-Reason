@@ -19,6 +19,7 @@ public class ArticleActivity extends Activity {
     private JSONArray questions;
     private int[] answers;
     private boolean submitted;
+    private String start;       // "read" or "quiz" when opened from a feed card
 
     private int dp(int v) { return Ui.dp(this, v); }
 
@@ -45,6 +46,8 @@ public class ArticleActivity extends Activity {
         if (state != null) {
             answers = state.getIntArray("answers");
             submitted = state.getBoolean("submitted");
+        } else {
+            start = getIntent().getStringExtra("start");
         }
         load();
     }
@@ -65,6 +68,7 @@ public class ArticleActivity extends Activity {
                         submitted = false;
                     }
                     render();
+                    begin();
                 } catch (JSONException e) {
                     page.removeAllViews();
                     page.addView(Ui.text(ArticleActivity.this,
@@ -73,6 +77,23 @@ public class ArticleActivity extends Activity {
                         @Override public void onClick(View v) { load(); }
                     }), 16);
                 }
+            }
+        });
+    }
+
+    private void begin() {
+        String wanted = start;
+        start = null;                          // only the first time
+        if ("quiz".equals(wanted)) showQuiz();
+        else if ("read".equals(wanted) && (article.optJSONArray("body") == null
+                || article.optJSONArray("body").length() == 0)) read();
+    }
+
+    private void showQuiz() {
+        scroll.post(new Runnable() {
+            @Override public void run() {
+                View quiz = page.findViewWithTag("quiz");
+                if (quiz != null) scroll.smoothScrollTo(0, quiz.getTop());
             }
         });
     }
@@ -150,13 +171,7 @@ public class ArticleActivity extends Activity {
     /** Coming back from the newspaper page goes straight to the quiz. */
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
-        if (request != 1) return;
-        scroll.post(new Runnable() {
-            @Override public void run() {
-                View quiz = page.findViewWithTag("quiz");
-                if (quiz != null) scroll.smoothScrollTo(0, quiz.getTop());
-            }
-        });
+        if (request == 1) showQuiz();
     }
 
     private Words.Source source() {
