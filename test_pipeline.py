@@ -82,6 +82,12 @@ class NewTests(unittest.TestCase):
             p.sync_full_text({"sources": [{"name": "Test"}]}, index)
             self.assertNotIn("body", p.load(path, {}))
 
+    def test_teaser_article_does_not_hide_the_story(self):
+        page = ('<article><a href="/x">Another story</a></article>'
+                f'<div class="article-body"><div><p>{BODY}</p></div></div>')
+        self.assertEqual(p.extract(page)[0], BODY.strip())
+        self.assertEqual(len(p.blocks(page)), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -99,6 +99,12 @@ def parse_feed(xml_bytes):
     return out
 
 
+def story(soup):
+    """The element holding the story. A marked story body wins, because on some sites the
+    first <article> is only a teaser for another story."""
+    return soup.select_one('[itemprop="articleBody"], .article-body') or soup.find("article") or soup
+
+
 def extract(html):
     """Return (body_text, author, published). Prefers the publisher's JSON-LD."""
     soup = BeautifulSoup(html, "html.parser")
@@ -126,7 +132,7 @@ def extract(html):
         for junk in soup(["script", "style", "nav", "aside", "footer", "header", "figure", "form"]):
             junk.decompose()
         groups = {}
-        for p in (soup.find("article") or soup).find_all("p"):
+        for p in story(soup).find_all("p"):
             groups.setdefault(id(p.parent), []).append(p.get_text(" ", strip=True))
         body = "\n".join(max(groups.values(), key=lambda g: len(" ".join(g)))) if groups else ""
     return body.strip(), author, published
@@ -149,7 +155,7 @@ def blocks(html):
     for junk in soup(["script", "style", "nav", "aside", "footer", "header", "figure", "form"]):
         junk.decompose()
     groups = {}
-    for p in (soup.find("article") or soup).find_all("p"):
+    for p in story(soup).find_all("p"):
         groups.setdefault(id(p.parent), []).append(p)
     if not groups:
         return [{"t": "p", "x": x.strip()} for x in body.split("\n") if x.strip()]
