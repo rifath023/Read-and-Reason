@@ -18,7 +18,7 @@ import org.json.*;
 
 /** Four tabs: latest news, daily practice, vocabulary and progress. */
 public class MainActivity extends Activity {
-    private static final String[] TABS = {"📰\nLatest", "🎯\nPractice", "🔤\nWords", "📈\nProgress"};
+    private static final String[] TABS = {"📰\nLatest", "🎯\nPractice", "🔤\nMy Words", "📈\nProgress"};
     private static final String[] FILTERS = {"category", "source", "difficulty"};
     private static final String[] LABELS = {"Topic", "Paper", "Level"};
 
@@ -27,7 +27,7 @@ public class MainActivity extends Activity {
     private final TextView[] tabs = new TextView[4];
     private PullRefresh content;
     private TextView notice;
-    private boolean loading;
+    private boolean loading, articleWords;
     private static int offered;   // newest version already offered since the app started
     private int tab;
 
@@ -44,8 +44,16 @@ public class MainActivity extends Activity {
         header.setBackgroundColor(Ui.GREEN);
         header.setGravity(16);
         header.setPadding(dp(16), dp(12), dp(10), dp(12));
+        ImageView logo = new ImageView(this);
+        logo.setImageResource(getResources().getIdentifier("logo", "drawable", getPackageName()));
+        logo.setBackground(Ui.shape(this, Ui.CARD, 14, 0));
+        logo.setPadding(dp(3), dp(3), dp(3), dp(3));
+        logo.setContentDescription("Read and Reason logo");
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(52), dp(52));
+        lp.rightMargin = dp(12);
+        header.addView(logo, lp);
         LinearLayout titles = Ui.column(this);
-        TextView name = Ui.heading(this, "📖 Read and Reason", 20);
+        TextView name = Ui.heading(this, "Read and Reason", 20);
         name.setTextColor(Ui.CARD);
         titles.addView(name);
         titles.addView(Ui.text(this, "Read the news. Sharpen your English.", 13, Ui.SOFT));
@@ -73,7 +81,7 @@ public class MainActivity extends Activity {
             tabs[i].setTypeface(Typeface.DEFAULT_BOLD);
             tabs[i].setPadding(0, dp(7), 0, dp(7));
             tabs[i].setOnClickListener(new View.OnClickListener() {
-                @Override public void onClick(View v) { tab = n; show(); }
+                @Override public void onClick(View v) { tab = n; articleWords = false; show(); }
             });
             nav.addView(tabs[i], new LinearLayout.LayoutParams(0, -2, 1));
         }
@@ -180,7 +188,9 @@ public class MainActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
-        if (tab != 0) { tab = 0; show(); } else super.onBackPressed();
+        if (tab == 2 && articleWords) { articleWords = false; show(); }
+        else if (tab != 0) { tab = 0; show(); }
+        else super.onBackPressed();
     }
 
     private void show() {
@@ -190,7 +200,10 @@ public class MainActivity extends Activity {
         }
         if (tab == 0) latest();
         else if (tab == 1) practice();
-        else if (tab == 2) words();
+        else if (tab == 2 && articleWords) words();
+        else if (tab == 2) VocabScreen.show(this, content, new Runnable() {
+            @Override public void run() { articleWords = true; show(); }
+        });
         else progress();
     }
 
@@ -347,7 +360,8 @@ public class MainActivity extends Activity {
             try {
                 JSONArray v = new JSONObject(text).optJSONArray("vocabulary");
                 for (int j = 0; v != null && j < v.length(); j++, count++) {
-                    Ui.add(page, ArticleActivity.wordCard(this, v.getJSONObject(j)), 10);
+                    Ui.add(page, ArticleActivity.wordCard(this, v.getJSONObject(j), new Words.Source(
+                            Ui.str(index.get(i), "title"), Ui.str(index.get(i), "source"), v)), 10);
                 }
             } catch (JSONException ignored) { }
         }

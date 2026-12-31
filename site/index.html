@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Read and Reason</title>
+<link rel="icon" type="image/png" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
 <style>
 :root{--bg:#f3f5f2;--card:#fff;--ink:#14201c;--mute:#5f6f69;--line:#e1e7e3;--accent:#0b7a55;--soft:#e4f4ec;--good:#dff5e7;--good-line:#27a567;--bad:#fde7e4;--bad-line:#dc5a4b;--shadow:0 2px 6px #0b2e1f0d,0 10px 28px #0b2e1f12}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1412;--card:#18201d;--ink:#eaf0ed;--mute:#97a8a1;--line:#2a3631;--accent:#45d19f;--soft:#17342a;--good:#143828;--bad:#42211d;--shadow:none}}
@@ -50,13 +51,20 @@ main{position:relative;z-index:1}.lead{display:block;color:var(--ink);text-decor
 .reading h2,.quizhead{border-left:5px solid var(--accent);padding-left:10px;font-size:1.3rem}.reading .body{font:1.12rem/1.85 Georgia,"Noto Serif",serif}.reading .body .bq{border-left:4px solid var(--line);padding-left:12px}
 .reading .btn{margin-top:12px}
 @media(min-width:760px){.article h1{font-size:2.1rem}.article .inner{padding:24px}}
+.wordpop{position:fixed;z-index:20;display:flex;gap:4px;background:var(--ink);padding:4px;border-radius:14px}.wordpop button{background:none;color:var(--bg);border:0;padding:8px 12px}.wordpop button:first-child{background:#f28c18;color:#14201c}
+.wordpop[hidden],.sheet[hidden],.toast[hidden]{display:none}
+.sheet{position:fixed;inset:0;z-index:30;background:#0008;display:flex;align-items:flex-end;justify-content:center;padding:12px}.sheet .card{width:100%;max-width:520px;max-height:80vh;overflow:auto;position:relative}.sheet .x{position:absolute;right:8px;top:8px;padding:4px 10px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:40;background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;max-width:90vw}
+input[type=search],input:not([type]){font:inherit;flex:1;min-width:0;padding:10px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.row2{display:flex;gap:8px;margin-top:10px}.card.good{background:var(--good)}.card.bad{background:var(--bad)}form select{width:100%;margin-top:8px}
 </style>
 </head>
 <body>
-<header><div><b>📖 Read and Reason</b><span>Read the news. Sharpen your English.</span></div></header>
-<nav aria-label="Main"><a href="#/"><i>📰</i>Latest</a><a href="#/daily"><i>🎯</i>Practice</a><a href="#/vocab"><i>🔤</i>Words</a><a href="#/history"><i>📈</i>Progress</a></nav>
+<header><div><b><img src="logo.png" alt="" style="width:46px;height:46px;object-fit:contain;background:#fff;border-radius:12px;padding:2px;vertical-align:middle;margin-right:10px">Read and Reason</b><span>Read the news. Sharpen your English.</span></div></header>
+<nav aria-label="Main"><a href="#/"><i>📰</i>Latest</a><a href="#/daily"><i>🎯</i>Practice</a><a href="#/vocab"><i>🔤</i>My Words</a><a href="#/history"><i>📈</i>Progress</a></nav>
 <main id="main">Loading…</main>
 <footer class="meta">Headlines and articles belong to their publishers. Summaries and questions are AI-generated and can contain mistakes.</footer>
+<script src="vocab.js"></script>
 <script>
 const $=document.getElementById('main');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -96,6 +104,7 @@ async function vocab(){
 }
 async function page(id){
   const a=await article(id);
+  window.rrArticle=a;
   const hero=thumb(a).replace('<img','<img class="hero"');
   const paper=esc(a.source), link=a.demo?'':`<a target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">Original article ↗</a>`;
   const text=a.demo?a.text.map(t=>({t:'p',x:t})):a.body;
@@ -141,8 +150,9 @@ function progress(){
 }
 async function route(){
   const [,p,id]=location.hash.split('/');
-  document.querySelectorAll('nav a').forEach(x=>x.getAttribute('href')==='#/'+(p==='a'?'':p||'')?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
-  try{await(p==='a'?page(id):p==='daily'?daily():p==='vocab'?vocab():p==='history'?progress():home())}
+  window.rrArticle=null;
+  document.querySelectorAll('nav a').forEach(x=>x.getAttribute('href')==='#/'+(p==='a'?'':p==='wordquiz'||p==='articlewords'?'vocab':p||'')?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+  try{await(p==='a'?page(id):p==='daily'?daily():p==='vocab'?Vocab.list():p==='wordquiz'?Vocab.practice():p==='articlewords'?vocab():p==='history'?progress():home())}
   catch{$.innerHTML='<p>Sorry, this page could not be loaded.</p>'}
   scrollTo(0,0);
 }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="bd.readreason"
-    android:versionCode="9" android:versionName="3.4">
+    android:versionCode="12" android:versionName="3.7">
   <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
   <uses-permission android:name="android.permission.INTERNET"/>
   <application android:label="Read and Reason" android:icon="@drawable/icon" android:allowBackup="true"
@@ -13,6 +13,8 @@
       </intent-filter>
     </activity>
     <activity android:name=".ArticleActivity" android:exported="false"
+        android:configChanges="orientation|screenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".PracticeActivity" android:exported="false"
         android:configChanges="orientation|screenSize|keyboardHidden|uiMode"/>
     <activity android:name=".ReaderActivity" android:exported="false"
         android:configChanges="orientation|screenSize|keyboardHidden|uiMode"/>
