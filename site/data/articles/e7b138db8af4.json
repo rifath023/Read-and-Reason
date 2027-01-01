@@ -1,0 +1,280 @@
+{
+ "id": "e7b138db8af4",
+ "title": "India rejects Pakistan’s claims over Bangladesh",
+ "url": "https://thefinancialexpress.com.bd/national/india-rejects-pakistans-claims-over-bangladesh",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T14:31:38+00:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Tensions have risen between India, Pakistan, and Bangladesh following an attempt by former Prime Minister Sheikh Hasina to re-enter the country. Pakistan blamed India for the resulting unrest, prompting a strong rejection from Indian officials during a media briefing.",
+ "words": 471,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_899bbc8781580998db166bc39e0b7993.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary subject of the article?",
+   "evidence": "The Indian foreign ministry pushed back firmly.",
+   "show_evidence": false,
+   "options": [
+    "India's strong denial of Pakistan's accusations regarding unrest in Bangladesh",
+    "The economic agreements signed between Bangladesh, China, and Turkey",
+    "Tarique Rahman's recent diplomatic gift sent to the Indian Prime Minister",
+    "The official schedule for the upcoming BIMSTEC summit hosted by Bangladesh"
+   ],
+   "answer": 0,
+   "explanation": "The article primarily centers on Pakistan blaming India for the turmoil in Bangladesh and India's firm rejection of those claims.",
+   "why_wrong": [
+    "",
+    "Economic agreements are only briefly mentioned as part of military plans.",
+    "The diplomatic gift is a very minor concluding detail, not the main focus.",
+    "The BIMSTEC summit is a minor detail discussed near the end."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'baseless' most closely mean as used in the text?",
+   "evidence": "We consider these allegations baseless and reject them in their entirety",
+   "show_evidence": true,
+   "options": [
+    "Officially recorded in writing",
+    "Extremely harmful and dangerous",
+    "Without any foundation or evidence",
+    "Based on factual information"
+   ],
+   "answer": 2,
+   "explanation": "Baseless means having no foundation in fact or evidence. Synonyms: unfounded, groundless, unjustified. Antonyms: justified, proven, founded. Example sentence: The rumors spread about the company were entirely baseless.",
+   "why_wrong": [
+    "It describes a lack of evidence, not whether something is written down.",
+    "The word refers to lack of truth, not level of harm.",
+    "",
+    "This is the opposite of baseless."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Pakistan become involved in the diplomatic row?",
+   "evidence": "The row has drawn Pakistan into an already strained Dhaka-New Delhi dispute.",
+   "show_evidence": true,
+   "options": [
+    "Because Bangladesh asked Pakistan to mediate the conflict with India",
+    "Because Pakistan was hosting the upcoming BIMSTEC summit",
+    "Because Islamabad officially blamed India for the unrest caused by Hasina's return",
+    "Because Pakistani military forces participated in the border clashes"
+   ],
+   "answer": 2,
+   "explanation": "Pakistan entered the dispute by releasing a statement that blamed India for the instability in Bangladesh.",
+   "why_wrong": [
+    "There is no mention of Bangladesh asking Pakistan to mediate.",
+    "Bangladesh, not Pakistan, is hosting the BIMSTEC summit.",
+    "",
+    "The text does not state that Pakistani military forces participated in clashes."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about India's attitude toward Bangladesh's current defence plans?",
+   "evidence": "India is closely monitoring developments on its eastern border, Jaiswal replied.",
+   "show_evidence": true,
+   "options": [
+    "India is unconcerned about any military changes in neighboring countries",
+    "India is paying close attention and watching the military developments carefully",
+    "India has decided to supply military aircraft to Bangladesh directly",
+    "India strongly supports Bangladesh joining the Makkah pact"
+   ],
+   "answer": 1,
+   "explanation": "The spokesperson stated that India is closely monitoring developments, indicating watchful attention.",
+   "why_wrong": [
+    "Monitoring closely contradicts being unconcerned.",
+    "",
+    "The text mentions deals with China and Turkey, not India supplying aircraft.",
+    "There is no mention of India supporting Bangladesh's entry into the Makkah pact."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How did the Indian foreign ministry spokesman describe the allegations made by Pakistan?",
+   "evidence": "We reject, refute and condemn them.",
+   "show_evidence": true,
+   "options": [
+    "As friendly gestures of diplomatic courtesy between nations",
+    "As helpful contributions to regional peace and stability",
+    "As statements that are completely rejected, refuted, and condemned",
+    "As accurate reports that require immediate investigation"
+   ],
+   "answer": 2,
+   "explanation": "The spokesman explicitly stated that they reject, refute, and condemn the allegations.",
+   "why_wrong": [
+    "Friendly gestures refer to greetings and gifts, not these allegations.",
+    "They condemned the allegations, which is the opposite of calling them helpful.",
+    "",
+    "They called them baseless rather than accurate."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Through which border point did Sheikh Hasina and her supporters attempt to enter Bangladesh?",
+   "evidence": "tried to enter through Benapole in Jashore on Dec 28.",
+   "show_evidence": true,
+   "options": [
+    "Gopalganj district",
+    "Chattogram port",
+    "Kolkata airport",
+    "Benapole in Jashore"
+   ],
+   "answer": 3,
+   "explanation": "The article clearly states they tried to enter through Benapole in Jashore.",
+   "why_wrong": [
+    "Gopalganj is another district where violence spread.",
+    "Chattogram is where violence spread, not the entry point.",
+    "Kolkata is where she travelled from, not the entry point.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which country's prime minister received a Jamdani Kurta as a gesture?",
+   "evidence": "whether India would send a present in return for the Jamdani Kurta Tarique had sent Modi.",
+   "show_evidence": true,
+   "options": [
+    "Indian Prime Minister Narendra Modi",
+    "Bangladesh Prime Minister Tarique Rahman",
+    "The Chinese foreign ministry spokesperson",
+    "Pakistani Prime Minister Islamabad"
+   ],
+   "answer": 0,
+   "explanation": "The text mentions that Tarique sent the Jamdani Kurta to Indian Prime Minister Narendra Modi.",
+   "why_wrong": [
+    "",
+    "Tarique Rahman sent the gift to Modi, he did not receive it.",
+    "China is not connected to the Jamdani Kurta gift.",
+    "Modi is Indian, not Pakistani."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Turmoil",
+   "pronunciation": "/ˈtɜːmɔɪl/",
+   "meaning": "A state of great disturbance, confusion, or uncertainty",
+   "bengali": "অস্থিরতা",
+   "synonyms": [
+    "chaos",
+    "upheaval",
+    "disorder"
+   ],
+   "antonyms": [
+    "peace",
+    "calm",
+    "order"
+   ],
+   "example": "The sudden policy change caused political turmoil across the nation.",
+   "original": "The turmoil surrounded an attempt by ousted prime minister Sheikh Hasina"
+  },
+  {
+   "word": "Ousted",
+   "pronunciation": "/ˈaʊstɪd/",
+   "meaning": "Driven out or forcibly removed from a position of power or office",
+   "bengali": "ক্ষমতাচ্যুত",
+   "synonyms": [
+    "dethroned",
+    "deposed",
+    "removed"
+   ],
+   "antonyms": [
+    "installed",
+    "elected",
+    "appointed"
+   ],
+   "example": "The ousted leader went into exile after losing control of the government.",
+   "original": "The turmoil surrounded an attempt by ousted prime minister Sheikh Hasina"
+  },
+  {
+   "word": "Refute",
+   "pronunciation": "/rɪˈfjuːt/",
+   "meaning": "Prove a statement or theory to be wrong or false",
+   "bengali": "খণ্ডন করা",
+   "synonyms": [
+    "rebut",
+    "disprove",
+    "contradict"
+   ],
+   "antonyms": [
+    "confirm",
+    "prove",
+    "support"
+   ],
+   "example": "The politician held a press conference to refute the false accusations.",
+   "original": "“We reject, refute and condemn them."
+  },
+  {
+   "word": "Allegation",
+   "pronunciation": "/ˌælɪˈɡeɪʃn/",
+   "meaning": "A claim or assertion that someone has done something illegal or wrong, typically one made without proof",
+   "bengali": "অভিযোগ",
+   "synonyms": [
+    "charge",
+    "accusation",
+    "claim"
+   ],
+   "antonyms": [
+    "defense",
+    "praise"
+   ],
+   "example": "The court dismissed the corruption allegation due to a lack of evidence.",
+   "original": "“Following the statement made by Bangladesh, we issued our own response, in which we rejected these allegations."
+  },
+  {
+   "word": "Destabilise",
+   "pronunciation": "/diːˈsteɪbəlaɪz/",
+   "meaning": "Upset the stability of and cause unrest or collapse in a government or country",
+   "bengali": "অস্থিতিশীল করা",
+   "synonyms": [
+    "undermine",
+    "subvert",
+    "disrupt"
+   ],
+   "antonyms": [
+    "stabilize",
+    "strengthen",
+    "secure"
+   ],
+   "example": "Foreign actors tried to destabilise the fragile democratic government.",
+   "original": "The Bangladesh government described the activities as a “serious attempt to disrupt public order and destabilise the country”."
+  },
+  {
+   "word": "Sovereign",
+   "pronunciation": "/ˈsɒvrɪn/",
+   "meaning": "A self-governing independent state",
+   "bengali": "সার্বভৌম",
+   "synonyms": [
+    "independent",
+    "autonomous",
+    "self-governing"
+   ],
+   "antonyms": [
+    "dependent",
+    "colonized"
+   ],
+   "example": "Every sovereign nation has the right to manage its own domestic affairs.",
+   "original": "“We firmly believe that the territory of no country should be used for activities aimed at destabilising another sovereign state,”"
+  },
+  {
+   "word": "Courtesy",
+   "pronunciation": "/ˈkɜːtəsi/",
+   "meaning": "The showing of politeness in one's attitude and behavior towards others",
+   "bengali": "সৌজন্য",
+   "synonyms": [
+    "politeness",
+    "civility",
+    "manners"
+   ],
+   "antonyms": [
+    "rudeness",
+    "impoliteness"
+   ],
+   "example": "Exchanging holiday greetings is a standard diplomatic courtesy.",
+   "original": "Such greetings are part of diplomatic courtesies between leaders, according to Jaiswal."
+  }
+ ]
+}

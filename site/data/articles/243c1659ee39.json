@@ -1,0 +1,222 @@
+{
+ "id": "243c1659ee39",
+ "title": "‘Cash is king’: Stokes backs PSL’s big-money overseas deals",
+ "url": "https://www.thedailystar.net/sports/cricket/news/cash-king-stokes-backs-psls-big-money-overseas-deals-4375301",
+ "source": "The Daily Star",
+ "author": "Agencies",
+ "published": "2027-01-01T20:49:39+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "Ben Stokes supports the Pakistan Super League's strategy of paying high salaries to foreign players to boost its global status. He believes this investment will eventually increase overall revenue and benefit domestic cricketers in the long term, despite current local frustrations.",
+ "words": 474,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Stokes.JPG",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary argument Ben Stokes makes regarding the PSL's spending on overseas players?",
+   "evidence": "the investment could eventually lead to better financial rewards for local players.",
+   "show_evidence": false,
+   "options": [
+    "It aims to grow the league's global profile and will eventually benefit local players.",
+    "It ensures that Pakistani cricketers immediately receive the highest pay in the world.",
+    "It will permanently lower the salaries of all foreign cricketers in future seasons.",
+    "It is designed to force the Indian Premier League out of the international market."
+   ],
+   "answer": 0,
+   "explanation": "Stokes argues that spending big money on overseas players helps build the league's global profile, which will eventually generate more revenue and benefit local players over time.",
+   "why_wrong": [
+    "",
+    "Local players are currently frustrated because they are earning significantly less than overseas players.",
+    "The article mentions increasing revenue, not lowering future salaries.",
+    "The article says it tries to compete with the IPL, not force it out of the market."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the PSL offer exceptionally large contracts to international cricketers?",
+   "evidence": "attracting high-profile international players required significant financial investment.",
+   "show_evidence": true,
+   "options": [
+    "To replace the domestic tournament with an entirely overseas league.",
+    "To convince big names to participate who otherwise might have stayed away.",
+    "To comply with new government regulations regarding foreign workers.",
+    "To punish local cricketers for demanding higher pay caps."
+   ],
+   "answer": 1,
+   "explanation": "The text explains that the lucrative offers were necessary to bring in big players who might have otherwise opted against participating.",
+   "why_wrong": [
+    "The league is still for local and international players, not exclusively overseas.",
+    "",
+    "Government regulations are not mentioned anywhere in the article.",
+    "There is no mention of punishing local cricketers."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the current financial situation of domestic Pakistani players in the PSL?",
+   "evidence": "In contrast, leading Pakistani cricketers have reportedly earned significantly less, with Saim Ayub receiving around $450,000 per season.",
+   "show_evidence": true,
+   "options": [
+    "They have completely boycotted the tournament because of the salary gap.",
+    "They earn salaries that are much lower than those of top overseas recruits.",
+    "They receive identical financial rewards compared to Australian all-rounders.",
+    "They refuse to sign multi-year contracts due to strict salary-cap rules."
+   ],
+   "answer": 1,
+   "explanation": "The text shows a stark contrast, noting that leading Pakistani players earn much less while overseas players secure multi-year deals worth millions.",
+   "why_wrong": [
+    "The article mentions frustration and criticism, but not a complete boycott by players.",
+    "",
+    "The text highlights a clear disparity, showing local players earn significantly less.",
+    "They operate under salary-cap arrangements, but the text does not say they refuse to sign contracts."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'disparity' most closely mean in the context of the salary structure debate?",
+   "evidence": "The growing disparity has sparked criticism over the league’s salary structure",
+   "show_evidence": true,
+   "options": [
+    "A large difference or inequality between groups",
+    "A temporary delay in tournament scheduling",
+    "A complete agreement among team owners",
+    "A sudden increase in total ticket sales"
+   ],
+   "answer": 0,
+   "explanation": "Disparity means a great difference or inequality. Synonyms include inequality, gap, and imbalance. Example: There is a growing disparity between the wealthy and the poor in the city.",
+   "why_wrong": [
+    "",
+    "It refers to a pay gap, not a scheduling delay.",
+    "Disparity refers to a difference, not an agreement.",
+    "It describes a wage gap, not ticket sales."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is set to return to the IPL as the captain of the Kolkata Knight Riders?",
+   "evidence": "Stokes, who is set to return to the IPL this season as Kolkata Knight Riders captain",
+   "show_evidence": true,
+   "options": [
+    "Stuart Broad",
+    "Mitchell Marsh",
+    "Ben Stokes",
+    "Mark Wood"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that Ben Stokes is set to return to the IPL as Kolkata Knight Riders captain.",
+   "why_wrong": [
+    "Stuart Broad is a former cricketer who voiced concerns over the pay gap.",
+    "Mitchell Marsh is an Australian all-rounder who signed with Hyderabad Kingsmen.",
+    "",
+    "Mark Wood is mentioned as a podcast co-host, not the IPL captain."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which organization is reportedly reviewing the PSL's financial framework ahead of the next auction?",
+   "evidence": "Meanwhile, the Pakistan Cricket Board is reportedly reviewing the PSL’s financial framework ahead of the next auction",
+   "show_evidence": true,
+   "options": [
+    "The Kolkata Knight Riders management",
+    "The Australian Cricketers' Association",
+    "The Pakistan Cricket Board",
+    "The International Cricket Council"
+   ],
+   "answer": 2,
+   "explanation": "The article states that the Pakistan Cricket Board is reviewing the financial framework ahead of the next auction.",
+   "why_wrong": [
+    "Kolkata Knight Riders is an IPL team, not the board reviewing the PSL framework.",
+    "The Australian Cricketers' Association is not mentioned in the article.",
+    "",
+    "The ICC is not mentioned in the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "lucrative",
+   "pronunciation": "/ˈluːkrətɪv/",
+   "meaning": "producing a great deal of profit",
+   "bengali": "লাভজনক",
+   "synonyms": [
+    "profitable",
+    "gainful",
+    "remunerative"
+   ],
+   "antonyms": [
+    "unprofitable",
+    "unrewarding"
+   ],
+   "example": "She signed a lucrative contract with a major tech firm.",
+   "original": "defended the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas cricketers"
+  },
+  {
+   "word": "frustration",
+   "pronunciation": "/frʌˈstreɪʃn/",
+   "meaning": "the feeling of being upset or annoyed as a result of being unable to change or achieve something",
+   "bengali": "হতাশা",
+   "synonyms": [
+    "annoyance",
+    "irritation",
+    "exasperation"
+   ],
+   "antonyms": [
+    "satisfaction",
+    "contentment"
+   ],
+   "example": "He expressed his frustration when the computer crashed again.",
+   "original": "acknowledged the frustration among Pakistani cricketers over the growing salary gap"
+  },
+  {
+   "word": "disparity",
+   "pronunciation": "/dɪˈspærəti/",
+   "meaning": "a great difference",
+   "bengali": "বৈসাদৃশ্য",
+   "synonyms": [
+    "imbalance",
+    "inequality",
+    "gap"
+   ],
+   "antonyms": [
+    "equality",
+    "parity"
+   ],
+   "example": "There is a noticeable disparity in resources between the two schools.",
+   "original": "The growing disparity has sparked criticism over the league’s salary structure"
+  },
+  {
+   "word": "remuneration",
+   "pronunciation": "/rɪˌmjuːnəˈreɪʃn/",
+   "meaning": "money paid for work or a service",
+   "bengali": "পারিশ্রমিক",
+   "synonyms": [
+    "payment",
+    "compensation",
+    "salary"
+   ],
+   "antonyms": [
+    "nonpayment",
+    "debt"
+   ],
+   "example": "The job offers good remuneration and flexible hours.",
+   "original": "The debate over player remuneration has intensified following the introduction of new franchises"
+  },
+  {
+   "word": "framework",
+   "pronunciation": "/ˈfreɪmwɜːrk/",
+   "meaning": "an essential supporting structure of a building, vehicle, or system",
+   "bengali": "কাঠামো",
+   "synonyms": [
+    "structure",
+    "system",
+    "outline"
+   ],
+   "antonyms": [
+    "disorganization",
+    "chaos"
+   ],
+   "example": "The committee established a new legal framework for the project.",
+   "original": "Meanwhile, the Pakistan Cricket Board is reportedly reviewing the PSL’s financial framework ahead of the next auction"
+  }
+ ]
+}

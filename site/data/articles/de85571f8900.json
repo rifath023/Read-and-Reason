@@ -1,0 +1,271 @@
+{
+ "id": "de85571f8900",
+ "title": "Jamaat still demands formation  of Constitution Reform Council",
+ "url": "https://www.tbsnews.net/bangladesh/politics/jamaat-still-demands-formation-constitution-reform-council-1649001",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2027-01-01T20:50:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh Jamaat-e-Islami has called for the creation of a Constitution Reform Council to fulfill the public mandate from a recent referendum. The party warned that any partial reform efforts by the government would trigger renewed public protests.",
+ "words": 378,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/01/hamidur_rahman_azad1.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary demand of Bangladesh Jamaat-e-Islami as stated in the article?",
+   "evidence": "Bangladesh Jamaat-e-Islami today (1 January) demanded the formation of the Constitution Reform Council and the convening of its session to implement the referendum verdict",
+   "show_evidence": true,
+   "options": [
+    "The formation of the Constitution Reform Council to execute the referendum verdict",
+    "The complete cancellation of all previous legal orders and national charters",
+    "The immediate resignation of the current government and holding new general elections",
+    "The restructuring of the police force to stop the snatching of accused persons"
+   ],
+   "answer": 0,
+   "explanation": "The article clearly states in the opening sentence that Jamaat demanded the formation of the Constitution Reform Council to implement the referendum verdict.",
+   "why_wrong": [
+    "",
+    "The text mentions giving a legal basis to the charter, not canceling previous legal orders.",
+    "The article discusses a movement against partial reforms, not a demand for government resignation.",
+    "While law and order is discussed, the primary structural demand is the reform council."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does Jamaat oppose the government undertaking partial reforms according to its own preferences?",
+   "evidence": "Any attempt to undertake partial reforms according to the government's preferences, ignoring the people's voting rights and verdict, will not be accepted under any circumstances",
+   "show_evidence": true,
+   "options": [
+    "Because it would ignore the people's voting rights and the referendum verdict",
+    "Because it would prevent the upcoming national rally at Suhrawardy Udyan",
+    "Because it would increase the prices of essential commodities in the market",
+    "Because it would delay the trial of ruling party leaders involved in crime"
+   ],
+   "answer": 0,
+   "explanation": "The passage explains that partial reforms based solely on government preferences ignore the people's voting rights and verdict.",
+   "why_wrong": [
+    "",
+    "The rally is a separate scheduled event, not connected to the justification for opposing partial reforms.",
+    "Commodity prices are mentioned as a rally topic, not as the reason for opposing partial reforms.",
+    "Criminal trials are not linked in the text as the reason for opposing partial government reforms."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Jamaat's attitude toward the current government's handling of reforms?",
+   "evidence": "Any attempt to undertake partial reforms according to the government's preferences, ignoring the people's voting rights and verdict, will not be accepted under any circumstances",
+   "show_evidence": true,
+   "options": [
+    "They are suspicious that the government might bypass the public mandate through partial changes.",
+    "They believe the government has successfully resolved all major law and order issues.",
+    "They want the government to abolish all constitutional institutions and start over.",
+    "They completely trust the government to implement the entire July National Charter faithfully."
+   ],
+   "answer": 0,
+   "explanation": "Jamaat's warning against partial reforms and bypassing the people's mandate implies distrust and suspicion regarding the government's reform intentions.",
+   "why_wrong": [
+    "",
+    "The article explicitly states that Jamaat criticized the government over the poor law and order situation.",
+    "The text mentions independence of constitutional institutions, not abolishing them.",
+    "They are warning against partial reforms, which shows a lack of complete trust."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'foiled' mean in the context of the article?",
+   "evidence": "attempts had been made to create conditions for the return of ousted fascist forces, but public resistance had foiled the move.",
+   "show_evidence": true,
+   "options": [
+    "Prevented someone from succeeding in accomplishing something",
+    "Ignored a serious security threat until it became too late",
+    "Helped a political group achieve its primary objectives",
+    "Encouraged citizens to participate in a peaceful national rally"
+   ],
+   "answer": 0,
+   "explanation": "In this context, 'foiled' means stopped or prevented. Synonyms include thwarted, defeated, or blocked. Example: The alert security guard foiled the robbery attempt.",
+   "why_wrong": [
+    "",
+    "It means actively stopping something, not ignoring a threat.",
+    "Public resistance stopped the move rather than helping it succeed.",
+    "Foiled means blocking an action, not encouraging a rally."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the author characterize the origin of the July National Charter in the text?",
+   "evidence": "The July National Charter was formulated through nearly nine months of discussions between political parties at the National Consensus Commission",
+   "show_evidence": true,
+   "options": [
+    "It was drafted secretly by the ruling party without consulting other political groups.",
+    "It was formed instantly by the police department to control the law and order situation.",
+    "It was created through nearly nine months of multi-party discussions at the commission.",
+    "It was established directly by a royal decree issued during the December developments."
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states the charter was formulated through nearly nine months of discussions between political parties at the National Consensus Commission.",
+   "why_wrong": [
+    "The text says various parties, including the then ruling party, participated in discussions.",
+    "It was a political charter from consensus discussions, not a police creation.",
+    "",
+    "The text describes it coming from commission discussions and a government order, not a royal decree."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where did Dr AHM Hamidur Rahman Azad make his remarks regarding the Constitution Reform Council?",
+   "evidence": "He made the remarks at a press conference at the party's central office in the capital's Moghbazar area",
+   "show_evidence": true,
+   "options": [
+    "At a press conference at the party's central office in Moghbazar",
+    "At a special parliamentary session convened on the first of January",
+    "At the national rally held outdoors at Suhrawardy Udyan",
+    "At a closed-door meeting inside the National Consensus Commission"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that Azad made the remarks at a press conference at the party's central office in Moghbazar.",
+   "why_wrong": [
+    "",
+    "It was a party press conference, not a parliamentary session.",
+    "The rally at Suhrawardy Udyan was scheduled for tomorrow, not where he made these remarks.",
+    "He spoke at the party office, not inside the National Consensus Commission."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is scheduled to preside over Jamaat's national rally at Suhrawardy Udyan?",
+   "evidence": "The rally will be presided over by Jamaat Ameer and Opposition Leader Dr Shafiqur Rahman.",
+   "show_evidence": true,
+   "options": [
+    "An independent leader representing the ousted fascist forces",
+    "The head of the National Consensus Commission",
+    "Jamaat Ameer and Opposition Leader Dr Shafiqur Rahman",
+    "Jamaat Assistant Secretary General Dr AHM Hamidur Rahman Azad"
+   ],
+   "answer": 2,
+   "explanation": "The article states that the rally will be presided over by Jamaat Ameer and Opposition Leader Dr Shafiqur Rahman.",
+   "why_wrong": [
+    "The rally is intended to resist fascist activities, not be led by ousted forces.",
+    "The commission is not mentioned as presiding over the rally.",
+    "",
+    "Azad spoke at the press conference, but Dr Shafiqur Rahman is presiding over the rally."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "convening",
+   "pronunciation": "/kənˈviːnɪŋ/",
+   "meaning": "The act of bringing people together for a meeting or activity",
+   "bengali": "আহবান করা / একত্রিত করা",
+   "synonyms": [
+    "summoning",
+    "gathering",
+    "assembling",
+    "calling"
+   ],
+   "antonyms": [
+    "dismissing",
+    "adjourning",
+    "dispersing"
+   ],
+   "example": "The committee is planning the convening of a special session next week.",
+   "original": "demanded the formation of the Constitution Reform Council and the convening of its session"
+  },
+  {
+   "word": "bypassing",
+   "pronunciation": "/ˈbaɪpæsɪŋ/",
+   "meaning": "Going around or ignoring a system, procedure, or authority",
+   "bengali": "এড়িয়ে যাওয়া",
+   "synonyms": [
+    "skipping",
+    "avoiding",
+    "circumventing",
+    "ignoring"
+   ],
+   "antonyms": [
+    "following",
+    "complying",
+    "addressing"
+   ],
+   "example": "The manager made the decision while bypassing normal company protocols.",
+   "original": ""
+  },
+  {
+   "word": "formulated",
+   "pronunciation": "/ˈfɔːrmjuleɪtɪd/",
+   "meaning": "Created or prepared methodically and carefully",
+   "bengali": "প্রণীত / প্রস্তুত করা",
+   "synonyms": [
+    "crafted",
+    "developed",
+    "designed",
+    "prepared"
+   ],
+   "antonyms": [
+    "destroyed",
+    "ruined",
+    "dismantled"
+   ],
+   "example": "Experts formulated a new strategy to reduce environmental pollution.",
+   "original": "The July National Charter was formulated through nearly nine months of discussions"
+  },
+  {
+   "word": "patronised",
+   "pronunciation": "/ˈpætrənaɪzd/",
+   "meaning": "Supported or protected politically or financially, often improperly",
+   "bengali": "পৃষ্ঠপোষকতা করা",
+   "synonyms": [
+    "backed",
+    "supported",
+    "fostered",
+    "promoted"
+   ],
+   "antonyms": [
+    "opposed",
+    "thwarted",
+    "hindered"
+   ],
+   "example": "Local leaders were accused of having patronised illegal gambling dens.",
+   "original": "some ruling party leaders had patronised activities of pro-fascist forces."
+  },
+  {
+   "word": "foiled",
+   "pronunciation": "/fɔɪld/",
+   "meaning": "Prevented from succeeding",
+   "bengali": "ব্যর্থ করে দেওয়া",
+   "synonyms": [
+    "thwarted",
+    "blocked",
+    "frustrated",
+    "defeated"
+   ],
+   "antonyms": [
+    "assisted",
+    "helped",
+    "promoted"
+   ],
+   "example": "Quick police intervention foiled the planned robbery.",
+   "original": "public resistance had foiled the move."
+  },
+  {
+   "word": "hegemonic",
+   "pronunciation": "/hɪˈdʒɛmənɪk/",
+   "meaning": "Ruling or dominant in a political or social context",
+   "bengali": "আধিপত্যবাদী",
+   "synonyms": [
+    "dominant",
+    "ruling",
+    "supreme",
+    "control-oriented"
+   ],
+   "antonyms": [
+    "subordinate",
+    "powerless",
+    "weak"
+   ],
+   "example": "The smaller nations resisted the hegemonic ambitions of their powerful neighbor.",
+   "original": "resisting what the party describes as hegemonic conspiracies"
+  }
+ ]
+}
