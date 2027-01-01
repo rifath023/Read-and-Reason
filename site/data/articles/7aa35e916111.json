@@ -1,0 +1,220 @@
+{
+ "id": "7aa35e916111",
+ "title": "Walton win confirms three playoff spots, Fortune's fate hangs in balance",
+ "url": "https://www.thedailystar.net/sports/cricket/news/walton-win-confirms-three-playoff-spots-fortunes-fate-hangs-balance-4375186",
+ "source": "The Daily Star",
+ "author": "Sports Reporter",
+ "published": "2027-01-01T17:47:39+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "Walton achieved a decisive victory over Citizens Bank in a T20 cricket match, securing their spot in the upcoming playoffs. This outcome also guaranteed playoff qualification for Seven Rings and Citizens Bank, while leaving another team's tournament future uncertain.",
+ "words": 324,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Nasum.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main topic of the article?",
+   "evidence": "Walton secured their place in the playoffs of the ongoing D3 T20 Trophy with a commanding five-wicket victory over Citizens Bank",
+   "show_evidence": false,
+   "options": [
+    "Citizens Bank won the tournament after defeating Walton in the final league match.",
+    "Bluestar was eliminated from the tournament after losing their final league fixture.",
+    "Fortune easily won the championship following a strong performance by their batsmen.",
+    "Walton won their match to secure a playoff spot while determining qualification statuses."
+   ],
+   "answer": 3,
+   "explanation": "The text focuses on Walton winning against Citizens Bank, which secures their playoff position and affects the tournament standings.",
+   "why_wrong": [
+    "Citizens Bank actually lost the match to Walton.",
+    "Bluestar's match against Seven Rings had not yet been played at the time of Walton's win.",
+    "Fortune's fate was hanging in the balance, and they did not win the championship.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Citizens Bank struggle to maintain their momentum during the batting innings?",
+   "evidence": "following his dismissal by Nasum Ahmed, who finished with impressive figures of three for 22, Citizens Bank struggled to maintain their momentum",
+   "show_evidence": true,
+   "options": [
+    "Mohammad Naim got out after scoring a brilliant century.",
+    "The team ran out of overs before they could score any runs.",
+    "The opening batsmen refused to return to the cricket pitch.",
+    "Nasum Ahmed dismissed Mohammad Naim and took three wickets."
+   ],
+   "answer": 3,
+   "explanation": "The context shows that Mohammad Naim's dismissal by Nasum Ahmed caused a shift, and Nasum finished with three wickets, halting their scoring rate.",
+   "why_wrong": [
+    "Mohammad Naim scored 59 runs, not a century.",
+    "They batted their full allotted 20 overs and scored 146 runs.",
+    "There is no mention of batsmen refusing to play.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'blistering' mean in the context of Habibur Rahman Sohan's innings?",
+   "evidence": "Sohan led the charge with a blistering 59 off just 29 balls",
+   "show_evidence": true,
+   "options": [
+    "Weak and ineffective",
+    "Painful and burning",
+    "Extremely slow and cautious",
+    "Very fast and powerful"
+   ],
+   "answer": 3,
+   "explanation": "Blistering means very fast, rapid, or energetic. Synonyms include rapid, swift, and dazzling. Example: She hit a blistering shot past the goalkeeper. Meaning: very fast. Bengali: দুর্দান্ত বা দ্রুতগতির।",
+   "why_wrong": [
+    "Scoring 59 runs off 29 balls is very effective, not weak.",
+    "It describes the high speed of his scoring, not a physical burn.",
+    "He scored 59 runs off only 29 balls, which is fast, not slow.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'hanging in the balance' imply about Fortune's situation?",
+   "evidence": "the result left Fortune's fate hanging in the balance",
+   "show_evidence": true,
+   "options": [
+    "Their position is completely secure and safe.",
+    "Their future in the tournament is uncertain and undecided.",
+    "They have already been officially eliminated.",
+    "They have won the championship trophy easily."
+   ],
+   "answer": 1,
+   "explanation": "The phrase means that a final outcome is uncertain and could go either way depending on upcoming events.",
+   "why_wrong": [
+    "Their position is uncertain, not secure.",
+    "",
+    "They might be eliminated, but it depends on another match.",
+    "They are fighting for playoff survival, not winning the championship easily."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many runs did Citizens Bank score in their allotted 20 overs?",
+   "evidence": "eventually posted 146 for seven in their allotted 20 overs",
+   "show_evidence": true,
+   "options": [
+    "59 runs",
+    "147 runs",
+    "146 runs",
+    "120 runs"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that Citizens Bank posted 146 for seven in their 20 overs.",
+   "why_wrong": [
+    "59 was Mohammad Naim's individual score.",
+    "147 was the target that Walton chased down.",
+    "",
+    "120 for six was their score at one stage in the 19th over, not the final total."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which player scored 42 off 33 deliveries for Walton?",
+   "evidence": "while Litton contributed 42 off 33 deliveries",
+   "show_evidence": true,
+   "options": [
+    "Litton Das",
+    "Nasum Ahmed",
+    "Habibur Rahman Sohan",
+    "Rony Talukdar"
+   ],
+   "answer": 0,
+   "explanation": "The passage clearly states that Litton contributed 42 off 33 deliveries for Walton.",
+   "why_wrong": [
+    "",
+    "Nasum Ahmed was a bowler who took three wickets.",
+    "Habibur Rahman Sohan scored 59 runs off 29 balls.",
+    "Rony Talukdar scored 12 runs before getting out early."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "commanding",
+   "pronunciation": "/kəˈmɑːndɪŋ/",
+   "meaning": "having a strong position that is likely to result in success",
+   "bengali": "নিয়ন্ত্রণকারী বা দাপুটে",
+   "synonyms": [
+    "dominant",
+    "powerful",
+    "decisive"
+   ],
+   "antonyms": [
+    "weak",
+    "vulnerable"
+   ],
+   "example": "The team established a commanding lead before halftime.",
+   "original": "Walton secured their place in the playoffs of the ongoing D3 T20 Trophy with a commanding five-wicket victory"
+  },
+  {
+   "word": "blistering",
+   "pronunciation": "/ˈblɪstərɪŋ/",
+   "meaning": "very fast, rapid, or energetic",
+   "bengali": "অত্যন্ত দ্রুত বা ঝড়ো",
+   "synonyms": [
+    "rapid",
+    "swift",
+    "fast"
+   ],
+   "antonyms": [
+    "slow",
+    "sluggish"
+   ],
+   "example": "He ran at a blistering pace to win the race.",
+   "original": "Sohan led the charge with a blistering 59 off just 29 balls"
+  },
+  {
+   "word": "eliminated",
+   "pronunciation": "/ɪˈlɪmɪneɪtɪd/",
+   "meaning": "completely removed or excluded from a competition",
+   "bengali": "বিদায় বা বাদ দেওয়া",
+   "synonyms": [
+    "knocked out",
+    "defeated",
+    "excluded"
+   ],
+   "antonyms": [
+    "qualified",
+    "advanced"
+   ],
+   "example": "They were eliminated from the tournament after losing three games.",
+   "original": "see Fortune, who also collected six points from five matches, eliminated from the tournament"
+  },
+  {
+   "word": "momentum",
+   "pronunciation": "/moʊˈmɛntəm/",
+   "meaning": "the impetus gained by a moving object or process",
+   "bengali": "গতিবেগ বা ধারা",
+   "synonyms": [
+    "impulse",
+    "drive",
+    "energy"
+   ],
+   "antonyms": [
+    "inertia",
+    "stall"
+   ],
+   "example": "The football team lost their momentum in the second half.",
+   "original": "Citizens Bank struggled to maintain their momentum and eventually posted 146"
+  },
+  {
+   "word": "partnership",
+   "pronunciation": "/ˈpɑːrtnərʃɪp/",
+   "meaning": "an act of players scoring runs together during a match",
+   "bengali": "জুটি",
+   "synonyms": [
+    "alliance",
+    "collaboration"
+   ],
+   "antonyms": [
+    "separation"
+   ],
+   "example": "The opening partnership lasted for nearly twenty overs.",
+   "original": "Habibur Rahman Sohan and Litton Das steadied the innings with a 59-run partnership for the second wicket"
+  }
+ ]
+}

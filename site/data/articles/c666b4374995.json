@@ -1,0 +1,234 @@
+{
+ "id": "c666b4374995",
+ "title": "Lighter vessel crunch, container congestion may fuel price hike ahead of Ramadan",
+ "url": "https://www.tbsnews.net/bangladesh/lighter-vessel-crunch-container-congestion-may-fuel-price-hike-ahead-ramadan-1648686",
+ "source": "The Business Standard",
+ "author": "Mizanur Rahman Yousuf ",
+ "published": "2027-01-01T17:30:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Chattogram port is facing severe container congestion and a shortage of lighter vessels, which is delaying the unloading of essential goods. These disruptions, worsened by political unrest and the misuse of vessels as storage, threaten to raise commodity prices before Ramadan.",
+ "words": 879,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/01/ctg_port_41.jpg.jpeg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary concern highlighted regarding the port situation ahead of Ramadan?",
+   "evidence": "An acute shortage of lighter vessels and mounting container congestion at Chattogram port are threatening to disrupt the country's supply chains",
+   "show_evidence": true,
+   "options": [
+    "A total permanent shutdown of all import operations at Chattogram port",
+    "Strict new government regulations banning the use of lighter vessels",
+    "Higher commodity prices resulting from disrupted supply chains and delays",
+    "An immediate shortage of fuel for domestic transportation and power plants"
+   ],
+   "answer": 2,
+   "explanation": "The text states that the shortage and congestion threaten supply chains, raising fears of higher commodity prices ahead of Ramadan.",
+   "why_wrong": [
+    "The text mentions disruptions and delays, but not a permanent shutdown of all operations.",
+    "The government cracked down on rule violations, but the article focuses on vessel shortages and congestion rather than a new ban.",
+    "",
+    "While fuel is mentioned among bulk cargo, the primary widespread concern emphasized is general commodity price hikes."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What effect does using a lighter vessel as a floating warehouse have on port operations?",
+   "evidence": "Until the cargo aboard a lighter vessel is completely unloaded, it cannot take on another consignment. This is creating a shortage of vessels",
+   "show_evidence": true,
+   "options": [
+    "It increases the storage capacity inside the main container yards.",
+    "It lowers the demurrage costs for shipping and transport companies.",
+    "It reduces the number of vessels available to transport other goods.",
+    "It speeds up the overall delivery of goods to local markets."
+   ],
+   "answer": 2,
+   "explanation": "When vessels are tied up holding goods, they cannot take new consignments, which directly reduces the available vessel count.",
+   "why_wrong": [
+    "It affects vessel availability in the water rather than increasing yard storage space.",
+    "It increases costs and losses rather than lowering them.",
+    "",
+    "Holding goods for months actually slows down deliveries rather than speeding them up."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"congestion\" mean in the context of Chattogram port?",
+   "evidence": "mounting container congestion at Chattogram port are threatening to disrupt the country's supply chains",
+   "show_evidence": false,
+   "options": [
+    "A state of overcrowding or blockage caused by too many items",
+    "A financial loss suffered by businesses due to unexpected taxes",
+    "An organized system of moving goods quickly and smoothly",
+    "A shortage of workers available to operate heavy port machinery"
+   ],
+   "answer": 0,
+   "explanation": "Congestion means overcrowding or a bottleneck. Synonyms: overcrowding, bottleneck, jam. Antonyms: clearance, fluency, emptiness. Example: Traffic congestion made everyone late for work.",
+   "why_wrong": [
+    "",
+    "Congestion refers to physical crowding of containers, not financial losses.",
+    "That is the opposite of congestion, which represents a blockage or delay.",
+    "It refers to excess containers and vessels, not specifically a lack of workers."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much of the container yards' storage capacity was occupied as of 29 December?",
+   "evidence": "container yards were holding 46,284 twenty-foot equivalent units (TEUs), or around 80% of their total storage capacity.",
+   "show_evidence": true,
+   "options": [
+    "Around 80% of the total storage capacity",
+    "Around 20% of the total storage capacity",
+    "Around 60% of the total storage capacity",
+    "Around 40% of the total storage capacity"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that the yards were holding units equal to around 80% of their total storage capacity.",
+   "why_wrong": [
+    "",
+    "Twenty percent was the amount of space left vacant, not the occupied capacity.",
+    "The text does not state 60% capacity.",
+    "The text does not state 40% capacity."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total lighter vessels are estimated to be currently available for transporting cargo from the outer anchorage?",
+   "evidence": "Industry stakeholders estimate that only around 400 lighter vessels are currently available for transporting cargo from the outer anchorage.",
+   "show_evidence": true,
+   "options": [
+    "Around 600 lighter vessels",
+    "Around 400 lighter vessels",
+    "Around 250 lighter vessels",
+    "Around 100 lighter vessels"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly notes that industry stakeholders estimate about 400 lighter vessels are available.",
+   "why_wrong": [
+    "The text does not mention 600 vessels.",
+    "",
+    "The text does not mention 250 vessels.",
+    "The number 100 does not match the industry estimate for available vessels."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "congestion",
+   "pronunciation": "/kənˈdʒɛstʃən/",
+   "meaning": "The state of being crowded, blocked, or filled to excess.",
+   "bengali": "জট বা যানজট",
+   "synonyms": [
+    "overcrowding",
+    "bottleneck",
+    "jam"
+   ],
+   "antonyms": [
+    "clarity",
+    "emptiness"
+   ],
+   "example": "Port congestion delayed the delivery of imported electronics by several weeks.",
+   "original": "mounting container congestion at Chattogram port are threatening to disrupt the country's supply chains"
+  },
+  {
+   "word": "demurrage",
+   "pronunciation": "/dɪˈmʌrɪdʒ/",
+   "meaning": "A charge payable to a shipowner for failing to unload a ship within the agreed time.",
+   "bengali": "ডিমারেজ বা ক্ষতিপূরণ চার্জ",
+   "synonyms": [
+    "penalty",
+    "delay charge"
+   ],
+   "antonyms": [
+    "discount",
+    "rebate"
+   ],
+   "example": "The company had to pay heavy demurrage fees because the cargo was not cleared on time.",
+   "original": "rising demurrage costs and transport disruptions raising fears of higher commodity prices ahead of Ramadan."
+  },
+  {
+   "word": "stockpiling",
+   "pronunciation": "/ˈstɒkˌpaɪlɪŋ/",
+   "meaning": "Accumulating a large stock of goods or materials.",
+   "bengali": "মজুতদারি",
+   "synonyms": [
+    "hoarding",
+    "storing",
+    "accumulating"
+   ],
+   "antonyms": [
+    "distributing",
+    "scattering"
+   ],
+   "example": "Illegal stockpiling of rice led to sudden price spikes in local markets.",
+   "original": "Authorities have also raised concerns that such practices could encourage stockpiling and create artificial shortages"
+  },
+  {
+   "word": "consignment",
+   "pronunciation": "/kənˈsaɪnmənt/",
+   "meaning": "A batch of goods destined for delivery.",
+   "bengali": "চালান",
+   "synonyms": [
+    "shipment",
+    "delivery",
+    "cargo"
+   ],
+   "antonyms": [
+    "retention"
+   ],
+   "example": "A new consignment of fresh fruits arrived at the warehouse this morning.",
+   "original": "until the cargo aboard a lighter vessel is completely unloaded, it cannot take on another consignment."
+  },
+  {
+   "word": "incur",
+   "pronunciation": "/ɪnˈkɜːr/",
+   "meaning": "To become subject to something unwelcome or unpleasant as a result of one's own actions.",
+   "bengali": "ঘটিয়ে ফেলা বা ক্ষতিগ্রস্ত হওয়া",
+   "synonyms": [
+    "sustain",
+    "experience",
+    "run into"
+   ],
+   "antonyms": [
+    "avoid",
+    "evade"
+   ],
+   "example": "Businesses can incur heavy fines if they fail to follow safety regulations.",
+   "original": "it may actually incur losses. This is a serious issue that needs an urgent solution"
+  },
+  {
+   "word": "anchor",
+   "pronunciation": "/ˈæŋkər/",
+   "meaning": "To moor a ship to the seabed with an anchor.",
+   "bengali": "নঙ্গর করা",
+   "synonyms": [
+    "moor",
+    "dock",
+    "secure"
+   ],
+   "antonyms": [
+    "unmoor",
+    "set sail"
+   ],
+   "example": "Several cargo ships had to anchor offshore due to bad weather.",
+   "original": "160 vessels were anchored in different zones of the port."
+  },
+  {
+   "word": "disembark",
+   "pronunciation": "/ˌdɪsɪmˈbɑːrk/",
+   "meaning": "To leave a ship, aircraft, or other vehicle.",
+   "bengali": "জাহাজ বা বাহন থেকে নেমে পড়া",
+   "synonyms": [
+    "land",
+    "exit",
+    "leave"
+   ],
+   "antonyms": [
+    "board",
+    "embark"
+   ],
+   "example": "The passengers were asked to disembark safely after the ship docked.",
+   "original": "from the time they board a vessel until they disembark, even when cargo operations remain suspended"
+  }
+ ]
+}

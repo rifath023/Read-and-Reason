@@ -1,0 +1,222 @@
+{
+ "id": "6705fe8dbe63",
+ "title": "689 emergency calls over New Year noise, fires",
+ "url": "https://thefinancialexpress.com.bd/national/new-year-celebrations-689-calls-hit-emergency-line-over-noise-complaints-lantern-fires",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T11:13:21+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Emergency services in Bangladesh received hundreds of calls on New Year's Eve regarding loud celebrations and fires. Authorities faced response delays due to a shortage of patrol vehicles and personnel, prompting calls for community involvement to prevent such issues.",
+ "words": 258,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187979/new-project-28.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did police responses face delays during the New Year's Eve incidents?",
+   "evidence": "Capacity gap: Police stations were short of patrol vehicles and personnel.",
+   "show_evidence": true,
+   "options": [
+    "A lack of patrol vehicles and personnel slowed down the response.",
+    "Bad weather conditions made traveling across the city impossible.",
+    "Severe traffic jams prevented officers from reaching the locations.",
+    "Emergency operators failed to forward the complaints to local stations."
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that a capacity gap involving a shortage of patrol vehicles and personnel slowed the police response.",
+   "why_wrong": [
+    "",
+    "Weather conditions are not mentioned in the passage.",
+    "Traffic jams are not mentioned as a reason for the delay.",
+    "The text states the service immediately contacted the relevant stations."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'curb' mean in the context of the statement calling for action?",
+   "evidence": "His statement also called for the involvement of conscious members of society, civil society and the Department of Environment to curb such incidents.",
+   "show_evidence": true,
+   "options": [
+    "To encourage and promote community events",
+    "To control, restrain, or prevent unwanted events",
+    "To ignore minor disturbances during holidays",
+    "To investigate and record official statistics"
+   ],
+   "answer": 1,
+   "explanation": "'Curb' means to restrain or keep in check. Meaning: control, restrict, check. Synonyms: check, restrain, limit. Antonyms: encourage, advance. Example: The city council took measures to curb pollution.",
+   "why_wrong": [
+    "The text urges stopping the dangerous incidents, not promoting them.",
+    "",
+    "The author wants these incidents stopped, not ignored.",
+    "Curbing means stopping or limiting, not just recording statistics."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the sky lanterns used during the celebrations?",
+   "evidence": "The tally includes reports of two fires caused by the lanterns.",
+   "show_evidence": true,
+   "options": [
+    "They were banned by the government prior to New Year's Eve.",
+    "They failed to light up properly and caused no public concern.",
+    "They were used exclusively by firefighters during drills.",
+    "They posed a safety hazard by landing on structures and power lines."
+   ],
+   "answer": 3,
+   "explanation": "The article mentions multiple fires caused by sky lanterns landing on power lines and rooftops, showing they posed a safety hazard.",
+   "why_wrong": [
+    "A government ban is not mentioned in the text.",
+    "They caused multiple fires, generating public emergency calls.",
+    "Firefighters used traditional equipment, not lanterns.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many calls out of the total came specifically from the Dhaka metropolitan area?",
+   "evidence": "with 267 from the Dhaka metropolitan area, Police Inspector Anwar Sattar, media and public relations officer of 999, said",
+   "show_evidence": true,
+   "options": [
+    "10",
+    "1219",
+    "267",
+    "689"
+   ],
+   "answer": 2,
+   "explanation": "The text clearly states that 267 calls came from the Dhaka metropolitan area.",
+   "why_wrong": [
+    "10 refers to the minutes it took firefighters to reach a scene.",
+    "1219 refers to a time stamp (12:19 am), not a call count.",
+    "",
+    "689 is the total number of emergency calls across the country."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'Driving the news' indicate in the structure of the article?",
+   "evidence": "Driving the news: Two calls came 15 minutes apart.",
+   "show_evidence": true,
+   "options": [
+    "It describes the speed at which emergency services answered calls.",
+    "It introduces the specific events and details that make the story important.",
+    "It highlights the main driving habits of people on New Year's Eve.",
+    "It explains how police vehicles traveled to the fire scenes."
+   ],
+   "answer": 1,
+   "explanation": "In journalism, 'driving the news' introduces the core events or developing story details that propel the article forward.",
+   "why_wrong": [
+    "It refers to the central news events, not the speed of answering calls.",
+    "",
+    "It has nothing to do with driving habits.",
+    "It does not refer to police vehicle travel methods."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What happened to the fire reported by Nishad from Savar’s Radio Colony Society?",
+   "evidence": "The local fire station was alerted, but the flames died out before firefighters arrived.",
+   "show_evidence": true,
+   "options": [
+    "Firefighters put it out after a ten-minute struggle.",
+    "The flames died out before firefighters arrived.",
+    "It caused major damage to a nearby house.",
+    "It spread to the power lines near the rail crossing."
+   ],
+   "answer": 1,
+   "explanation": "The text specifies that the flames died out before the firefighters arrived at Savar's Radio Colony Society.",
+   "why_wrong": [
+    "Firefighters did not put it out because it died out beforehand.",
+    "",
+    "No major damage was reported from these incidents.",
+    "The power lines incident happened in Khilgaon, not Savar."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "tally",
+   "pronunciation": "/ˈtæli/",
+   "meaning": "a current score or amount",
+   "bengali": "হিাসাব বা মোট সংখ্যা",
+   "synonyms": [
+    "total",
+    "count",
+    "sum"
+   ],
+   "antonyms": [
+    "loss",
+    "reduction"
+   ],
+   "example": "The final tally of participants exceeded our expectations.",
+   "original": "The tally includes reports of two fires caused by the lanterns."
+  },
+  {
+   "word": "capacity",
+   "pronunciation": "/kəˈpæsəti/",
+   "meaning": "the maximum amount that something can contain or produce",
+   "bengali": "ধারনক্ষমতা বা সামর্থ্য",
+   "synonyms": [
+    "ability",
+    "capability",
+    "potential"
+   ],
+   "antonyms": [
+    "inability",
+    "weakness"
+   ],
+   "example": "The stadium reached full capacity before the match started.",
+   "original": "Capacity gap: Police stations were short of patrol vehicles and personnel."
+  },
+  {
+   "word": "personnel",
+   "pronunciation": "/ˌpɜːrsəˈnel/",
+   "meaning": "people employed in an organization or armed force",
+   "bengali": "কর্মী বা জনবল",
+   "synonyms": [
+    "staff",
+    "employees",
+    "workforce"
+   ],
+   "antonyms": [
+    "management",
+    "outsiders"
+   ],
+   "example": "The hospital needs more medical personnel to handle the emergency.",
+   "original": "Police stations were short of patrol vehicles and personnel."
+  },
+  {
+   "word": "curb",
+   "pronunciation": "/kɜːrb/",
+   "meaning": "to restrain or keep in check",
+   "bengali": "নিয়ন্ত্রণ করা বা দমিয়ে রাখা",
+   "synonyms": [
+    "restrain",
+    "control",
+    "check"
+   ],
+   "antonyms": [
+    "encourage",
+    "boost"
+   ],
+   "example": "The government introduced new policies to curb inflation.",
+   "original": "His statement also called for the involvement of conscious members of society, civil society and the Department of Environment to curb such incidents."
+  },
+  {
+   "word": "alert",
+   "pronunciation": "/əˈlɜːrt/",
+   "meaning": "to warn someone of a danger or problem",
+   "bengali": "সতর্ক করা",
+   "synonyms": [
+    "warn",
+    "notify",
+    "inform"
+   ],
+   "antonyms": [
+    "ignore",
+    "conceal"
+   ],
+   "example": "The security system will alert the police if an intruder is detected.",
+   "original": "The local fire station was alerted, but the flames died out before firefighters arrived."
+  }
+ ]
+}
