@@ -1,0 +1,215 @@
+{
+ "id": "5536627fac32",
+ "title": "Israeli strikes in Gaza kill 13 including two children",
+ "url": "https://www.thedailystar.net/news/world/middle-east/news/israeli-strikes-gaza-kill-13-including-two-children-4375176",
+ "source": "The Daily Star",
+ "author": [
+  "AFP",
+  "Gaza City"
+ ],
+ "published": "2027-01-01T16:58:02+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Recent military actions by Israel in the Gaza Strip resulted in multiple casualties, including young children. Officials from local rescue services and hospitals reported the fatalities following strikes in various neighborhoods.",
+ "words": 289,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/gaza.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary subject of the news article?",
+   "evidence": "Israeli airstrikes and gunfire killed 13 people in Gaza early on Friday, including two children, according to rescue services in the Palestinian territory.",
+   "show_evidence": true,
+   "options": [
+    "A new peace agreement signed between Israel and Hamas leaders",
+    "Recent Israeli military strikes in Gaza causing multiple casualties",
+    "An international meeting held in the United States regarding refugees",
+    "The complete reconstruction of hospitals in the Gaza Strip"
+   ],
+   "answer": 1,
+   "explanation": "The article focuses primarily on how Israeli airstrikes and gunfire resulted in thirteen deaths in Gaza.",
+   "why_wrong": [
+    "The article mentions an ongoing war and a truce, not a new peace agreement.",
+    "",
+    "No international meeting in the US is discussed in the article.",
+    "There is no mention of hospital reconstruction in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total fatalities were reported from the early Friday events?",
+   "evidence": "Israeli airstrikes and gunfire killed 13 people in Gaza early on Friday, including two children, according to rescue services in the Palestinian territory.",
+   "show_evidence": true,
+   "options": [
+    "Eighteen people",
+    "Seventy-five thousand people",
+    "Seven people",
+    "Thirteen people"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that 13 people were killed early on Friday.",
+   "why_wrong": [
+    "This number does not match any death toll mentioned for Friday.",
+    "This is the total number of people killed since the war began, not on Friday.",
+    "Seven people were killed in a specific strike in Al-Tuffah, not the total.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the current military situation in Gaza despite the existing truce?",
+   "evidence": "While the ceasefire has reduced the intensity of fighting and Israeli bombardments, the Israeli military still carries out strikes in Gaza almost daily.",
+   "show_evidence": true,
+   "options": [
+    "Israeli forces no longer use drones or airstrikes in Gaza.",
+    "All military operations have completely stopped in the region.",
+    "The ceasefire has ended all forms of violence permanently.",
+    "Military actions continue to happen on a regular basis."
+   ],
+   "answer": 3,
+   "explanation": "The text notes that despite reduced intensity, strikes still happen almost daily, showing ongoing military actions.",
+   "why_wrong": [
+    "The article explicitly mentions a drone strike, proving this option is false.",
+    "Operations have not completely stopped because daily strikes still occur.",
+    "Violence has not ended permanently as people are still being killed.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'auspices' most closely mean in the context of the truce?",
+   "evidence": "They regularly accuse each other of violating a truce that was reached in October 2025 under US auspices.",
+   "show_evidence": true,
+   "options": [
+    "Direct military control and occupation",
+    "Financial support and monetary funding",
+    "Strict legal punishment and penalties",
+    "Patronage, guidance, or sponsorship"
+   ],
+   "answer": 3,
+   "explanation": "Auspices means patronage, support, or guidance. Synonyms include backing and sponsorship. Example: The talks were held under the auspices of the United Nations.",
+   "why_wrong": [
+    "It does not refer to military control or occupation.",
+    "It does not mean financial funding.",
+    "It does not mean legal punishment.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Which organization's data regarding casualties is viewed as reliable by the United Nations?",
+   "evidence": "The ministry operates under Hamas authority and its data is considered reliable by the United Nations.",
+   "show_evidence": true,
+   "options": [
+    "Gaza's health ministry",
+    "The Israeli military forces",
+    "The Al-Shifa Hospital board",
+    "Gaza's civil defence agency"
+   ],
+   "answer": 0,
+   "explanation": "The text directly states that the health ministry's data is considered reliable by the UN.",
+   "why_wrong": [
+    "",
+    "The Israeli military provides its own statements, not casualty data considered reliable by the UN in this context.",
+    "Al-Shifa Hospital is mentioned as receiving bodies, not the statistical data source.",
+    "The civil defence agency reports incidents, but the UN-reliable data statement specifically refers to the health ministry."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "airstrike",
+   "pronunciation": "/ˈeərˌstraɪk/",
+   "meaning": "an attack in which military aircraft drop bombs or fire missiles",
+   "bengali": "বিমান হামলা",
+   "synonyms": [
+    "air raid",
+    "aerial attack"
+   ],
+   "antonyms": [
+    "ground defense"
+   ],
+   "example": "The city suffered heavy damage from the sudden airstrike.",
+   "original": "Israeli airstrikes and gunfire killed 13 people in Gaza early on Friday"
+  },
+  {
+   "word": "truce",
+   "pronunciation": "/truːs/",
+   "meaning": "an agreement between enemies to stop fighting for a certain time",
+   "bengali": "যুদ্ধবিরতি",
+   "synonyms": [
+    "ceasefire",
+    "armistice"
+   ],
+   "antonyms": [
+    "war",
+    "conflict"
+   ],
+   "example": "Both countries signed a temporary truce to allow aid supplies to enter.",
+   "original": "They regularly accuse each other of violating a truce that was reached in October 2025"
+  },
+  {
+   "word": "auspices",
+   "pronunciation": "/ˈɔːspɪsɪz/",
+   "meaning": "the patronage, protection, or guidance of some agency",
+   "bengali": "পৃষ্ঠপোষকতা বা তত্ত্বাবধান",
+   "synonyms": [
+    "guidance",
+    "patronage",
+    "sponsorship"
+   ],
+   "antonyms": [
+    "opposition"
+   ],
+   "example": "The negotiations were conducted under the auspices of the local government.",
+   "original": "a truce that was reached in October 2025 under US auspices."
+  },
+  {
+   "word": "intensity",
+   "pronunciation": "/ɪnˈtɛnsɪti/",
+   "meaning": "the quality or state of being forceful or extreme",
+   "bengali": "তীব্রতা",
+   "synonyms": [
+    "strength",
+    "severity"
+   ],
+   "antonyms": [
+    "weakness",
+    "mildness"
+   ],
+   "example": "The storm increased in intensity as it approached the coast.",
+   "original": "While the ceasefire has reduced the intensity of fighting and Israeli bombardments"
+  },
+  {
+   "word": "reliable",
+   "pronunciation": "/rɪˈlaɪəbəl/",
+   "meaning": "consistently good in quality or performance; able to be trusted",
+   "bengali": "নির্ভরযোগ্য",
+   "synonyms": [
+    "dependable",
+    "trustworthy"
+   ],
+   "antonyms": [
+    "unreliable",
+    "questionable"
+   ],
+   "example": "We need to find a reliable source of information for our research project.",
+   "original": "The ministry operates under Hamas authority and its data is considered reliable by the United Nations."
+  },
+  {
+   "word": "unprecedented",
+   "pronunciation": "/ʌnˈprɛsɪˌdɛntɪd/",
+   "meaning": "never done or known before",
+   "bengali": "অভূতপূর্ব",
+   "synonyms": [
+    "unmatched",
+    "unrivaled"
+   ],
+   "antonyms": [
+    "common",
+    "usual"
+   ],
+   "example": "The athlete achieved an unprecedented victory in the championship.",
+   "original": "since Hamas launched an unprecedented attack against Israel on October 7, 2023."
+  }
+ ]
+}

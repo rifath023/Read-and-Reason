@@ -1,0 +1,203 @@
+{
+ "id": "437674f0ea33",
+ "title": "Joy left Hasina’s entourage after seeing adverse situation: Rashed Khan",
+ "url": "https://thefinancialexpress.com.bd/politics/joy-left-hasinas-entourage-after-seeing-adverse-situation-rashed-khan",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T07:59:40+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A political figure named Rashed Khan shared claims on social media regarding an aborted plan involving Awami League leaders and external backing. According to the post, security measures and shifting dynamics caused key individuals, including Sajeeb Wazed Joy, to withdraw from the situation.",
+ "words": 359,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187962/hasina-joy-010126jpg.avif",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of Rashed Khan's social media post discussed in the text?",
+   "evidence": "Rashed claimed that Joy withdrew after sensing that the situation was turning unfavourable.",
+   "show_evidence": false,
+   "options": [
+    "Explaining why certain political plans and rallies failed to materialize",
+    "Describing new economic policies implemented by the joint forces",
+    "Detailing the official itinerary of foreign leaders visiting the region",
+    "Reporting on the official data published by Ain o Salish Kendra"
+   ],
+   "answer": 0,
+   "explanation": "The passage mainly discusses Rashed's claims about a failed plan involving political actors, border movements, and subsequent withdrawals.",
+   "why_wrong": [
+    "",
+    "No new economic policies are discussed in the passage.",
+    "The text mentions travel, but does not detail a standard official itinerary of foreign leaders.",
+    "While ASK data is mentioned at the end, it is not the main focus of Rashed's social media post."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, what forced the initial plan to fall apart at Kalna Bridge?",
+   "evidence": "the active role of another section thwarted India's six-month plan at Kalna Bridge itself.",
+   "show_evidence": true,
+   "options": [
+    "The active role of a specific section of the administration and police",
+    "The immediate intervention of international peacekeeping forces",
+    "The complete absence of any armed activists near the border area",
+    "A sudden change in weather conditions during the December journey"
+   ],
+   "answer": 0,
+   "explanation": "The text states that despite some inactive officials, the active role of another section thwarted the plan at Kalna Bridge.",
+   "why_wrong": [
+    "",
+    "International peacekeeping forces are not referenced in the article.",
+    "Armed activists were actually present and confident, according to the text.",
+    "Weather conditions are not mentioned anywhere in the passage."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the gathering near Petrapole based on the text?",
+   "evidence": "There were not even enough people to make the stage set up near Petrapole for Sheikh Hasina's rally a success.",
+   "show_evidence": true,
+   "options": [
+    "It was attended by thousands of armed individuals from various political factions.",
+    "It was officially canceled days before the participants reached the border.",
+    "It was successfully concluded before any security measures could be enforced.",
+    "It lacked sufficient attendance because supporters began leaving after hearing news from Kalna Bridge."
+   ],
+   "answer": 3,
+   "explanation": "The text connects the departure of people following news from Kalna Bridge directly to the lack of people for the rally stage.",
+   "why_wrong": [
+    "The text notes a lack of people, contradicting the idea of thousands attending.",
+    "People were present enough to set up a stage, but left when news arrived.",
+    "The text states the rally's stage setup did not achieve success due to a lack of people.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the article, what preceded the widespread political violence in several districts?",
+   "evidence": "Her announcement of a return triggered widespread political violence in Gopalganj, Jashore, Madaripur and Faridpur.",
+   "show_evidence": true,
+   "options": [
+    "A massive economic reform bill passed in Parliament",
+    "An announcement regarding a planned return to the country",
+    "The official dissolution of the joint security forces",
+    "A peaceful agreement signed by all major political parties"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that the announcement of a return triggered the political violence.",
+   "why_wrong": [
+    "Economic reform bills are not discussed in the article.",
+    "",
+    "The joint forces played an active role, but their dissolution is not mentioned.",
+    "The text describes conflict and political violence, not a peaceful agreement."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many people were reported killed in political violence between November 17 and December 28, according to ASK data?",
+   "evidence": "at least 42 people were killed in political violence between Nov 17 and Dec 28.",
+   "show_evidence": true,
+   "options": [
+    "No casualties were reported",
+    "More than one hundred people",
+    "Exactly six people",
+    "At least 42 people"
+   ],
+   "answer": 3,
+   "explanation": "The final sentence of the text cites ASK data showing that at least 42 people were killed.",
+   "why_wrong": [
+    "The text explicitly provides a casualty figure, contradicting the idea of no casualties.",
+    "The text specifically states 42, not over one hundred.",
+    "Six months is mentioned regarding a plan, not the death toll.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "unfavourable",
+   "pronunciation": "/ʌnˈfeɪvərəbl/",
+   "meaning": "expressing or showing a lack of approval; adverse or disadvantageous",
+   "bengali": "প্রতিকূল",
+   "synonyms": [
+    "adverse",
+    "disadvantageous",
+    "hostile"
+   ],
+   "antonyms": [
+    "favourable",
+    "advantageous"
+   ],
+   "example": "The team had to play under unfavourable weather conditions.",
+   "original": "Rashed claimed that Joy withdrew after sensing that the situation was turning unfavourable."
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "supreme power or authority of a state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The nation is committed to protecting its borders and national sovereignty.",
+   "original": "effective measures taken by the joint forces to protect the country's independence, sovereignty and security"
+  },
+  {
+   "word": "thwart",
+   "pronunciation": "/θwɔːt/",
+   "meaning": "prevent someone from accomplishing something",
+   "bengali": "ব্যর্থ করে দেওয়া",
+   "synonyms": [
+    "frustrate",
+    "block",
+    "foil"
+   ],
+   "antonyms": [
+    "assist",
+    "aid",
+    "facilitate"
+   ],
+   "example": "Quick police action helped thwart the burglary attempt.",
+   "original": "the active role of another section thwarted India's six-month plan at Kalna Bridge itself."
+  },
+  {
+   "word": "entourage",
+   "pronunciation": "/ˈɒntʊrɑːʒ/",
+   "meaning": "a group of people attending or surrounding an important person",
+   "bengali": "সঙ্গীদল বা সাঙ্গোপাঙ্গ",
+   "synonyms": [
+    "retinue",
+    "contingent",
+    "court"
+   ],
+   "antonyms": [
+    "loner",
+    "isolates"
+   ],
+   "example": "The minister arrived with a large entourage of advisers and security guards.",
+   "original": ""
+  },
+  {
+   "word": "triggered",
+   "pronunciation": "/ˈtrɪɡəd/",
+   "meaning": "caused an event or situation to happen or happen more quickly",
+   "bengali": "তৈরি করা বা সূত্রপাত করা",
+   "synonyms": [
+    "prompted",
+    "sparked",
+    "provoked"
+   ],
+   "antonyms": [
+    "stopped",
+    "prevented"
+   ],
+   "example": "The sudden price hike triggered widespread public protests.",
+   "original": "Her announcement of a return triggered widespread political violence in Gopalganj, Jashore, Madaripur and Faridpur."
+  }
+ ]
+}

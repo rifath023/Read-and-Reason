@@ -1,0 +1,237 @@
+{
+ "id": "6c0015eb81d5",
+ "title": "An album of my own and a wave of new artises: Jahid Nirob",
+ "url": "https://www.thedailystar.net/culture/entertainment/news/album-my-own-and-wave-new-artises-jahid-nirob-4374646",
+ "source": "The Daily Star",
+ "author": "Sharmin Joya",
+ "published": "2027-01-01T17:01:56+06:00",
+ "category": "Other",
+ "difficulty": "Beginner",
+ "summary": "Musician Jahid Nirob shares his personal and professional goals for the upcoming year. He aims to release his own album, improve his daily habits, and introduce new musical talent to the audience.",
+ "words": 270,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/IMG_20261231_201250.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main focus of Jahid Nirob's plans for the upcoming year?",
+   "evidence": "He wants to prioritise his own musical tastes, create an album that reflects his artistic identity and become more disciplined in his everyday life.",
+   "show_evidence": true,
+   "options": [
+    "To release his own album and improve his daily habits",
+    "To learn how to play the classical guitar",
+    "To quit music entirely and focus on acting",
+    "To move permanently to Delhi for film projects"
+   ],
+   "answer": 0,
+   "explanation": "The text states that he wants to prioritize his musical tastes, create his own album, and become more disciplined, which matches the correct option.",
+   "why_wrong": [
+    "",
+    "He wants to learn the piano, not the classical guitar.",
+    "The article does not mention him quitting music or acting.",
+    "He went to Delhi for a festival, but there is no mention of moving there."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"prioritise\" mean in the context of the article?",
+   "evidence": "As he looks ahead, he wants to prioritise his own musical tastes",
+   "show_evidence": true,
+   "options": [
+    "To share creative work equally with a large group",
+    "To postpone a task until the very last possible moment",
+    "To completely ignore or forget about a past project",
+    "To treat something as more important than other things"
+   ],
+   "answer": 3,
+   "explanation": "To prioritize means to give importance to certain things over others. Meaning: give priority to. Synonyms: emphasize, rank first. Antonym: neglect. Example: She decided to prioritize her studies over her hobbies.",
+   "why_wrong": [
+    "This describes sharing, not placing higher value on something.",
+    "This refers to procrastination, not setting importance.",
+    "This means the exact opposite of giving importance.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does Jahid Nirob mention laziness in the article?",
+   "evidence": "“Laziness is practically an artiste's only full-time job,” says musician Jahid Nirob, reflecting on one of the habits he wants to leave behind in 2026.",
+   "show_evidence": true,
+   "options": [
+    "To prove that all musicians work very hard every day",
+    "To encourage other young artists to relax more often",
+    "To highlight a personal habit he wants to stop doing",
+    "To explain why he was unable to finish any songs"
+   ],
+   "answer": 2,
+   "explanation": "He mentions laziness as a habit he wants to leave behind, showing he views it as a negative trait he wishes to change.",
+   "why_wrong": [
+    "He is calling laziness a job, not praising hard work.",
+    "He wants to become more disciplined, not encourage laziness.",
+    "",
+    "He successfully worked on several projects, so he did not fail to finish songs."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Jahid Nirob's role in the film \"Rockstar\"?",
+   "evidence": "Nirob served as the music director for all the songs in Shakib Khan-starrer \"Rockstar\"",
+   "show_evidence": true,
+   "options": [
+    "He acted as the main lead character in the movie",
+    "He was responsible for overseeing all the musical tracks",
+    "He directed the entire movie including all the visual scenes",
+    "He only wrote the lyrics for a single opening song"
+   ],
+   "answer": 1,
+   "explanation": "Serving as the music director means he was in charge of the musical content for the film's songs.",
+   "why_wrong": [
+    "Shakib Khan starred in the film, not Nirob.",
+    "",
+    "He was the music director, not the director of the entire movie.",
+    "He directed all the songs, not just a single one."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which musical instrument does Nirob want to learn to play?",
+   "evidence": "Another skill he hopes to develop is playing the piano.",
+   "show_evidence": true,
+   "options": [
+    "The piano",
+    "The traditional drum",
+    "The violin",
+    "The acoustic guitar"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that playing the piano is a skill he hopes to develop.",
+   "why_wrong": [
+    "",
+    "Drums are not mentioned in his goals.",
+    "The violin is not mentioned in the text.",
+    "The guitar is not mentioned as the instrument he wants to learn."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where did the Bangladeshi musical delegation led by Nirob perform?",
+   "evidence": "He also led a Bangladeshi musical delegation that opened the prestigious Jahan-e-Khusrau Festival in Delhi",
+   "show_evidence": true,
+   "options": [
+    "At a festival in Dhaka",
+    "At a cultural event in Kolkata",
+    "At a concert in Mumbai",
+    "At a festival in Delhi"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly mentions that the delegation opened the festival in Delhi.",
+   "why_wrong": [
+    "The event was not held in Dhaka.",
+    "Kolkata is not the city mentioned for the festival.",
+    "Mumbai is not mentioned in the article.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prioritise",
+   "pronunciation": "/praɪˈɒrɪtaɪz/",
+   "meaning": "To treat something as more important than other things",
+   "bengali": "प्राधान्य दे (pradhanya de)",
+   "synonyms": [
+    "emphasize",
+    "rank first",
+    "focus on"
+   ],
+   "antonyms": [
+    "neglect",
+    "ignore"
+   ],
+   "example": "Students must prioritise their studies before playing video games.",
+   "original": "As he looks ahead, he wants to prioritise his own musical tastes"
+  },
+  {
+   "word": "ambition",
+   "pronunciation": "/æmˈbɪʃn/",
+   "meaning": "A strong desire to achieve something",
+   "bengali": "महत्त्वाकांक्षा (mahattvakanksha)",
+   "synonyms": [
+    "goal",
+    "aspirations",
+    "objective"
+   ],
+   "antonyms": [
+    "apathy",
+    "laziness"
+   ],
+   "example": "Her lifelong ambition is to become a successful doctor.",
+   "original": "outlining his professional ambition."
+  },
+  {
+   "word": "delegation",
+   "pronunciation": "/ˌdelɪˈɡeɪʃn/",
+   "meaning": "A group of people chosen to represent others",
+   "bengali": "प्रतिनिधिमंडळ (pratinidhimandal)",
+   "synonyms": [
+    "deputation",
+    "mission",
+    "team"
+   ],
+   "antonyms": [
+    "individual"
+   ],
+   "example": "The government sent a trade delegation to negotiate a new deal.",
+   "original": "He also led a Bangladeshi musical delegation"
+  },
+  {
+   "word": "prestigious",
+   "pronunciation": "/preˈstɪdʒəs/",
+   "meaning": "Inspiring respect and admiration; having high status",
+   "bengali": "प्रतिष्ठित (pratishthit)",
+   "synonyms": [
+    "reputable",
+    "distinguished",
+    "esteemed"
+   ],
+   "antonyms": [
+    "humble",
+    "insignificant"
+   ],
+   "example": "She received a scholarship to study at a prestigious university.",
+   "original": "opened the prestigious Jahan-e-Khusrau Festival"
+  },
+  {
+   "word": "idle",
+   "pronunciation": "/ˈaɪdl/",
+   "meaning": "Not active or in use; spending time doing nothing",
+   "bengali": "निष्क्रीय (nishkriya)",
+   "synonyms": [
+    "inactive",
+    "unused",
+    "unoccupied"
+   ],
+   "antonyms": [
+    "busy",
+    "active"
+   ],
+   "example": "He spent his idle afternoons reading books in the garden.",
+   "original": "I want to turn my idle hours into productive ones"
+  },
+  {
+   "word": "envy",
+   "pronunciation": "/ˈenvi/",
+   "meaning": "A feeling of discontented or resentful longing aroused by someone else's possessions, qualities, or luck",
+   "bengali": "मत्सर / ईर्ष्या (matsar / irshya)",
+   "synonyms": [
+    "jealousy",
+    "resentment"
+   ],
+   "antonyms": [
+    "contentment",
+    "goodwill"
+   ],
+   "example": "Try to feel happy for others instead of letting envy control you.",
+   "original": "Wiping out guilt and envy for good"
+  }
+ ]
+}
