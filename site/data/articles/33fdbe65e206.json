@@ -1,0 +1,236 @@
+{
+ "id": "33fdbe65e206",
+ "title": "DU appoints 5 assistant proctors, 3 of them were Chhatra Dal leaders",
+ "url": "https://www.thedailystar.net/campus/news/du-appoints-5-assistant-proctors-3-them-were-chhatra-dal-leaders-4375121",
+ "source": "The Daily Star",
+ "author": "DU Correspondent",
+ "published": "2027-01-01T13:45:02+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Dhaka University recently appointed five new assistant proctors, including three individuals with past ties to a major student political wing. This decision has sparked debate and criticism among various student groups who worry about political influence in university administration.",
+ "words": 520,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-10/Dhaka_University_DU_Star.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article?",
+   "evidence": "Dhaka University (DU) yesterday appointed five new assistant proctors, three of whom have held organisational positions in different units of Jatiyatabadi Chhatra Dal",
+   "show_evidence": true,
+   "options": [
+    "The academic achievements of newly appointed lecturers in the Sociology and Fisheries departments",
+    "The resignation of six assistant proctors due to campus violence and administrative pressure last month",
+    "The recent appointment of assistant proctors at Dhaka University and the resulting criticism over political involvement",
+    "The complete restructuring of Dhaka University and the banning of all student political organisations on campus"
+   ],
+   "answer": 2,
+   "explanation": "The article centers on Dhaka University appointing new assistant proctors and the subsequent concerns raised by student groups.",
+   "why_wrong": [
+    "While some teachers' departments are mentioned, academic achievements are not the main focus.",
+    "Six proctors resigned, but the article focuses on the new appointments and political concerns rather than campus violence causing the resignations.",
+    "",
+    "The article does not mention a complete restructuring or a general ban on all student organisations."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'politicisation' mean as used in the article?",
+   "evidence": "The appointments have drawn criticism from several student organisations, which have raised concerns over the alleged politicisation of administrative positions at the university.",
+   "show_evidence": true,
+   "options": [
+    "The process of introducing political influence into non-political areas",
+    "The official election of student representatives to government posts",
+    "The complete removal of political parties from educational institutions",
+    "The promotion of academic excellence through rigorous testing"
+   ],
+   "answer": 0,
+   "explanation": "Politicisation means involving political matters in something that is normally outside politics. Synonyms include partisan influence and political interference. Example: The committee feared the politicisation of the independent board.",
+   "why_wrong": [
+    "",
+    "It refers to administrative appointments, not general government elections.",
+    "This is the opposite of the meaning implied in the text.",
+    "It has nothing to do with academic testing or excellence."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the university need to make these new appointments according to the proctor?",
+   "evidence": "Six of our assistant proctors resigned together last month. We had to keep our operations functional.",
+   "show_evidence": true,
+   "options": [
+    "To expand the faculty size in response to a sudden surge in student enrollment",
+    "To fulfill a government mandate regarding political representation on campus",
+    "To ensure that university operations remained functional after multiple resignations",
+    "To replace teachers who were promoted to department heads in a syndicate meeting"
+   ],
+   "answer": 2,
+   "explanation": "The proctor stated that six assistant proctors resigned last month, requiring new appointments to keep operations running.",
+   "why_wrong": [
+    "Student enrollment numbers are not discussed in the text.",
+    "The proctor mentioned operational needs rather than a government mandate.",
+    "",
+    "The text does not mention promotions to department heads."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What do student organisations fear might happen as a result of these appointments?",
+   "evidence": "Giving them positions in the proctorial team within a record-breaking period of just one week is, in our view, an initial step towards suppressing dissent",
+   "show_evidence": true,
+   "options": [
+    "The permanent closure of the Institute of Education and Research",
+    "The potential suppression of opposing student voices and opinions on campus",
+    "The immediate cancellation of all upcoming final examinations at the university",
+    "A massive reduction in tuition fees for members of student political wings"
+   ],
+   "answer": 1,
+   "explanation": "A student leader explicitly states that the rapid appointments are seen as an initial step towards suppressing dissent.",
+   "why_wrong": [
+    "The institute is mentioned only regarding a lecturer's appointment, not closure.",
+    "",
+    "Examinations are not discussed in the text.",
+    "Tuition fees are not mentioned anywhere in the article."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the phrase 'record-breaking period of just one week' describe the appointment process?",
+   "evidence": "Giving them positions in the proctorial team within a record-breaking period of just one week is, in our view, an initial step towards suppressing dissent",
+   "show_evidence": true,
+   "options": [
+    "It proves that the university administration operates with maximum efficiency.",
+    "It indicates that the applicants waited for a whole year to get their positions.",
+    "It highlights that the appointments were made unusually fast, which raised suspicions.",
+    "It shows that the recruitment process took longer than expected due to paperwork."
+   ],
+   "answer": 2,
+   "explanation": "The student leader uses this phrase to question the suspicious speed of the recruitment process.",
+   "why_wrong": [
+    "The student leader views it critically, not as a positive sign of efficiency.",
+    "It refers to one week, not a whole year.",
+    "",
+    "One week is described as fast, not longer than expected."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is the DU Proctor mentioned in the article?",
+   "evidence": "DU Proctor Israfil Ratan said he had recommended the candidates and the vice-chancellor approved the recommendations yesterday.",
+   "show_evidence": true,
+   "options": [
+    "Mollik Wasi Tami",
+    "Muzammel Huq",
+    "Abujar Gifary Efat",
+    "Israfil Ratan"
+   ],
+   "answer": 3,
+   "explanation": "The text identifies the proctor by name as Israfil Ratan.",
+   "why_wrong": [
+    "Mollik Wasi Tami is the DU JCD Office Secretary.",
+    "Muzammel Huq is the convener of the DU unit of Bangladesh Samajtantrik Chhatra Front.",
+    "Abujar Gifary Efat is a newly appointed assistant proctor and former JCD convener.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "politicisation",
+   "pronunciation": "/pəˌlɪtɪsaɪˈzeɪʃən/",
+   "meaning": "the action of causing an activity or event to become political",
+   "bengali": "রাজনীতিமயকরণ",
+   "synonyms": [
+    "politicization",
+    "partisan influence"
+   ],
+   "antonyms": [
+    "depoliticisation"
+   ],
+   "example": "Many citizens worry about the politicisation of independent public institutions.",
+   "original": "The appointments have drawn criticism from several student organisations, which have raised concerns over the alleged politicisation of administrative positions at the university."
+  },
+  {
+   "word": "controversy",
+   "pronunciation": "/ˈkɒntrəvɜːsi/",
+   "meaning": "disagreement, typically when public, protracted, and heated",
+   "bengali": "বিতর্ক",
+   "synonyms": [
+    "dispute",
+    "debate",
+    "argument"
+   ],
+   "antonyms": [
+    "agreement",
+    "consensus"
+   ],
+   "example": "The new company policy caused immediate controversy among the employees.",
+   "original": "Efat's recruitment to the Sociology department had earlier sparked controversy, with several university teachers questioning whether he had received preferential treatment"
+  },
+  {
+   "word": "preferential",
+   "pronunciation": "/ˌprɛfəˈrɛnʃəl/",
+   "meaning": "of or denoting an advantage or favor granted to a particular person or group",
+   "bengali": "আনুকূল্যের বা বিশেষ সুবিধার",
+   "synonyms": [
+    "favored",
+    "privileged"
+   ],
+   "antonyms": [
+    "unbiased",
+    "impartial"
+   ],
+   "example": "She denied receiving preferential treatment during the hiring process.",
+   "original": "questioning whether he had received preferential treatment because of his political affiliation."
+  },
+  {
+   "word": "affiliation",
+   "pronunciation": "/əˌfɪliˈeɪʃən/",
+   "meaning": "the state or relation of being closely associated with a particular organisation or group",
+   "bengali": "সম্পৃক্ততা বা অন্তর্ভুক্তি",
+   "synonyms": [
+    "association",
+    "connection",
+    "alliance"
+   ],
+   "antonyms": [
+    "detachment",
+    "separation"
+   ],
+   "example": "His political affiliation should not affect his professional responsibilities.",
+   "original": "questioning whether he had received preferential treatment because of his political affiliation."
+  },
+  {
+   "word": "suppressing",
+   "pronunciation": "/səˈprɛsɪŋ/",
+   "meaning": "forcibly putting an end to or preventing the development of something",
+   "bengali": "দমন করা",
+   "synonyms": [
+    "quelling",
+    "crushing",
+    "repressing"
+   ],
+   "antonyms": [
+    "encouraging",
+    "promoting"
+   ],
+   "example": "The government was accused of suppressing peaceful protests.",
+   "original": "Giving them positions in the proctorial team within a record-breaking period of just one week is, in our view, an initial step towards suppressing dissent"
+  },
+  {
+   "word": "dissent",
+   "pronunciation": "/dɪˈsɛnt/",
+   "meaning": "the holding or expression of opinions contrary to those previously, commonly, or officially held",
+   "bengali": "ভিন্নমত",
+   "synonyms": [
+    "disagreement",
+    "opposition",
+    "protest"
+   ],
+   "antonyms": [
+    "agreement",
+    "consent"
+   ],
+   "example": "The leader refused to tolerate any form of dissent within the party.",
+   "original": "Giving them positions in the proctorial team within a record-breaking period of just one week is, in our view, an initial step towards suppressing dissent"
+  }
+ ]
+}

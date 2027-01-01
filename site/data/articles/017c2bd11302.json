@@ -1,0 +1,222 @@
+{
+ "id": "017c2bd11302",
+ "title": "Shibir activists should be created in every political leader's household, including BNP: Taher",
+ "url": "https://www.tbsnews.net/bangladesh/shibir-activists-should-be-created-every-political-leaders-household-including-bnp-taher",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T14:25:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A high-ranking Jamaat-e-Islami leader recently addressed a student conference in Dhaka, discussing political strategies, student leadership potential, and national sovereignty. The speaker emphasized the importance of youth involvement and maintaining unity among various political factions.",
+ "words": 354,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/01/958086008_1522731636502196_3922390657678858561_n.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of Dr Syed Abdullah Mohammad Taher's address to the student members?",
+   "evidence": "Taher said Shibir activists should be created in the households of leaders and activists of every political party",
+   "show_evidence": true,
+   "options": [
+    "Announcing a permanent coalition between Jamaat-e-Islami and the BNP",
+    "Demanding the immediate resignation of the current government officials",
+    "Encouraging the expansion of student activists into political households to foster change",
+    "Urging students to abandon their studies and focus entirely on national elections"
+   ],
+   "answer": 2,
+   "explanation": "The speaker explicitly urged members to have student activists in every political household to drive transformation and revolution.",
+   "why_wrong": [
+    "There is no announcement of a permanent coalition with the BNP in the passage.",
+    "The text does not mention demanding resignations of current government officials.",
+    "",
+    "The text highlights education and knowledge, not abandoning studies."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "According to the speaker, how will Shibir activists lead the country's transformation?",
+   "evidence": "Shibir activists would lead the country's transformation through their knowledge, character, talent, education and organisational abilities.",
+   "show_evidence": true,
+   "options": [
+    "By taking control of foreign diplomatic missions and international relations",
+    "By winning sports competitions and international academic olympiads",
+    "Through financial contributions and business investments across the country",
+    "Through their knowledge, character, talent, education and organisational abilities"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly lists the specific personal and organizational qualities that will enable the activists to lead the transformation.",
+   "why_wrong": [
+    "Foreign diplomatic missions are not mentioned as a method of transformation.",
+    "Sports competitions and academic olympiads are never mentioned in the text.",
+    "Financial contributions and business investments are not stated in the passage.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What historical example did the speaker use to show how student leadership can evolve into national leadership?",
+   "evidence": "Citing the student movement in Assam, he said the All Assam Students' Union had won elections at various universities around 30 years ago.",
+   "show_evidence": true,
+   "options": [
+    "An international student movement that changed global economic policies",
+    "The Dhaka University Central Students' Union establishing a new political party in Bangladesh",
+    "A historical student protest that overthrew a foreign government in Europe",
+    "The All Assam Students' Union participating in national elections and forming a state government"
+   ],
+   "answer": 3,
+   "explanation": "The speaker specifically cited the Assam student movement where the union won university elections and later led the state government.",
+   "why_wrong": [
+    "Global economic policies are unrelated to the student movement example provided.",
+    "The Dhaka University union is mentioned for a different victory, not for forming a government as described in the Assam example.",
+    "A European student protest is not mentioned anywhere in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"unimaginable\" mean in the context of the sentence discussing the Ducsu elections?",
+   "evidence": "Referring to Shibir's victory in the Dhaka University Central Students' Union (Ducsu) elections, Taher said the outcome had once seemed unimaginable to many.",
+   "show_evidence": false,
+   "options": [
+    "Extremely disappointing to the general student population",
+    "Clearly predicted by most political analysts beforehand",
+    "Difficult to think of as possible or likely to happen",
+    "Widely accepted as a certain outcome by everyone"
+   ],
+   "answer": 2,
+   "explanation": "Unimaginable means hard to imagine or difficult to conceive as a reality. Synonyms: unthinkable, inconceivable, unbelievable. Example: Winning the championship was unimaginable at the start of the season.",
+   "why_wrong": [
+    "The text frames it as a victory, not as an extremely disappointing event.",
+    "The text says it seemed unlikely, so it was not clearly predicted.",
+    "",
+    "If it was widely accepted, it would not have seemed surprising or hard to picture."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where did the central members' conference of Bangladesh Islami Chhatra Shibir take place?",
+   "evidence": "He made the remarks while addressing the central members' conference of Bangladesh Islami Chhatra Shibir at the LD Hall of the Jatiya Sangsad Bhaban today",
+   "show_evidence": true,
+   "options": [
+    "At the Dhaka University central campus auditorium",
+    "At the LD Hall of the Jatiya Sangsad Bhaban",
+    "At the central headquarters of the BNP office",
+    "At a prominent hotel conference room in Assam"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly states that the conference was held at the LD Hall of the Jatiya Sangsad Bhaban.",
+   "why_wrong": [
+    "Dhaka University is mentioned for the student union elections, not the conference venue.",
+    "",
+    "The BNP office is mentioned in the speech topic, not as the venue of the conference.",
+    "Assam is mentioned as an example of a student movement, not as the conference location."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "transformation",
+   "pronunciation": "/ˌtrænsfəˈmeɪʃən/",
+   "meaning": "A thorough or dramatic change in form or appearance",
+   "bengali": "রূপান্তর",
+   "synonyms": [
+    "change",
+    "alteration",
+    "metamorphosis"
+   ],
+   "antonyms": [
+    "stagnation",
+    "preservation"
+   ],
+   "example": "The digital transformation of the company improved overall productivity.",
+   "original": "Shibir activists would lead the country's transformation through their knowledge, character, talent, education and organisational abilities."
+  },
+  {
+   "word": "unimaginable",
+   "pronunciation": "/ˌʌnɪˈmædʒɪnəbl/",
+   "meaning": "Difficult or impossible to imagine or comprehend",
+   "bengali": "অকল্পনীয়",
+   "synonyms": [
+    "inconceivable",
+    "unthinkable",
+    "implausible"
+   ],
+   "antonyms": [
+    "conceivable",
+    "imaginable",
+    "credible"
+   ],
+   "example": "Traveling to Mars seemed unimaginable a century ago.",
+   "original": "Referring to Shibir's victory in the Dhaka University Central Students' Union (Ducsu) elections, Taher said the outcome had once seemed unimaginable to many."
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "The authority of a state to govern itself or another state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The nation fought bravely to protect its territorial sovereignty.",
+   "original": "He also called on them to remain uncompromising on issues of Bangladesh's independence and sovereignty."
+  },
+  {
+   "word": "intimidation",
+   "pronunciation": "/ɪnˌtɪmɪˈdeɪʃn/",
+   "meaning": "The action of intimidating someone, typically to force them to do or not do something",
+   "bengali": "ভীতিপ্রদর্শন",
+   "synonyms": [
+    "bullying",
+    "coercion",
+    "menace"
+   ],
+   "antonyms": [
+    "encouragement",
+    "support"
+   ],
+   "example": "Workers reported facing intimidation from management during union talks.",
+   "original": "He said the people of Bangladesh would not accept intimidation by any foreign power and would resist it if necessary."
+  },
+  {
+   "word": "consensus",
+   "pronunciation": "/kənˈsensəs/",
+   "meaning": "A general agreement among a group of people",
+   "bengali": "ঐকমত্য",
+   "synonyms": [
+    "accordo",
+    "agreement",
+    "harmony"
+   ],
+   "antonyms": [
+    "disagreement",
+    "discord",
+    "conflict"
+   ],
+   "example": "The committee reached a consensus after hours of careful discussion.",
+   "original": "Calling on the government to preserve national unity, he said reaching decisions at national consensus meetings alone would not be enough."
+  },
+  {
+   "word": "uncompromising",
+   "pronunciation": "/ʌnˈkɒmprəmaɪzɪŋ/",
+   "meaning": "Unwilling to grant concessions or change one's position",
+   "bengali": "আপসহীন",
+   "synonyms": [
+    "firm",
+    "resolute",
+    "unyielding"
+   ],
+   "antonyms": [
+    "flexible",
+    "compliant",
+    "yielding"
+   ],
+   "example": "She maintained an uncompromising stance on ethical standards.",
+   "original": "He also called on them to remain uncompromising on issues of Bangladesh's independence and sovereignty."
+  }
+ ]
+}
