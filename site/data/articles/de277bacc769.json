@@ -1,0 +1,225 @@
+{
+ "id": "de277bacc769",
+ "title": "2-month crab harvesting ban begins in Sundarbans",
+ "url": "https://www.tbsnews.net/bangladesh/2-month-crab-harvesting-ban-begins-sundarbans-1648886",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T18:30:00+06:00",
+ "category": "Environment",
+ "difficulty": "Intermediate",
+ "summary": "Authorities in the Sundarbans have enforced a two-month prohibition on catching crabs to safeguard their reproduction during the breeding season. Despite this restriction, forest guards recently detained two individuals and confiscated equipment after discovering unlawful entry preparations.",
+ "words": 334,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/01/sundarban.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the newly implemented restriction in the Sundarbans?",
+   "evidence": "to protect crabs during their breeding season and ensure their reproduction.",
+   "show_evidence": true,
+   "options": [
+    "To punish people who travel illegally inside the forest boundaries.",
+    "To collect bamboo traps for burning and destroying them.",
+    "To stop local fishermen from using wooden boats in the rivers.",
+    "To protect crabs during their breeding season and ensure their reproduction."
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that the ban was imposed to protect crabs during their breeding season and guarantee their reproduction.",
+   "why_wrong": [
+    "Punishing illegal travelers is a consequence of breaking the rule, not the primary purpose of the ban itself.",
+    "Burning traps was a result of the raid, not the reason the department created the restriction.",
+    "The text mentions seizing boats during an arrest, but stopping boat usage is not the purpose of the ban.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How long is the crab harvesting ban scheduled to last?",
+   "evidence": "The Forest Department has imposed a two-month ban on crab harvesting in the Sundarbans from today (1 January)",
+   "show_evidence": true,
+   "options": [
+    "Three full months",
+    "Four total months",
+    "Two whole months",
+    "Exactly one month"
+   ],
+   "answer": 2,
+   "explanation": "The passage explicitly notes that the Forest Department introduced a two-month ban starting on January 1 and ending on February 28.",
+   "why_wrong": [
+    "The duration given in the text is two months, not three.",
+    "The article states a two-month restriction, making four months incorrect.",
+    "",
+    "The ban is specified as lasting for two months, not one."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the other fishermen who accompanied Khanjahan and Obaidullah?",
+   "evidence": "Other fishermen accompanying the two arrested men managed to flee into the forest.",
+   "show_evidence": true,
+   "options": [
+    "They were captured shortly after running away into the woods.",
+    "They surrendered to the forest guards the following morning.",
+    "They stayed behind to help burn the seized wooden boats.",
+    "They successfully avoided immediate arrest by escaping into the trees."
+   ],
+   "answer": 3,
+   "explanation": "The text states they managed to flee into the forest, which implies they got away and avoided being caught during that operation.",
+   "why_wrong": [
+    "The text states they managed to flee, with no mention of being captured shortly after.",
+    "There is no information indicating that they turned themselves in the next day.",
+    "The text says they fled, rather than staying behind to assist the guards.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'intensified' mean as used in the final paragraph?",
+   "evidence": "patrols and surveillance had been intensified in the Sundarbans' rivers, canals and crab-rich areas",
+   "show_evidence": true,
+   "options": [
+    "Increased or made much stronger",
+    "Reduced or made much weaker",
+    "Cancelled or completely stopped",
+    "Ignored or paid less attention to"
+   ],
+   "answer": 0,
+   "explanation": "Intensified means to become more intense, heightened, or strengthened. Synonyms: increased, boosted, heightened. Example: The school intensified its security measures before the exams.",
+   "why_wrong": [
+    "",
+    "This describes the opposite meaning; patrols were strengthened, not reduced.",
+    "The text shows authorities are actively continuing and boosting patrols, not cancelling them.",
+    "Ignoring patrols would mean less attention, whereas the department increased their watch."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which detail explains how the Forest Department discovered the plans of the illegal fishermen?",
+   "evidence": "Acting on a tip-off, forest guards conducted an operation",
+   "show_evidence": true,
+   "options": [
+    "By reading about the planned trip in the local newspaper on January 1",
+    "By tracking the mobile phones of the fishermen inside the deep forest",
+    "By receiving confidential information or a tip-off about the illegal entry",
+    "By finding a written schedule left behind by the court in Bagerhat"
+   ],
+   "answer": 2,
+   "explanation": "The passage notes that the guards acted on a tip-off and received confidential information indicating that fishermen were entering the forest early.",
+   "why_wrong": [
+    "The text does not mention anyone reading about the plans in a newspaper.",
+    "The article does not state that mobile phones were tracked.",
+    "",
+    "There is no mention of a schedule left by the court."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where were the two arrested fishermen sent by the Forest Department?",
+   "evidence": "The Forest Department sent them to the Bagerhat court yesterday",
+   "show_evidence": true,
+   "options": [
+    "To a hospital in Mongla upazila",
+    "To the Bagerhat court",
+    "To the Shalar Char patrol outpost",
+    "To a local prison in Perikhali village"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that the Forest Department sent the arrested individuals to the Bagerhat court.",
+   "why_wrong": [
+    "The text does not mention sending them to a hospital.",
+    "",
+    "The Shalar Char outpost is where guards took part in the operation, not where the suspects were sent afterward.",
+    "Perikhali is a village where one suspect lived, not where they were sent."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "imposed",
+   "pronunciation": "/ɪmˈpəʊzd/",
+   "meaning": "established or applied as a legal rule or restriction",
+   "bengali": "ধার্য করা",
+   "synonyms": [
+    "introduced",
+    "enforced",
+    "levied"
+   ],
+   "antonyms": [
+    "lifted",
+    "removed",
+    "abolished"
+   ],
+   "example": "The city government imposed a strict rule against parking near the corner.",
+   "original": "The Forest Department has imposed a two-month ban on crab harvesting in the Sundarbans"
+  },
+  {
+   "word": "reproduction",
+   "pronunciation": "/ˌriːprəˈdʌkʃn/",
+   "meaning": "the action or process of producing offspring",
+   "bengali": "প্রজনন",
+   "synonyms": [
+    "breeding",
+    "propagation",
+    "multiplication"
+   ],
+   "antonyms": [
+    "destruction",
+    "prevention"
+   ],
+   "example": "Wildlife sanctuaries provide a safe habitat for the reproduction of endangered animals.",
+   "original": "to protect crabs during their breeding season and ensure their reproduction."
+  },
+  {
+   "word": "seized",
+   "pronunciation": "/siːzd/",
+   "meaning": "took hold of something suddenly and forcibly",
+   "bengali": "জব্দ করা",
+   "synonyms": [
+    "confiscated",
+    "captured",
+    "impounded"
+   ],
+   "antonyms": [
+    "returned",
+    "released",
+    "surrendered"
+   ],
+   "example": "Customs officers seized illegal goods at the airport terminal.",
+   "original": "They also seized six boats, more than 200 bamboo crab traps"
+  },
+  {
+   "word": "confidential",
+   "pronunciation": "/ˌkɒnfɪˈdenʃl/",
+   "meaning": "kept secret or intended to be kept secret",
+   "bengali": "গোপন",
+   "synonyms": [
+    "secret",
+    "private",
+    "classified"
+   ],
+   "antonyms": [
+    "public",
+    "open",
+    "known"
+   ],
+   "example": "The detective received confidential information about the suspect's location.",
+   "original": "the department had received confidential information that some fishermen were entering the forest"
+  },
+  {
+   "word": "surveillance",
+   "pronunciation": "/sɜːˈveɪləns/",
+   "meaning": "close observation of a person or area, especially by police or guards",
+   "bengali": "নজরদারি",
+   "synonyms": [
+    "monitoring",
+    "observation",
+    "watch"
+   ],
+   "antonyms": [
+    "neglect",
+    "ignorance"
+   ],
+   "example": "Police increased surveillance around the bank to prevent any robbery.",
+   "original": "patrols and surveillance had been intensified in the Sundarbans' rivers"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "1556c657571c",
+ "title": "Tarique sends Modi New Year wishes, hopes for reset in Bangladesh-India ties",
+ "url": "https://thefinancialexpress.com.bd/national/tarique-sends-modi-new-year-wishes-hopes-for-reset-in-bangladesh-india-ties",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T11:57:17+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Tarique recently sent New Year greetings and a traditional gift to the Indian leader, expressing a desire to improve relations between the two neighboring countries. This diplomatic gesture comes amid existing political tensions and ongoing preparations for an upcoming official visit.",
+ "words": 265,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187981/modi-tarique-311225-02.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of Tarique's message to the Indian leader?",
+   "evidence": "he wished for a reset in 2027 and stronger bilateral bonds.",
+   "show_evidence": true,
+   "options": [
+    "To express hope for improved relations and stronger cooperation",
+    "To demand the immediate extradition of the former prime minister",
+    "To cancel all previous trade agreements made with neighboring nations",
+    "To announce the official dates of his upcoming trip to West Bengal"
+   ],
+   "answer": 0,
+   "explanation": "The article states that Tarique wished for a reset and stronger bilateral bonds, indicating his desire for better relations.",
+   "why_wrong": [
+    "",
+    "The text mentions extradition as a source of friction, but the message itself was about resetting ties.",
+    "There is no mention of canceling trade agreements in the article.",
+    "The text mentions a possible trip this month, but the message was about New Year wishes for 2027."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why have relations between Dhaka and Delhi experienced long-standing friction according to the text?",
+   "evidence": "Dhaka-Delhi relations have long been strained over ousted prime minister Sheikh Hasina’s stay in India and the question of her extradition.",
+   "show_evidence": true,
+   "options": [
+    "Trade disputes regarding the export of traditional Jamdani garments",
+    "Disagreements over regional sports tournaments and cultural exchanges",
+    "Delays in the official establishment of the SAARC regional organization",
+    "Concerns related to the former prime minister's stay and extradition"
+   ],
+   "answer": 3,
+   "explanation": "The passage clearly identifies Sheikh Hasina's residence in India and her extradition as the cause of strained relations.",
+   "why_wrong": [
+    "Jamdani garments were sent as a gift, not a trade dispute.",
+    "Sports and cultural exchanges are not mentioned as a source of strain.",
+    "SAARC was established in 1985 and is not the cause of recent friction.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'strained' mean in the context of bilateral relations?",
+   "evidence": "Dhaka-Delhi relations have long been strained over ousted prime minister Sheikh Hasina’s stay in India",
+   "show_evidence": true,
+   "options": [
+    "Friendly and cooperative",
+    "Tense and difficult",
+    "Completely broken off",
+    "Growing very rapidly"
+   ],
+   "answer": 1,
+   "explanation": "Meaning: Experiencing pressure or difficulty. Synonyms: tense, difficult, troubled. Example: Their friendship became strained after the misunderstanding.",
+   "why_wrong": [
+    "Friendly relations are the opposite of strained ties.",
+    "",
+    "The text mentions friction, not a complete halt to all relations.",
+    "Growing rapidly does not fit the negative context of diplomatic friction."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the State Minister's view on bilateral ties?",
+   "evidence": "State Minister for Foreign Affairs Humaiun Kobir said relations with India do not depend on Hasina.",
+   "show_evidence": true,
+   "options": [
+    "He believes that SAARC nations are solely responsible for the ongoing political friction.",
+    "He wants to cancel the upcoming trip to India until the border tension is completely forgotten.",
+    "He believes the two nations can improve ties regardless of the current political disputes over the former leader.",
+    "He thinks that all diplomatic communication should be permanently halted until extradition is resolved."
+   ],
+   "answer": 2,
+   "explanation": "By stating that relations do not depend on Hasina, the minister implies that cooperation can move forward despite that specific issue.",
+   "why_wrong": [
+    "SAARC is mentioned as a regional organization, not as the cause of political friction.",
+    "Preparations for the trip are ongoing, and the minister wants to put ties in order.",
+    "",
+    "The text states the government hopes to move forward positively, contradicting a permanent halt."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best explains the phrase 'goodwill gesture' in the passage?",
+   "evidence": "The goodwill gesture comes as preparations are under way for his possible trip to India this month.",
+   "show_evidence": true,
+   "options": [
+    "A strict political warning issued during a government press briefing",
+    "A friendly action intended to show kindness and build better trust",
+    "A financial penalty applied to resolve past diplomatic misunderstandings",
+    "A formal legal demand sent through official border security channels"
+   ],
+   "answer": 1,
+   "explanation": "A goodwill gesture refers to a friendly act, such as sending New Year wishes and gifts, to foster positive feelings.",
+   "why_wrong": [
+    "It is meant to show kindness, not serve as a strict warning.",
+    "",
+    "It involves gifts and wishes, not financial penalties.",
+    "It is a friendly action, not a legal demand."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific traditional item was sent to Modi as a gift?",
+   "evidence": "Modi’s gift, a traditional Bangladeshi Jamdani Kurti, went through diplomatic channels on Dec 29.",
+   "show_evidence": true,
+   "options": [
+    "A formal invitation to join the SAARC council",
+    "A written counter-statement about border security",
+    "A traditional Bangladeshi Jamdani Kurti",
+    "A historical document regarding the 1985 treaty"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that Modi's gift was a traditional Bangladeshi Jamdani Kurti.",
+   "why_wrong": [
+    "An invitation to SAARC is not mentioned as the gift.",
+    "The counter-statement was a separate diplomatic response, not a gift.",
+    "",
+    "A historical document is not mentioned as being sent to Modi."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When was the South Asian Association for Regional Cooperation (SAARC) initially established?",
+   "evidence": "SAARC was initially established on Dec 8, 1985, with seven member countries, including Bangladesh.",
+   "show_evidence": true,
+   "options": [
+    "On Monday this month",
+    "On December 29, 2027",
+    "On December 8, 1985",
+    "On Thursday last week"
+   ],
+   "answer": 2,
+   "explanation": "The passage clearly states the exact founding date of SAARC as December 8, 1985.",
+   "why_wrong": [
+    "Monday is when the former prime minister attempted to return.",
+    "December 29 is the date the gift was sent through diplomatic channels.",
+    "",
+    "Thursday is when the briefing was held at the Secretariat."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "bilateral",
+   "pronunciation": "/baɪˈlætərəl/",
+   "meaning": "involving two countries or groups",
+   "bengali": "দ্বিপক্ষীয়",
+   "synonyms": [
+    "two-sided",
+    "mutual"
+   ],
+   "antonyms": [
+    "unilateral",
+    "multilateral"
+   ],
+   "example": "The two nations signed a new bilateral trade agreement yesterday.",
+   "original": "strengthen our bilateral ties and cooperation between the people of Bangladesh and India"
+  },
+  {
+   "word": "extradition",
+   "pronunciation": "/ˌekstrəˈdɪʃn/",
+   "meaning": "the official process of sending a person back to the country where they have been accused of a crime",
+   "bengali": "প্রত্যর্পণ",
+   "synonyms": [
+    "deportation",
+    "handing over"
+   ],
+   "antonyms": [
+    "shelter",
+    "protection"
+   ],
+   "example": "The court delayed the extradition hearing until next month.",
+   "original": "Dhaka-Delhi relations have long been strained over ousted prime minister Sheikh Hasina’s stay in India and the question of her extradition."
+  },
+  {
+   "word": "friction",
+   "pronunciation": "/ˈfrɪkʃn/",
+   "meaning": "conflict or disagreement between people or groups",
+   "bengali": "মতবিরোধ",
+   "synonyms": [
+    "tension",
+    "conflict",
+    "discord"
+   ],
+   "antonyms": [
+    "harmony",
+    "accord"
+   ],
+   "example": "There was some friction between the committee members over the new budget.",
+   "original": "Despite the friction, State Minister for Foreign Affairs Humaiun Kobir said relations with India do not depend on Hasina."
+  },
+  {
+   "word": "gesture",
+   "pronunciation": "/ˈdʒestʃə(r)/",
+   "meaning": "an action done to show one's feelings or intentions",
+   "bengali": "ভঙ্গি বা সদয় পদক্ষেপ",
+   "synonyms": [
+    "signal",
+    "action",
+    "expression"
+   ],
+   "antonyms": [
+    "inactivity"
+   ],
+   "example": "Sending flowers was a kind gesture of appreciation.",
+   "original": "The goodwill gesture comes as preparations are under way for his possible trip to India this month."
+  },
+  {
+   "word": "reset",
+   "pronunciation": "/ˌriːˈset/",
+   "meaning": "to start something again in a different way to improve it",
+   "bengali": "পুনরায় নির্ধারণ করা",
+   "synonyms": [
+    "readjust",
+    "realign",
+    "restart"
+   ],
+   "antonyms": [
+    "maintain",
+    "preserve"
+   ],
+   "example": "Both leaders hope to reset their diplomatic strategy for the coming year.",
+   "original": "he wished for a reset in 2027 and stronger bilateral bonds."
+  }
+ ]
+}

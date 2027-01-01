@@ -1,0 +1,244 @@
+{
+ "id": "8e5526df076a",
+ "title": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27",
+ "url": "https://thefinancialexpress.com.bd/trade/debt-repayments-outpace-foreign-loan-inflows-in-jul-nov-fy27",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T03:34:52+00:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "Recent economic data reveals that Bangladesh's foreign debt repayments are exceeding the amount of new foreign loans it receives. This growing financial gap is creating challenges for managing external resources and funding development projects.",
+ "words": 467,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_13f4687fe556b27129575a8db9662bfc.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary financial trend discussed regarding Bangladesh's foreign loans and debt?",
+   "evidence": "External development partners disbursed $1.35 billion in loans between July and November of FY27, while the government spent around $2.02 billion on foreign debt servicing",
+   "show_evidence": true,
+   "options": [
+    "Loan disbursements and debt servicing costs are increasing equally.",
+    "The country is receiving more foreign loans than it is repaying.",
+    "Development partners have completely stopped making loan commitments.",
+    "Foreign debt repayments are higher than incoming foreign loan funds."
+   ],
+   "answer": 3,
+   "explanation": "The article highlights that debt repayments ($2.02 billion) are outpacing foreign loan inflows ($1.35 billion).",
+   "why_wrong": [
+    "The text shows that disbursements fell while servicing costs rose, so they did not increase equally.",
+    "This contradicts the article since repayments are actually higher than the loans received.",
+    "Commitments actually rose by around 48 per cent, so they have not stopped.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why might a widening gap between loan commitments and actual disbursements cause concern?",
+   "evidence": "actual disbursement remains crucial to meeting project implementation requirements and supporting the country's external financing needs",
+   "show_evidence": true,
+   "options": [
+    "Because higher commitments always lead to higher interest rate payments immediately.",
+    "Because promised funds do not immediately help fund ongoing projects or needs.",
+    "Because committed funds are automatically deducted from the national reserve.",
+    "Because development partners use commitments to cancel existing debt obligations."
+   ],
+   "answer": 1,
+   "explanation": "Since commitments are just promises, the actual flow of funds is what matters for carrying out projects and meeting financing needs.",
+   "why_wrong": [
+    "Interest payments are linked to actual borrowing and principal, not just commitments.",
+    "",
+    "The text does not state that committed funds are automatically deducted from reserves.",
+    "Commitments do not cancel out existing debt obligations according to the article."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'disbursed' as used in the article?",
+   "evidence": "External development partners disbursed $1.35 billion in loans between July and November of FY27",
+   "show_evidence": true,
+   "options": [
+    "Collected taxes from local commercial enterprises",
+    "Paid out or distributed funds for a specific purpose",
+    "Cancelled or wrote off financial debts permanently",
+    "Invested money into private stock market shares"
+   ],
+   "answer": 1,
+   "explanation": "Disbursed means to pay out money from a fund. Synonyms: distributed, paid out, allocated. Example: The bank disbursed the loan after the paperwork was approved.",
+   "why_wrong": [
+    "The text refers to international development partners releasing loans, not collecting taxes.",
+    "",
+    "Disbursing funds means releasing them, not cancelling debts.",
+    "The funds are development loans, not private stock market investments."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much did actual foreign loan disbursements fall during the July-November period of FY27 compared to FY26?",
+   "evidence": "Actual foreign loan disbursements fell by more than 32 per cent to $1.35 billion during the July-November period of FY27 from $1.99 billion",
+   "show_evidence": true,
+   "options": [
+    "From $1.30 billion to $711 million, a drop of roughly 50 percent",
+    "From $1.99 billion to $1.35 billion, a drop of over 32 percent",
+    "From $2.02 billion to $1.89 billion, a drop of nearly 7 percent",
+    "From $2.95 billion to $2.02 billion, a drop of around 15 percent"
+   ],
+   "answer": 1,
+   "explanation": "The article states disbursements fell from $1.99 billion to $1.35 billion, which is a decline of over 32 percent.",
+   "why_wrong": [
+    "These numbers represent principal repayments and interest, not loan disbursements.",
+    "",
+    "These numbers represent total debt servicing expenditure totals.",
+    "These figures confuse loan commitments and debt servicing amounts."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What were the total foreign debt servicing costs for the government during the first five months of FY27?",
+   "evidence": "taking its total debt servicing expenditure to around $2.02 billion",
+   "show_evidence": true,
+   "options": [
+    "Approximately $2.02 billion",
+    "Approximately $2.95 billion",
+    "Approximately $1.35 billion",
+    "Approximately $1.89 billion"
+   ],
+   "answer": 0,
+   "explanation": "The text states that principal repayments of $1.30 billion and interest payments of $711.73 million brought total debt servicing expenditure to around $2.02 billion.",
+   "why_wrong": [
+    "",
+    "$2.95 billion was the amount of foreign loan and grant commitments.",
+    "$1.35 billion was the amount of foreign loan disbursements, not debt servicing costs.",
+    "$1.89 billion was the total debt servicing cost for the previous fiscal year period (FY26)."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Disburse",
+   "pronunciation": "/dɪsˈbɜːrs/",
+   "meaning": "To pay out money from a fund or collection.",
+   "bengali": "অর্থ প্রদান করা বা বিতরণ করা",
+   "synonyms": [
+    "distribute",
+    "pay out",
+    "allocate",
+    "spend"
+   ],
+   "antonyms": [
+    "collect",
+    "hoard",
+    "retain",
+    "withhold"
+   ],
+   "example": "The committee will disburse funds for the new community center next month.",
+   "original": "External development partners disbursed $1.35 billion in loans between July and November of FY27"
+  },
+  {
+   "word": "Servicing",
+   "pronunciation": "/ˈsɜːrvɪsɪŋ/",
+   "meaning": "The action of paying the interest and principal on a debt.",
+   "bengali": "ঋণ পরিশোধ (আসল ও সুদ)",
+   "synonyms": [
+    "repayment",
+    "amortization",
+    "discharge"
+   ],
+   "antonyms": [
+    "defaulting",
+    "borrowing"
+   ],
+   "example": "A large portion of the national budget is spent on debt servicing every year.",
+   "original": "the government spent around $2.02 billion on foreign debt servicing"
+  },
+  {
+   "word": "Provisional",
+   "pronunciation": "/prəˈvɪʒənəl/",
+   "meaning": "Arranged or existing for the present, possibly to be changed later.",
+   "bengali": "অস্থায়ী",
+   "synonyms": [
+    "temporary",
+    "interim",
+    "conditional",
+    "tentative"
+   ],
+   "antonyms": [
+    "permanent",
+    "definitive",
+    "final"
+   ],
+   "example": "The school published a provisional schedule that might change before term starts.",
+   "original": "according to provisional data released by the Economic Relations Division"
+  },
+  {
+   "word": "Commitment",
+   "pronunciation": "/kəˈmɪtmənt/",
+   "meaning": "A pledge or promise to undertake a certain financial or operational obligation.",
+   "bengali": "প্রতিশ্রুতি",
+   "synonyms": [
+    "pledge",
+    "promise",
+    "assurance",
+    "guarantee"
+   ],
+   "antonyms": [
+    "denial",
+    "renunciation"
+   ],
+   "example": "The government made a strong financial commitment to improve public education.",
+   "original": "despite a significant increase in commitments from development partners"
+  },
+  {
+   "word": "Bottleneck",
+   "pronunciation": "/ˈbɑːtəlˌnɛk/",
+   "meaning": "A situation that slows down or stops a process or progress.",
+   "bengali": "জটিলতা বা প্রতিবন্ধকতা",
+   "synonyms": [
+    "hindrance",
+    "obstruction",
+    "barrier",
+    "impasse"
+   ],
+   "antonyms": [
+    "catalyst",
+    "acceleration",
+    "facilitation"
+   ],
+   "example": "Bureaucratic delays remain a major bottleneck for foreign investments.",
+   "original": "resolve administrative bottlenecks and improve the capacity of implementing agencies"
+  },
+  {
+   "word": "Concessional",
+   "pronunciation": "/kənˈsɛʃənəl/",
+   "meaning": "Offered on favorable or subsidized terms, typically regarding loans or interest rates.",
+   "bengali": "বিশেষ সুবিধাজনক (বিশেষ করে কম সুদে ঋণ)",
+   "synonyms": [
+    "subsidized",
+    "favorable",
+    "low-interest"
+   ],
+   "antonyms": [
+    "commercial",
+    "non-concessional"
+   ],
+   "example": "The developing nation applied for concessional loans to build its infrastructure.",
+   "original": "prioritising concessional financing will be important for maintaining external debt sustainability"
+  },
+  {
+   "word": "Sustainability",
+   "pronunciation": "/səˌsteɪnəˈbɪlɪti/",
+   "meaning": "The ability to be maintained at a certain rate or level without causing depletion.",
+   "bengali": "স্থায়িত্ব",
+   "synonyms": [
+    "viability",
+    "maintainability",
+    "durability"
+   ],
+   "antonyms": [
+    "unsustainability",
+    "vulnerability"
+   ],
+   "example": "Economic sustainability is essential to protect citizens from financial crises.",
+   "original": "maintaining external debt sustainability and easing pressure on the country's foreign exchange resources"
+  }
+ ]
+}
