@@ -1,0 +1,247 @@
+{
+ "id": "4bb6a2310ee2",
+ "title": "PM Tarique calls for ‘reset’ in Bangladesh-India ties in New Year message to Modi",
+ "url": "https://www.tbsnews.net/foreign-policy/pm-tarique-calls-reset-bangladesh-india-ties-new-year-message-modi-1648931",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T19:35:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Prime Minister Tarique Rahman sent a New Year greeting to Indian leader Narendra Modi, suggesting a fresh start for bilateral relations. This diplomatic outreach comes shortly after a tense political standoff between the two neighbouring nations regarding the attempted return of former prime minister Sheikh Hasina.",
+ "words": 253,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/02/17/tarique_modi.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of Prime Minister Tarique Rahman's New Year letter to Narendra Modi?",
+   "evidence": "Let 2027 be the year where we can re-set into a new horizon for Bangladesh-India relations and strengthen our bilateral ties",
+   "show_evidence": true,
+   "options": [
+    "To propose a fresh start and stronger cooperation between Bangladesh and India",
+    "To invite the Indian leader to visit Dhaka for official diplomatic discussions",
+    "To demand the immediate extradition of the former prime minister from India",
+    "To announce new trade agreements across the Petrapole-Benapole border crossing"
+   ],
+   "answer": 0,
+   "explanation": "The letter explicitly calls for a 'reset' and aims to strengthen bilateral ties and cooperation between the two countries.",
+   "why_wrong": [
+    "",
+    "The text does not mention any invitation for the Indian leader to visit Dhaka.",
+    "The letter is a New Year greeting calling for a reset, not a formal legal demand for extradition.",
+    "There is no mention of negotiating trade agreements in the New Year message."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why has the diplomatic relationship between Bangladesh and India recently experienced strain?",
+   "evidence": "Bangladesh and India have been embroiled in a diplomatic standoff and an exchange of sharp statements following Hasina's failed attempt to return to Bangladesh",
+   "show_evidence": true,
+   "options": [
+    "Conflicts concerning fishing rights in the Bay of Bengal region",
+    "Tensions arising from the former prime minister's attempt to return home",
+    "Arguments regarding cultural exchanges and mutual heritage programs",
+    "Disagreements over regional trade tariffs and border security policies"
+   ],
+   "answer": 1,
+   "explanation": "The article states that a diplomatic standoff occurred due to former prime minister Sheikh Hasina's failed attempt to return to Bangladesh.",
+   "why_wrong": [
+    "There is no reference to fishing rights in the provided news article.",
+    "",
+    "Cultural exchanges are not mentioned as a source of political tension.",
+    "The text does not mention any disputes regarding trade tariffs or border security."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the timing of Prime Minister Tarique Rahman's message to Narendra Modi?",
+   "evidence": "Tarique's message, accompanied by a Dhakai jamdani kurta sent as a gift to Modi, marked a positive signal from Dhaka following the diplomatic tensions",
+   "show_evidence": true,
+   "options": [
+    "It was a routine annual greeting completely unrelated to recent political events",
+    "It was sent to distract the public from internal economic challenges in Bangladesh",
+    "It was intended to escalate tensions following the recent border crossing incident",
+    "It served as a diplomatic gesture to ease the recent friction between the two nations"
+   ],
+   "answer": 3,
+   "explanation": "The text notes that the message and gift marked a 'positive signal' following recent tensions, implying it was meant to improve relations.",
+   "why_wrong": [
+    "The timing specifically follows diplomatic tensions over the return attempt, making it more than routine.",
+    "The article contains no information about internal economic challenges or public distraction.",
+    "The message aimed to reset ties positively, not to escalate existing tensions.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'embroiled' mean as used in the article?",
+   "evidence": "Bangladesh and India have been embroiled in a diplomatic standoff and an exchange of sharp statements",
+   "show_evidence": true,
+   "options": [
+    "Proudly celebrating a successful international partnership",
+    "Involved in a difficult argument, conflict, or situation",
+    "Successfully cooperating on regional economic development",
+    "Formally negotiating a peaceful long-term trade treaty"
+   ],
+   "answer": 1,
+   "explanation": "Embroiled means deeply involved in a difficult situation or dispute. Synonyms: entangled, entangled, mixed up. Example: The two companies became embroiled in a legal dispute over patents.",
+   "why_wrong": [
+    "The context describes a standoff and sharp statements, not a proud celebration.",
+    "",
+    "Cooperating is the opposite of being involved in a diplomatic standoff.",
+    "They were in a standoff, not calmly negotiating a peaceful treaty."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the article, what accompanied the New Year's message sent to the Indian prime minister?",
+   "evidence": "Tarique's message, accompanied by a Dhakai jamdani kurta sent as a gift to Modi, marked a positive signal",
+   "show_evidence": true,
+   "options": [
+    "An official invitation to attend a regional SAARC summit in Dhaka",
+    "A formal legal document demanding the immediate extradition of officials",
+    "A comprehensive economic report detailing bilateral trade statistics",
+    "A traditional Dhakai jamdani kurta sent as a personal gift"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that the message was accompanied by a Dhakai jamdani kurta sent as a gift.",
+   "why_wrong": [
+    "There is no mention of a regional SAARC summit invitation in the text.",
+    "No legal extradition document accompanied the personal New Year message.",
+    "The text does not mention any economic reports or trade statistics.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Through which border crossing did Sheikh Hasina attempt to return to Bangladesh?",
+   "evidence": "Hasina's failed attempt to return to Bangladesh through the Petrapole-Benapole land border crossing in West Bengal on 28 December",
+   "show_evidence": true,
+   "options": [
+    "The Burimari-Changrabandha land border crossing",
+    "The Tamabil-Dawki land border crossing in Meghalaya",
+    "The Akhaura-Agartala land border crossing in Tripura",
+    "The Petrapole-Benapole land border crossing in West Bengal"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly identifies the Petrapole-Benapole land border crossing in West Bengal as the location of the attempt.",
+   "why_wrong": [
+    "Burimari-Changrabandha is not referenced in the article.",
+    "Tamabil-Dawki is not mentioned in the provided text.",
+    "Akhaura-Agartala is not mentioned in the article text.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many South Asian Association for Regional Cooperation (SAARC) countries, aside from India, received personal greetings and gifts from Tarique?",
+   "evidence": "Tarique also sent personal greetings and gifts to the heads of government of five other South Asian Association for Regional Cooperation (SAARC) countries",
+   "show_evidence": true,
+   "options": [
+    "Five other SAARC member countries across the region",
+    "Six other SAARC member countries across the region",
+    "Seven other SAARC member countries across the region",
+    "Four other SAARC member countries across the region"
+   ],
+   "answer": 0,
+   "explanation": "The text states that greetings and gifts were sent to the heads of government of five other SAARC countries.",
+   "why_wrong": [
+    "",
+    "The article explicitly mentions five other countries, not six.",
+    "The total number of other nations mentioned is five.",
+    "The text specifically lists five countries, not four."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "embroiled",
+   "pronunciation": "/ɪmˈbrɔɪld/",
+   "meaning": "Involved deeply in an argument, conflict, or difficult situation",
+   "bengali": "জড়িত",
+   "synonyms": [
+    "entangled",
+    "involved",
+    "enmeshed",
+    "mixed up"
+   ],
+   "antonyms": [
+    "detached",
+    "uninvolved",
+    "free"
+   ],
+   "example": "The local politicians became embroiled in a bitter public dispute over funding.",
+   "original": "Bangladesh and India have been embroiled in a diplomatic standoff and an exchange of sharp statements"
+  },
+  {
+   "word": "extradition",
+   "pronunciation": "/ˌekstrəˈdɪʃn/",
+   "meaning": "The official process of surrendering a person accused of a crime to the jurisdiction of another state",
+   "bengali": "প্রত্যর্পণ",
+   "synonyms": [
+    "deportation",
+    "handing over",
+    "return"
+   ],
+   "antonyms": [
+    "retention",
+    "shelter"
+   ],
+   "example": "The government requested the extradition of the fugitive from abroad.",
+   "original": "New Delhi, meanwhile, responded to Dhaka's demand for her extradition by saying that her expressed desire to return voluntarily was the \"obvious course\" to pursue."
+  },
+  {
+   "word": "standoff",
+   "pronunciation": "/ˈstændɔːf/",
+   "meaning": "A deadlock or impasse between two opposing parties in a dispute",
+   "bengali": "অচলবস্থা",
+   "synonyms": [
+    "deadlock",
+    "impasse",
+    "stalemate"
+   ],
+   "antonyms": [
+    "agreement",
+    "resolution",
+    "accord"
+   ],
+   "example": "Police managed to resolve the standoff peacefully after hours of negotiation.",
+   "original": "Bangladesh and India have been embroiled in a diplomatic standoff and an exchange of sharp statements"
+  },
+  {
+   "word": "voluntary",
+   "pronunciation": "/ˈvɒləntəri/",
+   "meaning": "Done, given, or acting of one's own free will without coercion",
+   "bengali": "ঐচ্ছিক",
+   "synonyms": [
+    "optional",
+    "unforced",
+    "spontaneous"
+   ],
+   "antonyms": [
+    "compulsory",
+    "mandatory",
+    "forced"
+   ],
+   "example": "Many citizens offer voluntary service at the local community center.",
+   "original": "New Delhi, meanwhile, responded to Dhaka's demand for her extradition by saying that her expressed desire to return voluntarily was the \"obvious course\" to pursue."
+  },
+  {
+   "word": "facilitating",
+   "pronunciation": "/fəˈsɪlɪteɪtɪŋ/",
+   "meaning": "Making an action or process easy or easier",
+   "bengali": "সহায়তা করা",
+   "synonyms": [
+    "assisting",
+    "helping",
+    "easing"
+   ],
+   "antonyms": [
+    "hindering",
+    "obstructing",
+    "impeding"
+   ],
+   "example": "The new digital platform is aimed at facilitating international trade transactions.",
+   "original": "In a statement, Bangladesh's Ministry of Foreign Affairs accused India of facilitating Hasina's attempted return."
+  }
+ ]
+}

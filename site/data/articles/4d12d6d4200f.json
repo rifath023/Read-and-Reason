@@ -1,0 +1,257 @@
+{
+ "id": "4d12d6d4200f",
+ "title": "‘Moving Bangladesh’ teaser offers first glimpse of Nuhash Humayun’s debut feature",
+ "url": "https://www.thedailystar.net/culture/entertainment/news/moving-bangladesh-teaser-offers-first-glimpse-nuhash-humayuns-debut-feature-4375266",
+ "source": "The Daily Star",
+ "author": "Arts & Entertainment Desk",
+ "published": "2027-01-01T19:54:55+06:00",
+ "category": "Education",
+ "difficulty": "Intermediate",
+ "summary": "Director Nuhash Humayun has released the first teaser for his upcoming debut feature film, \"Moving Bangladesh,\" which is scheduled for a theatrical release during Eid-ul-Fitr. The project, which took six years to develop, follows a startup's journey against the backdrop of Dhaka's bustling urban life and family drama.",
+ "words": 312,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Moving%20Bangladesh.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article?",
+   "evidence": "Nuhash Humayun’s debut feature film, “Moving Bangladesh”, has unveiled its teaser trailer online, with the film set to hit cinemas during Eid-ul-Fitr.",
+   "show_evidence": true,
+   "options": [
+    "The financial success of various startups operating inside Dhaka city",
+    "A detailed biography of the producers working at Goopy Bagha Productions",
+    "The release of the teaser trailer for Nuhash Humayun's first feature film",
+    "An in-depth review of Nuhash Humayun's previous short film \"Moshari\""
+   ],
+   "answer": 2,
+   "explanation": "The article centrally announces and discusses the launch of the teaser trailer for Nuhash Humayun's debut feature film \"Moving Bangladesh\".",
+   "why_wrong": [
+    "The text discusses a startup in a fictional movie plot, not real-world financial success.",
+    "The producers are merely listed, not given a detailed biography.",
+    "",
+    "The article only briefly mentions \"Moshari\" as past work, not as the main focus."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, what inspired the narrative concept of \"Moving Bangladesh\"?",
+   "evidence": "Described as a story born out of a Dhaka traffic jam, “Moving Bangladesh” follows the turbulent rise of the country's first successful startup",
+   "show_evidence": true,
+   "options": [
+    "Personal interviews with international startup founders",
+    "An ordinary traffic jam in the city of Dhaka",
+    "A severe economic crisis in rural areas",
+    "Global film festivals held in Switzerland"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that the story was \"born out of a Dhaka traffic jam.\"",
+   "why_wrong": [
+    "The article does not mention interviews with startup founders.",
+    "",
+    "The text mentions urban life, but not a rural economic crisis.",
+    "Film festivals are mentioned for international recognition, not as the inspiration for the plot."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the production timeline of \"Moving Bangladesh\"?",
+   "evidence": "Six years in the making, the project began shooting in April 2026, with filming taking place across Dhaka.",
+   "show_evidence": true,
+   "options": [
+    "The shooting schedule was unexpectedly postponed until late 2030.",
+    "A considerable amount of time and preparation went into bringing the project to life.",
+    "The filmmakers faced numerous delays before they were finally allowed to begin.",
+    "The entire production process was completed in less than a single month."
+   ],
+   "answer": 1,
+   "explanation": "Since the project was \"six years in the making,\" it is reasonable to infer that a significant amount of time and preparation was invested.",
+   "why_wrong": [
+    "The text clearly states filming started in April 2026, not 2030.",
+    "",
+    "The text does not state that they faced delays, only that it took six years.",
+    "Six years contradicts completing it in less than a month."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word \"turbulent\" as used in the article?",
+   "evidence": "“Moving Bangladesh” follows the turbulent rise of the country's first successful startup",
+   "show_evidence": true,
+   "options": [
+    "Extremely slow and lacking any noticeable progress",
+    "Unstable and marked by a series of conflicts",
+    "Extremely peaceful and completely predictable",
+    "Financially secure and supported by the government"
+   ],
+   "answer": 1,
+   "explanation": "\"Turbulent\" means unsettled, stormy, or unstable. Synonyms include unstable, stormy, and chaotic. Example sentence: The company survived a turbulent period before achieving stability. Meaning: Unstable and marked by unrest.",
+   "why_wrong": [
+    "Slow does not capture the chaotic or unstable nature of turbulence.",
+    "",
+    "Peaceful is an antonym of turbulent.",
+    "Financial security is the opposite of turbulent conditions."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When is \"Moving Bangladesh\" scheduled to be released in cinemas?",
+   "evidence": "Nuhash Humayun’s debut feature film, “Moving Bangladesh”, has unveiled its teaser trailer online, with the film set to hit cinemas during Eid-ul-Fitr.",
+   "show_evidence": true,
+   "options": [
+    "During the Cannes Film Festival in May",
+    "During the upcoming Eid-ul-Fitr festival",
+    "On December 22, 2026, without delay",
+    "On the director's birthday in January"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that the film is set to hit cinemas during Eid-ul-Fitr.",
+   "why_wrong": [
+    "Cannes is mentioned as a past script selection, not the release date.",
+    "",
+    "December 22 is when the certification board cleared it, not the cinema release.",
+    "The teaser premiered on his birthday, but the film releases during Eid-ul-Fitr."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Why does the author mention several international workshops and festivals in the seventh paragraph?",
+   "evidence": "The film has also received international recognition and support since its script-development stage.",
+   "show_evidence": true,
+   "options": [
+    "To criticize local Bangladeshi producers for ignoring the director's vision",
+    "To highlight the global recognition and support the film earned early on",
+    "To show that the film won the main prize at every international festival",
+    "To prove that foreign investors completely funded the entire movie budget"
+   ],
+   "answer": 1,
+   "explanation": "The paragraph introduces these events as evidence of international recognition and support during the script-development stage.",
+   "why_wrong": [
+    "Local producers are listed positively, and there is no criticism.",
+    "",
+    "The text only mentions selections and a short film award elsewhere, not winning main prizes at all festivals.",
+    "The text mentions support and selections, but not that foreign investors funded the whole budget."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who produced the film \"Moving Bangladesh\"?",
+   "evidence": "Produced by Goopy Bagha Productions Limited, the film is presented by Star Cineplex, Dillywood and Buriganga Talkies.",
+   "show_evidence": true,
+   "options": [
+    "Jordan Peele and Riz Ahmed",
+    "Goopy Bagha Productions Limited",
+    "The Locarno Film Festival committee",
+    "The Bangladesh Film Certification Board"
+   ],
+   "answer": 1,
+   "explanation": "The text directly states that the film was produced by Goopy Bagha Productions Limited.",
+   "why_wrong": [
+    "Jordan Peele and Riz Ahmed executive produced his short film \"Moshari\", not this feature.",
+    "",
+    "The Locarno Film Festival hosted an open doors consultancy, not produced the movie.",
+    "The certification board only cleared the film for release."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "debut",
+   "pronunciation": "/ˈdeɪbjuː/",
+   "meaning": "A person's first appearance or performance in a particular capacity or role.",
+   "bengali": "প্রথম আত্মপ্রকাশ",
+   "synonyms": [
+    "premiere",
+    "introduction",
+    "launch"
+   ],
+   "antonyms": [
+    "conclusion",
+    "finale"
+   ],
+   "example": "The young author celebrated the successful launch of her literary debut.",
+   "original": "Nuhash Humayun’s debut feature film, “Moving Bangladesh”, has unveiled its teaser trailer online"
+  },
+  {
+   "word": "unveiled",
+   "pronunciation": "/ʌnˈveɪld/",
+   "meaning": "Show or announce something previously secret or unknown to the public.",
+   "bengali": "উন্মোচন করা",
+   "synonyms": [
+    "revealed",
+    "disclosed",
+    "presented"
+   ],
+   "antonyms": [
+    "concealed",
+    "hidden"
+   ],
+   "example": "The technology company unveiled its brand new smartphone model yesterday.",
+   "original": "has unveiled its teaser trailer online, with the film set to hit cinemas during Eid-ul-Fitr."
+  },
+  {
+   "word": "turbulent",
+   "pronunciation": "/ˈtɜːrbjələnt/",
+   "meaning": "Characterized by conflict, disorder, or confusion; not stable or calm.",
+   "bengali": "উত্তাল বা অশান্ত",
+   "synonyms": [
+    "unstable",
+    "stormy",
+    "chaotic"
+   ],
+   "antonyms": [
+    "peaceful",
+    "stable"
+   ],
+   "example": "The nation experienced a turbulent economic period before reforms took effect.",
+   "original": "“Moving Bangladesh” follows the turbulent rise of the country's first successful startup"
+  },
+  {
+   "word": "perseverance",
+   "pronunciation": "/ˌpɜːrsəˈvɪrəns/",
+   "meaning": "Persistence in doing something despite difficulty or delay in achieving success.",
+   "bengali": "অধ্যবসায়",
+   "synonyms": [
+    "persistence",
+    "determination",
+    "tenacity"
+   ],
+   "antonyms": [
+    "apathy",
+    "laziness"
+   ],
+   "example": "Through sheer perseverance, she completed her master's degree while working full-time.",
+   "original": "the film explores ambition and perseverance against the backdrop of urban life."
+  },
+  {
+   "word": "recognition",
+   "pronunciation": "/ˌrekəɡˈnɪʃn/",
+   "meaning": "Appreciation or acknowledgement of the validity or achievement of something.",
+   "bengali": "স্বীকৃতি",
+   "synonyms": [
+    "acknowledgement",
+    "appreciation",
+    "validation"
+   ],
+   "antonyms": [
+    "ignore",
+    "obscurity"
+   ],
+   "example": "The scientist finally received international recognition for her groundbreaking research.",
+   "original": "The film has also received international recognition and support since its script-development stage."
+  },
+  {
+   "word": "executive",
+   "pronunciation": "/ɪɡˈzekjətɪv/",
+   "meaning": "Having administrative or managerial responsibility in an organization or project.",
+   "bengali": "নির্বাহী",
+   "synonyms": [
+    "administrative",
+    "managerial"
+   ],
+   "antonyms": [
+    "subordinate"
+   ],
+   "example": "She took on an executive role to oversee the new creative media project.",
+   "original": "his short film “Moshari”, executive produced by Jordan Peele and Riz Ahmed"
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "id": "6fb528e2c392",
+ "title": "Uphold merit, fight fascism and lead nation-building",
+ "url": "https://www.thedailystar.net/news/politics/news/uphold-merit-fight-fascism-and-lead-nation-building-4375261",
+ "source": "The Daily Star",
+ "author": [
+  "UNB",
+  "Dhaka"
+ ],
+ "published": "2027-01-01T19:56:57+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Prime Minister recently addressed a student organisation's anniversary rally in Dhaka, urging members to focus on education, merit, and lawful opportunities rather than lobbying. He also warned against the revival of fascism and paid tribute to those who sacrificed their lives for democracy.",
+ "words": 514,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/PMO-web.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message the Prime Minister conveyed to the student leaders and activists during the rally?",
+   "evidence": "Prime Minister Tarique Rahman today urged Jatiyatabadi Chhatra Dal leaders and activists to prepare themselves through education and merit",
+   "show_evidence": true,
+   "options": [
+    "To protest against the existing laws and regulations regarding employment opportunities",
+    "To abandon their studies and immediately join national administrative policymaking bodies",
+    "To prioritize academic qualifications, merit, and lawful processes over lobbying for opportunities",
+    "To focus entirely on securing government jobs through political connections and regular recruitment"
+   ],
+   "answer": 2,
+   "explanation": "The speaker repeatedly emphasizes that education, competence, and merit should determine opportunities rather than lobbying.",
+   "why_wrong": [
+    "The text states that initiatives must comply with existing laws and regulations, not protest them.",
+    "The text states that a student's foremost responsibility is to complete their education properly.",
+    "",
+    "The text explicitly warns against relying on lobbying rather than qualifications."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, how does the government plan to address unemployed former and current student activists?",
+   "evidence": "the government would gradually explore alternative employment opportunities for those who could not be accommodated through regular recruitment processes.",
+   "show_evidence": true,
+   "options": [
+    "By bypassing existing laws to offer them immediate government positions",
+    "By gradually exploring alternative employment opportunities within legal bounds",
+    "By offering financial compensation instead of looking for jobs",
+    "By sending them abroad to complete further educational qualifications"
+   ],
+   "answer": 1,
+   "explanation": "The passage notes that the government will gradually explore alternative options while strictly complying with laws.",
+   "why_wrong": [
+    "The text states that all initiatives must comply with existing laws and regulations.",
+    "",
+    "The text refers to exploring employment opportunities, not financial compensation.",
+    "The text does not mention sending anyone abroad for education."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the democratic achievements of Bangladesh mentioned in the speech?",
+   "evidence": "the country's democratic achievements had come at a tremendous human cost.",
+   "show_evidence": true,
+   "options": [
+    "They involved significant sacrifices, including lives and enforced disappearances",
+    "They resulted only from economic development policies",
+    "They were achieved easily without any opposition or struggle",
+    "They were solely secured by foreign intervention and international support"
+   ],
+   "answer": 0,
+   "explanation": "The presence of affected families, photographs of those who sacrificed their lives, and the mention of a tremendous human cost support this inference.",
+   "why_wrong": [
+    "",
+    "The text emphasizes political struggles and uprisings, not economic policies.",
+    "The text mentions sacrifices, struggles, and lives lost, indicating it was not easy.",
+    "The text focuses on local youth contributions during historical uprisings and wars, not foreign help."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'hegemonic' most likely mean as used in the phrase 'hegemonic forces'?",
+   "evidence": "The organisation must remain vigilant against hegemonic forces and their collaborators",
+   "show_evidence": true,
+   "options": [
+    "Promoting educational advancement",
+    "Supporting democratic and fair principles",
+    "Focussing on charitable community work",
+    "Seeking dominance or control over others"
+   ],
+   "answer": 3,
+   "explanation": "Hegemonic means ruling or dominant, especially politically. Synonyms: dominant, ruling, controlling. Example: The small nation resisted hegemonic control by larger powers.",
+   "why_wrong": [
+    "It refers to dominance, not educational efforts.",
+    "Hegemonic forces are contrasted with democratic struggle in this context.",
+    "It refers to exercising control, not charity.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "In the context of the speech, what does the expression 'raise their heads' imply about ousted groups?",
+   "evidence": "Those who were ousted by the people of Bangladesh on August 5, 2024, are once again trying to raise their heads in different ways",
+   "show_evidence": true,
+   "options": [
+    "They are raising funds for educational institutions",
+    "They are surrendering to the new administration",
+    "They are attempting to regain power or influence",
+    "They are improving their physical posture through exercise"
+   ],
+   "answer": 2,
+   "explanation": "Raising their heads in this context means attempting to make a comeback or regain authority after being removed.",
+   "why_wrong": [
+    "The text discusses political resistance and fascism, not fundraising for schools.",
+    "Ousted groups trying to return oppose surrender.",
+    "",
+    "This is a literal misinterpretation of an idiomatic phrase."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "On which founding anniversary of the student organisation was the rally held?",
+   "evidence": "Addressing a rally marking the organisation's 48th founding anniversary at the Central Shaheed Minar in Dhaka",
+   "show_evidence": true,
+   "options": [
+    "50th founding anniversary",
+    "25th founding anniversary",
+    "71st founding anniversary",
+    "48th founding anniversary"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states it was the 48th founding anniversary.",
+   "why_wrong": [
+    "The text specifies 48th, not 50th.",
+    "The text specifies 48th, not 25th.",
+    "The text specifies 48th, not 71st (71 relates to the Liberation War).",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many JCD leaders and activists were paid tribute to for losing their lives during the July uprising?",
+   "evidence": "Paying tribute to 142 JCD leaders and activists who lost their lives during the July uprising",
+   "show_evidence": true,
+   "options": [
+    "100 leaders and activists",
+    "142 leaders and activists",
+    "2024 leaders and activists",
+    "1990 leaders and activists"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly mentions 142 individuals who lost their lives.",
+   "why_wrong": [
+    "100 refers to families affected by disappearances, not the number of deceased JCD members mentioned here.",
+    "",
+    "2024 is the year of the uprising, not a count of people.",
+    "1990 is the year of the anti-autocracy movement, not a count of people."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hegemonic",
+   "pronunciation": "/həˈdʒɛmənɪk/",
+   "meaning": "Ruling or dominant in a political or social context",
+   "bengali": "আধিপত্যবাদী",
+   "synonyms": [
+    "dominant",
+    "ruling",
+    "supreme"
+   ],
+   "antonyms": [
+    "submissive",
+    "powerless"
+   ],
+   "example": "Citizens must remain alert against any hegemonic control over public institutions.",
+   "original": "The organisation must remain vigilant against hegemonic forces and their collaborators"
+  },
+  {
+   "word": "vigilant",
+   "pronunciation": "/ˈvɪdʒɪlənt/",
+   "meaning": "Keeping careful watch for possible danger or difficulties",
+   "bengali": "সজাগ",
+   "synonyms": [
+    "watchful",
+    "alert",
+    "observant"
+   ],
+   "antonyms": [
+    "careless",
+    "negligent"
+   ],
+   "example": "Shop owners must stay vigilant to prevent theft.",
+   "original": "The organisation must remain vigilant against hegemonic forces and their collaborators"
+  },
+  {
+   "word": "ousted",
+   "pronunciation": "/ˈaʊstɪd/",
+   "meaning": "Driven out or removed from a position of power",
+   "bengali": "বিতাড়িত",
+   "synonyms": [
+    "dethroned",
+    "removed",
+    "expelled"
+   ],
+   "antonyms": [
+    "installed",
+    "restored"
+   ],
+   "example": "The corrupt official was ousted after a major public protest.",
+   "original": "Those who were ousted by the people of Bangladesh on August 5, 2024, are once again trying to raise their heads"
+  },
+  {
+   "word": "compliance",
+   "pronunciation": "/kəmˈplaɪəns/",
+   "meaning": "The act of obeying an order, rule, or request",
+   "bengali": "অনুগত থাকা বা আইন মেনে চলা",
+   "synonyms": [
+    "obedience",
+    "observance",
+    "conformity"
+   ],
+   "antonyms": [
+    "defiance",
+    "refusal"
+   ],
+   "example": "All factory operations must be in strict compliance with safety regulations.",
+   "original": "However, the prime minister emphasised that all such initiatives must comply with existing laws and regulations."
+  },
+  {
+   "word": "competence",
+   "pronunciation": "/ˈkɒmpɪtəns/",
+   "meaning": "The ability to do something successfully or efficiently",
+   "bengali": "দক্ষতা",
+   "synonyms": [
+    "ability",
+    "capability",
+    "proficientness"
+   ],
+   "antonyms": [
+    "incompetence",
+    "incapacity"
+   ],
+   "example": "Demonstrating high professional competence helps secure career advancement.",
+   "original": "saying people who lacked the necessary competence might not be able to contribute effectively"
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvrɪnti/",
+   "meaning": "The authority of a state to govern itself or another state",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "Citizens are dedicated to protecting the sovereignty of their homeland.",
+   "original": "Tarique urged the JCD activists to protect the country's independence and sovereignty at all costs."
+  }
+ ]
+}
