@@ -1,0 +1,245 @@
+{
+ "id": "f3d86f2115dc",
+ "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+ "url": "https://www.thedailystar.net/news/world/news/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-4375316",
+ "source": "The Daily Star",
+ "author": "Reuters",
+ "published": "2027-01-01T21:56:00+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Both Ukraine and Russia have claimed that the other side repeatedly broke a short holiday ceasefire through drone strikes and artillery fire. Despite these ongoing accusations and reported casualties, the truce period is scheduled to conclude shortly.",
+ "words": 281,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/russia.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary theme of the news article?",
+   "evidence": "Ukraine and Russia accused each other on Friday of violating a New Year's truce thousands of times with drone attacks and shelling",
+   "show_evidence": true,
+   "options": [
+    "The complete halt of all military conflicts due to intense diplomatic pressure",
+    "Mutual accusations of breaking a New Year ceasefire between Russia and Ukraine",
+    "A successful permanent peace treaty signed by both nations after five years",
+    "An agreement to extend the holiday truces indefinitely into the upcoming year"
+   ],
+   "answer": 1,
+   "explanation": "The text centers on how both Ukraine and Russia accuse each other of breaching the New Year truce thousands of times.",
+   "why_wrong": [
+    "Military actions and violations continued rather than a complete halt.",
+    "",
+    "The article states the war is ongoing and truces are temporary.",
+    "The article mentions the truce is due to expire, not be extended indefinitely."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total violations did Ukraine's general staff report as of 0600 GMT on Friday?",
+   "evidence": "It reported 4,681 drone attacks, 990 cases of shelling and 55 assaults as of 0600 GMT on Friday.",
+   "show_evidence": true,
+   "options": [
+    "Fewer than 1,000 total incidents",
+    "Exactly 5,000 recorded strikes",
+    "Around 4,007 total violations",
+    "More than 5,700 total violations"
+   ],
+   "answer": 3,
+   "explanation": "Adding 4,681 drone attacks, 990 cases of shelling, and 55 assaults gives 5,726, which is more than 5,700.",
+   "why_wrong": [
+    "The individual categories of drone attacks and shelling are already much higher than 1,000.",
+    "The text gives specific numbers that add up differently than 5,000.",
+    "That was the number reported by Russia's defense ministry, not Ukraine's general staff.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'ceasefire' mean in the context of this article?",
+   "evidence": "Both said they were strictly observing the two-day ceasefire, which is due to expire later on Friday",
+   "show_evidence": true,
+   "options": [
+    "A permanent legal document officially ending a war forever",
+    "A temporary suspension of fighting by agreement between opponents",
+    "A sudden escalation of heavy artillery and missile bombardment",
+    "A trade agreement regulating imports and exports between countries"
+   ],
+   "answer": 1,
+   "explanation": "Ceasefire means a temporary stop to fighting. Synonyms: truce, armistice, pause. Example: The warring factions agreed to a brief ceasefire to allow aid delivery.",
+   "why_wrong": [
+    "The text notes these are temporary holiday pauses, not a permanent end to the war.",
+    "",
+    "A ceasefire means stopping fighting, not increasing bombardment.",
+    "It refers to military pauses, not trade."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "What did Russia do in the lead-up to the Christmas and New Year ceasefires?",
+   "evidence": "Russia carried out massive attacks on Ukraine's energy infrastructure, plunging cities into hours-long power cuts",
+   "show_evidence": true,
+   "options": [
+    "Signed a permanent peace treaty to end the conflict early",
+    "Provided humanitarian aid and emergency supplies to affected citizens",
+    "Conducted massive attacks on Ukraine's energy infrastructure",
+    "Withdrawn all military personnel from border regions"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that Russia carried out massive attacks on energy infrastructure before the truces.",
+   "why_wrong": [
+    "The text states there are ongoing wars and temporary truces, not a permanent treaty.",
+    "The article mentions power cuts and disruptions, not humanitarian aid from Russia.",
+    "",
+    "Troops remained as they were actively accused of attacks and shelling."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the reliability of the reported violations from both sides?",
+   "evidence": "Reuters could not verify the reports from either side.",
+   "show_evidence": true,
+   "options": [
+    "International monitors confirmed every single strike reported by both governments",
+    "The United Nations verified all 4,681 drone attacks independently",
+    "Both governments admitted to fabricating all claims of truce violations",
+    "Independent confirmation of the exact number of violations is currently lacking"
+   ],
+   "answer": 3,
+   "explanation": "Because Reuters could not verify the reports, independent confirmation of the exact numbers is lacking.",
+   "why_wrong": [
+    "The article states Reuters could not verify the reports, contradicting independent confirmation.",
+    "The text only mentions Reuters' inability to verify, not the United Nations.",
+    "The text does not say they admitted to fabrication, only that their numbers are unverified.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the article, what happened to a crew working in Zaporizhzhia on Friday morning?",
+   "evidence": "On Friday morning, a crew restoring roofs and running repairs in Ukraine's southern city of Zaporizhzhia came under Russian drone attack",
+   "show_evidence": true,
+   "options": [
+    "They successfully completed all roof repairs without any incidents",
+    "They refused to work due to harsh weather conditions",
+    "They were evacuated safely to another country before work began",
+    "They came under a Russian drone attack while doing repairs"
+   ],
+   "answer": 3,
+   "explanation": "The passage notes that the repair crew came under a Russian drone attack, resulting in one person being hospitalized.",
+   "why_wrong": [
+    "The text states they were attacked, preventing normal completion without incident.",
+    "The text mentions a drone attack, not a refusal to work due to weather.",
+    "They were working in the city when attacked, not evacuated beforehand.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which international entity pushed for the holiday truces mentioned in the article?",
+   "evidence": "the second of three holiday truces agreed in a US push to end the war",
+   "show_evidence": true,
+   "options": [
+    "The United Nations",
+    "The United States",
+    "The NATO alliance",
+    "The European Union"
+   ],
+   "answer": 1,
+   "explanation": "The article states that the truces were agreed upon in a US push to end the war.",
+   "why_wrong": [
+    "The text explicitly credits the US, not the United Nations.",
+    "",
+    "NATO is not mentioned in the text.",
+    "The European Union is not mentioned in relation to pushing for the truces."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ceasefire",
+   "pronunciation": "/ˈsiːsˌfaɪər/",
+   "meaning": "A temporary suspension of fighting",
+   "bengali": "যুদ্ধবিরতি",
+   "synonyms": [
+    "truce",
+    "armistice",
+    "pause"
+   ],
+   "antonyms": [
+    "war",
+    "hostility",
+    "combat"
+   ],
+   "example": "The two countries declared a temporary ceasefire during the religious festival.",
+   "original": "Both said they were strictly observing the two-day ceasefire"
+  },
+  {
+   "word": "infrastructure",
+   "pronunciation": "/ˈɪnfrəˌstrʌktʃər/",
+   "meaning": "The basic physical systems of a business or nation",
+   "bengali": "অবকাঠামো",
+   "synonyms": [
+    "framework",
+    "base",
+    "foundations"
+   ],
+   "antonyms": [
+    "disorganization"
+   ],
+   "example": "The storm severely damaged the city's power and water infrastructure.",
+   "original": "massive attacks on Ukraine's energy infrastructure"
+  },
+  {
+   "word": "undermining",
+   "pronunciation": "/ˌʌndərˈmaɪnɪŋ/",
+   "meaning": "Eroding or damaging something gradually",
+   "bengali": "ক্ষুণ্ন করা বা দুর্বল করা",
+   "synonyms": [
+    "sabotaging",
+    "weakening",
+    "compromise"
+   ],
+   "antonyms": [
+    "supporting",
+    "strengthening",
+    "bolstering"
+   ],
+   "example": "Spread of false rumors is undermining public trust in the institution.",
+   "original": "Ukrainian officials said Moscow was undermining diplomatic efforts"
+  },
+  {
+   "word": "deprive",
+   "pronunciation": "/dɪˈpraɪv/",
+   "meaning": "To prevent someone from having or using something",
+   "bengali": "বঞ্চিত করা",
+   "synonyms": [
+    "strip",
+    "denied",
+    "rob"
+   ],
+   "antonyms": [
+    "provide",
+    "supply",
+    "grant"
+   ],
+   "example": "Poor management can deprive employees of essential workplace resources.",
+   "original": "aiming to deprive Ukrainians of much-needed quiet during the holidays"
+  },
+  {
+   "word": "verify",
+   "pronunciation": "/ˈvɛrɪˌfaɪ/",
+   "meaning": "To prove or check that something is true or accurate",
+   "bengali": "যাচাই করা",
+   "synonyms": [
+    "confirm",
+    "authenticate",
+    "validate"
+   ],
+   "antonyms": [
+    "refute",
+    "disprove",
+    "deny"
+   ],
+   "example": "Investigators need time to verify the facts before publishing the report.",
+   "original": "Reuters could not verify the reports from either side."
+  }
+ ]
+}

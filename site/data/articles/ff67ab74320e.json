@@ -1,0 +1,225 @@
+{
+ "id": "ff67ab74320e",
+ "title": "President inaugurates 31st int’l trade fair",
+ "url": "https://thefinancialexpress.com.bd/trade/president-inaugurates-31st-intl-trade-fair",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T14:49:32+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The President recently opened a major annual trade fair in Purbachal, using the occasion to discuss the nation's economic challenges. He emphasized the need for political stability, dialogue, and cooperation between the public and private sectors to overcome obstacles and foster growth.",
+ "words": 736,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187999/fakhrul-president-ditf.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed by the speaker regarding the nation's overall progress?",
+   "evidence": "The desired progress will be difficult to achieve by harnessing the country’s potential unless positive changes are brought to the political culture, he said.",
+   "show_evidence": true,
+   "options": [
+    "Progress is unlikely without meaningful changes to the political culture.",
+    "Energy crises are the sole obstacle preventing the country from advancing.",
+    "Economic growth is guaranteed if trade fairs are held annually.",
+    "Foreign trade agreements are the only solution to current economic troubles."
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that achieving desired progress remains difficult unless positive changes are made to the political culture.",
+   "why_wrong": [
+    "",
+    "Energy crises are cited as one of several problems, not the sole obstacle.",
+    "The text mentions trade fairs as an event, not a guarantee of economic growth.",
+    "Foreign trade agreements are not mentioned as the only solution."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where was the 31st Dhaka International Trade Fair inaugurated?",
+   "evidence": "The President said this while inaugurating 31st Dhaka International Trade Fair-2027 (DITF) at the Bangladesh-China Friendship Exhibition Centre in Purbachal in Dhaka on Friday afternoon.",
+   "show_evidence": true,
+   "options": [
+    "At an exhibition center in Purbachal",
+    "Inside the Parliament building grounds",
+    "At the national stadium in central Dhaka",
+    "At an export processing zone in Chittagong"
+   ],
+   "answer": 0,
+   "explanation": "The article explicitly states that the inauguration took place at the Bangladesh-China Friendship Exhibition Centre in Purbachal.",
+   "why_wrong": [
+    "",
+    "The Parliament is mentioned as a focal point for dialogue, not the venue.",
+    "The national stadium is not mentioned as the venue.",
+    "Chittagong and export processing zones are mentioned in a different context."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'harnessing' mean as used in the context of the article?",
+   "evidence": "The desired progress will be difficult to achieve by harnessing the country’s potential unless positive changes are brought to the political culture, he said.",
+   "show_evidence": true,
+   "options": [
+    "Hiding information from the public sector",
+    "Ignoring or discarding available resources",
+    "Selling assets to international buyers",
+    "Controlling and utilizing resources effectively"
+   ],
+   "answer": 3,
+   "explanation": "Harnessing means utilizing or making use of something, such as potential or resources. Meaning: to utilize. Synonyms: exploit, employ, channel. Example: The factory is harnessing solar power to reduce electricity costs.",
+   "why_wrong": [
+    "Hiding information does not relate to utilizing potential.",
+    "Ignoring resources is the opposite of harnessing them.",
+    "Selling assets is not the definition of harnessing potential.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "According to the speaker, where should political problems be resolved?",
+   "evidence": "Political problems must be resolved through dialogue with Parliament serving as the focal point,",
+   "show_evidence": true,
+   "options": [
+    "Via direct intervention by business administrators",
+    "Through street protests and public demonstrations",
+    "Through dialogue with Parliament as the focal point",
+    "By foreign mediators during international summits"
+   ],
+   "answer": 2,
+   "explanation": "The article notes that political problems must be resolved through dialogue centered around Parliament.",
+   "why_wrong": [
+    "Business administrators are not designated to solve political problems.",
+    "Street protests are actually discouraged in the text.",
+    "",
+    "Foreign mediators are not mentioned in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which product was declared as the 'Product of The Year' at the trade fair?",
+   "evidence": "In the fair, leather and non-leather footwear products were declared as the Product of The Year.",
+   "show_evidence": true,
+   "options": [
+    "Readymade garments and knitwear",
+    "Leather and non-leather footwear products",
+    "Information technology software",
+    "Jute and cotton textiles"
+   ],
+   "answer": 1,
+   "explanation": "The final sentence of the article explicitly names leather and non-leather footwear as the Product of the Year.",
+   "why_wrong": [
+    "Readymade garments are a major sector but not declared Product of the Year here.",
+    "",
+    "IT software is not mentioned as the award recipient.",
+    "Jute and cotton are not named as the product of the year."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "harness",
+   "pronunciation": "/ˈhɑːrnɪs/",
+   "meaning": "To control and make use of natural resources or potential.",
+   "bengali": "কাজ লাগানো বা ব্যবহার করা",
+   "synonyms": [
+    "utilize",
+    "employ",
+    "exploit"
+   ],
+   "antonyms": [
+    "waste",
+    "ignore",
+    "release"
+   ],
+   "example": "We must harness wind energy to power our homes cleanly.",
+   "original": "The desired progress will be difficult to achieve by harnessing the country’s potential unless positive changes are brought to the political culture, he said."
+  },
+  {
+   "word": "focal",
+   "pronunciation": "/ˈfoʊkl̩/",
+   "meaning": "Central and important.",
+   "bengali": "কেন্দ্রীয়",
+   "synonyms": [
+    "central",
+    "principal",
+    "key"
+   ],
+   "antonyms": [
+    "peripheral",
+    "minor",
+    "secondary"
+   ],
+   "example": "Education should remain the focal point of community development.",
+   "original": "Political problems must be resolved through dialogue with Parliament serving as the focal point,"
+  },
+  {
+   "word": "instability",
+   "pronunciation": "/ˌɪnstəˈbɪlɪti/",
+   "meaning": "The state of being unstable, unpredictable, or changeable.",
+   "bengali": "অস্থিরতা",
+   "synonyms": [
+    "volatility",
+    "uncertainty",
+    "fluctuation"
+   ],
+   "antonyms": [
+    "stability",
+    "steadiness",
+    "security"
+   ],
+   "example": "Market instability makes it hard for small businesses to plan ahead.",
+   "original": "Subsequently, our readymade garments sector and, most recently, political instability has hampered the economy."
+  },
+  {
+   "word": "obstacle",
+   "pronunciation": "/ˈɑːbstəkl̩/",
+   "meaning": "A thing that blocks one's way or prevents progress.",
+   "bengali": "বাধা",
+   "synonyms": [
+    "hindrance",
+    "barrier",
+    "hurdle"
+   ],
+   "antonyms": [
+    "aid",
+    "assistance",
+    "help"
+   ],
+   "example": "Financial lack is a major obstacle for many students.",
+   "original": "There are many obstacles ahead and we will not be able to move the country forward unless the obstacles are removed."
+  },
+  {
+   "word": "patronization",
+   "pronunciation": "/ˌpeɪtrənaɪˈzeɪʃn̩/",
+   "meaning": "Support or encouragement given by a patron.",
+   "bengali": "পৃষ্ঠপোষকতা",
+   "synonyms": [
+    "support",
+    "backing",
+    "sponsorship"
+   ],
+   "antonyms": [
+    "opposition",
+    "hindrance",
+    "discouragement"
+   ],
+   "example": "The arts festival thrived under the direct patronization of the local government.",
+   "original": "and the way for the development of the export-oriented readymade garment industry was paved under his patronization,"
+  },
+  {
+   "word": "autocratic",
+   "pronunciation": "/ˌɔːtəˈkrætɪk/",
+   "meaning": "Relating to a ruler who has absolute power.",
+   "bengali": "স্বৈরাচারী",
+   "synonyms": [
+    "dictatorial",
+    "tyrannical",
+    "authoritarian"
+   ],
+   "antonyms": [
+    "democratic",
+    "liberal",
+    "egalitarian"
+   ],
+   "example": "The citizens protested against the autocratic regime.",
+   "original": "Deep structural wounds had inflicted Bangladesh’s economy during the 15-year autocratic and fascist rule."
+  }
+ ]
+}

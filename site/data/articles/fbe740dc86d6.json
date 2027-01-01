@@ -1,0 +1,280 @@
+{
+ "id": "fbe740dc86d6",
+ "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+ "url": "https://www.thedailystar.net/news/world/europe/news/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-4375326",
+ "source": "The Daily Star",
+ "author": [
+  "Reuters",
+  "London"
+ ],
+ "published": "2027-01-01T22:05:01+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Britain has officially implemented a generational tobacco sales ban, prohibiting anyone born after January 1, 2009, from legally purchasing cigarettes. While health advocates and charities praise the initiative for protecting future generations, retailers have raised concerns about potential black market growth and more complex age verification processes.",
+ "words": 395,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/britain.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the new law introduced in Britain?",
+   "evidence": "restrictions designed to prevent successive generations from legally buying cigarettes.",
+   "show_evidence": true,
+   "options": [
+    "To completely outlaw the act of smoking for all existing citizens immediately",
+    "To eliminate the illegal trade of cigarettes and vapes across the country",
+    "To raise money for the National Health Service through heavy taxation",
+    "To stop new generations from legally buying tobacco and prevent addiction"
+   ],
+   "answer": 3,
+   "explanation": "The text states the restrictions are designed to prevent successive generations from legally buying cigarettes and stopping addiction before it starts.",
+   "why_wrong": [
+    "The measure does not ban smoking itself.",
+    "Stopping illegal trade is a countermeasure, but the primary purpose of the ban is preventing new generations from buying tobacco.",
+    "The text does not mention raising money through taxation as the primary purpose.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How does the legal age requirement change year by year under the new legislation?",
+   "evidence": "effectively raises the legal age for buying tobacco by one year every year",
+   "show_evidence": true,
+   "options": [
+    "It jumps immediately to age 25 for all citizens in the country",
+    "It increases by one year annually for those turning 18",
+    "It stays fixed at 18 for everyone regardless of their birth date",
+    "It decreases gradually until no one can buy tobacco at all"
+   ],
+   "answer": 1,
+   "explanation": "The article explains that the law raises the legal age for buying tobacco by one year every year from those turning 18 on New Year's Day.",
+   "why_wrong": [
+    "There is no mention of the age jumping to 25.",
+    "",
+    "It does not stay fixed; it rises annually.",
+    "The legal age increases, it does not decrease."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'illicit' most closely mean in the context of the retailers' warning?",
+   "evidence": "the ban could fuel illicit trade and complicate age checks",
+   "show_evidence": true,
+   "options": [
+    "Expensive and costly",
+    "Legal and regulated",
+    "Illegal and unlawful",
+    "Global and international"
+   ],
+   "answer": 2,
+   "explanation": "Illicit means forbidden by law, rules, or custom. Synonyms include illegal, unlawful, and criminal. Antonyms include legal, lawful, and licit. Example sentence: The police seized a large shipment of illicit goods at the border.",
+   "why_wrong": [
+    "Illicit describes legality, not price.",
+    "This is the opposite of illicit.",
+    "",
+    "Illicit refers to legality, not geography."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Based on the article, why are shop owners worried about the new regulations?",
+   "evidence": "complicate age checks, as shops must now verify customers' birth year rather than simply checking they are over 18.",
+   "show_evidence": true,
+   "options": [
+    "They are required to pay the government a direct fine of $30 million every year",
+    "They think verifying birth years instead of just checking for age 18 will be complicated",
+    "They fear they will no longer be allowed to sell vapes or nicotine products",
+    "They believe smoking rates among older adults will suddenly increase"
+   ],
+   "answer": 1,
+   "explanation": "Retailers warned that the ban complicates age checks because they must verify the specific birth year instead of just checking if someone is over 18.",
+   "why_wrong": [
+    "The government pledged up to £30 million to crack down on illegal sales, not that shops pay it.",
+    "",
+    "The law tightens restrictions, but does not ban all sales for existing adults.",
+    "The text does not mention worries about older adults' smoking rates."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'take up smoking' mean in the research finding cited by Cancer Research UK?",
+   "evidence": "360 people aged 18 to 25 take up smoking every day.",
+   "show_evidence": true,
+   "options": [
+    "To sell cigarettes to customers",
+    "To quit smoking permanently",
+    "To start a habit of smoking",
+    "To research the harms of tobacco"
+   ],
+   "answer": 2,
+   "explanation": "To 'take up' an activity means to begin doing it regularly as a habit.",
+   "why_wrong": [
+    "This refers to retailing, not personal habits.",
+    "This describes quitting, which is the opposite of taking up.",
+    "",
+    "This refers to scientific studies, not personal lifestyle habits."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which country implemented a similar generational ban shortly before Britain?",
+   "evidence": "Britain follows the Maldives, which introduced similar restrictions in November 2025",
+   "show_evidence": true,
+   "options": [
+    "Canada",
+    "Australia",
+    "New Zealand",
+    "The Maldives"
+   ],
+   "answer": 3,
+   "explanation": "The text states that Britain follows the Maldives, which introduced similar restrictions in November 2025.",
+   "why_wrong": [
+    "Canada is not mentioned in the article.",
+    "Australia is not mentioned in the article regarding this ban.",
+    "New Zealand passed a similar ban in 2022 and repealed it later.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What is the maximum on-the-spot fine that English retailers face for a breach if prosecuted?",
+   "evidence": "rising to £2,500 ($3,165) if prosecuted.",
+   "show_evidence": true,
+   "options": [
+    "£30 million",
+    "£1,000",
+    "£200",
+    "£2,500"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that fines rise to £2,500 ($3,165) if prosecuted.",
+   "why_wrong": [
+    "£30 million is the government's pledged fund for cracking down on illegal sales.",
+    "£1,000 is not mentioned in the text as a fine amount.",
+    "£200 is the initial on-the-spot fine, not the maximum if prosecuted.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "generational",
+   "pronunciation": "/ˌdʒenəˈreɪʃənl/",
+   "meaning": "relating to a generation or generations",
+   "bengali": "প্রজন্মগত",
+   "synonyms": [
+    "inherited",
+    "familial"
+   ],
+   "antonyms": [
+    "individual"
+   ],
+   "example": "The community faced severe generational poverty that lasted for decades.",
+   "original": ""
+  },
+  {
+   "word": "successive",
+   "pronunciation": "/səkˈsesɪv/",
+   "meaning": "following one another or following each other without interruption",
+   "bengali": "ক্রমাগত",
+   "synonyms": [
+    "consecutive",
+    "sequential",
+    "following"
+   ],
+   "antonyms": [
+    "intermittent",
+    "disjointed"
+   ],
+   "example": "The team won three successive championships.",
+   "original": "designed to prevent successive generations from legally buying cigarettes."
+  },
+  {
+   "word": "illicit",
+   "pronunciation": "/ɪˈlɪsɪt/",
+   "meaning": "forbidden by law, rules, or custom",
+   "bengali": "অবৈধ",
+   "synonyms": [
+    "illegal",
+    "unlawful",
+    "unauthorized"
+   ],
+   "antonyms": [
+    "legal",
+    "lawful",
+    "licit"
+   ],
+   "example": "The authorities launched a major operation to stop illicit drug trafficking.",
+   "original": "warned that the ban could fuel illicit trade and complicate age checks"
+  },
+  {
+   "word": "pledged",
+   "pronunciation": "/pledʒd/",
+   "meaning": "committed to a course of action or promised a sum of money",
+   "bengali": "প্রতিশ্রুতিবদ্ধ",
+   "synonyms": [
+    "promised",
+    "committed",
+    "vowed"
+   ],
+   "antonyms": [
+    "refused",
+    "withheld"
+   ],
+   "example": "Several local businesses pledged financial support for the new community park.",
+   "original": "The government has pledged up to £30 million"
+  },
+  {
+   "word": "repealed",
+   "pronunciation": "/rɪˈpiːld/",
+   "meaning": "revoked or annulled a law or act officially",
+   "bengali": "বাতিল করা",
+   "synonyms": [
+    "revoked",
+    "abolished",
+    "cancelled"
+   ],
+   "antonyms": [
+    "enacted",
+    "approved",
+    "validated"
+   ],
+   "example": "Parliament voted to repeal the outdated tax law.",
+   "original": "New Zealand passed a similar ban in 2022 but repealed it two years later"
+  },
+  {
+   "word": "breaches",
+   "pronunciation": "/briːtʃɪz/",
+   "meaning": "acts of breaking a law, agreement, or code of conduct",
+   "bengali": "লঙ্ঘন",
+   "synonyms": [
+    "violations",
+    "infractions",
+    "transgressions"
+   ],
+   "antonyms": [
+    "compliance",
+    "observances"
+   ],
+   "example": "The company faced heavy penalties for multiple data privacy breaches.",
+   "original": "Retailers in England face on-the-spot fines of £200 ($250) for breaches"
+  },
+  {
+   "word": "flouted",
+   "pronunciation": "/flaʊtɪd/",
+   "meaning": "openly disregarded a rule, law or convention",
+   "bengali": "অমান্য করা",
+   "synonyms": [
+    "defied",
+    "violated",
+    "disobeyed"
+   ],
+   "antonyms": [
+    "obeyed",
+    "respected",
+    "complied"
+   ],
+   "example": "Drivers who flouted the speed limit were issued heavy fines.",
+   "original": "urged authorities to crack down on businesses that flouted the rules."
+  }
+ ]
+}
