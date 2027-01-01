@@ -1,0 +1,235 @@
+{
+ "id": "3bc2b91fe6f3",
+ "title": "I want to slow down and appreciate the journey: Dola Rahman",
+ "url": "https://www.thedailystar.net/culture/entertainment/news/i-want-slow-down-and-appreciate-the-journey-dola-rahman-4374611",
+ "source": "The Daily Star",
+ "author": "Sharmin Joya",
+ "published": "2027-01-01T15:01:38+06:00",
+ "category": "Other",
+ "difficulty": "Intermediate",
+ "summary": "Singer Dola Rahman shares her plans for 2027, focusing on bridging generational musical gaps and experimenting with fresh ideas. She also reflects on personal growth, aiming to be kinder to herself while delivering heartfelt performances.",
+ "words": 328,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Dola%20Rahman_0.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is Dola Rahman's main musical goal for the year 2027?",
+   "evidence": "Bringing her musical training and understanding of melody to a wider audience is at the heart of Dola Rahman's ambitions for 2027.",
+   "show_evidence": false,
+   "options": [
+    "To abandon her traditional classical training in favour of pop beats",
+    "To exclusively perform for older generations who prefer old melodies",
+    "To quit singing and focus entirely on live theatrical stage acts",
+    "To reach a broader audience by connecting classical and young listeners"
+   ],
+   "answer": 3,
+   "explanation": "The article states that she wants to bring her music to a wider audience by connecting classical enthusiasts with the Gen Z generation.",
+   "why_wrong": [
+    "She aims to connect classical music with younger listeners, not abandon it.",
+    "Her goal is to appeal to listeners across generations, including Gen Z.",
+    "She is not quitting singing; she wants to expand her reach.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How does Dola describe her personal approach to her own work?",
+   "evidence": "admitting that her high expectations often leave her striving to give her best at all times.",
+   "show_evidence": true,
+   "options": [
+    "She sets high expectations and always strives to give her best",
+    "She prefers to copy whatever other successful singers are doing",
+    "She is completely relaxed and rarely cares about outcomes",
+    "She wants to stop performing live and only record in studios"
+   ],
+   "answer": 0,
+   "explanation": "The text mentions her high expectations and constant drive to give her best.",
+   "why_wrong": [
+    "",
+    "The text does not mention her copying other singers.",
+    "She actually feels her high expectations make her push too hard.",
+    "She plans to turn her vision of spectacular live performances into reality."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does Dola want to be 'a little kinder' to herself in the coming year?",
+   "evidence": "I would like to be a little kinder to myself",
+   "show_evidence": true,
+   "options": [
+    "Because she spends too much money on expensive clothes",
+    "Because her fans have been overly critical of her recent songs",
+    "Because her high expectations leave her constantly pushing too hard",
+    "Because she wants to spend less time practicing her instruments"
+   ],
+   "answer": 2,
+   "explanation": "She admits that her high expectations make her strive constantly, so she wants to be kinder to herself.",
+   "why_wrong": [
+    "Her spending habits are not discussed in the text.",
+    "The text does not mention fans being critical of her songs.",
+    "",
+    "She values her artistic growth and musical endeavors rather than avoiding practice."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'aspirations' most closely mean in the context of the article?",
+   "evidence": "Alongside her professional aspirations, Dola wants to make a small but meaningful change",
+   "show_evidence": true,
+   "options": [
+    "Ambitions and strong hopes",
+    "Fears and worries about the future",
+    "Physical health issues and fatigue",
+    "Sudden financial investments"
+   ],
+   "answer": 0,
+   "explanation": "Aspirations mean strong desires, aims, or ambitions. Synonyms: goals, dreams, objectives. Example: Her primary aspiration is to become a successful doctor.",
+   "why_wrong": [
+    "",
+    "They are positive goals, not fears or worries.",
+    "They relate to career goals, not physical health.",
+    "They refer to professional aims, not financial investments."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What does Dola ask of her audience in return for her dedication?",
+   "evidence": "All she asks in return is that her audience continues to stand beside her, offering the love and encouragement",
+   "show_evidence": true,
+   "options": [
+    "That they buy physical tickets for all her studio recordings",
+    "That they continue to stand beside her with love and encouragement",
+    "That they stop listening to classical music altogether",
+    "That they write new songs for her upcoming albums"
+   ],
+   "answer": 1,
+   "explanation": "The closing sentence notes she asks that her audience continues to stand beside her, offering love and encouragement.",
+   "why_wrong": [
+    "Ticket purchases for studio recordings are not mentioned.",
+    "",
+    "She actually wants to connect classical music with younger listeners.",
+    "She creates her own musical ideas and songs."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ambitions",
+   "pronunciation": "/æmˈbɪʃənz/",
+   "meaning": "strong desires to achieve something",
+   "bengali": "মহৎকাঙক্ষা / লক্ষ্য",
+   "synonyms": [
+    "goals",
+    "aspirations",
+    "dreams"
+   ],
+   "antonyms": [
+    "apathy",
+    "indifference"
+   ],
+   "example": "His main ambition is to write a bestselling novel.",
+   "original": "Bringing her musical training and understanding of melody to a wider audience is at the heart of Dola Rahman's ambitions for 2027."
+  },
+  {
+   "word": "enthusiasts",
+   "pronunciation": "/ɪnˈθuːziæsts/",
+   "meaning": "people who are very interested in a particular activity or subject",
+   "bengali": "উৎস্আপী ব্যক্তি",
+   "synonyms": [
+    "fans",
+    "devotees",
+    "admirers"
+   ],
+   "antonyms": [
+    "critics",
+    "detractors"
+   ],
+   "example": "Fitness enthusiasts gathered at the park for the morning marathon.",
+   "original": "connecting classical music enthusiasts with the younger Gen Z audience"
+  },
+  {
+   "word": "aspirations",
+   "pronunciation": "/æspəˈreɪʃənz/",
+   "meaning": "hopes or ambitions of achieving something",
+   "bengali": "আকাঙ্ক্ষা",
+   "synonyms": [
+    "ambitions",
+    "aims",
+    "objectives"
+   ],
+   "antonyms": [
+    "aimlessness"
+   ],
+   "example": "She shared her career aspirations during the interview.",
+   "original": "Alongside her professional aspirations, Dola wants to make a small but meaningful change"
+  },
+  {
+   "word": "experimentation",
+   "pronunciation": "/ɪkˌsperɪˈmeɪʃnən/",
+   "meaning": "the process of trying new ideas or methods",
+   "bengali": "পরীক্ষা-নিরীক্ষা",
+   "synonyms": [
+    "innovation",
+    "testing",
+    "trial"
+   ],
+   "antonyms": [
+    "conformity",
+    "stagnation"
+   ],
+   "example": "Scientific experimentation is crucial for discovering new treatments.",
+   "original": "Experimentation is another priority."
+  },
+  {
+   "word": "spectacular",
+   "pronunciation": "/spektækˈjʊlə(r)/",
+   "meaning": "beautiful in a dramatic and eye-catching way",
+   "bengali": "চমৎকার / দম্ভলাগা",
+   "synonyms": [
+    "stunning",
+    "breath-taking",
+    "marvelous"
+   ],
+   "antonyms": [
+    "ordinary",
+    "dull"
+   ],
+   "example": "The fireworks display over the river was truly spectacular.",
+   "original": "She also hopes to turn her vision of spectacular live performances into reality."
+  },
+  {
+   "word": "endeavour",
+   "pronunciation": "/ɪnˈdevə(r)/",
+   "meaning": "an earnest and strenuous attempt to do something",
+   "bengali": "প্রয়াস / উদ্যোগ",
+   "synonyms": [
+    "undertaking",
+    "effort",
+    "enterprise"
+   ],
+   "antonyms": [
+    "idleness",
+    "inactivity"
+   ],
+   "example": "Starting a new business is a challenging endeavour.",
+   "original": "Her promise to listeners is to give everything she has to every musical endeavour."
+  },
+  {
+   "word": "encouragement",
+   "pronunciation": "/ɪnˈkನːrɚjəmnənt/",
+   "meaning": "the act of giving someone support, confidence, or hope",
+   "bengali": "উৎসাহ / প্রোৎসান",
+   "synonyms": [
+    "support",
+    "backing",
+    "cheering"
+   ],
+   "antonyms": [
+    "discouragement",
+    "deterrent"
+   ],
+   "example": "Her teacher's encouragement helped her win the painting contest.",
+   "original": "All she asks in return is that her audience continues to stand beside her, offering the love and encouragement"
+  }
+ ]
+}

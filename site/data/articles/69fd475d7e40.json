@@ -1,0 +1,255 @@
+{
+ "id": "69fd475d7e40",
+ "title": "Indian Kashmir avalanche toll at 31, at least 26 missing",
+ "url": "https://www.thedailystar.net/news/world/south-asia/news/indian-kashmir-avalanche-toll-31-least-26-missing-4375146",
+ "source": "The Daily Star",
+ "author": [
+  "AFP",
+  "Srinagar"
+ ],
+ "published": "2027-01-01T14:59:31+06:00",
+ "category": "Environment",
+ "difficulty": "Intermediate",
+ "summary": "A severe winter storm and subsequent massive avalanche in Kashmir have resulted in numerous casualties and left many people missing. Rescue workers face difficult conditions due to heavy snow and blocked roads as they try to reach the affected remote areas.",
+ "words": 495,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/AvalancheKashmir_1Jan.PNG",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the news article?",
+   "evidence": "Indian rescuers searched for survivors Friday after some of the heaviest snowfall in decades triggered a deadly avalanche in a remote Kashmir village",
+   "show_evidence": false,
+   "options": [
+    "The economic impact of climate change on remote villages in India",
+    "The political dispute between India and Pakistan over the Kashmir border",
+    "The history of winter storms and snowfall in the Himalayan region",
+    "The rescue operations and casualties following a heavy avalanche in Kashmir"
+   ],
+   "answer": 3,
+   "explanation": "The text mainly centers on the deadly avalanche, the ongoing search and rescue efforts, and the number of casualties and missing people.",
+   "why_wrong": [
+    "Economic impacts of climate change are not discussed in the article.",
+    "The border dispute is only briefly mentioned as a location detail, not the main focus.",
+    "While mentioned, the history of storms is secondary to the immediate disaster and rescue.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the weather conditions during the rescue efforts?",
+   "evidence": "Owing to adverse weather conditions and road inaccessibility, the columns moved on foot during the night and successfully opened the route to the affected village",
+   "show_evidence": true,
+   "options": [
+    "The weather remained challenging, hindering vehicle movement and forcing rescuers to walk.",
+    "The high temperatures made walking through the snow very dangerous.",
+    "The weather was completely clear, allowing easy travel by cars.",
+    "The snow had completely melted by the time rescue teams arrived."
+   ],
+   "answer": 0,
+   "explanation": "The text mentions adverse weather and road inaccessibility that forced rescue columns to move on foot during the night.",
+   "why_wrong": [
+    "",
+    "The text attributes travel difficulties to adverse weather and road inaccessibility, not high temperatures.",
+    "The weather was adverse, not clear, and cars could not easily travel.",
+    "The snow had not melted; rather, routes had to be opened through it."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the local lawmaker, how many total bodies had been recovered so far?",
+   "evidence": "We have recovered 31 bodies so far, but I am still not sure about the number of missing villagers",
+   "show_evidence": true,
+   "options": [
+    "Exactly 30 bodies",
+    "More than 100 bodies",
+    "31 bodies",
+    "Around 25 bodies"
+   ],
+   "answer": 2,
+   "explanation": "Lawmaker Nazir Ahmad Khan explicitly stated that they had recovered 31 bodies so far.",
+   "why_wrong": [
+    "30 was the earlier army count mentioned before Khan's updated total of 31.",
+    "107 was the number of people rescued, not bodies recovered.",
+    "",
+    "25 was the estimated number of trapped or missing individuals, not recovered bodies."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'human-induced climate change' mean in the context of the article?",
+   "evidence": "Scientists warn that human-induced climate change is making extreme weather events more frequent and intense.",
+   "show_evidence": true,
+   "options": [
+    "Predictable weather patterns controlled by meteorological offices",
+    "Temporary seasonal variations in mountain temperatures",
+    "Changes in weather caused by natural geological shifts",
+    "Climate alterations brought about by human activities"
+   ],
+   "answer": 3,
+   "explanation": "The phrase refers to environmental changes that are caused or triggered by human actions.",
+   "why_wrong": [
+    "Weather patterns are not controlled by meteorological offices.",
+    "It refers to long-term climate shifts, not temporary seasonal variations.",
+    "The text specifies human-induced, meaning caused by people, not natural shifts.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'retrieved' as used in the text?",
+   "evidence": "30 dead bodies retrieved, 26 individuals are still missing",
+   "show_evidence": true,
+   "options": [
+    "Abandoned in the snow",
+    "Brought back or recovered",
+    "Hidden away carefully",
+    "Transported by air mail"
+   ],
+   "answer": 1,
+   "explanation": "Retrieved means to get back, recover, or bring something out from a place. Synonyms include recovered, regained, and rescued. Example: The rescue team successfully retrieved the lost backpack from the mountain.",
+   "why_wrong": [
+    "They were recovered, not abandoned.",
+    "",
+    "Bodies were found and brought out, not hidden away.",
+    "They were not transported by air mail."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What did the meteorological office attribute the extreme weather to?",
+   "evidence": "The meteorological office attributed the extreme weather to a western disturbance drawing warm moisture from the Arabian Sea.",
+   "show_evidence": true,
+   "options": [
+    "A sudden shift in ocean currents near the Bay of Bengal",
+    "An unexpected earthquake happening beneath the Himalayan region",
+    "A western disturbance drawing warm moisture from the Arabian Sea",
+    "Industrial pollution melting the glaciers in neighboring Ladakh"
+   ],
+   "answer": 2,
+   "explanation": "The weather bureau explicitly stated that a western disturbance drawing warm moisture from the Arabian Sea caused the extreme weather.",
+   "why_wrong": [
+    "The text specifies the Arabian Sea, not the Bay of Bengal.",
+    "No earthquake is mentioned in the article.",
+    "",
+    "Industrial pollution is not mentioned as the cause of the storm."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "avalanche",
+   "pronunciation": "/ˈæv.ə.læntʃ/",
+   "meaning": "A mass of snow, ice, and rocks falling rapidly down a mountainside.",
+   "bengali": "হিমবাহ ধস",
+   "synonyms": [
+    "snowslide",
+    "landslide"
+   ],
+   "antonyms": [],
+   "example": "The skiers were warned about a potential avalanche before heading up the mountain.",
+   "original": "some of the heaviest snowfall in decades triggered a deadly avalanche in a remote Kashmir village"
+  },
+  {
+   "word": "retrieved",
+   "pronunciation": "/rɪˈtriːvd/",
+   "meaning": "Recovered or brought back from somewhere.",
+   "bengali": "উদ্ধার করা",
+   "synonyms": [
+    "recovered",
+    "rescued",
+    "regained"
+   ],
+   "antonyms": [
+    "lost",
+    "abandoned"
+   ],
+   "example": "Divers retrieved the sunken boat from the bottom of the lake.",
+   "original": "30 dead bodies retrieved, 26 individuals are still missing"
+  },
+  {
+   "word": "mobilised",
+   "pronunciation": "/ˈmoʊ.bə.laɪzd/",
+   "meaning": "Prepared and organized troops or resources for a specific purpose.",
+   "bengali": "সংহত করা / নিয়োজিত করা",
+   "synonyms": [
+    "deployed",
+    "assembled",
+    "gathered"
+   ],
+   "antonyms": [
+    "disbanded",
+    "demobilised"
+   ],
+   "example": "The government mobilised extra emergency staff to handle the flood crisis.",
+   "original": "The army said that it had mobilised specialised avalanche rescue teams and medical teams."
+  },
+  {
+   "word": "adverse",
+   "pronunciation": "/ˈæd.vɝːs/",
+   "meaning": "Harmful, unfavorable, or acting against one's interests.",
+   "bengali": "প্রতিকূল",
+   "synonyms": [
+    "unfavorable",
+    "hostile",
+    "harmful"
+   ],
+   "antonyms": [
+    "favorable",
+    "helpful",
+    "positive"
+   ],
+   "example": "Flights were delayed due to adverse weather conditions at the airport.",
+   "original": "Owing to adverse weather conditions and road inaccessibility, the columns moved on foot"
+  },
+  {
+   "word": "attributed",
+   "pronunciation": "/əˈtrɪb.juː.tɪd/",
+   "meaning": "Regarded something as being caused by a particular circumstance or person.",
+   "bengali": "দায়ী করা / আরোপ করা",
+   "synonyms": [
+    "ascribed",
+    "credited",
+    "assigned"
+   ],
+   "antonyms": [
+    "dissociated"
+   ],
+   "example": "The doctor attributed her quick recovery to healthy eating and regular exercise.",
+   "original": "The meteorological office attributed the extreme weather to a western disturbance"
+  },
+  {
+   "word": "remote",
+   "pronunciation": "/rɪˈmoʊt/",
+   "meaning": "Far away from main population centers; distant.",
+   "bengali": "দূরবর্তী",
+   "synonyms": [
+    "isolated",
+    "distant",
+    "outlying"
+   ],
+   "antonyms": [
+    "nearby",
+    "accessible",
+    "close"
+   ],
+   "example": "They decided to spend their vacation in a remote cabin in the woods.",
+   "original": "A massive avalanche late Sunday buried the remote GG Sheikh village"
+  },
+  {
+   "word": "casualties",
+   "pronunciation": "/ˈkæʒ.u.əl.tiz/",
+   "meaning": "People injured or killed in a serious accident or war.",
+   "bengali": "হতাহত",
+   "synonyms": [
+    "fatalities",
+    "victims",
+    "losses"
+   ],
+   "antonyms": [
+    "survivors"
+   ],
+   "example": "The highway accident caused several casualties and blocked traffic for hours.",
+   "original": "we couldn't have imagined such a high number of casualties"
+  }
+ ]
+}
