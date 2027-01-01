@@ -1,0 +1,139 @@
+{
+ "id": "89480696a0df",
+ "title": "Ctg port sets records in 2026, but growth remains below 3%",
+ "url": "https://www.thedailystar.net/business/port-and-shipping/news/ctg-port-sets-records-2026-growth-remains-below-3-4375116",
+ "source": "The Daily Star",
+ "author": [
+  "Staff Correspondent",
+  "Ctg"
+ ],
+ "published": "2027-01-01T13:40:05+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Despite setting new records for handling containers, cargo, and vessels in 2026, the Chattogram port experienced slow growth rates below three percent. However, a revised tariff structure implemented in late 2025 significantly boosted the port's revenue and financial surplus.",
+ "words": 381,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2025/05/28/chattogram-port_photo_rajib_raihan.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed about the Chattogram port's performance in 2026?",
+   "evidence": "Chattogram port handled record volumes of containers, cargo and vessels in 2026, although growth in all three indicators remained below three percent.",
+   "show_evidence": true,
+   "options": [
+    "Cargo and vessel numbers dropped significantly compared to the year 2025.",
+    "Operational volumes reached record highs, but the percentage growth was quite small.",
+    "Revenue decreased sharply because container handling declined for three months.",
+    "The port experienced a massive collapse in foreign trade and overall activity."
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that while new records were set for handling, the growth stayed under three percent, which means the increases were small.",
+   "why_wrong": [
+    "Both cargo and vessel numbers actually increased, they did not drop.",
+    "",
+    "Revenue increased sharply by over 38 percent, and the decline was temporary.",
+    "The text explicitly mentions record volumes, not a collapse."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did container handling figures eventually surpass the previous annual record despite earlier struggles?",
+   "evidence": "The late-year recovery helped it surpass the previous annual record of 34.09 lakh TEUs.",
+   "show_evidence": true,
+   "options": [
+    "Because foreign trade stopped entirely during the first eleven months.",
+    "Because the government completely removed all port tariffs in October.",
+    "Because container handling recovered towards the end of the year.",
+    "Because a brand new port terminal was opened in Dhaka."
+   ],
+   "answer": 2,
+   "explanation": "The passage notes that container handling recovered towards the end of the year, which helped beat the old record.",
+   "why_wrong": [
+    "Foreign trade did not stop; it is reflected by the handled volumes.",
+    "Tariffs were actually increased, not removed.",
+    "",
+    "There is no mention of a brand new terminal opening in Dhaka."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be reasonably inferred about the impact of the revised tariff structure?",
+   "evidence": "Hamim attributed the improved financial performance mainly to the implementation of a revised tariff structure.",
+   "show_evidence": true,
+   "options": [
+    "It lowered the operational volume of containers below the 2025 levels.",
+    "It reduced the number of vessels willing to visit the Chattogram port.",
+    "It caused expenditures to rise at a much faster rate than earnings.",
+    "It caused the port's total revenue and pre-tax surplus to jump significantly."
+   ],
+   "answer": 3,
+   "explanation": "The text links the revised tariff structure to improved financial performance, specifically noting massive jumps in revenue and surplus.",
+   "why_wrong": [
+    "Container handling volumes increased, staying above 2025 levels.",
+    "The text says vessel handling increased, not decreased.",
+    "Expenditures actually declined slightly while earnings rose sharply.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'operating beyond capacity' suggest about the port's situation?",
+   "evidence": "CPA Secretary Syed Refayet Hamim said all the port's terminals were operating beyond capacity.",
+   "show_evidence": true,
+   "options": [
+    "The port was handling more volume than what it was ideally designed to hold.",
+    "The port was running under half of its normal operational capability.",
+    "The port facilities were completely empty and waiting for cargo.",
+    "The port authorities decided to close down most of their terminals."
+   ],
+   "answer": 0,
+   "explanation": "Operating beyond capacity means handling more work, goods, or traffic than the intended limit or design of the facilities.",
+   "why_wrong": [
+    "",
+    "This describes operating below capacity, which is the opposite.",
+    "Empty facilities would mean operating under capacity.",
+    "They were operating more, not closing down."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'marginal' as used in the text?",
+   "evidence": "Although all three figures marked the highest annual volumes in the port's history, the growth rates point to only marginal increases.",
+   "show_evidence": true,
+   "options": [
+    "Completely negative and destructive",
+    "Extremely fast and revolutionary",
+    "Very small or insignificant in scale",
+    "Extremely massive and unexpected"
+   ],
+   "answer": 2,
+   "explanation": "Marginal means very small, slight, or minimal. Meaning: small, minor. Synonyms: slight, minimal, negligible. Antonyms: substantial, significant, huge. Example: There was only a marginal change in the temperature today.",
+   "why_wrong": [
+    "The increases were positive, not destructive.",
+    "The text specifically calls the increases small, not fast or revolutionary.",
+    "",
+    "The text contrasts the record with marginal (small) increases."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "By what percentage did revenue earnings increase in 2026 compared to 2025?",
+   "evidence": "According to a CPA statement, revenue earnings increased 38.46 percent to Tk 7,559.91 crore in 2026 from Tk 5,460.18 crore in 2025.",
+   "show_evidence": true,
+   "options": [
+    "2.70 percent",
+    "38.46 percent",
+    "1.79 percent",
+    "67.15 percent"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly states that revenue earnings increased by 38.46 percent.",
+   "why_wrong": [
+    "2.70 percent was the container handling growth rate.",
+    "",
+    "1.79 percent was the rise in overall cargo handling.",
+    "67.15 percent was the increase in pre-tax revenue surplus."
+   ]
+  }
+ ],
+ "vocabulary": []
+}

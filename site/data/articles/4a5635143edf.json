@@ -1,0 +1,237 @@
+{
+ "id": "4a5635143edf",
+ "title": "I want to be kinder to myself: Tawsif Mahbub",
+ "url": "https://www.thedailystar.net/culture/entertainment/news/i-want-be-kinder-myself-tawsif-mahbub-4374656",
+ "source": "The Daily Star",
+ "author": "Sharmin Joya",
+ "published": "2027-01-01T13:01:42+06:00",
+ "category": "Other",
+ "difficulty": "Intermediate",
+ "summary": "Popular actor Tawsif Mahbub shares his reflections on the past year and his plans for the future. He discusses his professional goals, personal resolutions to be more forgiving of himself, and new skills he hopes to acquire.",
+ "words": 378,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/IMG_20261231_202720.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of Tawsif Mahbub's personal resolution for the upcoming year?",
+   "evidence": "His personal resolution is less about achieving more and more about being kinder to himself.",
+   "show_evidence": true,
+   "options": [
+    "Eliminating all bad habits and negative memories from the past",
+    "Limiting his daily learning to master only one specific skill",
+    "Focusing strictly on expanding his international acting career",
+    "Being gentler with himself and reducing unnecessary pressure"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that his personal resolution centers on being kinder to himself rather than just pushing for more achievements.",
+   "why_wrong": [
+    "He actually wants to leave behind beautiful memories rather than negative experiences.",
+    "He specifically says he does not want to limit himself to a single skill.",
+    "The article discusses international brand associations as a professional ambition, not his personal resolution.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why does the actor mention wanting to leave behind the 'beautiful memories of 2026'?",
+   "evidence": "He wants to carry their lessons, gratitude and love into the new year while allowing those experiences to remain cherished memories.",
+   "show_evidence": true,
+   "options": [
+    "To keep only the lessons and gratitude while letting the past moments stay in the past",
+    "To prove that 2026 was ultimately an unsuccessful and disappointing year for him",
+    "To forget the past entirely and start the new year with a completely blank slate",
+    "To punish himself for not achieving every single goal on his previous wish list"
+   ],
+   "answer": 0,
+   "explanation": "He wants to cherish the memories as the past while carrying their valuable lessons and gratitude forward into the new year.",
+   "why_wrong": [
+    "",
+    "He views the memories of 2026 as beautiful and impactful, not disappointing.",
+    "He does not want to forget them; he wants to keep them as cherished memories.",
+    "The text shows he wants to stop being hard on himself, not punish himself further."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the text, what does Tawsif plan to do regarding his professional career in the new year?",
+   "evidence": "I want to explore international brand associations, represent something bigger and create opportunities that perhaps weren't always imaginable",
+   "show_evidence": true,
+   "options": [
+    "Retire from acting to focus entirely on learning how to ride horses",
+    "Stop working with brands to focus solely on his personal relationships",
+    "Avoid taking any new responsibilities to reduce his daily stress levels",
+    "Pursue international brand associations and create larger opportunities"
+   ],
+   "answer": 3,
+   "explanation": "He outlines his professional ambitions by stating he wants to explore international brand associations and create bigger opportunities.",
+   "why_wrong": [
+    "Horse riding is mentioned as a new pursuit, not a reason to retire from acting.",
+    "He values his relationships with brands and wants to carry them forward as cherished memories.",
+    "Reducing stress is part of his personal resolution, not his professional career plan.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'ambitions' as used in the article?",
+   "evidence": "outlining his professional ambitions",
+   "show_evidence": true,
+   "options": [
+    "Sudden worries or fears about failing in the future",
+    "Strong desires or goals to achieve something significant",
+    "Relaxed hobbies practiced only during leisure time",
+    "Confusing doubts that prevent people from taking action"
+   ],
+   "answer": 1,
+   "explanation": "Ambitions refer to strong desires or goals for success. Synonyms: aspirations, goals, targets. Antonyms: contentment, laziness. Example: Her lifelong ambition is to become a published author.",
+   "why_wrong": [
+    "Ambitions represent positive goals, not fears or worries.",
+    "",
+    "Ambitions involve drive and hard work, not just casual leisure hobbies.",
+    "Ambitions motivate action rather than creating doubts."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which specific new skill does Tawsif specifically want to explore as a main pursuit for 2027?",
+   "evidence": "if he had to pick one pursuit for 2027, it would be horse riding, something he has wanted to explore for a while.",
+   "show_evidence": true,
+   "options": [
+    "Improving his ability to sleep early every night",
+    "Learning a brand new foreign language",
+    "Mastering the art of professional horse riding",
+    "Studying international brand management"
+   ],
+   "answer": 2,
+   "explanation": "The text clearly states that if he had to pick one pursuit for the year, it would be horse riding.",
+   "why_wrong": [
+    "Getting enough sleep is part of his personal resolution to slow down, not a skill pursuit.",
+    "Languages are mentioned generally as daily learning, but horse riding is the specific chosen pursuit.",
+    "",
+    "International brand associations are professional ambitions, not a physical pursuit like horse riding."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the article, what common habit does the actor want to stop doing to himself?",
+   "evidence": "One personal habit I really want to change is to stop blaming myself for everything and being so hard on myself",
+   "show_evidence": true,
+   "options": [
+    "Refusing to learn new languages or everyday life skills",
+    "Blaming himself for everything and being overly harsh",
+    "Ignoring the advice of his family and close loved ones",
+    "Working too many hours without taking any short breaks"
+   ],
+   "answer": 1,
+   "explanation": "He explicitly mentions wanting to stop blaming himself for everything and being unnecessarily hard on himself.",
+   "why_wrong": [
+    "He actually loves learning new skills and languages every day.",
+    "",
+    "He values moments shared with family and loved ones, rather than ignoring them.",
+    "Working long hours is not mentioned as his primary habit to change; being hard on himself is."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ambition",
+   "pronunciation": "/æmˈbɪʃn/",
+   "meaning": "a strong desire to do or to achieve something",
+   "bengali": "উচ্চাভিলাষ",
+   "synonyms": [
+    "aspiration",
+    "goal",
+    "target"
+   ],
+   "antonyms": [
+    "apathy",
+    "laziness"
+   ],
+   "example": "His lifelong ambition is to start a successful tech company.",
+   "original": "outlining his professional ambitions"
+  },
+  {
+   "word": "resolution",
+   "pronunciation": "/ˌrezəˈluːʃn/",
+   "meaning": "a firm decision to do or not to do something",
+   "bengali": "সংকল্প",
+   "synonyms": [
+    "commitment",
+    "pledge",
+    "intent"
+   ],
+   "antonyms": [
+    "hesitation",
+    "indecision"
+   ],
+   "example": "Her New Year resolution is to exercise every morning.",
+   "original": "However, his personal resolution is less about achieving more"
+  },
+  {
+   "word": "gratitude",
+   "pronunciation": "/ˈɡrætɪtjuːd/",
+   "meaning": "the quality of being thankful",
+   "bengali": "কৃতজ্ঞতা",
+   "synonyms": [
+    "appreciation",
+    "thankfulness"
+   ],
+   "antonyms": [
+    "ingratitude",
+    "ungratefulness"
+   ],
+   "example": "She expressed her deep gratitude to everyone who helped her.",
+   "original": "carrying their lessons, gratitude and love into the new year"
+  },
+  {
+   "word": "pursuit",
+   "pronunciation": "/pəˈsjuːt/",
+   "meaning": "an activity that one engages in as a pastime or hobby",
+   "bengali": "সাধনা বা তাড়া করা",
+   "synonyms": [
+    "hobby",
+    "activity",
+    "quest"
+   ],
+   "antonyms": [
+    "inaction",
+    "idleness"
+   ],
+   "example": "Painting has become her favorite creative pursuit.",
+   "original": "if he had to pick one pursuit for 2027, it would be horse riding"
+  },
+  {
+   "word": "cherish",
+   "pronunciation": "/ˈtʃerɪʃ/",
+   "meaning": "to protect and care for someone or something lovingly",
+   "bengali": "যত্ন সহকারে মনে রাখা বা লালন করা",
+   "synonyms": [
+    "treasure",
+    "value",
+    "appreciate"
+   ],
+   "antonyms": [
+    "abandon",
+    "neglect"
+   ],
+   "example": "I will always cherish the wonderful memories of our school days.",
+   "original": "allowing those experiences to remain cherished memories"
+  },
+  {
+   "word": "commitment",
+   "pronunciation": "/kəˈmɪtmənt/",
+   "meaning": "the state or quality of being dedicated to a cause or activity",
+   "bengali": "প্রতিশ্রুতিবদ্ধতা",
+   "synonyms": [
+    "dedication",
+    "devotion"
+   ],
+   "antonyms": [
+    "apathy",
+    "unreliability"
+   ],
+   "example": "His strong commitment to education has helped many students.",
+   "original": "His commitment to his audience, meanwhile, remains central to his journey"
+  }
+ ]
+}

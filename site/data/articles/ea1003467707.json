@@ -1,0 +1,245 @@
+{
+ "id": "ea1003467707",
+ "title": "Govt makes extensive preparations for Bishwa Ijtema; president, PM expected at final prayers",
+ "url": "https://www.tbsnews.net/bangladesh/govt-makes-extensive-preparations-bishwa-ijtema-president-pm-expected-final-prayers",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T14:15:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The government has finalized extensive arrangements for the upcoming Bishwa Ijtema in Tongi, aiming to accommodate up to one million worshippers safely. Officials also announced plans for permanent security measures and highlighted the presence of top state leaders at the concluding prayers.",
+ "words": 432,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2027/01/01/iztema_01012027_1.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the government's recent announcement regarding Bishwa Ijtema?",
+   "evidence": "The government has made extensive preparations to ensure the smooth, peaceful and successful completion of Bishwa Ijtema",
+   "show_evidence": true,
+   "options": [
+    "Detailing the extensive preparations and security measures made for the religious gathering",
+    "Announcing the cancellation of the second phase due to unforeseen construction delays",
+    "Discussing the historical timeline of land allocations made by former political leaders",
+    "Explaining the financial budget allocated exclusively for foreign guest accommodations"
+   ],
+   "answer": 0,
+   "explanation": "The article primarily discusses all the comprehensive preparations and security measures undertaken by the government for the event.",
+   "why_wrong": [
+    "",
+    "The text clearly states the dates for both phases without mentioning any cancellation.",
+    "While history is mentioned briefly, it is not the main focus of the whole announcement.",
+    "Foreign guests are only one small part of the overall comprehensive preparations."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the safety of the Ijtema grounds during the months when the gathering is not taking place?",
+   "evidence": "Speaking about the long-term security of the venue, Mir Shahe Alam said the vast grounds remained vulnerable during the periods outside the two annual gatherings.",
+   "show_evidence": true,
+   "options": [
+    "They are strictly used for foreign guest meetings when the main festival ends",
+    "They are heavily guarded by the military throughout every single day of the year",
+    "They remain completely abandoned with no plans for future city corporation projects",
+    "They are currently at risk and require permanent security structures like boundary walls"
+   ],
+   "answer": 3,
+   "explanation": "The text states the grounds remain vulnerable outside the gatherings, prompting the need for a boundary wall for permanent security.",
+   "why_wrong": [
+    "There is no mention of the grounds being used for foreign guest meetings during off-periods.",
+    "The text says they are vulnerable, which contradicts the idea of heavy daily guarding.",
+    "City corporation projects are actively underway, contradicting the idea of abandonment.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'vulnerable' mean in the context of the Ijtema grounds?",
+   "evidence": "the vast grounds remained vulnerable during the periods outside the two annual gatherings.",
+   "show_evidence": true,
+   "options": [
+    "Highly sensitive to weather changes like heavy monsoon rainfalls",
+    "Completely immune to any form of physical damage or unauthorized entry",
+    "Exposed to potential risks or lack of adequate protection when empty",
+    "Financially unprofitable for local business owners and city corporations"
+   ],
+   "answer": 2,
+   "explanation": "Vulnerable means exposed to the possibility of being attacked or harmed, either physically or emotionally. Synonyms: exposed, unprotected, at risk. Antonyms: secure, protected, safe. Example sentence: Leaving the bicycle unlocked made it vulnerable to theft.",
+   "why_wrong": [
+    "The text discusses security vulnerabilities, not weather sensitivities.",
+    "This is the exact opposite meaning of vulnerable.",
+    "",
+    "The word does not relate to financial profitability in this context."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the construction of the boundary wall connect to the overall goals of the administration?",
+   "evidence": "To ensure permanent security, the government has instructed Gazipur City Corporation to build a boundary wall around the entire grounds.",
+   "show_evidence": true,
+   "options": [
+    "It functions as a VIP lounge specifically designed to welcome foreign political guests",
+    "It serves as a temporary shelter for worshippers arriving early for the first phase",
+    "It acts as a water purification system built by the Department of Public Health Engineering",
+    "It provides a long-term solution to protect the large area when the annual event is not happening"
+   ],
+   "answer": 3,
+   "explanation": "The boundary wall is directly linked to establishing permanent security for the vast grounds during off-periods.",
+   "why_wrong": [
+    "Foreign guests have a newly constructed 'Shahi Shed', not the security wall.",
+    "The boundary wall is for security, not as a temporary shelter for early arrivals.",
+    "Water purification is handled by engineering projects, not boundary walls.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When is the first phase of Bishwa Ijtema scheduled to take place?",
+   "evidence": "The first phase of Bishwa Ijtema will be held from 8 to 10 January",
+   "show_evidence": true,
+   "options": [
+    "From 15 to 17 January",
+    "On 1 January today",
+    "From 8 to 10 January",
+    "Throughout the month of February"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that the first phase runs from 8 to 10 January.",
+   "why_wrong": [
+    "15 to 17 January is the scheduled date for the second phase.",
+    "1 January is the date the minister inspected the grounds and made the remarks.",
+    "",
+    "February is not mentioned in the article as an Ijtema date."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which government department is implementing a development project worth Tk48 crore at the venue?",
+   "evidence": "the Department of Public Health Engineering was already implementing a development project worth Tk48 crore at the venue",
+   "show_evidence": true,
+   "options": [
+    "Ministry of Foreign Affairs",
+    "Gazipur City Corporation",
+    "Gazipur Metropolitan Police",
+    "Department of Public Health Engineering"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly names the Department of Public Health Engineering as the implementer of the Tk48 crore project.",
+   "why_wrong": [
+    "The Ministry of Foreign Affairs is not mentioned in relation to this project budget.",
+    "Gazipur City Corporation has a separate project worth Tk20–25 crore.",
+    "Police commissioners and officials were present, but not implementing this engineering project.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "extensive",
+   "pronunciation": "/ɪkˈstɛnsɪv/",
+   "meaning": "Covering a large area or scope; large in amount or scale",
+   "bengali": "ব্যাপক",
+   "synonyms": [
+    "comprehensive",
+    "widespread",
+    "broad"
+   ],
+   "antonyms": [
+    "limited",
+    "narrow",
+    "restricted"
+   ],
+   "example": "The school made extensive repairs to the library roof after the storm.",
+   "original": "The government has made extensive preparations to ensure the smooth, peaceful and successful completion of Bishwa Ijtema"
+  },
+  {
+   "word": "comprehensive",
+   "pronunciation": "/ˌkɒmprɪˈhɛnsɪv/",
+   "meaning": "Complete; including all or nearly all elements or aspects",
+   "bengali": "সর্বাঙ্গীন",
+   "synonyms": [
+    "thorough",
+    "complete",
+    "inclusive"
+   ],
+   "antonyms": [
+    "incomplete",
+    "partial",
+    "limited"
+   ],
+   "example": "The doctor provided a comprehensive health checkup for all the family members.",
+   "original": "He said the government has taken comprehensive measures to ensure safe, comfortable accommodation"
+  },
+  {
+   "word": "vulnerable",
+   "pronunciation": "/ˈvʌlnərəbl/",
+   "meaning": "Exposed to the possibility of being attacked or harmed, either physically or emotionally",
+   "bengali": "ঝুঁকিপূর্ণ",
+   "synonyms": [
+    "exposed",
+    "unprotected",
+    "at risk"
+   ],
+   "antonyms": [
+    "secure",
+    "protected",
+    "safe"
+   ],
+   "example": "Young plants are very vulnerable to frost during the early spring nights.",
+   "original": ""
+  },
+  {
+   "word": "inaugurating",
+   "pronunciation": "/ɪˈnɔːɡjʊreɪtɪŋ/",
+   "meaning": "Introducing a system, policy, or building with a formal ceremony",
+   "bengali": "উদ্বোধন করা",
+   "synonyms": [
+    "opening",
+    "launching",
+    "commencing"
+   ],
+   "antonyms": [
+    "closing",
+    "shutting",
+    "ending"
+   ],
+   "example": "The mayor will be inaugurating the new community park this Saturday morning.",
+   "original": "The state minister made the remarks while speaking to journalists after inaugurating the new 'Shahi Shed'"
+  },
+  {
+   "word": "preliminary",
+   "pronunciation": "/prɪˈlɪmɪnəri/",
+   "meaning": "Denoting an action or event preceding or done in preparation for something fuller or more important",
+   "bengali": "প্রাথমিক",
+   "synonyms": [
+    "initial",
+    "introductory",
+    "preparatory"
+   ],
+   "antonyms": [
+    "final",
+    "concluding",
+    "ultimate"
+   ],
+   "example": "They made some preliminary notes before starting the main research paper.",
+   "original": "The state minister also said a preliminary decision had been taken for the president and prime minister"
+  },
+  {
+   "word": "concluding",
+   "pronunciation": "/kənˈkluːdɪŋ/",
+   "meaning": "Bringing or coming to an end; final",
+   "bengali": "সমাপনী",
+   "synonyms": [
+    "final",
+    "closing",
+    "ending"
+   ],
+   "antonyms": [
+    "opening",
+    "beginning",
+    "starting"
+   ],
+   "example": "The orchestra played a lively march during the concluding part of the concert.",
+   "original": "attend the concluding prayers of the first phase on 10 January"
+  }
+ ]
+}
