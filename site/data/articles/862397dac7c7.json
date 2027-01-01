@@ -1,0 +1,239 @@
+{
+ "id": "862397dac7c7",
+ "title": "Savar municipality in talks with foreign investors to turn waste into resources",
+ "url": "https://www.tbsnews.net/bangladesh/environment/savar-municipality-talks-foreign-investors-turn-waste-resources-1648821",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T16:00:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "Savar municipality is discussing a potential investment with a UK-based recycling company to build a waste-processing facility. This project aims to convert daily municipal waste into useful resources, lower management costs, and address growing environmental concerns.",
+ "words": 387,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2027/01/01/savar_municipality.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did the discussions between the investors and the municipality slow down recently?",
+   "evidence": "Hassan said recent political instability had slowed the discussions, prompting investors to adopt a cautious approach and monitor the overall situation.",
+   "show_evidence": true,
+   "options": [
+    "Due to a shortage of municipal waste in Savar",
+    "Due to a disagreement over the exact land size",
+    "Because of recent political instability in the country",
+    "Because the company ran out of financial funds"
+   ],
+   "answer": 2,
+   "explanation": "The text directly mentions that political instability caused the talks to slow down as investors became cautious.",
+   "why_wrong": [
+    "Savar generates about 300 tonnes of waste daily, so waste shortage is not the reason.",
+    "The land size is noted as about two acres, but it was not the cause of the delay mentioned.",
+    "",
+    "The article does not mention the company running out of funds."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the current state of waste management in Savar?",
+   "evidence": "The absence of adequate waste recycling facilities has contributed to environmental pollution, including contamination of water bodies.",
+   "show_evidence": true,
+   "options": [
+    "It generates very little organic waste compared to inorganic materials",
+    "It completely relies on Sylhet for processing its daily garbage",
+    "It has successfully achieved its zero-waste goal through local efforts",
+    "It currently lacks proper recycling facilities, leading to pollution problems"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that the lack of adequate recycling facilities has contributed to environmental pollution and water contamination.",
+   "why_wrong": [
+    "The text actually states that 70-80% of the waste is organic, which is a large majority.",
+    "Sylhet is mentioned as another location where the company has a facility, not where Savar sends its garbage.",
+    "The municipality is still seeking investment to achieve its zero-waste goal, meaning it has not achieved it yet.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'adequate' mean in the context of the sentence about recycling facilities?",
+   "evidence": "The absence of adequate waste recycling facilities has contributed to environmental pollution",
+   "show_evidence": true,
+   "options": [
+    "Extremely expensive and difficult to maintain",
+    "Sufficient or enough to meet requirements",
+    "Extremely modern and technologically advanced",
+    "Temporary or set up for a short period"
+   ],
+   "answer": 1,
+   "explanation": "Adequate means satisfactory or sufficient. Synonyms include enough, sufficient, and acceptable. Example: We do not have adequate supplies for the winter.",
+   "why_wrong": [
+    "The text does not discuss the cost or maintenance difficulty of the facilities.",
+    "",
+    "Adequate does not mean advanced; it simply means enough to satisfy a need.",
+    "Adequate refers to sufficiency, not temporary duration."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much waste does Savar Municipality generate every day according to municipal sources?",
+   "evidence": "Savar Municipality, one of the closest municipalities to the capital, generates around 300 tonnes of waste every day",
+   "show_evidence": true,
+   "options": [
+    "Around 300 tonnes",
+    "Around 70 to 80 tonnes",
+    "Around 1,200 tonnes",
+    "Around 10 million tonnes"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that Savar Municipality generates around 300 tonnes of waste every day.",
+   "why_wrong": [
+    "",
+    "70-80% is the proportion of organic waste, not the total daily tonnage.",
+    "1,200 tonnes is the monthly processing capacity of the company's facility in Sylhet.",
+    "10 million pound is the planned investment amount, not the waste weight."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does Mashura Shammi identify as one of the major challenges in Bangladesh regarding waste?",
+   "evidence": "identifying waste segregation as one of the major challenges in Bangladesh.",
+   "show_evidence": true,
+   "options": [
+    "Land acquisition costs",
+    "Political instability",
+    "High transportation fees",
+    "Waste segregation"
+   ],
+   "answer": 3,
+   "explanation": "The professor specifically points out waste segregation as a major challenge.",
+   "why_wrong": [
+    "Land acquisition costs are not mentioned in relation to the professor's statement.",
+    "Political instability is mentioned by the country manager as an investment concern, not by the professor.",
+    "High transportation fees are not discussed in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What products does the proposed facility plan to convert municipal waste into?",
+   "evidence": "The proposed facility would convert municipal waste into fertiliser, solid recovered fuel and plastic pellets",
+   "show_evidence": true,
+   "options": [
+    "Paper bags, glass bottles and steel containers",
+    "Organic food, clean water and electrical energy",
+    "Fertiliser, solid recovered fuel and plastic pellets",
+    "Brick blocks, road asphalt and cement powder"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly lists fertiliser, solid recovered fuel, and plastic pellets as the outputs of the proposed facility.",
+   "why_wrong": [
+    "Paper bags, glass bottles, and steel containers are not mentioned as outputs.",
+    "The text does not mention producing organic food or clean water from this plant.",
+    "",
+    "Construction materials like bricks and cement are not listed in the article."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "municipal",
+   "pronunciation": "/mjuːˈnɪsɪpl̩/",
+   "meaning": "Relating to a city or town or its governing body",
+   "bengali": "পৌরসংক্রান্ত",
+   "synonyms": [
+    "civic",
+    "urban",
+    "local"
+   ],
+   "antonyms": [
+    "national",
+    "federal"
+   ],
+   "example": "The municipal corporation is planning to plant more trees along the streets.",
+   "original": "The proposed facility would convert municipal waste into fertiliser, solid recovered fuel and plastic pellets"
+  },
+  {
+   "word": "contamination",
+   "pronunciation": "/kənˌtæmɪˈneɪʃn̩/",
+   "meaning": "The action or state of making something impure or polluted",
+   "bengali": "দূষণ",
+   "synonyms": [
+    "pollution",
+    "adulteration",
+    "impurity"
+   ],
+   "antonyms": [
+    "purification",
+    "cleanliness"
+   ],
+   "example": "Industrial waste caused severe contamination of the local river.",
+   "original": "including contamination of water bodies."
+  },
+  {
+   "word": "segregation",
+   "pronunciation": "/ˌseɡrɪˈɡeɪʃn̩/",
+   "meaning": "The action or state of setting someone or something apart from other people or things",
+   "bengali": "পৃথকীকরণ",
+   "synonyms": [
+    "separation",
+    "sorting",
+    "division"
+   ],
+   "antonyms": [
+    "integration",
+    "mixing"
+   ],
+   "example": "Proper waste segregation at home makes recycling much easier.",
+   "original": "identifying waste segregation as one of the major challenges in Bangladesh."
+  },
+  {
+   "word": "cautious",
+   "pronunciation": "/ˈkɔːʃəs/",
+   "meaning": "Showing careful attention to avoid potential problems or dangers",
+   "bengali": "সতর্ক",
+   "synonyms": [
+    "careful",
+    "wary",
+    "prudent"
+   ],
+   "antonyms": [
+    "reckless",
+    "careless"
+   ],
+   "example": "Investors are being cautious before putting money into new markets.",
+   "original": "prompting investors to adopt a cautious approach and monitor the overall situation."
+  },
+  {
+   "word": "stability",
+   "pronunciation": "/stəˈbɪləti/",
+   "meaning": "The state of being stable and not likely to change or fall apart suddenly",
+   "bengali": "স্থায়িত্ব",
+   "synonyms": [
+    "steadiness",
+    "security",
+    "balance"
+   ],
+   "antonyms": [
+    "instability",
+    "uncertainty"
+   ],
+   "example": "Economic stability is essential for the growth of small businesses.",
+   "original": "Political stability is crucial for investment."
+  },
+  {
+   "word": "optimistic",
+   "pronunciation": "/ˌɒptɪˈmɪstɪk/",
+   "meaning": "Hopeful and confident about the future",
+   "bengali": "আশাবাদী",
+   "synonyms": [
+    "hopeful",
+    "positive",
+    "confident"
+   ],
+   "antonyms": [
+    "pessimistic",
+    "negative"
+   ],
+   "example": "She remains optimistic about passing the difficult exam.",
+   "original": "However, we remain optimistic"
+  }
+ ]
+}

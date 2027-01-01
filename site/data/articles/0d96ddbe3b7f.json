@@ -1,0 +1,253 @@
+{
+ "id": "0d96ddbe3b7f",
+ "title": "Reserve buffer shrinks as 2027 begins with rising imports, weak inflows",
+ "url": "https://thefinancialexpress.com.bd/bangladesh/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T10:06:12+00:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh's foreign exchange reserves have decreased recently due to rising import payments, slowing remittances, and central bank market interventions. Although this decline has caused concerns, officials note that the remaining reserves still provide an adequate safety cushion for future import needs.",
+ "words": 713,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187975/14204.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary theme discussed in the article regarding the country's financial situation?",
+   "evidence": "The reserves calculated under the International Monetary Fund's (IMF) BPM6 method stood at $28.64 billion on December 30, down from $32.91 billion on June 30",
+   "show_evidence": true,
+   "options": [
+    "The central bank has permanently stopped all sales of foreign currency.",
+    "Foreign exchange reserves are shrinking due to rising imports and lower remittances.",
+    "A sharp increase in foreign aid has permanently solved the economic crisis.",
+    "Export earnings have completely stopped growing across all major sectors."
+   ],
+   "answer": 1,
+   "explanation": "The entire text focuses on the drop in reserves driven by higher import costs and weaker inflows.",
+   "why_wrong": [
+    "The central bank recently resumed dollar sales, rather than stopping them permanently.",
+    "",
+    "Foreign aid is mentioned as past support, not as a permanent solution to current trends.",
+    "Export earnings actually grew during the period mentioned."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Zahid Hussain believe that higher imports are not entirely negative?",
+   "evidence": "He, however, said higher imports were not necessarily a bad sign, as they could support investment and economic activities.",
+   "show_evidence": true,
+   "options": [
+    "They help boost local investment and stimulate economic activities.",
+    "They guarantee an immediate increase in foreign exchange reserves.",
+    "They completely eliminate the need for international loans.",
+    "They prevent any future inflation in the domestic market."
+   ],
+   "answer": 0,
+   "explanation": "The text states that higher imports can support investment and economic activities.",
+   "why_wrong": [
+    "",
+    "Higher imports actually tend to reduce reserves rather than increase them.",
+    "The text mentions needing loans, not eliminating them.",
+    "The text does not claim that higher imports prevent inflation."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the upcoming ACU payment mentioned in the text?",
+   "evidence": "The country's reserves may face further pressure following the next ACU payment, due next week.",
+   "show_evidence": true,
+   "options": [
+    "It has already been settled without any impact on the banking system.",
+    "It will likely cause foreign exchange reserves to decrease further.",
+    "It will completely replenish the country's foreign currency reserves.",
+    "It will cause remittance inflows to double immediately."
+   ],
+   "answer": 1,
+   "explanation": "Since ACU payments involve settling import bills, they create downward pressure on the reserve balance.",
+   "why_wrong": [
+    "The text states the payment is due next week, so it has not happened yet.",
+    "",
+    "Payments reduce reserves instead of replenishing them.",
+    "ACU payments do not directly cause remittance inflows to double."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'benchmark' most closely mean in the context of import cover?",
+   "evidence": "Internationally, three months of import cover is generally considered a minimum benchmark.",
+   "show_evidence": true,
+   "options": [
+    "A financial penalty imposed on delayed commercial payments",
+    "A specific type of government loan provided by the IMF",
+    "A standard or point of reference used for comparison",
+    "A physical container used for shipping goods internationally"
+   ],
+   "answer": 2,
+   "explanation": "A benchmark is a standard or threshold used to evaluate a situation, such as having enough reserves for three months of imports. Meaning: standard, yardstick, criterion. Bengali: মানদণ্ড. Example: The company set a new sales benchmark for the industry.",
+   "why_wrong": [
+    "It is not a financial penalty.",
+    "It is not a type of loan.",
+    "",
+    "It has nothing to do with physical shipping containers."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "According to the passage, what is the current international standard for minimum import cover?",
+   "evidence": "Internationally, three months of import cover is generally considered a minimum benchmark.",
+   "show_evidence": true,
+   "options": [
+    "Exactly one month of total import payments",
+    "Twelve months of uninterrupted trade",
+    "Three months of import cover",
+    "Six months of merchandise purchases"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that three months of import cover is considered the minimum benchmark internationally.",
+   "why_wrong": [
+    "The text specifies three months, not one.",
+    "The text does not mention twelve months.",
+    "",
+    "The text does not mention six months as the standard."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much did the central bank sell through auctions over the three-day period mentioned?",
+   "evidence": "The central bank sold $441.5 million over three days",
+   "show_evidence": true,
+   "options": [
+    "$1.87 billion",
+    "$144.5 million",
+    "$315.0 million",
+    "$441.5 million"
+   ],
+   "answer": 3,
+   "explanation": "The article states that the central bank sold $441.5 million over three days.",
+   "why_wrong": [
+    "This is the total net dollar sales since September.",
+    "This was only the amount sold on Monday.",
+    "This is an incorrect calculation not found in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When did Bangladesh's foreign exchange reserves cross the $48 billion mark?",
+   "evidence": "Bangladesh's foreign exchange reserves crossed $48 billion in August 2021",
+   "show_evidence": true,
+   "options": [
+    "July 2024",
+    "February 2022",
+    "August 2021",
+    "June 2026"
+   ],
+   "answer": 2,
+   "explanation": "The article clearly gives the date as August 2021.",
+   "why_wrong": [
+    "This is when gross reserves fell to $25.92 billion.",
+    "This is when the Russia-Ukraine war began.",
+    "",
+    "This is when ADB and World Bank loans were disbursed."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "intervention",
+   "pronunciation": "/ˌɪntərˈvɛnʃən/",
+   "meaning": "action taken to improve or help a situation",
+   "bengali": "হস্তক্ষেপ",
+   "synonyms": [
+    "involvement",
+    "interference"
+   ],
+   "antonyms": [
+    "withdrawal",
+    "noninterference"
+   ],
+   "example": "The government's timely market intervention helped lower food prices.",
+   "original": ""
+  },
+  {
+   "word": "disbursement",
+   "pronunciation": "/dɪsˈbɜːrsbənt/",
+   "meaning": "the payment of money from a fund",
+   "bengali": "তহবিল বিতরণ",
+   "synonyms": [
+    "payout",
+    "payment"
+   ],
+   "antonyms": [
+    "collection",
+    "retention"
+   ],
+   "example": "Students are waiting for the official disbursement of their scholarship funds.",
+   "original": "calling for stronger remittance and export earnings, faster disbursement of IMF loans and low-cost financing from development partners"
+  },
+  {
+   "word": "benchmark",
+   "pronunciation": "/ˈbɛntʃmɑːrk/",
+   "meaning": "a standard or point of reference against which things may be compared",
+   "bengali": "মানদণ্ড",
+   "synonyms": [
+    "standard",
+    "criterion"
+   ],
+   "antonyms": [
+    "anomaly",
+    "variable"
+   ],
+   "example": "Her academic results serve as a benchmark for the rest of the class.",
+   "original": "Internationally, three months of import cover is generally considered a minimum benchmark."
+  },
+  {
+   "word": "reserves",
+   "pronunciation": "/rɪˈzɜːrvz/",
+   "meaning": "supplies of a commodity not needed for immediate use but available if required",
+   "bengali": "মজুদ",
+   "synonyms": [
+    "stockpiles",
+    "holdings"
+   ],
+   "antonyms": [
+    "debts",
+    "deficits"
+   ],
+   "example": "The country maintains adequate fuel reserves for emergency situations.",
+   "original": "The reserves calculated under the International Monetary Fund's (IMF) BPM6 method stood at $28.64 billion"
+  },
+  {
+   "word": "remittance",
+   "pronunciation": "/rɪˈmɪtəns/",
+   "meaning": "money sent home by workers living abroad",
+   "bengali": "প্রবাসীর পাঠানো অর্থ",
+   "synonyms": [
+    "transfer",
+    "payment"
+   ],
+   "antonyms": [
+    "withdrawal",
+    "charge"
+   ],
+   "example": "Families in rural areas often rely heavily on foreign remittance.",
+   "original": "Economists and bankers have attributed the pressure mainly to higher import payments, a recent slowdown in remittance inflows"
+  },
+  {
+   "word": "stable",
+   "pronunciation": "/ˈsteɪbəl/",
+   "meaning": "not likely to change or fail; firmly established",
+   "bengali": "স্থিতিশীল",
+   "synonyms": [
+    "steady",
+    "secure"
+   ],
+   "antonyms": [
+    "unstable",
+    "volatile"
+   ],
+   "example": "Good economic policies help keep the local currency stable.",
+   "original": "He said the central bank bought dollars when supply was high and sold them when demand increased to help keep the exchange rate stable."
+  }
+ ]
+}

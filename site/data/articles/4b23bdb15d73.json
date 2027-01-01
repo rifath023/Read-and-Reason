@@ -1,0 +1,248 @@
+{
+ "id": "4b23bdb15d73",
+ "title": "Former AL MP Shahin Chakladar among 124 named in case over Jashore DB officer Babla Das killing",
+ "url": "https://www.tbsnews.net/bangladesh/former-al-mp-shahin-chakladar-among-124-named-case-over-jashore-db-officer-babla-das",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-01T15:55:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A murder case has been filed in Jashore following the death of a police officer during political violence involving local political leaders and activists. Meanwhile, security forces have detained several suspects accused of supplying explosives and linked them to the ongoing investigation.",
+ "words": 597,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/31/babla_das.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did party activists reportedly gather in Jashore city according to the case files?",
+   "evidence": "According to the case files, police received intelligence that leaders and activists of the Awami League and its affiliated organisations were planning sabotage",
+   "show_evidence": true,
+   "options": [
+    "To plan and carry out sabotage related to a planned return announcement",
+    "To attend a peaceful memorial service for injured party members",
+    "To surrender their weapons to local law enforcement officers",
+    "To protest the closure of the Benapole land port by authorities"
+   ],
+   "answer": 0,
+   "explanation": "The text states that intelligence indicated activists were planning sabotage linked to an announcement regarding a political return.",
+   "why_wrong": [
+    "",
+    "The text describes them gathering to launch an attack and carry out sabotage, not a peaceful service.",
+    "The text states they gathered carrying firearms and attacked police, not to surrender.",
+    "There is no mention of the land port being closed by authorities."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the four individuals detained from the Ansar Camp area?",
+   "evidence": "After questioning, they will be shown arrested in the murder case of SI Babla Das, he added.",
+   "show_evidence": true,
+   "options": [
+    "They were found working secretly as undercover police informants",
+    "They are expected to face charges related to the police officer's death",
+    "They were innocent bystanders caught during a routine traffic stop",
+    "They had no prior criminal record before their detention by security forces"
+   ],
+   "answer": 1,
+   "explanation": "Since police stated they will be shown arrested in the murder case after questioning, it can be inferred they are suspected of involvement in that serious crime.",
+   "why_wrong": [
+    "The text describes them as suspects in making and supplying explosives and sabotage, not informants.",
+    "",
+    "They were picked up during raids targeting bomb-making and sabotage suspects, not as random bystanders.",
+    "Police records show they already had several pending cases against them."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total people were initially named in the murder case?",
+   "evidence": "Former Jashore lawmaker and district Awami League General Secretary Shahin Chakladar is among 124 people named in a case filed over the killing",
+   "show_evidence": true,
+   "options": [
+    "Exactly 500 people",
+    "Around 600 politicians",
+    "A total of 124 people",
+    "Only 4 individuals"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly mentions that 124 people are named in the case.",
+   "why_wrong": [
+    "500 to 600 is the number of unidentified people accused, not the named ones.",
+    "While 500-600 unidentified people were accused, the named total is 124, not all politicians.",
+    "",
+    "Four people were detained or arrested so far, but 124 were named."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'withheld the names of the accused' mean in the context of the police's actions?",
+   "evidence": "Police had initially withheld the names of the accused, citing the interests of the investigation.",
+   "show_evidence": true,
+   "options": [
+    "Law enforcement officers permanently deleted all records of the suspects.",
+    "The police chose not to release the identities publicly for a temporary period.",
+    "Authorities forgot to write down the names during the official interrogation.",
+    "The suspects successfully hid their true identities from the detectives."
+   ],
+   "answer": 1,
+   "explanation": "To withhold names in an investigation means keeping them secret from the public temporarily to protect the progress of the case.",
+   "why_wrong": [
+    "Withheld temporarily does not mean permanently deleted.",
+    "",
+    "The text states they withheld names citing investigation interests, not because they forgot.",
+    "The police possessed the names but chose not to disclose them initially."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the meaning of the word 'exile' as used in the article?",
+   "evidence": "ousted prime minister Sheikh Hasina, in exile in India",
+   "show_evidence": true,
+   "options": [
+    "Working as a high-ranking diplomat representing a foreign government",
+    "Attending an educational institution located in a neighboring nation",
+    "Traveling temporarily for business and leisure across international borders",
+    "Living away from one's native country, typically for political reasons"
+   ],
+   "answer": 3,
+   "explanation": "Exile refers to the state of being barred from one's native country, typically for political or punitive reasons. Synonyms: banishment, deportation, expulsion. Antonyms: repatriation, return, welcome. Example sentence: The former leader lived in exile for years before returning home.",
+   "why_wrong": [
+    "Exile implies being forced or driven away, not serving as an official diplomat.",
+    "It refers to forced absence from home, not studying abroad voluntarily.",
+    "It is not a casual or short-term business trip.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which hospital received Constable Sheikh Asadul Islam after his condition became critical?",
+   "evidence": "Constable Sheikh Asadul Islam was later transferred to Dhaka Medical College Hospital as his condition was critical",
+   "show_evidence": true,
+   "options": [
+    "Dhaka Medical College Hospital",
+    "Ansar Camp Medical Center",
+    "Jashore 250-bed General Hospital",
+    "Kotwali Model Police Clinic"
+   ],
+   "answer": 0,
+   "explanation": "The text clearly states that Constable Sheikh Asadul Islam was transferred to Dhaka Medical College Hospital.",
+   "why_wrong": [
+    "",
+    "This facility is not mentioned as a hospital for treating the injured constable.",
+    "He was initially treated there before being transferred elsewhere.",
+    "This is a police station, not the hospital where he was transferred."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sabotage",
+   "pronunciation": "/ˈsæbəˌtɑːʒ/",
+   "meaning": "Deliberately destroy, damage, or obstruct something, especially for political or military advantage",
+   "bengali": "নাশকতা",
+   "synonyms": [
+    "vandalism",
+    "subversion",
+    "damage",
+    "disruption"
+   ],
+   "antonyms": [
+    "protection",
+    "construction",
+    "repair"
+   ],
+   "example": "The group plotted a sabotage attack against public infrastructure.",
+   "original": "planning sabotage in connection with the announcement"
+  },
+  {
+   "word": "ousted",
+   "pronunciation": "/aʊstɪd/",
+   "meaning": "Driven out or forcibly removed from a position of power or office",
+   "bengali": "ক্ষমতাচ্যুত",
+   "synonyms": [
+    "dethroned",
+    "deposed",
+    "overthrown",
+    "removed"
+   ],
+   "antonyms": [
+    "installed",
+    "elected",
+    "appointed"
+   ],
+   "example": "The ousted leader attempted to regain political influence.",
+   "original": "ousted prime minister Sheikh Hasina"
+  },
+  {
+   "word": "exile",
+   "pronunciation": "/ˈɛksaɪl/",
+   "meaning": "The state of being barred from one's native country, typically for political reasons",
+   "bengali": "নির্বাসন",
+   "synonyms": [
+    "banishment",
+    "deportation",
+    "expulsion"
+   ],
+   "antonyms": [
+    "repatriation",
+    "return",
+    "welcome"
+   ],
+   "example": "She spent a decade in political exile before coming back.",
+   "original": "in exile in India"
+  },
+  {
+   "word": "detain",
+   "pronunciation": "/dɪˈteɪn/",
+   "meaning": "Keep someone in official custody, typically for questioning about a crime",
+   "bengali": "আটকে রাখা",
+   "synonyms": [
+    "hold",
+    "arrest",
+    "confine",
+    "imprison"
+   ],
+   "antonyms": [
+    "release",
+    "liberate",
+    "free"
+   ],
+   "example": "Security forces decided to detain the suspects for further interrogation.",
+   "original": "security forces detained four people"
+  },
+  {
+   "word": "inquest",
+   "pronunciation": "/ˈɪnkwɛst/",
+   "meaning": "A judicial inquiry to ascertain the facts relating to an incident, such as a death",
+   "bengali": "লাশ তদন্ত",
+   "synonyms": [
+    "investigation",
+    "inquiry",
+    "probe"
+   ],
+   "antonyms": [
+    "ignore",
+    "concealment"
+   ],
+   "example": "An official inquest was held to determine the exact cause of death.",
+   "original": "an inquest was conducted in the presence of Executive Magistrate"
+  },
+  {
+   "word": "prominent",
+   "pronunciation": "/ˈprɒmɪnənt/",
+   "meaning": "Important, famous, or well-known within a particular sphere",
+   "bengali": "বিশিষ্ট",
+   "synonyms": [
+    "notable",
+    "eminent",
+    "leading",
+    "distinguished"
+   ],
+   "antonyms": [
+    "obscure",
+    "unknown",
+    "insignificant"
+   ],
+   "example": "Several prominent figures attended the national conference.",
+   "original": "Among the prominent names in the case"
+  }
+ ]
+}
