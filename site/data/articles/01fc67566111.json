@@ -1,0 +1,247 @@
+{
+ "id": "01fc67566111",
+ "title": "US, Israel launch new airstrikes against Iran",
+ "url": "https://thefinancialexpress.com.bd/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T02:41:58+00:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "The United States and Israel have launched a major wave of joint airstrikes against Iran, targeting its nuclear program and infrastructure. This escalation has drawn political backlash at home, where the conflict remains largely unpopular among the American public.",
+ "words": 646,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_72566a68699a521fbad99a27ee14bd59.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary subject of the newspaper article?",
+   "evidence": "This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, ‌and drone attack",
+   "show_evidence": true,
+   "options": [
+    "A peaceful resolution between Iran and international diplomats",
+    "An upcoming election in the United States House of Representatives",
+    "New joint US and Israeli military airstrikes against Iran",
+    "The complete destruction of global shipping lanes and oil supply"
+   ],
+   "answer": 2,
+   "explanation": "The article centers on the newly launched missile and drone attacks by the US and Israel on Iran.",
+   "why_wrong": [
+    "Negotiations are currently stalled, and the article discusses military strikes rather than peace.",
+    "The election of a House speaker is a minor supporting detail, not the main focus.",
+    "",
+    "While energy infrastructure is mentioned, the core topic is the military strikes themselves."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"obliterated\" mean in the context of the warning given to Iran?",
+   "evidence": "their energy and other elements of Iranian energy, infrastructure and economy will be simultaneously obliterated.",
+   "show_evidence": true,
+   "options": [
+    "Completely destroyed or wiped out",
+    "Carefully protected and defended",
+    "Slightly damaged or scratched",
+    "Slowly rebuilt over a long time"
+   ],
+   "answer": 0,
+   "explanation": "Obliterated means to destroy completely. Synonyms: decimated, demolished, annihilated. Antonyms: built, created, preserved. Example sentence: The fierce storm completely obliterated the small coastal village.",
+   "why_wrong": [
+    "",
+    "The text warns of destruction, not protection.",
+    "The context implies total destruction, not minor damage.",
+    "The word refers to destruction, not rebuilding."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the United States initially launch the war against Iran last February?",
+   "evidence": "The US president launched the war against Iran last February with the goal of stopping Tehran from developing nuclear weapons",
+   "show_evidence": true,
+   "options": [
+    "To help Iranian leadership rebuild their cities",
+    "To stop Tehran from developing nuclear weapons",
+    "To secure free shipping through the Red Sea",
+    "To respond to missile attacks on Israeli cities"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states the war's initial goal was stopping Tehran from developing nuclear weapons.",
+   "why_wrong": [
+    "The strikes aim to disrupt and degrade, not help rebuild Iranian cities.",
+    "",
+    "While shipping is mentioned, the stated primary goal of the war was stopping nuclear development.",
+    "The text states the war started last February, before these specific recent missile launches."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the American public's view of the conflict with Iran?",
+   "evidence": "The war is deeply unpopular among Americans, Reuters/Ipsos polling shows.",
+   "show_evidence": true,
+   "options": [
+    "Most Americans strongly support the continuation of the war.",
+    "Republicans universally oppose any military actions.",
+    "The American public is divided, with low overall approval for the war.",
+    "Voters care very little about foreign policy decisions."
+   ],
+   "answer": 2,
+   "explanation": "Polling shows the war is deeply unpopular overall, though there is some support within Trump's own party, indicating a division.",
+   "why_wrong": [
+    "Only 23% approved of the handling of the war, meaning most do not support it.",
+    "Approval among Republicans was actually at 54%, not universally opposed.",
+    "",
+    "Voters clearly reacted, as the promise abandonment led to losing control of Congress."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific name did the Israeli military give to the joint operation with the US?",
+   "evidence": "The Israeli military separately said ​it had begun \"Operation True Alliance\" with the US against Iran",
+   "show_evidence": true,
+   "options": [
+    "Operation Middle East Peace",
+    "Operation Desert Storm",
+    "Operation Freedom Shield",
+    "Operation True Alliance"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly names the joint operation as 'Operation True Alliance'.",
+   "why_wrong": [
+    "The text does not refer to the operation by this name.",
+    "That is a historical military operation name not found in this text.",
+    "This name is not mentioned anywhere in the article.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase \"grinding stalemate\" imply about the conflict in the months prior to the new strikes?",
+   "evidence": "The war then settled into ⁠a grinding stalemate, ​with the US blockading Iranian ports, Iran targeting oil tankers",
+   "show_evidence": true,
+   "options": [
+    "Iran had completely surrendered its navy to the United States.",
+    "A peaceful agreement was successfully signed by both nations.",
+    "The military conflict had completely ended and troops were sent home.",
+    "Both sides were locked in a slow, exhausting conflict without major victories."
+   ],
+   "answer": 3,
+   "explanation": "A stalemate refers to a situation where neither side can make meaningful progress, and 'grinding' suggests it was slow and exhausting.",
+   "why_wrong": [
+    "There is no mention of Iran surrendering its navy.",
+    "Negotiations were stalled, and actions like blockades continued.",
+    "The conflict did not end; it continued with blockades and targeted attacks.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How did Democratic Representative Hakeem Jeffries plan to address the war in Iran?",
+   "evidence": "House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran.",
+   "show_evidence": true,
+   "options": [
+    "By increasing funding for new drone development",
+    "By proposing binding legislation to end the war",
+    "By negotiating directly with the Iranian parliament",
+    "By supporting the president's handling of the conflict"
+   ],
+   "answer": 1,
+   "explanation": "Jeffries stated that House Democrats would advance binding legislation to end the war.",
+   "why_wrong": [
+    "The legislation is meant to stop the war, not increase funding for weapons.",
+    "",
+    "Jeffries is a US representative planning domestic legislative action, not foreign negotiation.",
+    "Democrats opposed the war and called it reckless and costly."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "obliterate",
+   "pronunciation": "/əˈblɪtəreɪt/",
+   "meaning": "To destroy utterly; wipe out.",
+   "bengali": "সম্পূর্ণ ধ্বংস করা",
+   "synonyms": [
+    "annihilate",
+    "decimate",
+    "demolish"
+   ],
+   "antonyms": [
+    "create",
+    "build",
+    "preserve"
+   ],
+   "example": "The strong earthquake threatened to obliterate the entire neighborhood.",
+   "original": "their energy and other elements of Iranian energy, infrastructure and economy will be simultaneously obliterated."
+  },
+  {
+   "word": "unimpeded",
+   "pronunciation": "/ˌʌnɪmˈpiːdɪd/",
+   "meaning": "Not hindered or obstructed.",
+   "bengali": "অবিঘ্নিত বা বাধাহীন",
+   "synonyms": [
+    "unobstructed",
+    "clear",
+    "free"
+   ],
+   "antonyms": [
+    "blocked",
+    "obstructed",
+    "hindered"
+   ],
+   "example": "The cargo ship enjoyed unimpeded travel across the calm sea.",
+   "original": "allow shipping through the Strait of Hormuz unimpeded."
+  },
+  {
+   "word": "stalemate",
+   "pronunciation": "/ˈsteɪlmeɪt/",
+   "meaning": "A situation in which further action or progress by opposing parties seems impossible.",
+   "bengali": "অচল অবস্থা",
+   "synonyms": [
+    "deadlock",
+    "impasse",
+    "standoff"
+   ],
+   "antonyms": [
+    "progress",
+    "breakthrough",
+    "solution"
+   ],
+   "example": "The political parties reached a stalemate over the new budget proposal.",
+   "original": "The war then settled into ⁠a grinding stalemate, ​with the US blockading Iranian ports"
+  },
+  {
+   "word": "dwindling",
+   "pronunciation": "/ˈdwɪndlɪŋ/",
+   "meaning": "Gradually shrinking in size, amount, or strength.",
+   "bengali": "হ্রাসপ্রাপ্ত",
+   "synonyms": [
+    "diminishing",
+    "decreasing",
+    "waning"
+   ],
+   "antonyms": [
+    "growing",
+    "increasing",
+    "expanding"
+   ],
+   "example": "We need to go to the market because our food supplies are dwindling.",
+   "original": "Trump, warned about dwindling US weapons supplies, focused on putting economic pressure on Tehran."
+  },
+  {
+   "word": "tangible",
+   "pronunciation": "/ˈtændʒəbl/",
+   "meaning": "Perceptible by touch or clear and definite.",
+   "bengali": "বাস্তব বা স্পর্শগ্রাহ্য",
+   "synonyms": [
+    "palpable",
+    "real",
+    "concrete"
+   ],
+   "antonyms": [
+    "intangible",
+    "abstract",
+    "vague"
+   ],
+   "example": "The detective found tangible evidence left at the crime scene.",
+   "original": "Ebrahim Azizi, head of the Iranian parliament's national ​security committee, said all US-Israeli \"tangible and intangible assets\" were now targets"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id": "01426cc49d01",
+ "title": "Bangladesh needs a health revolution, not a construction boom",
+ "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-needs-health-revolution-not-construction-boom-4375426",
+ "source": "The Daily Star",
+ "author": "Ahmed Mushtaque Raza Chowdhury",
+ "published": "2027-01-02T09:00:37+06:00",
+ "category": "National Affairs",
+ "difficulty": "Advanced",
+ "summary": "The article evaluates the Bangladeshi government's new health budget and reform initiatives as it approaches its first anniversary. While acknowledging positive steps like increased funding and primary healthcare commitments, the author critiques a heavy bias toward expensive hospital construction and procurement, urging stronger governance, transparency, and community participation to achieve a true health revolution rather than a mere construction boom.",
+ "words": 1214,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/ed1-Health_new.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why does the author raise concerns about the high allocation of funds toward construction and medical equipment?",
+   "evidence": "large construction and procurement contracts create lucrative opportunities for corruption. Preventing a thousand strokes offers fewer contracts to award and no ribbon to cut.",
+   "show_evidence": true,
+   "options": [
+    "Physical facilities are universally proven to reduce out-of-pocket spending faster than medicine distribution.",
+    "Such contracts often stem from political visibility and commercial incentives, creating opportunities for corruption while neglecting preventive care.",
+    "Medical equipment cannot be operated in upazila health complexes due to chronic electricity shortages.",
+    "Construction projects are completely illegal under current Bangladeshi fiscal policy."
+   ],
+   "answer": 1,
+   "explanation": "The text explains that a bias toward construction persists due to political visibility, commercial incentives, and lucrative opportunities for corruption, often at the expense of preventive care and essential medicines.",
+   "why_wrong": [
+    "The text actually questions this approach, noting high out-of-pocket spending on medicines and insufficient focus on prevention.",
+    "",
+    "The author notes that equipment has stayed idle due to poor planning, but does not cite electricity shortages.",
+    "The article does not state that construction projects are illegal."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Based on the article, what does the author imply about the relationship between increased budget allocations and institutional capacity?",
+   "evidence": "Increasing resources without reforming governance risks financing the very dysfunctions it has promised to eliminate.",
+   "show_evidence": true,
+   "options": [
+    "Financial resources are useless unless accompanied by rigorous governance, transparency, and implementation capacity.",
+    "More money automatically translates to better public health outcomes.",
+    "Budgets should be reduced until corruption is completely eradicated from society.",
+    "The health ministry has already proven its ability to spend development allocations efficiently."
+   ],
+   "answer": 0,
+   "explanation": "The author notes that low project allocation usage and governance failures mean that simply pumping money into the system without institutional reform will only finance existing problems.",
+   "why_wrong": [
+    "",
+    "The text explicitly warns against assuming potential equals progress.",
+    "The author supports increased resources, provided they are tied to structural reforms and planning.",
+    "Government data showed the ministry used only about 4.5 percent of direct development allocations, indicating weak implementation capacity."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'manifestation' as it is used in the phrase 'corruption is often a manifestation of deeper institutional failures'?",
+   "evidence": "corruption is often a manifestation of deeper institutional failures",
+   "show_evidence": true,
+   "options": [
+    "An intentional disguise",
+    "A hidden solution",
+    "A visible sign or symptom",
+    "A formal legal contract"
+   ],
+   "answer": 2,
+   "explanation": "In this context, 'manifestation' means an outward sign or symptom of a deeper underlying problem. Synonyms include expression, indication, and sign. Example: 'Frequent delays are a manifestation of poor project management.'",
+   "why_wrong": [
+    "It is an unintentional or natural result of underlying failures, not a disguise.",
+    "It refers to a visible outcome, not a hidden solution.",
+    "",
+    "It is not a legal document or contract."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the rhetorical question 'Are we building a PHC system supported by hospitals, or a hospital system supplemented by PHC?' highlight?",
+   "evidence": "Are we building a PHC system supported by hospitals, or a hospital system supplemented by PHC?",
+   "show_evidence": true,
+   "options": [
+    "A debate over whether primary healthcare or large hospitals should form the core foundation of the national health strategy",
+    "An administrative disagreement over which ministry should control urban waste management",
+    "A technical dispute regarding the exact number of beds required in regional medical colleges",
+    "A financial calculation concerning the international exchange rate for medical equipment imports"
+   ],
+   "answer": 0,
+   "explanation": "The question highlights the misplaced priority of focusing on massive hospital construction rather than making primary healthcare the foundational base of the health system.",
+   "why_wrong": [
+    "",
+    "It concerns healthcare policy structure, not urban waste management.",
+    "It is a structural strategic question, not a mere bed count dispute.",
+    "It does not deal with international exchange rates."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the article, what was the bed occupancy rate in upazila complexes in 2024?",
+   "evidence": "Upazila complexes also provide PHC and referral care, and their average bed occupancy was 111 percent in 2024.",
+   "show_evidence": true,
+   "options": [
+    "111 percent",
+    "50 percent",
+    "79 percent",
+    "90 percent"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that the average bed occupancy in upazila complexes was 111 percent in 2024.",
+   "why_wrong": [
+    "",
+    "This percentage does not appear in the text as an occupancy rate.",
+    "This figure refers to household health expenditure percentages.",
+    "This figure relates to financial hardship faced by the poorest fifth in 2022."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific target has the government's Five-Year Strategic Framework set regarding out-of-pocket health spending by 2031?",
+   "evidence": "reducing the out-of-pocket share of health spending to 50 percent by 2031",
+   "show_evidence": true,
+   "options": [
+    "Increasing it to match regional averages",
+    "Capping it at 79 percent",
+    "Eliminating it completely to zero percent",
+    "Reducing it to 50 percent"
+   ],
+   "answer": 3,
+   "explanation": "The article states that the strategic framework aims to reduce the out-of-pocket share of health spending to 50 percent by 2031.",
+   "why_wrong": [
+    "The text does not mention matching regional averages.",
+    "Household spending was already 79.3 percent in 2023; the goal is to lower it, not cap it there.",
+    "The text does not mention eliminating out-of-pocket spending entirely.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "manifestation",
+   "pronunciation": "/ˌmænɪfɛˈsteɪʃən/",
+   "meaning": "an event, action, or object that clearly shows or embodies something abstract or theoretical",
+   "bengali": "প্রকাশ / বহিঃপ্রকাশ",
+   "synonyms": [
+    "indication",
+    "expression",
+    "sign",
+    "display"
+   ],
+   "antonyms": [
+    "concealment",
+    "obscurity"
+   ],
+   "example": "High inflation is often a manifestation of underlying economic instability.",
+   "original": "corruption is often a manifestation of deeper institutional failures"
+  },
+  {
+   "word": "stunted",
+   "pronunciation": "/ˈstʌntɪd/",
+   "meaning": "prevented from growing or developing properly",
+   "bengali": "বিকাশ বাধাগ্রস্ত",
+   "synonyms": [
+    "underdeveloped",
+    "arrested",
+    "inhibited"
+   ],
+   "antonyms": [
+    "thriving",
+    "developed"
+   ],
+   "example": "Malnutrition can leave children physically and cognitively stunted.",
+   "original": "nearly one in four under-fives remain stunted"
+  },
+  {
+   "word": "earmarked",
+   "pronunciation": "/ˈɪərmɑːrkt/",
+   "meaning": "set aside for a particular purpose",
+   "bengali": "নির্দিষ্ট করে রাখা",
+   "synonyms": [
+    "allocated",
+    "reserved",
+    "designated"
+   ],
+   "antonyms": [
+    "unrestricted",
+    "unassigned"
+   ],
+   "example": "The grant money was earmarked specifically for library renovations.",
+   "original": "Of the total, Tk 44,752 crore is earmarked for upgrading upazila health complexes"
+  },
+  {
+   "word": "procurement",
+   "pronunciation": "/prəˈkjʊərmənt/",
+   "meaning": "the action of obtaining or purchasing supplies or services",
+   "bengali": "সংগ্রহ / ক্রয়",
+   "synonyms": [
+    "purchasing",
+    "acquisition",
+    "obtaining"
+   ],
+   "antonyms": [
+    "disposal",
+    "loss"
+   ],
+   "example": "The hospital streamlined its procurement process for essential medicines.",
+   "original": "Why does the bias towards hospital construction and equipment procurement persist?"
+  },
+  {
+   "word": "pluralism",
+   "pronunciation": "/ˈplʊərəlɪzəm/",
+   "meaning": "a condition or system in which two or more states, groups, or sources of authority coexist",
+   "bengali": "বহুত্ববাদ",
+   "synonyms": [
+    "diversity",
+    "multilateralism"
+   ],
+   "antonyms": [
+    "uniformity",
+    "monopoly"
+   ],
+   "example": "Institutional pluralism ensures that various organizations contribute to public welfare.",
+   "original": ""
+  },
+  {
+   "word": "insulate",
+   "pronunciation": "/ˈɪnsəleɪt/",
+   "meaning": "protect something by interposing material that prevents the loss of heat or the intrusion of harmful elements",
+   "bengali": "রক্ষা করা / আলাদা রাখা",
+   "synonyms": [
+    "shield",
+    "protect",
+    "isolate",
+    "safeguard"
+   ],
+   "antonyms": [
+    "expose",
+    "vulnerable"
+   ],
+   "example": "Civil servants must be insulated from political interference.",
+   "original": "Will recruitment, postings and promotions be insulated from political interference?"
+  }
+ ]
+}

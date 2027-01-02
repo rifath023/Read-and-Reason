@@ -1,0 +1,156 @@
+{
+ "id": "026cfa66bffb",
+ "title": "Defeat, Messi chants make it a miserable start to 2027 for Ronaldo",
+ "url": "https://www.thedailystar.net/sports/football/news/defeat-messi-chants-make-it-miserable-start-2027-ronaldo-4375611",
+ "source": "The Daily Star",
+ "author": "Agencies",
+ "published": "2027-01-02T09:08:11+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "Cristiano Ronaldo and his team Al Nassr faced a difficult beginning to the year 2027 after losing to Al Hilal. During the match, rival supporters chanted Lionel Messi's name, and Ronaldo was eventually substituted without scoring any goals.",
+ "words": 388,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/2027-01-01T184951Z_1972376287_UP1EN111C7G1L_RTRMADP_3_SOCCER-SAUDI-NSR-HIL.JPG",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What was the primary outcome of the football match for Al Nassr?",
+   "evidence": "Al Nassr suffered a 1-0 home defeat to Saudi Pro League title rivals Al Hilal on Friday",
+   "show_evidence": true,
+   "options": [
+    "They secured a draw through a late equalizer",
+    "They won the match despite missing key players",
+    "They suffered a narrow defeat to their rivals",
+    "They secured a comfortable victory at home"
+   ],
+   "answer": 2,
+   "explanation": "The text states that Al Nassr suffered a 1-0 home defeat against their title rivals Al Hilal.",
+   "why_wrong": [
+    "They failed to find an equalizer.",
+    "They did not win the game.",
+    "",
+    "They did not win the match."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How did the opposing fans try to psychologically affect Ronaldo during the game?",
+   "evidence": "opposition fans taunted him with chants of Lionel Messi's name.",
+   "show_evidence": true,
+   "options": [
+    "By cheering loudly whenever he touched the ball",
+    "By chanting the name of his long-time rival",
+    "By singing songs about his previous club teams",
+    "By applauding his historical career milestones"
+   ],
+   "answer": 1,
+   "explanation": "The article mentions that opposition fans taunted Ronaldo by chanting Lionel Messi's name.",
+   "why_wrong": [
+    "Fans specifically chanted a name rather than just cheering.",
+    "",
+    "Fans chanted Messi's name, not songs about previous clubs.",
+    "Fans taunted him, they did not applaud him."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "In which minute was the winning goal of the match scored?",
+   "evidence": "converting Crysencio Summerville's cross in the 29th minute to put the visitors ahead.",
+   "show_evidence": true,
+   "options": [
+    "In the 21st minute of the game",
+    "In the 81st minute of the game",
+    "In the 29th minute of the game",
+    "In the 43rd minute of the game"
+   ],
+   "answer": 2,
+   "explanation": "The substitute Sultan Mandash scored by converting a cross in the 29th minute.",
+   "why_wrong": [
+    "The goal did not happen in the 21st minute.",
+    "The 81st minute was when Ronaldo was substituted.",
+    "",
+    "The 43rd minute was when Ronaldo hit the crossbar."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Ronaldo's progress toward his career goal milestone after this match?",
+   "evidence": "Having ended 2026 with 992 career goals, the 41-year-old failed to add to his tally",
+   "show_evidence": true,
+   "options": [
+    "He remained stuck on 992 career goals for now",
+    "He surpassed the target by scoring a hat-trick",
+    "He decided to retire immediately after the game",
+    "He successfully reached the 1,000-goal milestone"
+   ],
+   "answer": 0,
+   "explanation": "Since he ended 2026 with 992 goals and failed to add to his tally in this match, his goal count remained unchanged.",
+   "why_wrong": [
+    "",
+    "He failed to score any goals in this match.",
+    "There is no mention of him retiring.",
+    "He did not reach the 1000-goal milestone."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'decisive' mean as used in the article?",
+   "evidence": "Sultan Mandash's first-half strike proved decisive in the Riyadh derby",
+   "show_evidence": true,
+   "options": [
+    "Unimportant or completely accidental",
+    "Hesitant and lacking any clear impact",
+    "Temporary and subject to change later",
+    "Having the power to settle an outcome"
+   ],
+   "answer": 3,
+   "explanation": "Decisive means settling an issue or producing a final result. Synonyms include conclusive and determining. Example: Her penalty kick proved decisive in winning the championship.",
+   "why_wrong": [
+    "The goal was very important, not unimportant.",
+    "The goal settled the match, it was not hesitant.",
+    "The goal's effect was permanent for the match result.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Why did the referee disallow Gabriel Martinelli's initial goal?",
+   "evidence": "his effort was ruled out for offside following a VAR review.",
+   "show_evidence": true,
+   "options": [
+    "Because the player was in an offside position",
+    "Because the ball went out of bounds",
+    "Because a foul was committed on the keeper",
+    "Because the shot was taken after the whistle"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that Martinelli's effort was ruled out for offside after a VAR review.",
+   "why_wrong": [
+    "",
+    "The ball did not go out of bounds before the shot.",
+    "No foul was mentioned in relation to the disallowed goal.",
+    "The whistle did not stop the play before the shot."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is the head coach of Al Nassr mentioned in the article?",
+   "evidence": "with coach Ange Postecoglou opting to withdraw Ronaldo in the 81st minute",
+   "show_evidence": true,
+   "options": [
+    "Gabriel Martinelli",
+    "Simone Inzaghi",
+    "Ange Postecoglou",
+    "Sultan Mandash"
+   ],
+   "answer": 2,
+   "explanation": "The article states that coach Ange Postecoglou chose to substitute Ronaldo.",
+   "why_wrong": [
+    "Gabriel Martinelli is a player.",
+    "Simone Inzaghi is the coach of Al Hilal.",
+    "",
+    "Sultan Mandash is a player who scored."
+   ]
+  }
+ ],
+ "vocabulary": []
+}
