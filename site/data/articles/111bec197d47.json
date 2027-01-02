@@ -1,0 +1,256 @@
+{
+ "id": "111bec197d47",
+ "title": "A calendar without the means to deliver",
+ "url": "https://www.thedailystar.net/sports/more-sports/news/calendar-without-the-means-deliver-4375321",
+ "source": "The Daily Star",
+ "author": "Sports Reporter",
+ "published": "2027-01-02T08:02:06+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "The National Sports Council introduced a comprehensive calendar for 2027 covering twenty disciplines to promote uninterrupted sports nationwide. However, officials and observers worry the plan will struggle due to financial shortages and disorganized local associations.",
+ "words": 566,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/WhatsApp%20Image%202027-01-01%20at%207.07.39%20PM.jpeg",
+ "questions": [
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'unveiled' mean in the context of the first paragraph?",
+   "evidence": "The National Sports Council (NSC) has unveiled an ambitious plan yesterday to keep sporting activities running throughout 2027",
+   "show_evidence": true,
+   "options": [
+    "To physically remove a covering from a monument or statue",
+    "To cancel a scheduled event due to bad weather",
+    "To hide a secret document from government authorities",
+    "To officially announce or reveal something new to the public"
+   ],
+   "answer": 3,
+   "explanation": "In this context, unveiled means to make known or disclose a new plan or project. Synonyms include revealed, disclosed, and introduced. Example: The company unveiled its new smartphone model at the conference.",
+   "why_wrong": [
+    "This is the literal meaning of removing a veil, not the figurative one used here.",
+    "The text describes introducing a plan, not canceling an event.",
+    "The text describes revealing a plan, not hiding anything.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How are national federations currently managing their regular competitions in Dhaka?",
+   "evidence": "particularly when national federations themselves are struggling to organise regular competitions in Dhaka due to financial constraints.",
+   "show_evidence": true,
+   "options": [
+    "They are successfully hosting events across all upazilas without issue.",
+    "They are receiving abundant funds from international cricket bodies.",
+    "They are facing financial difficulties that hinder their regular events.",
+    "They have suspended all activities until the year 2027 arrives."
+   ],
+   "answer": 2,
+   "explanation": "The article states that national federations are struggling to organise regular competitions in Dhaka because of financial constraints.",
+   "why_wrong": [
+    "They are struggling even in Dhaka, let alone across all upazilas.",
+    "The text notes financial constraints, not abundant funds from international bodies.",
+    "",
+    "They are struggling with regular programs, but the text does not say all activities are suspended until 2027."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "Why are some sports officials skeptical about the new calendar despite assurances from NSC directors?",
+   "evidence": "That assurance has done little to ease the concerns of federation officials, some of whom were present at the press conference.",
+   "show_evidence": true,
+   "options": [
+    "They believe too many sports disciplines were left out of the list.",
+    "They want football and cricket to share the same four-month window.",
+    "They prefer that sports remain strictly confined to the capital city.",
+    "Their own organizations already struggle with resources and operational limits."
+   ],
+   "answer": 3,
+   "explanation": "Officials doubt the plan because they already struggle to arrange youth and national championships in Dhaka, making a nationwide rollout seem unrealistic.",
+   "why_wrong": [
+    "Twenty major disciplines were included, and the text doesn't mention complaints about missing sports.",
+    "Football and cricket have separate assigned months in the plan.",
+    "Officials actually want district associations to be empowered, showing interest in local sports.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many total sports disciplines have been included in the NSC calendar?",
+   "evidence": "drawing up a unified calendar covering 20 disciplines across divisions, districts and upazilas.",
+   "show_evidence": true,
+   "options": [
+    "Twenty sports disciplines",
+    "Twenty-four sports disciplines",
+    "Fourteen sports disciplines",
+    "Ten sports disciplines"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that the calendar covers 20 disciplines.",
+   "why_wrong": [
+    "",
+    "The number twenty-four is incorrect as twenty disciplines are listed.",
+    "The number fourteen is not supported by the text.",
+    "The number ten is incorrect based on the text."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the author imply by stating that 'ambition appears to have run ahead of the arrangements'?",
+   "evidence": "However, the ambition appears to have run ahead of the arrangements needed to make it work",
+   "show_evidence": true,
+   "options": [
+    "The sports teams are training harder than the facilities can support.",
+    "The government finished the administrative groundwork before the announcement.",
+    "The calendar was published months earlier than the scheduled start date.",
+    "The planners announced a grand goal before securing the necessary support and funds."
+   ],
+   "answer": 3,
+   "explanation": "This phrase means the goals of the plan are much bigger than the actual preparation, funding, and logistical steps taken to achieve them.",
+   "why_wrong": [
+    "The text discusses administrative and financial arrangements, not training intensity.",
+    "The text explicitly states that the groundwork is missing, making this option incorrect.",
+    "The phrase refers to lack of preparation, not publishing a schedule early.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which sport has been allocated the months from March to June in the new schedule?",
+   "evidence": "Football has been allocated four months from March to June and cricket from November to February",
+   "show_evidence": true,
+   "options": [
+    "Cricket",
+    "Hockey",
+    "Football",
+    "Athletics"
+   ],
+   "answer": 2,
+   "explanation": "The article states that football has been allocated four months from March to June.",
+   "why_wrong": [
+    "Cricket has been allocated from November to February.",
+    "Hockey is assigned a standard two-month window like most other sports.",
+    "",
+    "Athletics is one of the other disciplines with a standard two-month window."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "unveiled",
+   "pronunciation": "/ˌʌnˈveɪld/",
+   "meaning": "show or announce a new plan or product to the public for the first time",
+   "bengali": "উন্মোচিত করা",
+   "synonyms": [
+    "revealed",
+    "disclosed",
+    "introduced"
+   ],
+   "antonyms": [
+    "concealed",
+    "hidden",
+    "suppressed"
+   ],
+   "example": "The committee unveiled its new strategy for improving public health.",
+   "original": "The National Sports Council (NSC) has unveiled an ambitious plan yesterday"
+  },
+  {
+   "word": "ambitious",
+   "pronunciation": "/æmˈbɪʃəs/",
+   "meaning": "having or showing a strong desire and plan for success, often requiring great effort",
+   "bengali": "উচ্চাভিলাষী",
+   "synonyms": [
+    "grandiose",
+    "aspiring",
+    "bold"
+   ],
+   "antonyms": [
+    "unambitious",
+    "modest",
+    "humble"
+   ],
+   "example": "Building a bridge across the wide river was an ambitious engineering project.",
+   "original": "The National Sports Council (NSC) has unveiled an ambitious plan yesterday"
+  },
+  {
+   "word": "constraints",
+   "pronunciation": "/kənˈstreɪnts/",
+   "meaning": "limitations or restrictions that keep something under control",
+   "bengali": "সীমাবদ্ধতা",
+   "synonyms": [
+    "restrictions",
+    "limitations",
+    "impediments"
+   ],
+   "antonyms": [
+    "freedoms",
+    "liberties",
+    "openness"
+   ],
+   "example": "Budget constraints forced the school to cancel the annual field trip.",
+   "original": "struggling to organise regular competitions in Dhaka due to financial constraints."
+  },
+  {
+   "word": "feasibility",
+   "pronunciation": "/ˌfiːzəˈbɪləti/",
+   "meaning": "the state or degree of being easily or conveniently done",
+   "bengali": "সম্ভাব্যতা",
+   "synonyms": [
+    "practicability",
+    "viability",
+    "workability"
+   ],
+   "antonyms": [
+    "impracticality",
+    "impossibility"
+   ],
+   "example": "Engineers checked the feasibility of building a solar park in the region.",
+   "original": "one official questioned the feasibility of organising competitions across districts"
+  },
+  {
+   "word": "stipulated",
+   "pronunciation": "/ˈstɪpjuleɪtɪd/",
+   "meaning": "demanded or specified as part of an agreement or regulation",
+   "bengali": "নির্দিষ্ট করা",
+   "synonyms": [
+    "specified",
+    "designated",
+    "prescribed"
+   ],
+   "antonyms": [
+    "implied",
+    "suggested"
+   ],
+   "example": "All participants must submit their reports within the stipulated timeframe.",
+   "original": "organising competitions across districts and upazilas within the stipulated timeframe"
+  },
+  {
+   "word": "empowering",
+   "pronunciation": "/ɪmˈpaʊərɪŋ/",
+   "meaning": "giving someone the authority or power to do something",
+   "bengali": "ক্ষমতায়ন",
+   "synonyms": [
+    "enabling",
+    "authorizing",
+    "strengthening"
+   ],
+   "antonyms": [
+    "weakening",
+    "disabling",
+    "restricting"
+   ],
+   "example": "Empowering local communities helps them manage their resources effectively.",
+   "original": "The official suggested empowering district sports associations with adequate funding"
+  },
+  {
+   "word": "logistical",
+   "pronunciation": "/ləˈdʒɪstɪkl/",
+   "meaning": "relating to the careful organization of a complex activity",
+   "bengali": "রসদসংক্রান্ত / ব্যবস্থাপনাগত",
+   "synonyms": [
+    "operational",
+    "organizational"
+   ],
+   "antonyms": [],
+   "example": "Transporting heavy equipment to the remote site presented major logistical challenges.",
+   "original": "without funds, functioning local associations and logistical support."
+  }
+ ]
+}

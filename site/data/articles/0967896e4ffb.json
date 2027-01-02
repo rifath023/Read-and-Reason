@@ -1,0 +1,220 @@
+{
+ "id": "0967896e4ffb",
+ "title": "When life gives you a second chance",
+ "url": "https://www.thedailystar.net/opinion/views/blowin-the-wind/news/when-life-gives-you-second-chance-4375446",
+ "source": "The Daily Star",
+ "author": "Shamsad Mortuza",
+ "published": "2027-01-02T08:02:06+06:00",
+ "category": "Education",
+ "difficulty": "Advanced",
+ "summary": "This article discusses the significance of second chances for students who failed initial examinations, exploring the role of remedial support, the limitations of standardized testing, and how universities bridge foundational learning gaps. It emphasizes the importance of integrating liberal arts with technical skills to foster true human agency and holistic growth.",
+ "words": 1390,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/higher_education.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "According to the author, why might a brilliant student in physics and mathematics fail a university admission test?",
+   "evidence": "A brilliant student in physics and mathematics may fail to reach the BUET admission threshold because of a fractionally poor mark in literacy.",
+   "show_evidence": true,
+   "options": [
+    "Due to severe financial pressure preventing them from finishing the test.",
+    "Because technical universities no longer value mathematics and physics.",
+    "Because of a slightly poor score in literacy that impacts the overall cutoff.",
+    "Due to an inability to comprehend advanced scientific theories and formulas."
+   ],
+   "answer": 2,
+   "explanation": "The article explains that a student strong in science can miss the threshold due to a fractionally poor mark in literacy.",
+   "why_wrong": [
+    "The author mentions financial pressure as a general external factor, not the specific cause for this exam failure.",
+    "Technical universities still prioritize these subjects, but rigid admission thresholds block them based on literacy.",
+    "",
+    "The text explicitly calls them brilliant in physics and mathematics."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What does the author imply about providing second opportunities without useful guidance?",
+   "evidence": "if these second opportunities are given without any useful guidance, then additional chances can produce disappointment and incur extra expenses.",
+   "show_evidence": true,
+   "options": [
+    "They eliminate the need for any form of remedial university support.",
+    "They automatically solve all foundational learning problems.",
+    "They can lead to frustration and financial waste instead of progress.",
+    "They guarantee immediate enrollment in top-tier global universities."
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly links unguided second opportunities to disappointment and extra expenses.",
+   "why_wrong": [
+    "Universities still need to provide remedial support even with second opportunities.",
+    "The author stresses that guidance and support are necessary because chances alone do not solve gaps.",
+    "",
+    "The text does not mention global university enrollment in this context."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "In the context of the article, what does the word 'remedial' mean?",
+   "evidence": "The remedial support we offer at universities should be made available at the school level.",
+   "show_evidence": true,
+   "options": [
+    "Created exclusively to punish students who perform poorly on exams",
+    "Intended to accelerate advanced students past their graduation requirements",
+    "Designed to correct or improve deficient skills in specific subjects",
+    "Structured to eliminate all forms of practical laboratory assessment"
+   ],
+   "answer": 2,
+   "explanation": "Remedial refers to providing therapy or education to correct a deficiency. Synonyms: corrective, compensatory, supportive. Example: The university offers remedial classes in writing for students who need extra help.",
+   "why_wrong": [
+    "Remedial support is meant to help and support students, not punish them.",
+    "It focuses on fixing gaps rather than accelerating beyond requirements.",
+    "",
+    "It has nothing to do with eliminating laboratory assessments."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many students were given a second chance through the supplementary examinations mentioned in the text?",
+   "evidence": "The supplementary examinations for the candidates who failed in one or two subjects have given 231,829 students a second chance in life.",
+   "show_evidence": true,
+   "options": [
+    "213,289 students",
+    "132,928 students",
+    "231,829 students",
+    "321,982 students"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that 231,829 students received a second chance.",
+   "why_wrong": [
+    "This number is not supported by the article's data.",
+    "This is an incorrect rearrangement of the digits.",
+    "",
+    "This is a scrambled version of the actual statistic."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What position does Dr Shamsad Mortuza hold according to the article?",
+   "evidence": "Dr Shamsad Mortuza is vice-chancellor at the University of Liberal Arts Bangladesh (ULAB).",
+   "show_evidence": true,
+   "options": [
+    "Senior researcher at the bibliometric syndicate and tech advisory",
+    "Vice-chancellor at the University of Liberal Arts Bangladesh (ULAB)",
+    "Head admissions officer at Bangladesh University of Engineering and Technology",
+    "Director of the World Bank education sector analysis division"
+   ],
+   "answer": 1,
+   "explanation": "The author bio at the end of the article states he is the vice-chancellor at ULAB.",
+   "why_wrong": [
+    "The bibliometric syndicate is mentioned critically in relation to rankings, not as his job.",
+    "",
+    "BUET is mentioned as an example of an admission threshold, not his institution.",
+    "The World Bank is only referenced in reports cited within the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "supplementary",
+   "pronunciation": "/ˌsʌp.ləˈmen.tər.i/",
+   "meaning": "Completed or provided in addition to what exists or is supplied.",
+   "bengali": "পরিপূরক / অতিরিক্ত",
+   "synonyms": [
+    "additional",
+    "extra",
+    "accessory"
+   ],
+   "antonyms": [
+    "primary",
+    "main",
+    "basic"
+   ],
+   "example": "The school offers supplementary classes for students who need extra practice before exams.",
+   "original": "The supplementary examinations for the candidates who failed in one or two subjects have given 231,829 students a second chance in life."
+  },
+  {
+   "word": "democratisation",
+   "pronunciation": "/dɪˌmɒk.rə.taɪˈzeɪ.ʃən/",
+   "meaning": "The introduction of a democratic system or principles, making something accessible to everyone.",
+   "bengali": "গণতন্ত্রীকরণ / সবার জন্য উন্মুক্তকরণ",
+   "synonyms": [
+    "popularization",
+    "widening access"
+   ],
+   "antonyms": [
+    "elitism",
+    "restriction"
+   ],
+   "example": "Online learning contributes to the democratisation of higher education across the country.",
+   "original": "With the democratisation of education, we are pushing everyone towards university."
+  },
+  {
+   "word": "remedial",
+   "pronunciation": "/rɪˈmiː.di.əl/",
+   "meaning": "Giving a remedy or intended to cure or improve a deficiency.",
+   "bengali": "প্রতিকারমূলক / সংশোধনমূলক",
+   "synonyms": [
+    "corrective",
+    "compensatory",
+    "therapeutic"
+   ],
+   "antonyms": [
+    "harmful",
+    "damaging"
+   ],
+   "example": "She enrolled in a remedial reading program to catch up with her classmates.",
+   "original": "The remedial support we offer at universities should be made available at the school level."
+  },
+  {
+   "word": "deficiencies",
+   "pronunciation": "/dɪˈfɪʃ.ən.siz/",
+   "meaning": "Shortages or failings in quality, amount, or performance.",
+   "bengali": "ঘাটতি / ত্রুটিসমূহ",
+   "synonyms": [
+    "shortcomings",
+    "flaws",
+    "defects"
+   ],
+   "antonyms": [
+    "perfections",
+    "strengths",
+    "surpluses"
+   ],
+   "example": "The diagnostic test helps teachers identify learning deficiencies early in the semester.",
+   "original": "We do not need the World Bank’s 2024 brief, drawing on 2022 primary-level data, to tell us that our students pass with reading deficiencies."
+  },
+  {
+   "word": "flexibility",
+   "pronunciation": "/ˌflek.səˈbɪl.ə.ti/",
+   "meaning": "The quality of bending easily or being able to be easily modified to respond to changing circumstances.",
+   "bengali": "নমনীয়তা",
+   "synonyms": [
+    "adaptability",
+    "versatility",
+    "adjustability"
+   ],
+   "antonyms": [
+    "rigidity",
+    "inflexibility"
+   ],
+   "example": "Curricular flexibility allows students to explore elective courses outside their major.",
+   "original": ""
+  },
+  {
+   "word": "threshold",
+   "pronunciation": "/ˈθreʃ.həʊld/",
+   "meaning": "A strip of wood or stone across the bottom of a doorway, or a limit below which a condition applies.",
+   "bengali": "প্রবেশদ্বার / সীমা",
+   "synonyms": [
+    "limit",
+    "border",
+    "mark"
+   ],
+   "antonyms": [
+    "center",
+    "core"
+   ],
+   "example": "He missed the admission threshold by just two marks in the final evaluation.",
+   "original": "A brilliant student in physics and mathematics may fail to reach the BUET admission threshold because of a fractionally poor mark in literacy."
+  }
+ ]
+}
