@@ -1,0 +1,222 @@
+{
+ "id": "4493f7357a0e",
+ "title": "Tarique urges unity against fascism, hegemony",
+ "url": "https://thefinancialexpress.com.bd/national/tarique-urges-unity-against-fascism-hegemony",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T08:55:04+00:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The prime minister addressed a public rally in Patuakhali where he emphasized political solidarity and the importance of preventing fascism from returning. He also highlighted various local development projects and recalled the inspiration behind the new Abira Bridge.",
+ "words": 358,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188054/tarique-rahman-301.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message the speaker is conveying to the public in this address?",
+   "evidence": "\"We may differ on various issues. But we must stay united, with the people beside us, against the fascism they drove out together,\"",
+   "show_evidence": true,
+   "options": [
+    "Citizens should maintain solidarity and guard against any resurgence of fascism.",
+    "Political parties should merge permanently to form a single ruling coalition.",
+    "Local representatives must solve all regional infrastructure issues without help.",
+    "Foreign allies should be blamed completely for past economic hardships."
+   ],
+   "answer": 0,
+   "explanation": "The speaker repeatedly stresses the need for political unity and staying alert to prevent fascism from coming back.",
+   "why_wrong": [
+    "",
+    "The speaker mentions differing on various issues while still needing unity, not merging parties.",
+    "The text mentions discussing local demands, but the main message is unity against fascism, not handling issues without help.",
+    "The speaker actually thanks China for support, rather than blaming foreign allies for hardships."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the prime minister mention MP Shafiqul Islam Masud during the event?",
+   "evidence": "He also referred to MP Masud, who was present on the stage, as one of the victims of torture at such detention centres.",
+   "show_evidence": true,
+   "options": [
+    "To highlight him as a survivor of abuse in secret detention facilities.",
+    "To blame him personally for the ferry delays experienced by local citizens.",
+    "To criticize his political party for demanding too many new bridges.",
+    "To announce his appointment as the new minister of foreign affairs."
+   ],
+   "answer": 0,
+   "explanation": "The speaker pointed out Masud as an example of someone who suffered torture under the previous regime's secret detention centres.",
+   "why_wrong": [
+    "",
+    "Ferry delays affected a girl named Abira and her grandfather, not MP Masud.",
+    "Masud raised development demands, but the speaker referenced him as a torture victim, not to criticize him for the bridge.",
+    "The text does not state that Masud was appointed as the minister of foreign affairs."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the origin of the Abira Bridge project based on the text?",
+   "evidence": "Recalling the story behind the Abira Bridge project, the prime minister said a girl named Abira Binte Mahmud had written to him",
+   "show_evidence": true,
+   "options": [
+    "It was delayed for decades because no one knew about the difficulties at the river crossing.",
+    "It was planned exclusively by foreign engineers without any local input or letters.",
+    "It was built mainly to improve military transport during times of armed conflict.",
+    "It was initiated rapidly in response to a young citizen's personal appeal about travel hardships."
+   ],
+   "answer": 3,
+   "explanation": "The text explains that a girl named Abira wrote about ferry delays affecting her grandfather's hospital trip, prompting an immediate decision to build it.",
+   "why_wrong": [
+    "The text indicates a quick decision was made after the letter, not a delay of decades.",
+    "The text states the project started because of a girl's letter, not exclusively by foreign engineers.",
+    "The text links it to helping citizens avoid ferry delays for hospital visits, not military transport.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"hegemony\" most closely mean in the context of the speech?",
+   "evidence": "Rejecting any form of hegemony, Tarique said Bangladesh had achieved independence through an armed struggle",
+   "show_evidence": true,
+   "options": [
+    "Dominance or control by one group over others",
+    "The democratic right to vote in national elections",
+    "Financial assistance provided for bridge construction",
+    "A formal treaty signed between friendly nations"
+   ],
+   "answer": 0,
+   "explanation": "Hegemony means leadership or dominance, especially by one state or social group over others. Synonyms: supremacy, dominion, control. Antonyms: equality, independence, submission. Example: The citizens strongly opposed any foreign hegemony that threatened their autonomy.",
+   "why_wrong": [
+    "",
+    "Voting rights refer to democracy and suffrage, which is distinct from the concept of hegemony.",
+    "Financial assistance is aid or support, not political or social dominance.",
+    "A formal treaty involves agreements, whereas hegemony refers to dominance or control."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which country did the prime minister explicitly thank during his speech?",
+   "evidence": "Tarique thanked China for its support in constructing the bridge.",
+   "show_evidence": true,
+   "options": [
+    "Pakistan",
+    "Myanmar",
+    "India",
+    "China"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that Tarique thanked China for its support in constructing the bridge.",
+   "why_wrong": [
+    "Pakistan is not mentioned in the context of bridge construction support.",
+    "Myanmar is not mentioned anywhere in the provided article.",
+    "India is not mentioned in the text as a supporter of the bridge construction.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the article, what specific health upgrade was promised for the Upazila complex?",
+   "evidence": "upgrading the Upazila health complex to a 100-bed hospital",
+   "show_evidence": true,
+   "options": [
+    "Adding a specialized heart surgery unit",
+    "Upgrading it to a 100-bed hospital",
+    "Converting it into an international research center",
+    "Building a separate dormitory for visiting doctors"
+   ],
+   "answer": 1,
+   "explanation": "The pledge specifically mentions upgrading the Upazila health complex to a 100-bed hospital.",
+   "why_wrong": [
+    "A specialized heart surgery unit is not mentioned in the text.",
+    "",
+    "An international research center is not mentioned among the electoral commitments.",
+    "A doctors' dormitory is not listed as part of the announced upgrades."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hegemony",
+   "pronunciation": "/hɪˈɡɛməni/",
+   "meaning": "leadership or dominance of one group over another",
+   "bengali": "আধপত্য়",
+   "synonyms": [
+    "supremacy",
+    "dominion",
+    "control"
+   ],
+   "antonyms": [
+    "subservience",
+    "weakness"
+   ],
+   "example": "The small nation fought hard to maintain its sovereignty against regional hegemony.",
+   "original": "Rejecting any form of hegemony, Tarique said Bangladesh had achieved independence through an armed struggle"
+  },
+  {
+   "word": "fascism",
+   "pronunciation": "/ˈfæʃɪzəm/",
+   "meaning": "a authoritarian and nationalistic right-wing system of government",
+   "bengali": "ফ্যাসিবাদ",
+   "synonyms": [
+    "autocracy",
+    "tyranny",
+    "dictatorship"
+   ],
+   "antonyms": [
+    "democracy",
+    "freedom"
+   ],
+   "example": "Citizens marched in the streets to protest against the rise of fascism in their country.",
+   "original": "He made the call at a rally in Bauphal, Patuakhali, on Saturday after laying the foundation stone of the Abira Bridge."
+  },
+  {
+   "word": "ousted",
+   "pronunciation": "/ˈaʊstɪd/",
+   "meaning": "driven out or removed from a position of power",
+   "bengali": "বিতাড়িত",
+   "synonyms": [
+    "dethroned",
+    "overthrown",
+    "expelled"
+   ],
+   "antonyms": [
+    "installed",
+    "restored"
+   ],
+   "example": "The corrupt leader was ousted by a massive popular uprising.",
+   "original": "He said the people had ousted fascism through a united struggle and must remain alert against attempts to bring it back."
+  },
+  {
+   "word": "prosperity",
+   "pronunciation": "/prɒˈspɛrɪti/",
+   "meaning": "the state of being successful financially or thriving",
+   "bengali": "সমৃদ্ধি",
+   "synonyms": [
+    "affluence",
+    "wealth",
+    "success"
+   ],
+   "antonyms": [
+    "poverty",
+    "hardship"
+   ],
+   "example": "Good economic policies can bring lasting peace and prosperity to the nation.",
+   "original": "The prime minister said people now wanted peace, prosperity and politics that would improve their lives."
+  },
+  {
+   "word": "pledge",
+   "pronunciation": "/plɛdʒ/",
+   "meaning": "a solemn promise or undertaking",
+   "bengali": "প্রতিশ্রুতি",
+   "synonyms": [
+    "commitment",
+    "vow",
+    "promise"
+   ],
+   "antonyms": [
+    "breach",
+    "denial"
+   ],
+   "example": "The mayor made a pledge to improve public transport within six months.",
+   "original": "He also pledged to implement the government's electoral commitments, including measures to tackle river erosion"
+  }
+ ]
+}

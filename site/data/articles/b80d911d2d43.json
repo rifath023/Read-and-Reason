@@ -1,0 +1,230 @@
+{
+ "id": "b80d911d2d43",
+ "title": "Bangladesh will not accept any hegemony: PM",
+ "url": "https://www.thedailystar.net/news/news/bangladesh-will-not-accept-any-hegemony-pm-4375776",
+ "source": "The Daily Star",
+ "author": [
+  "UNB",
+  "Dhaka"
+ ],
+ "published": "2027-01-02T14:57:08+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Prime Minister Tarique Rahman recently announced major infrastructure and healthcare developments, including a new bridge named after a young student. During his address, he emphasized national unity against fascism and stated that the nation rejects any form of foreign dominance.",
+ "words": 437,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/PMO_Speech.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What primary message did the Prime Minister convey regarding external influence during his speech?",
+   "evidence": "Bangladesh would not accept any form of hegemony, calling for national unity against fascism and domination.",
+   "show_evidence": true,
+   "options": [
+    "The nation strongly rejects any form of external dominance and foreign control.",
+    "The country welcomes foreign partnerships for all major regional construction projects.",
+    "Economic constraints require the government to slow down infrastructure development.",
+    "Citizens should prepare for upcoming political struggles regarding voting rights."
+   ],
+   "answer": 0,
+   "explanation": "The text clearly states that the leader called for unity against fascism and declared that the country will not accept hegemony or domination.",
+   "why_wrong": [
+    "",
+    "The text mentions a friendship bridge with China, but does not state a general welcoming of all foreign partnerships for construction.",
+    "The text mentions implementing river protection gradually due to constraints, but this is not the primary message about external influence.",
+    "The text actually states the country must move away from a politics of struggle for voting rights."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "As used in the text, what does the word 'fragile' most closely mean?",
+   "evidence": "Despite inheriting a fragile economy, his government was working to advance development projects across the country",
+   "show_evidence": true,
+   "options": [
+    "Extremely wealthy and rapidly expanding",
+    "Strictly regulated by foreign banks",
+    "Highly innovative and technologically advanced",
+    "Weak and easily broken or damaged"
+   ],
+   "answer": 3,
+   "explanation": "Fragile means easily broken, delicate, or weak. Synonyms include weak, delicate, and vulnerable. Antonyms include strong, robust, and sturdy. Example: The old glass vase was extremely fragile and broke when it fell.",
+   "why_wrong": [
+    "An economy described as fragile is struggling, not rapidly expanding with immense wealth.",
+    "The text does not state that foreign banks regulate the economy.",
+    "Being fragile implies weakness, not technological advancement or innovation.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the state of the healthcare system when the current government took office?",
+   "evidence": "Tarique said more than a decade of fascist rule had severely damaged the education system, healthcare and economy.",
+   "show_evidence": true,
+   "options": [
+    "It was functioning at peak efficiency with modern facilities nationwide.",
+    "It required significant repairs and improvements due to past damage.",
+    "It received immediate upgrades that solved all regional medical shortages.",
+    "It was completely privatized and removed from government oversight."
+   ],
+   "answer": 1,
+   "explanation": "Since the healthcare system was severely damaged by prior rule, it logically required major repairs and upgrades, which aligns with the plan to expand hospitals.",
+   "why_wrong": [
+    "The text states healthcare was severely damaged, not functioning at peak efficiency.",
+    "",
+    "The text mentions future plans to upgrade hospitals within four years, meaning the shortages were not instantly solved.",
+    "The text does not mention privatization of the healthcare system."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best explains the shift in political focus mentioned by the Prime Minister?",
+   "evidence": "The prime minister said the country must move from a politics of struggle for voting rights to one focused on improving people’s lives.",
+   "show_evidence": true,
+   "options": [
+    "After securing democratic rights, the goal must now be prosperity and welfare.",
+    "Political parties should stop debating and merge into a single organization.",
+    "Citizens no longer care about democracy or participating in future voting.",
+    "Elections should be cancelled permanently to focus purely on infrastructure."
+   ],
+   "answer": 0,
+   "explanation": "The text notes that people fought for and restored their democratic voting rights, so the new focus must shift to changing fortunes and building a prosperous future.",
+   "why_wrong": [
+    "",
+    "The text mentions having differences of opinion, so merging parties is not suggested.",
+    "The text states people fought for voting rights, showing they do care about democracy.",
+    "The text praises the restoration of the democratic journey, not the cancellation of elections."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How long is the main bridge portion of the 9th Bangladesh-China Friendship Abira Bridge project?",
+   "evidence": "The 2.62-kilometre project comprises a 1.348-kilometre main bridge and 1.272 kilometres of approach roads.",
+   "show_evidence": true,
+   "options": [
+    "4.00 kilometres",
+    "1.272 kilometres",
+    "2.62 kilometres",
+    "1.348 kilometres"
+   ],
+   "answer": 3,
+   "explanation": "The passage clearly specifies that out of the total 2.62-kilometre project, the main bridge is 1.348 kilometres long.",
+   "why_wrong": [
+    "4.00 kilometres is a random number not found in the text.",
+    "1.272 kilometres is the length of the approach roads, not the main bridge.",
+    "2.62 kilometres is the total length of the entire project, combining the bridge and approach roads.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "By what year is the construction of the Abira Bridge scheduled to be completed?",
+   "evidence": "Construction is scheduled to begin this month and be completed by December 2030.",
+   "show_evidence": true,
+   "options": [
+    "Seven months from now",
+    "Four years from today",
+    "December 2028",
+    "December 2030"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that the construction is scheduled to be completed by December 2030.",
+   "why_wrong": [
+    "Seven months refers to when the letter was received from the student.",
+    "Four years is the timeframe mentioned for upgrading upazila hospitals, not for completing the bridge.",
+    "December 2028 is not mentioned in the text as the completion date.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "hegemony",
+   "pronunciation": "/hɪˈɡɛməni/",
+   "meaning": "Leadership or dominance, especially by one country or social group over others.",
+   "bengali": "প্রভুত্ব বা আধিপত্য",
+   "synonyms": [
+    "dominance",
+    "supremacy",
+    "control"
+   ],
+   "antonyms": [
+    "submission",
+    "weakness",
+    "subservience"
+   ],
+   "example": "The small nation strongly resisted any foreign hegemony over its economic policies.",
+   "original": "Bangladesh would not accept any form of hegemony, calling for national unity against fascism and domination."
+  },
+  {
+   "word": "fragile",
+   "pronunciation": "/ˈfrædʒaɪl/",
+   "meaning": "Easily broken, damaged, or weak.",
+   "bengali": "ভঙ্গুর বা দুর্বল",
+   "synonyms": [
+    "weak",
+    "delicate",
+    "vulnerable"
+   ],
+   "antonyms": [
+    "strong",
+    "robust",
+    "sturdy"
+   ],
+   "example": "The economy remained fragile after years of poor management and corruption.",
+   "original": "Despite inheriting a fragile economy, his government was working to advance development projects"
+  },
+  {
+   "word": "constraints",
+   "pronunciation": "/kənˈstreɪnts/",
+   "meaning": "Limitations or restrictions placed on actions or resources.",
+   "bengali": "সীমাবদ্ধতা",
+   "synonyms": [
+    "limitations",
+    "restrictions",
+    "restraints"
+   ],
+   "antonyms": [
+    "freedom",
+    "liberation",
+    "openness"
+   ],
+   "example": "Budget constraints forced the organization to delay purchasing new equipment.",
+   "original": "However, given the economic constraints, river protection projects would be implemented gradually."
+  },
+  {
+   "word": "prosperous",
+   "pronunciation": "/ˈprɒspərəs/",
+   "meaning": "Bringing wealth and success; flourishing financially.",
+   "bengali": "সমৃদ্ধ বা উন্নত",
+   "synonyms": [
+    "wealthy",
+    "flourishing",
+    "thriving"
+   ],
+   "antonyms": [
+    "poor",
+    "impoverished",
+    "failing"
+   ],
+   "example": "Citizens hope the new policies will create a more prosperous society for everyone.",
+   "original": "Now we must work to change their fortunes, build a prosperous country and shape its future"
+  },
+  {
+   "word": "comprises",
+   "pronunciation": "/kəmˈpraɪzɪz/",
+   "meaning": "Consists of or is made up of specific parts.",
+   "bengali": "গঠিত হওয়া বা অন্তর্ভুক্ত করা",
+   "synonyms": [
+    "consists of",
+    "includes",
+    "contains"
+   ],
+   "antonyms": [
+    "excludes",
+    "omits",
+    "lacks"
+   ],
+   "example": "The new committee comprises experts from various scientific backgrounds.",
+   "original": "The 2.62-kilometre project comprises a 1.348-kilometre main bridge and 1.272 kilometres of approach roads."
+  }
+ ]
+}

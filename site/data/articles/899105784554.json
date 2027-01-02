@@ -1,0 +1,219 @@
+{
+ "id": "899105784554",
+ "title": "Pezeshkian vows 'crushing' response to renewed US-Israeli attacks on Iran",
+ "url": "https://www.tbsnews.net/worldbiz/middle-east/pezeshkian-vows-crushing-response-renewed-us-israeli-attacks-iran-1649426",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-02T15:05:00+06:00",
+ "category": "International",
+ "difficulty": "Intermediate",
+ "summary": "Iranian President Masoud Pezeshkian has promised a strong retaliation following recent US and Israeli airstrikes on multiple cities in Iran. Meanwhile, regional retaliations and reports of key figures being targeted have further heightened tensions between the nations.",
+ "words": 286,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/02/iran_masoud_pezeshkian.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "Which Iranian cities were reported to have experienced explosions during the recent airstrikes?",
+   "evidence": "explosions reported in the capital, Tehran, and several other cities, including Mashhad, Isfahan and Bandar Abbas.",
+   "show_evidence": true,
+   "options": [
+    "Tabriz, Shiraz, Tehran, and Mashhad",
+    "Tehran, Kuwait, Doha, and Bandar Abbas",
+    "Tehran, Mashhad, Isfahan, and Bandar Abbas",
+    "Isfahan, Bandar Abbas, Shiraz, and Tabriz"
+   ],
+   "answer": 2,
+   "explanation": "The passage explicitly lists Tehran, Mashhad, Isfahan, and Bandar Abbas as cities where explosions occurred.",
+   "why_wrong": [
+    "Tabriz and Shiraz are not mentioned in the text.",
+    "Kuwait and Doha are mentioned as locations of retaliation or interests, not cities bombed in Iran.",
+    "",
+    "Shiraz and Tabriz are not listed in the article."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What is the closest meaning of the word 'aggression' as used in the article?",
+   "evidence": "He said Iranian forces would make their adversaries \"regret this savage aggression\".",
+   "show_evidence": true,
+   "options": [
+    "Economic sanctions and naval blockades",
+    "Diplomatic discussions between nations",
+    "Friendly cooperation and trade agreements",
+    "Hostile or violent military action"
+   ],
+   "answer": 3,
+   "explanation": "Aggression means hostile or violent behavior or military action. Synonyms: hostility, attack, invasion. Example: The country faced unprovoked aggression from its neighbors.",
+   "why_wrong": [
+    "While blockades can be aggressive, aggression in this context specifically refers to the military airstrikes and assaults.",
+    "Diplomatic discussions refer to peaceful talks, not aggression.",
+    "Friendly cooperation is the opposite of aggression.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did Iran launch retaliatory attacks across the region?",
+   "evidence": "In retaliation, Iran launched attacks targeting US and Israeli interests across the region",
+   "show_evidence": true,
+   "options": [
+    "To celebrate the collapse of the previous nuclear deal",
+    "To protest the naval blockade on Iranian ports",
+    "To expand its own territory into neighboring countries",
+    "As a response to the fresh wave of US-Israeli airstrikes"
+   ],
+   "answer": 3,
+   "explanation": "The text states that Iran launched attacks targeting US and Israeli interests 'in retaliation' to the fresh wave of airstrikes.",
+   "why_wrong": [
+    "The collapse of the deal caused the standoff, not the immediate reason for these retaliatory strikes.",
+    "The blockade is mentioned as part of the standoff, but the specific retaliation was for the airstrikes.",
+    "Territorial expansion is not mentioned in the text as the reason for the attacks.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the relationship between Washington and Tehran from the article?",
+   "evidence": "The latest escalation comes amid a prolonged standoff between Washington and Tehran following the collapse of a deal to end the previous conflict.",
+   "show_evidence": true,
+   "options": [
+    "They are secretly collaborating on maritime trade policies.",
+    "They have successfully repaired their diplomatic ties recently.",
+    "They have agreed to a temporary ceasefire in the region.",
+    "They are currently experiencing a long-term and severe conflict."
+   ],
+   "answer": 3,
+   "explanation": "The mention of a 'prolonged standoff', military strikes, and naval blockades indicates a severe, ongoing conflict.",
+   "why_wrong": [
+    "There is no mention of collaboration, only tension over maritime traffic.",
+    "The text states the standoff continues, not that ties were repaired.",
+    "A ceasefire is not mentioned; rather, the text describes an escalation of attacks.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific action has the United States maintained against Iranian ports during this standoff?",
+   "evidence": "The United States has maintained a naval blockade on Iranian ports",
+   "show_evidence": true,
+   "options": [
+    "Joint patrols with the Iranian navy",
+    "Full diplomatic recognition of the ports",
+    "A total naval blockade on the ports",
+    "Complete financial aid and trade restrictions"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly states that the US has maintained a naval blockade on Iranian ports.",
+   "why_wrong": [
+    "Joint patrols are not mentioned.",
+    "Diplomatic recognition is not mentioned.",
+    "",
+    "Financial aid is not mentioned; the text specifically says naval blockade."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "aggression",
+   "pronunciation": "/əˈɡrɛʃən/",
+   "meaning": "hostile or violent behavior or attacks",
+   "bengali": "আক্রমণ",
+   "synonyms": [
+    "hostility",
+    "assault",
+    "invasion"
+   ],
+   "antonyms": [
+    "peace",
+    "friendliness"
+   ],
+   "example": "The small nation condemned the unprovoked military aggression.",
+   "original": "He said Iranian forces would make their adversaries \"regret this savage aggression\"."
+  },
+  {
+   "word": "retaliation",
+   "pronunciation": "/rɪˌtæliˈɒʃən/",
+   "meaning": "action taken in return for an injury or offense",
+   "bengali": "প্রত্যাঘাত / প্রতিশোধ",
+   "synonyms": [
+    "revenge",
+    "reprisal",
+    "counterattack"
+   ],
+   "antonyms": [
+    "forgiveness",
+    "pardon"
+   ],
+   "example": "The government promised a swift retaliation against the enemy forces.",
+   "original": "In retaliation, Iran launched attacks targeting US and Israeli interests across the region"
+  },
+  {
+   "word": "unbreakable",
+   "pronunciation": "/ʌˌbrɒʊˈteɪkəbl/",
+   "meaning": "not able to be broken or defeated",
+   "bengali": "অচুল্",
+   "synonyms": [
+    "indestructible",
+    "solid",
+    "firm"
+   ],
+   "antonyms": [
+    "fragile",
+    "weak"
+   ],
+   "example": "The team showed an unbreakable spirit during the final match.",
+   "original": "\"The Iranian nation's will is unbreakable, and our response to the aggressors will be crushing,\""
+  },
+  {
+   "word": "sovereignty",
+   "pronunciation": "/ˈsɒvərɪnrti/",
+   "meaning": "supreme power or authority of a state",
+   "bengali": "সার্ভ্যস্বাম্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "Every country has the right to defend its sovereignty.",
+   "original": "Pezeshkian urged national unity in the face of the renewed military offensive, saying Iran would resist attempts to undermine its sovereignty."
+  },
+  {
+   "word": "escalation",
+   "pronunciation": "/ˬcɛsklˈeɪʃən/",
+   "meaning": "a rapid increase or intensification of conflict",
+   "bengali": "বৃদ্ধি / তীব্রতা",
+   "synonyms": [
+    "intensification",
+    "buildup",
+    "heightening"
+   ],
+   "antonyms": [
+    "decrease",
+    "reduction"
+   ],
+   "example": "World leaders are worried about further escalation of the war.",
+   "original": "The latest escalation comes amid a prolonged standoff between Washington and Tehran following the collapse of a deal"
+  },
+  {
+   "word": "blockade",
+   "pronunciation": "/blˈɒˈkeɪd/",
+   "meaning": "an act or means of sealing off a place to prevent goods or people from entering or leaving",
+   "bengali": "াদোরেদ / বলয়ে অবরোধ",
+   "synonyms": [
+    "siege",
+    "barricade",
+    "closure"
+   ],
+   "antonyms": [
+    "opening",
+    "access"
+   ],
+   "example": "The naval blockade stopped all ships from reaching the harbor.",
+   "original": "The United States has maintained a naval blockade on Iranian ports"
+  }
+ ]
+}
