@@ -1,0 +1,223 @@
+{
+ "id": "42a5155f738c",
+ "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+ "url": "https://www.thedailystar.net/news/world/news/strikes-cuba-and-iran-trump-looks-past-risks-his-legacy-4375686",
+ "source": "The Daily Star",
+ "author": "Reuters",
+ "published": "2027-01-02T13:06:06+06:00",
+ "category": "Politics",
+ "difficulty": "Advanced",
+ "summary": "President Donald Trump has launched military strikes against Cuba and Iran, defying upcoming Democratic congressional control and risking broader global instability. While supporters defend the actions as necessary security measures, critics and analysts warn of depleted munitions, economic disruption, and the upending of international norms.",
+ "words": 987,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-10/President-Donald-Trump.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary motivation behind President Trump's recent military actions according to the analysis in the article?",
+   "evidence": "the president is using his powers as commander-in-chief to seek history-making achievements on the global stage.",
+   "show_evidence": true,
+   "options": [
+    "To comply strictly with the directives of the newly elected Democratic Congress",
+    "To establish a lasting peace treaty through cooperative international diplomacy",
+    "To secure major historical achievements for his legacy despite impending political changes",
+    "To permanently transfer control of global energy supplies to American allies"
+   ],
+   "answer": 2,
+   "explanation": "The text explains that with his term winding down and Democrats taking control of Congress, Trump is leveraging his commander-in-chief powers to pursue grand legacy items.",
+   "why_wrong": [
+    "The article states that Democrats opposed these actions and are preparing to challenge them, not direct them.",
+    "The text describes military aggression and disruption of the global order, not cooperative diplomacy.",
+    "",
+    "Energy disruption is mentioned as a risk rather than the primary motivation for the strikes."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the future relationship between the executive branch and the legislative branch regarding foreign policy?",
+   "evidence": "a clash with a Congress that passes to Democratic control on Sunday.",
+   "show_evidence": true,
+   "options": [
+    "Complete bipartisan agreement on continuing the joint US-Israeli operations",
+    "The immediate ratification of all presidential directives regarding the Middle East",
+    "A period of fierce legislative opposition and binding measures to halt the military campaigns",
+    "A voluntary suspension of all foreign policy initiatives by the White House"
+   ],
+   "answer": 2,
+   "explanation": "With Democrats taking control of Congress and promising binding legislation to end the war, a sharp clash between the branches is clearly implied.",
+   "why_wrong": [
+    "Democrats strongly oppose the military actions, making bipartisan agreement unlikely.",
+    "Incoming House speaker Hakeem Jeffries promised legislation to end the war, contradicting automatic ratification.",
+    "",
+    "The text notes Trump shows no signs of slowing down and plans to continue operations."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "How do foreign policy analysts view the broader systemic impact of Trump's disruptive approach to international relations?",
+   "evidence": "further destabilizing the US-led post-World War Two order and possibly emboldening adversaries including Russia and China",
+   "show_evidence": true,
+   "options": [
+    "They believe it strengthens global alliances and enforces international law uniformly.",
+    "They argue it will permanently eradicate the global arms trade and reduce weapons manufacturing.",
+    "They worry it destabilizes the post-war order and encourages hostile nations like Russia and China.",
+    "They predict it will lead to immediate economic prosperity and lower oil prices worldwide."
+   ],
+   "answer": 2,
+   "explanation": "Analysts warn that these actions destabilize the post-World War Two order and could embolden adversaries such as Russia and China.",
+   "why_wrong": [
+    "Analysts actually criticize the actions for violating international law and damaging alliances.",
+    "The text notes that munitions are being depleted and warns of more weapons and war, not a reduction.",
+    "",
+    "Oil prices spiked significantly following the attacks, contradicting predictions of economic prosperity."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which international body held an emergency meeting following the US strikes on Cuba?",
+   "evidence": "Allies and rivals alike roundly criticized the US at an emergency meeting of the UN Security Council on Tuesday",
+   "show_evidence": true,
+   "options": [
+    "The North Atlantic Treaty Organization",
+    "The European Union Parliament",
+    "The Organization of American States",
+    "The United Nations Security Council"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that an emergency meeting took place at the UN Security Council.",
+   "why_wrong": [
+    "NATO is not mentioned in the article as holding an emergency meeting over this event.",
+    "The European Union Parliament is not referenced in relation to these strikes.",
+    "The Organization of American States is not cited in the text.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does Representative Sarah McBride imply by calling the administration's justification 'a gift to Vladimir Putin and Xi Jinping'?",
+   "evidence": "The military adventurism of this administration seeks to build a global order in which might makes right",
+   "show_evidence": true,
+   "options": [
+    "It offers direct financial assistance to strengthen the economies of Russia and China.",
+    "It provides larger nations with a moral precedent to aggressively dominate smaller neighbors.",
+    "It creates a strong bilateral trade agreement between the United States and rival powers.",
+    "It transfers advanced American missile technology directly to Russian and Chinese military bases."
+   ],
+   "answer": 1,
+   "explanation": "McBride explains that the policy promotes a 'might makes right' order where strong nations can plunder the weak, which serves the interests of leaders like Putin and Xi.",
+   "why_wrong": [
+    "The text refers to geopolitical precedent and military actions, not financial aid.",
+    "",
+    "The phrase refers to destructive military adventurism, not cooperative trade agreements.",
+    "There is no mention of transferring American missile technology to foreign adversaries."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "lame duck",
+   "pronunciation": "/leɪm dʌk/",
+   "meaning": "an official in the final period of office after the defeat of their reelection or when they will not be seeking another term",
+   "bengali": "ক্ষমতা হারাতে বসা কর্মকর্তা",
+   "synonyms": [
+    "outgoing official",
+    "departing leader"
+   ],
+   "antonyms": [
+    "incoming leader",
+    "rising power"
+   ],
+   "example": "Even as a lame duck, the governor continued to sign controversial executive orders.",
+   "original": "in foreign policy, he has no intention of being a lame duck."
+  },
+  {
+   "word": "slanderous",
+   "pronunciation": "/ˈslɑːndərəs/",
+   "meaning": "false and malicious uttered or written statements intended to damage someone's reputation",
+   "bengali": "মানহানিকর",
+   "synonyms": [
+    "defamatory",
+    "libelous",
+    "calumnious"
+   ],
+   "antonyms": [
+    "complimentary",
+    "truthful",
+    "laudatory"
+   ],
+   "example": "The newspaper published a retraction after printing slanderous claims about the official.",
+   "original": ""
+  },
+  {
+   "word": "emboldening",
+   "pronunciation": "/ɪmˈboʊldənɪŋ/",
+   "meaning": "giving someone the courage or confidence to do something",
+   "bengali": "সাহসী করে তোলা",
+   "synonyms": [
+    "encouraging",
+    "heartening",
+    "empowering"
+   ],
+   "antonyms": [
+    "discouraging",
+    "deterring",
+    "daunting"
+   ],
+   "example": "The weak response from international leaders ended up emboldening the authoritarian regime.",
+   "original": "further destabilizing the US-led post-World War Two order and possibly emboldening adversaries including Russia and China"
+  },
+  {
+   "word": "adventurism",
+   "pronunciation": "/ədˈvɛntʃərɪzəm/",
+   "meaning": "the tendency to engage in risky or daring foreign policy ventures without proper consideration of consequences",
+   "bengali": "ঝুঁকিপূর্ণ সামরিক অভিযান প্রবণতা",
+   "synonyms": [
+    "militarism",
+    "recklessness",
+    "aggression"
+   ],
+   "antonyms": [
+    "caution",
+    "prudence",
+    "isolationism"
+   ],
+   "example": "Critics warned that unchecked military adventurism would plunge the region into a prolonged conflict.",
+   "original": "The military adventurism of this administration seeks to build a global order in which might makes right"
+  },
+  {
+   "word": "dwindling",
+   "pronunciation": "/ˈdwɪndlɪŋ/",
+   "meaning": "gradually diminishing in size, amount, or strength",
+   "bengali": "হ্রাসমান",
+   "synonyms": [
+    "diminishing",
+    "decreasing",
+    "shrinking"
+   ],
+   "antonyms": [
+    "growing",
+    "increasing",
+    "expanding"
+   ],
+   "example": "The rescue team had to ration their dwindling food supplies before the storm cleared.",
+   "original": "Officials worried at the time that the dwindling supplies could limit the US ability to deter adversaries"
+  },
+  {
+   "word": "retaliation",
+   "pronunciation": "/rɪˌtæliˈeɪʃən/",
+   "meaning": "action taken in return for an injury or offense",
+   "bengali": "প্রতিশোধ",
+   "synonyms": [
+    "reprisal",
+    "revenge",
+    "counterattack"
+   ],
+   "antonyms": [
+    "forgiveness",
+    "reconciliation",
+    "pacification"
+   ],
+   "example": "The government promised swift retaliation against any nation that violated the trade pact.",
+   "original": "hitting targets across the country and triggering immediate retaliation from Iran's military"
+  }
+ ]
+}

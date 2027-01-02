@@ -1,0 +1,213 @@
+{
+ "id": "6ab32c824001",
+ "title": "Sundarbans tourist arrivals rise 76pc over five years",
+ "url": "https://thefinancialexpress.com.bd/trade/sundarbans-tourist-arrivals-rise-76pc-over-five-years",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T04:21:05+00:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "This article discusses the recent growth of tourism in the Sundarbans, highlighting increases in visitor arrivals, business investments in modern vessels, and the challenges of balancing commercial expansion with environmental conservation.",
+ "words": 773,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_f36dde97a23ec1468c9c9d5341c6100e.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary focus of the article?",
+   "evidence": "The rise in tourist arrivals has transformed traditional tour operations, prompting businesses to introduce modern vessels and expand their services, industry insiders say.",
+   "show_evidence": true,
+   "options": [
+    "The growth of Sundarbans tourism and its impact on vessel operations",
+    "The complete decline of traditional crafts in local waterways",
+    "The economic struggles of local guides working in coastal districts",
+    "The strict government regulations on luxury cruise passenger limits"
+   ],
+   "answer": 0,
+   "explanation": "The text mainly focuses on how the growth in tourist arrivals has changed tour operations and led businesses to introduce modern vessels.",
+   "why_wrong": [
+    "",
+    "Traditional crafts were supplemented, not completely declined.",
+    "Local guides are mentioned briefly, but their struggles are not the main topic.",
+    "Government regulations are mentioned, but they are not the primary focus."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"moderated\" mean as used in the passage?",
+   "evidence": "It subsequently moderated to 259,421 in FY26, while remaining substantially higher than baseline levels recorded five years ago.",
+   "show_evidence": true,
+   "options": [
+    "Increased rapidly to an all-time high record",
+    "Fluctuated unpredictably without any clear trend",
+    "Decreased to a more moderate or lower level",
+    "Remained completely unchanged over the years"
+   ],
+   "answer": 2,
+   "explanation": "In this context, \"moderated\" means decreased or reduced from a peak. Synonyms include lessened, decreased, and eased. Example sentence: The heavy rainfall moderated by evening.",
+   "why_wrong": [
+    "The text shows it went down, not up.",
+    "It describes a specific downward adjustment rather than erratic fluctuation.",
+    "",
+    "It changed in number, so it did not remain unchanged."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was the total number of visitor arrivals in the fiscal year 2021-22 according to official statistics?",
+   "evidence": "Total visitor numbers expanded from 155,477 in the fiscal year 2021-22 to a record peak of 340,784 in FY25.",
+   "show_evidence": true,
+   "options": [
+    "340,784 visitors",
+    "155,477 visitors",
+    "154,374 visitors",
+    "328,017 visitors"
+   ],
+   "answer": 1,
+   "explanation": "The article explicitly lists the total visitor numbers starting from 155,477 in the fiscal year 2021-22.",
+   "why_wrong": [
+    "This was the record peak number in FY25.",
+    "",
+    "This number refers specifically to domestic tourist footfalls in that year.",
+    "This number represents domestic tourist footfalls in FY25."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What purpose does the phrase \"while remaining substantially higher than baseline levels recorded five years ago\" serve in the sentence about FY26?",
+   "evidence": "It subsequently moderated to 259,421 in FY26, while remaining substantially higher than baseline levels recorded five years ago.",
+   "show_evidence": true,
+   "options": [
+    "To indicate that the baseline level was calculated incorrectly by the Forest Department",
+    "To highlight that despite a drop, visitor numbers are still strong compared to the past",
+    "To show that domestic tourists completely stopped visiting the Sundarbans in FY26",
+    "To prove that visitor numbers in FY26 surpassed the record peak of FY25"
+   ],
+   "answer": 1,
+   "explanation": "The phrase balances the drop in visitors by noting that the numbers are still significantly higher than the baseline from five years prior.",
+   "why_wrong": [
+    "There is no suggestion that the baseline levels were miscalculated.",
+    "",
+    "Domestic tourists decreased to 259,421, but they did not stop completely.",
+    "The text states numbers moderated, meaning they dropped from the peak."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which of the following is cited as a pressing operational hurdle by trade leaders?",
+   "evidence": "Trade leaders also highlight pressing operational hurdles, including an acute shortage of armed forest guards necessary to escort passenger launches safely through remote tidal channels.",
+   "show_evidence": true,
+   "options": [
+    "A complete lack of registered motor craft in coastal districts",
+    "An absolute ban on single-day excursion trips to Karamjal",
+    "A severe shortage of armed forest guards to escort passenger launches",
+    "A total absence of domestic holidaymakers during the winter season"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly points out an acute shortage of armed forest guards as a pressing operational hurdle.",
+   "why_wrong": [
+    "There are numerous registered vessels operating in the region.",
+    "Single-day excursion trips are actively undertaken by over 100,000 visitors.",
+    "",
+    "Thousands of holidaymakers visit during the peak cruising season."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "substantially",
+   "pronunciation": "/səbˈstænʃəli/",
+   "meaning": "to a large extent or considerably",
+   "bengali": "significant_amount",
+   "synonyms": [
+    "considerably",
+    "significantly",
+    "largely"
+   ],
+   "antonyms": [
+    "slightly",
+    "minimally"
+   ],
+   "example": "The profit of the company increased substantially this year.",
+   "original": "although visitor numbers declined in FY26, they remained substantially above the level recorded five years earlier."
+  },
+  {
+   "word": "surging",
+   "pronunciation": "/ˈsɜːrdʒɪŋ/",
+   "meaning": "increasing suddenly and powerfully",
+   "bengali": "উত্থিত",
+   "synonyms": [
+    "rising",
+    "growing",
+    "mounting"
+   ],
+   "antonyms": [
+    "falling",
+    "decreasing"
+   ],
+   "example": "The surging demand for computers surprised the manufacturers.",
+   "original": "General Secretary of the Tour Operator Association of Sundarban (TOAS) Sha Jaman Khan (Popul) says surging visitor interest directly encouraged operators to expand active fleets"
+  },
+  {
+   "word": "tariffs",
+   "pronunciation": "/ˈtærɪfs/",
+   "meaning": "fixed charges or fees for a service or package",
+   "bengali": "শুল্ক বা মূল্য তালিকা",
+   "synonyms": [
+    "rates",
+    "prices",
+    "fees"
+   ],
+   "antonyms": [],
+   "example": "The hotel published its new room tariffs for the summer season.",
+   "original": "Khan explains that package tariffs usually cover around 15 meals in three days"
+  },
+  {
+   "word": "fragile",
+   "pronunciation": "/ˈfrædʒaɪl/",
+   "meaning": "easily broken or damaged; delicate",
+   "bengali": "ভঙ্গুর",
+   "synonyms": [
+    "delicate",
+    "vulnerable",
+    "weak"
+   ],
+   "antonyms": [
+    "sturdy",
+    "robust",
+    "durable"
+   ],
+   "example": "We must handle fragile glass items with extreme care.",
+   "original": "Highlighting the need for forest conservation, he says as the Sundarbans is a fragile ecosystem and a UNESCO World Heritage Site"
+  },
+  {
+   "word": "excursionists",
+   "pronunciation": "/ɪkˈskɜːrʒənɪsts/",
+   "meaning": "people taking a short trip or outing for pleasure",
+   "bengali": "ভ্রমণকারী",
+   "synonyms": [
+    "day-trippers",
+    "tourists",
+    "visitors"
+   ],
+   "antonyms": [],
+   "example": "Many excursionists visited the beach during the public holiday.",
+   "original": "According to sources, in addition to overnight cruises, operators note that over 100,000 excursionists undertake single-day trips annually"
+  },
+  {
+   "word": "amenities",
+   "pronunciation": "/əˈmenətiz/",
+   "meaning": "desirable or useful features or facilities of a building or place",
+   "bengali": "সুযোগ-সুবিধা",
+   "synonyms": [
+    "facilities",
+    "services",
+    "conveniences"
+   ],
+   "antonyms": [
+    "drawbacks"
+   ],
+   "example": "The new apartment complex offers modern amenities like a gym and pool.",
+   "original": "offering amenities comparable to three-star hotels."
+  }
+ ]
+}

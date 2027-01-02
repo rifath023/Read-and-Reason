@@ -1,0 +1,247 @@
+{
+ "id": "32a0396e9731",
+ "title": "Traffic normal on Padma Bridge, Dhaka-Bhanga Expressway; buses remain off roads in Gopalganj",
+ "url": "https://www.tbsnews.net/bangladesh/traffic-normal-padma-bridge-dhaka-bhanga-expressway-buses-remain-roads-gopalganj-1649326",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-02T13:00:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Beginner",
+ "summary": "Traffic is operating normally on the Padma Bridge and major southern expressways, but bus services in Gopalganj are suspended due to safety concerns following recent clashes.",
+ "words": 544,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/02/dhaka-mawa_expressway.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main topic of the news article?",
+   "evidence": "Vehicle movement remained normal on the Dhaka-Bhanga Expressway, Padma Bridge and major highways in the southern region today",
+   "show_evidence": true,
+   "options": [
+    "The Padma Bridge has been permanently closed for maintenance work following unexpected security incidents.",
+    "Traffic is generally normal in the southern region except for bus suspensions in Gopalganj due to safety concerns.",
+    "All transportation across Bangladesh has been completely halted due to heavy morning fog and winter weather.",
+    "New toll rates have been introduced for all vehicles crossing the Padma Bridge and nearby expressways."
+   ],
+   "answer": 1,
+   "explanation": "The article primarily discusses how traffic is normal on major highways and the Padma Bridge, while buses are only suspended in Gopalganj.",
+   "why_wrong": [
+    "The article clearly states that vehicle movement on the Padma Bridge was normal.",
+    "",
+    "The article mentions normal traffic overall, not a complete halt across the country.",
+    "There is no mention of new toll rates being introduced in the text."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'suspended' mean in the context of the bus services in Gopalganj?",
+   "evidence": "while bus services remained suspended in Gopalganj due to security concerns following deadly clashes in the district",
+   "show_evidence": true,
+   "options": [
+    "Painted in a different color",
+    "Upgraded for better comfort",
+    "Moving at a very fast speed",
+    "Temporarily stopped or paused"
+   ],
+   "answer": 3,
+   "explanation": "Suspended means temporarily stopped or halted. Synonyms: paused, halted, deferred. Antonyms: continued, resumed, active. Example: The match was suspended because of heavy rain.",
+   "why_wrong": [
+    "Painting buses is unrelated to the word suspended.",
+    "Suspended means halted, not upgraded.",
+    "Suspended means stopped, not moving fast.",
+    ""
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why were fewer public transport vehicles seen on the expressway early in the morning?",
+   "evidence": "Although the number of public transport vehicles was relatively low in the morning due to dense fog, traffic increased as the day progressed.",
+   "show_evidence": true,
+   "options": [
+    "All drivers decided to take a holiday on Saturday morning.",
+    "A strict new speed limit was enforced by the highway police.",
+    "Heavy fog caused a temporary reduction in morning traffic.",
+    "The toll plaza was closed for routine morning maintenance."
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that the low number of public transport vehicles in the morning was due to dense fog.",
+   "why_wrong": [
+    "Drivers taking a holiday is not stated in the passage.",
+    "Speed limits are not mentioned as the cause of low traffic.",
+    "",
+    "The toll collection was operating normally, not closed for maintenance."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What inference can be made about how long-distance buses traveling to the southern districts avoided Gopalganj?",
+   "evidence": "long-distance buses were avoiding Gopalganj and taking alternative routes through Faridpur, Magura and Narail amid concerns over passenger safety.",
+   "show_evidence": true,
+   "options": [
+    "They canceled all their trips to the southern districts entirely.",
+    "They crossed the river by boats instead of using the highway system.",
+    "They used alternative routes through other districts to ensure safety.",
+    "They waited at the toll plaza until Section 144 was completely lifted."
+   ],
+   "answer": 2,
+   "explanation": "The passage notes that buses avoided Gopalganj by taking alternative routes through Faridpur, Magura, and Narail.",
+   "why_wrong": [
+    "Trips were not canceled entirely; they used alternative routes.",
+    "There is no mention of buses using boats to cross rivers.",
+    "",
+    "They used alternative roads rather than waiting at the toll plaza."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Based on the sentence about toll collection, what role did the Bangladesh Army play on the expressway?",
+   "evidence": "members of the Bangladesh Army and other law enforcement agencies were deployed to ensure security on the expressway.",
+   "show_evidence": true,
+   "options": [
+    "They were deployed to ensure security on the expressway.",
+    "They were responsible for collecting tolls from passing vehicles.",
+    "They repaired damages caused by the dense fog on the road.",
+    "They drove public transport buses to replace striking drivers."
+   ],
+   "answer": 0,
+   "explanation": "The evidence directly states that army members and law enforcement agencies were deployed to ensure security.",
+   "why_wrong": [
+    "",
+    "Toll collection is managed by plaza staff, not the army.",
+    "There is no mention of the army repairing fog damage.",
+    "The army was not deployed to drive public transport buses."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many vehicles crossed the Padma Bridge between midnight on Friday and 10am on Saturday?",
+   "evidence": "6,165 vehicles crossed the bridge between midnight on Friday and 10am today, generating Tk86.65 lakh in toll revenue.",
+   "show_evidence": true,
+   "options": [
+    "1,010 vehicles",
+    "6,165 vehicles",
+    "86,650 vehicles",
+    "4,700 vehicles"
+   ],
+   "answer": 1,
+   "explanation": "The text clearly states that 6,165 vehicles crossed the bridge during this specific time period.",
+   "why_wrong": [
+    "This number is not mentioned in the passage.",
+    "",
+    "86.65 lakh is the revenue amount, not the number of vehicles.",
+    "This number is not mentioned in the passage."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which political organization is mentioned as being banned in the context of the clashes in Gopalganj?",
+   "evidence": "clashes between law enforcement agencies and activists of the now-banned Awami League.",
+   "show_evidence": true,
+   "options": [
+    "Gopalganj District Bus Owners Association",
+    "Awami League",
+    "Bangladesh Bridge Authority",
+    "Shariatpur Bus Owners Association"
+   ],
+   "answer": 1,
+   "explanation": "The text specifically mentions activists of the now-banned Awami League.",
+   "why_wrong": [
+    "This is a local transport association, not a political party.",
+    "",
+    "This is a government authority managing bridges.",
+    "This is a bus owners association, not a banned political party."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Suspended",
+   "pronunciation": "/səˈspɛndɪd/",
+   "meaning": "Temporarily stopped or delayed",
+   "bengali": "স্থগিত",
+   "synonyms": [
+    "paused",
+    "halted",
+    "interrupted"
+   ],
+   "antonyms": [
+    "continued",
+    "resumed",
+    "proceeded"
+   ],
+   "example": "The train service was suspended due to technical failures.",
+   "original": "while bus services remained suspended in Gopalganj due to security concerns following deadly clashes in the district"
+  },
+  {
+   "word": "Obstruction",
+   "pronunciation": "/əbˈstrʌkʃən/",
+   "meaning": "A thing that impedes, prevents or makes passage difficult",
+   "bengali": "বাধা",
+   "synonyms": [
+    "blockade",
+    "hindrance",
+    "barrier"
+   ],
+   "antonyms": [
+    "aid",
+    "clearance",
+    "opening"
+   ],
+   "example": "The fallen tree caused a major obstruction on the road.",
+   "original": "with no major obstructions or reports of travel disruptions."
+  },
+  {
+   "word": "Revenue",
+   "pronunciation": "/ˈrɛvənuː/",
+   "meaning": "Income that a government or company makes",
+   "bengali": "রাজস্ব",
+   "synonyms": [
+    "income",
+    "earnings",
+    "receipts"
+   ],
+   "antonyms": [
+    "expenditure",
+    "loss",
+    "payment"
+   ],
+   "example": "The store generated high revenue during the Eid holiday sale.",
+   "original": "generating Tk86.65 lakh in toll revenue."
+  },
+  {
+   "word": "Deployed",
+   "pronunciation": "/dɪˈplɔɪd/",
+   "meaning": "Brought into effective action or positioned strategically",
+   "bengali": "মোতায়েন",
+   "synonyms": [
+    "stationed",
+    "positioned",
+    "posted"
+   ],
+   "antonyms": [
+    "withdrawn",
+    "removed",
+    "recalled"
+   ],
+   "example": "Extra police officers were deployed near the school for safety.",
+   "original": "members of the Bangladesh Army and other law enforcement agencies were deployed to ensure security"
+  },
+  {
+   "word": "Alternative",
+   "pronunciation": "/ɔːlˈtɜːrnətɪv/",
+   "meaning": "Available as another possibility or choice",
+   "bengali": "বিকল্প",
+   "synonyms": [
+    "alternate",
+    "substitute",
+    "other"
+   ],
+   "antonyms": [
+    "mandatory",
+    "fixed",
+    "sole"
+   ],
+   "example": "We had to take an alternative route because of the accident.",
+   "original": "taking alternative routes through Faridpur, Magura and Narail amid concerns"
+  }
+ ]
+}
