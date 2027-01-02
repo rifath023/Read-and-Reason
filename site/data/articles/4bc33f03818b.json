@@ -1,0 +1,236 @@
+{
+ "id": "4bc33f03818b",
+ "title": "‘Pakistan Zindabad’ slogan at Shibir event sparks backlash",
+ "url": "https://www.thedailystar.net/news/politics/news/pakistan-zindabad-slogan-shibir-event-sparks-backlash-4375751",
+ "source": "The Daily Star",
+ "author": "Staff Correspondent",
+ "published": "2027-01-02T13:55:03+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "An event held by a student organisation in Dhaka drew heavy criticism after a guest from Pakistan chanted a controversial slogan. While critics questioned the political stance of the local organisers, the student leaders defended the occurrence by pointing out that pro-Bangladesh slogans were also raised.",
+ "words": 357,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Shibir_Program.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did many people condemn the incident according to the article?",
+   "evidence": "Many condemned the incident, citing the historical context of Bangladesh’s independence and the Liberation War.",
+   "show_evidence": true,
+   "options": [
+    "Because of the historical background of Bangladesh's war of independence",
+    "Because international representatives refused to support Bangladesh",
+    "Because the guest speaker failed to mention the youth of Bangladesh",
+    "Because the event was held inside the Jatiya Sangsad Bhaban building"
+   ],
+   "answer": 0,
+   "explanation": "The article explains that critics brought up the historical context of the Liberation War and Bangladesh's independence.",
+   "why_wrong": [
+    "",
+    "Representatives from Nepal actually raised slogans in support of Bangladesh.",
+    "The text explicitly says the speaker praised Bangladesh's historic struggle and young people.",
+    "The event was on the field adjacent to the LD Hall, not inside the building."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Nurul Islam Saddam's stance on the controversy?",
+   "evidence": "Nurul Islam Saddam, the outgoing president of Chhatra Shibir, dismissed criticism of the organisation’s leaders joining the “Pakistan Zindabad” slogan",
+   "show_evidence": true,
+   "options": [
+    "He believes the criticism is unjustified because other foreign guests also raised slogans for their own countries.",
+    "He promised to apologize publicly on behalf of all the members who joined the chanting.",
+    "He agreed that inviting the Pakistani student leader was a major mistake by the committee.",
+    "He claimed that the video circulating on social media was completely forged by political rivals."
+   ],
+   "answer": 0,
+   "explanation": "Saddam defended the group by noting that Nepalese representatives also shouted slogans for their own country alongside Bangladesh, seeing no reason to single out the Pakistani slogans.",
+   "why_wrong": [
+    "",
+    "An apology is not mentioned anywhere in his statements.",
+    "Saddam dismissed the criticism, indicating he does not think a mistake was made.",
+    "He said the incident was being 'fabricated' or distorted, but did not claim the video itself was fake."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'fabricated' most closely mean in the context of Saddam's statement?",
+   "evidence": "The problem is that the incident is being fabricated.",
+   "show_evidence": true,
+   "options": [
+    "Organized successfully with proper planning",
+    "Recorded officially for historical archives",
+    "Constructed physically using raw materials",
+    "Distorted or misrepresented to create a false impression"
+   ],
+   "answer": 3,
+   "explanation": "In this context, 'fabricated' means made up, exaggerated, or distorted. Synonyms: falsified, concocted, invented. Example: The rumor about the factory closing was completely fabricated.",
+   "why_wrong": [
+    "Saddam is complaining about criticism, not praising the event's organization.",
+    "It means the opposite of recording accurately; it implies distortion.",
+    "This refers to manufacturing objects, not a situation or incident.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Where was the central members’ conference of Shibir held?",
+   "evidence": "held on the field adjacent to the LD Hall of Jatiya Sangsad Bhaban.",
+   "show_evidence": true,
+   "options": [
+    "At the central campus of Dhaka University",
+    "On the field next to the LD Hall of Jatiya Sangsad Bhaban",
+    "At an open conference hall run by the National Citizen Party",
+    "Inside the main chamber of Jatiya Sangsad Bhaban"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states the conference was held on the field adjacent to the LD Hall of Jatiya Sangsad Bhaban.",
+   "why_wrong": [
+    "Dhaka University is mentioned in relation to Meghmallar Basu, not the venue.",
+    "",
+    "The National Citizen Party is linked to a former leader, not the venue of the event.",
+    "It was held on the field outside, not inside the main chamber."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "In which language did Wasim Haider deliver his speech?",
+   "evidence": "In his speech, delivered in Urdu, Wasim praised Bangladesh’s historic struggle",
+   "show_evidence": true,
+   "options": [
+    "In Bengali, to connect with the local activists",
+    "In English, as a common international language",
+    "In Urdu, praising Bangladesh's historic struggle",
+    "In Nepali, alongside representatives from Nepal"
+   ],
+   "answer": 2,
+   "explanation": "The article explicitly notes that Wasim delivered his speech in Urdu.",
+   "why_wrong": [
+    "He spoke in Urdu, not Bengali.",
+    "The text specifies Urdu, not English.",
+    "",
+    "Representatives from Nepal raised slogans, but Wasim spoke in Urdu."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "backlash",
+   "pronunciation": "/ˈbækˌlæʃ/",
+   "meaning": "A strong negative reaction by a large number of people against a social or political development.",
+   "bengali": "তীব্র প্রতিক্রিয়া",
+   "synonyms": [
+    "reaction",
+    "repercussion",
+    "opposition"
+   ],
+   "antonyms": [
+    "support",
+    "approval"
+   ],
+   "example": "The unpopular tax policy created an immediate backlash from the public.",
+   "original": ""
+  },
+  {
+   "word": "adjacent",
+   "pronunciation": "/əˈdʒeɪsənt/",
+   "meaning": "Next to or adjoining something else.",
+   "bengali": "সংলগ্ন",
+   "synonyms": [
+    "beside",
+    "adjoining",
+    "near"
+   ],
+   "antonyms": [
+    "distant",
+    "far"
+   ],
+   "example": "They lived in adjacent houses on the same quiet street.",
+   "original": "held on the field adjacent to the LD Hall of Jatiya Sangsad Bhaban."
+  },
+  {
+   "word": "condemn",
+   "pronunciation": "/kənˈdɛm/",
+   "meaning": "To express complete disapproval of someone or something, typically publicly.",
+   "bengali": "নিন্দা করা",
+   "synonyms": [
+    "criticize",
+    "denounce",
+    "blame"
+   ],
+   "antonyms": [
+    "praise",
+    "commend"
+   ],
+   "example": "Community leaders were quick to condemn the act of vandalism.",
+   "original": ""
+  },
+  {
+   "word": "accountable",
+   "pronunciation": "/əˈkaʊntəbəl/",
+   "meaning": "Required or expected to justify actions or decisions; responsible.",
+   "bengali": "জবাবদিহি",
+   "synonyms": [
+    "responsible",
+    "answerable",
+    "liable"
+   ],
+   "antonyms": [
+    "irresponsible",
+    "exempt"
+   ],
+   "example": "Politicians should always be held accountable for their promises.",
+   "original": "the NCP, as an alliance partner, is certainly accountable to the people for this."
+  },
+  {
+   "word": "dismiss",
+   "pronunciation": "/dɪsˈmɪs/",
+   "meaning": "To treat as unworthy of serious consideration; to wave aside.",
+   "bengali": "খারিজ করা",
+   "synonyms": [
+    "reject",
+    "brush aside",
+    "discount"
+   ],
+   "antonyms": [
+    "accept",
+    "consider"
+   ],
+   "example": "The manager chose to dismiss the complaint as a minor misunderstanding.",
+   "original": ""
+  },
+  {
+   "word": "fabricate",
+   "pronunciation": "/ˈfæbrɪˌkeɪt/",
+   "meaning": "To invent or concoct something falsely, typically with intent to deceive.",
+   "bengali": "বানিয়ে বলা বা তৈরি করা",
+   "synonyms": [
+    "falsify",
+    "invent",
+    "concoct"
+   ],
+   "antonyms": [
+    "verify",
+    "truth"
+   ],
+   "example": "He tried to fabricate an excuse for being late to the meeting.",
+   "original": "The problem is that the incident is being fabricated."
+  },
+  {
+   "word": "single",
+   "pronunciation": "/ˈsɪŋɡəl/",
+   "meaning": "To pick out one person or thing from a group for special attention.",
+   "bengali": "আলাদা করা",
+   "synonyms": [
+    "select",
+    "isolate",
+    "target"
+   ],
+   "antonyms": [
+    "include",
+    "blend"
+   ],
+   "example": "The coach tended to single out the youngest players for extra practice.",
+   "original": "There was no reason to single out the Pakistani representative’s slogans for criticism."
+  }
+ ]
+}

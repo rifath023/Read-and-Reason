@@ -1,0 +1,195 @@
+{
+ "id": "4bab6b536387",
+ "title": "Earth to make its closest approach to Sun tomorrow, despite winter",
+ "url": "https://www.tbsnews.net/science/earth-make-its-closest-approach-sun-tomorrow-despite-winter-1649371",
+ "source": "The Business Standard",
+ "author": "TBS Report",
+ "published": "2027-01-02T14:10:00+06:00",
+ "category": "Environment",
+ "difficulty": "Beginner",
+ "summary": "The Earth is set to reach its closest point to the Sun, known as perihelion, despite the ongoing winter season in the Northern Hemisphere. This astronomical event highlights how orbital distance does not dictate seasonal changes, which are instead driven by the tilt of the Earth's axis.",
+ "words": 254,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/02/why-earth-will-be-closest-to-the-sun-this-weekend-despite-winter-3235719_20270102095223.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "What is the approximate distance between the Earth and the Sun at perihelion?",
+   "evidence": "Earth will be approximately 147 million kilometres (91.4 million miles) from the Sun at its closest point this year.",
+   "show_evidence": true,
+   "options": [
+    "147 million kilometres",
+    "152 million kilometres",
+    "147 billion kilometres",
+    "91.4 million kilometres"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that Earth is approximately 147 million kilometres from the Sun at its closest point.",
+   "why_wrong": [
+    "",
+    "This is the distance at aphelion, which is the farthest point.",
+    "The text specifies millions, not billions, of kilometres.",
+    "This is the distance in miles, whereas the question asks for the distance in kilometres."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why does the Northern Hemisphere experience winter in January despite the Earth being closer to the Sun?",
+   "evidence": "During January, the Northern Hemisphere tilts away from the Sun, resulting in shorter days and sunlight reaching the Earth's surface at a lower angle.",
+   "show_evidence": true,
+   "options": [
+    "The Northern Hemisphere tilts away from the Sun.",
+    "The clouds block all the solar energy from reaching the ground.",
+    "The planet completely stops orbiting the Sun temporarily.",
+    "The Sun produces less energy during this specific month."
+   ],
+   "answer": 0,
+   "explanation": "The context explains that seasonal changes depend on the tilt of the hemisphere, and in January the Northern Hemisphere tilts away from the Sun.",
+   "why_wrong": [
+    "",
+    "The text attributes colder conditions to the tilt and lower angle of sunlight, not clouds.",
+    "The text states Earth continues its annual journey and orbital speed.",
+    "The text notes that Earth actually receives more solar energy at perihelion, not less."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'elliptical' mean as used in the passage?",
+   "evidence": "The phenomenon, known as perihelion, occurs because Earth's orbit around the Sun is elliptical rather than perfectly circular.",
+   "show_evidence": true,
+   "options": [
+    "Shaped like a perfect square",
+    "Shaped like a straight line",
+    "Shaped like a triangle",
+    "Shaped like an oval"
+   ],
+   "answer": 3,
+   "explanation": "Elliptical means oval-shaped. Synonyms include oval, egg-shaped, and oblong. Antonyms include circular. Example sentence: The running track around the school field has an elliptical shape.",
+   "why_wrong": [
+    "The text contrasts it with being circular, but it is an oval, not a square.",
+    "An orbit is a curved path, not a straight line.",
+    "An orbit has curved sides and is not triangular.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the speed of the Earth when it is at aphelion?",
+   "evidence": "Earth travels faster along its orbit when it is closer to the Sun and moves more slowly when it is farther away.",
+   "show_evidence": true,
+   "options": [
+    "The Earth maintains the exact same speed throughout the entire year.",
+    "The Earth travels much faster because it is further from the Sun.",
+    "The Earth moves more slowly because aphelion is the farthest point.",
+    "The Earth stops moving completely because it is too far away."
+   ],
+   "answer": 2,
+   "explanation": "Aphelion is the farthest point, and the text states the Earth moves more slowly when it is farther away.",
+   "why_wrong": [
+    "The text explicitly says the orbital speed changes depending on the distance.",
+    "The text clearly states it moves more slowly when farther away, not faster.",
+    "",
+    "The text states it moves more slowly, not that it stops moving."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What visual effect does perihelion cause in the night sky?",
+   "evidence": "Unlike solar eclipses or meteor showers, perihelion does not cause any sudden visible changes in the night sky.",
+   "show_evidence": true,
+   "options": [
+    "It does not cause any sudden visible changes.",
+    "It creates bright shooting stars visible to everyone.",
+    "It causes colourful lights to appear near the poles.",
+    "It completely darkens the Sun for a few minutes."
+   ],
+   "answer": 0,
+   "explanation": "The passage clearly states that perihelion does not cause any sudden visible changes in the night sky.",
+   "why_wrong": [
+    "",
+    "Shooting stars are associated with meteor showers, which perihelion is contrasted against.",
+    "The text does not mention colourful lights or auroras related to perihelion.",
+    "This describes a solar eclipse, which perihelion is also contrasted against."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "perihelion",
+   "pronunciation": "/ˌpɛrɪˈhiːliən/",
+   "meaning": "The point in the orbit of a planet where it is closest to the sun",
+   "bengali": "সূর্যের নিকটতম বিন্দু",
+   "synonyms": [
+    "closest approach"
+   ],
+   "antonyms": [
+    "aphelion"
+   ],
+   "example": "The satellite's instruments gather the most data when it reaches perihelion.",
+   "original": "The phenomenon, known as perihelion, occurs because Earth's orbit around the Sun is elliptical rather than perfectly circular."
+  },
+  {
+   "word": "elliptical",
+   "pronunciation": "/ɪˈlɪptɪkl/",
+   "meaning": "Oval-shaped, resembling an ellipse",
+   "bengali": "উপবৃত্তাকার",
+   "synonyms": [
+    "oval",
+    "egg-shaped",
+    "oblong"
+   ],
+   "antonyms": [
+    "circular",
+    "round"
+   ],
+   "example": "The running track around the school field has an elliptical shape.",
+   "original": "The phenomenon, known as perihelion, occurs because Earth's orbit around the Sun is elliptical rather than perfectly circular."
+  },
+  {
+   "word": "phenomenon",
+   "pronunciation": "/fɪˈnɒmɪnən/",
+   "meaning": "A fact or situation that is observed to happen, especially one whose cause is in question",
+   "bengali": "ঘটনা",
+   "synonyms": [
+    "occurrence",
+    "event",
+    "marvel"
+   ],
+   "antonyms": [
+    "normalcy",
+    "routine"
+   ],
+   "example": "The Northern Lights are a breathtaking natural phenomenon.",
+   "original": "The phenomenon, known as perihelion, occurs because Earth's orbit around the Sun is elliptical rather than perfectly circular."
+  },
+  {
+   "word": "aphelion",
+   "pronunciation": "/æˈfiːliən/",
+   "meaning": "The point in the orbit of a planet where it is farthest from the sun",
+   "bengali": "সূর্যের দূরতম বিন্দু",
+   "synonyms": [
+    "farthest point"
+   ],
+   "antonyms": [
+    "perihelion"
+   ],
+   "example": "During aphelion, the planet receives slightly less heat from the sun.",
+   "original": ""
+  },
+  {
+   "word": "duration",
+   "pronunciation": "/djuˈreɪʃn/",
+   "meaning": "The length of time that something continues or lasts",
+   "bengali": "স্থায়িত্বকাল",
+   "synonyms": [
+    "length",
+    "period",
+    "term"
+   ],
+   "antonyms": [
+    "brevity"
+   ],
+   "example": "The duration of the movie was nearly three hours.",
+   "original": "This difference in orbital speed affects the duration of seasons."
+  }
+ ]
+}

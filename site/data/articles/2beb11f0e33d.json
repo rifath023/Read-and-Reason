@@ -1,0 +1,222 @@
+{
+ "id": "2beb11f0e33d",
+ "title": "Abira’s letter paves the way for a bridge",
+ "url": "https://www.thedailystar.net/news/bangladesh/news/abiras-letter-paves-the-way-bridge-4375746",
+ "source": "The Daily Star",
+ "author": [
+  "Our Correspondent",
+  "Patuakhali"
+ ],
+ "published": "2027-01-02T13:49:16+06:00",
+ "category": "National Affairs",
+ "difficulty": "Beginner",
+ "summary": "A young student's letter to the prime minister requesting a bridge over a river in Patuakhali has led to a major infrastructure project. The new bridge, named after her, will improve local transportation, healthcare access, and trade.",
+ "words": 306,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Abira-Binte-Mahmud.jpg",
+ "questions": [
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"prompted\" mean in the context of the article?",
+   "evidence": "It was a difficult journey to hospital with a family member that prompted young Abira Binte Mahmud to write to Prime Minister Tarique Rahman",
+   "show_evidence": true,
+   "options": [
+    "Delayed someone from completing a task",
+    "Encouraged or caused someone to take action",
+    "Prevented someone from traveling",
+    "Forced someone to stop writing a letter"
+   ],
+   "answer": 1,
+   "explanation": "Prompted means to cause someone to do something. Synonyms: inspired, motivated, triggered. Antonyms: deterred, hindered. Example: The loud noise prompted the dog to bark.",
+   "why_wrong": [
+    "Prompted does not mean causing a delay.",
+    "",
+    "It did not prevent travel.",
+    "It inspired action rather than stopping writing."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the local communities' reaction to the bridge announcement?",
+   "evidence": "The announcement of the bridge construction has brought joy to communities on both sides of the river.",
+   "show_evidence": true,
+   "options": [
+    "They are very happy because it will solve their travel and trade difficulties.",
+    "They are indifferent because they prefer using the ferry system.",
+    "They are upset that the bridge will be named after a young student.",
+    "They are worried that the project will cause massive traffic jams."
+   ],
+   "answer": 0,
+   "explanation": "The text states the announcement brought joy and lists improvements to trade and travel, showing they view it positively.",
+   "why_wrong": [
+    "",
+    "They hope it ends ferry dependence, so they are not indifferent.",
+    "There is no mention of people being upset about the name.",
+    "The text mentions joy, not traffic worries."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When is the construction of the bridge scheduled to begin?",
+   "evidence": "Construction is scheduled to begin in January 2027, with completion targeted for December 2030.",
+   "show_evidence": true,
+   "options": [
+    "Today at 11:00 am",
+    "January 2027",
+    "December 2030",
+    "Years ago"
+   ],
+   "answer": 1,
+   "explanation": "The article clearly states that construction is scheduled to begin in January 2027.",
+   "why_wrong": [
+    "Today at 11:00 am is the foundation stone laying ceremony.",
+    "",
+    "December 2030 is the completion target, not the start date.",
+    "The text says it is a long-awaited project, not that it started years ago."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase \"in full swing\" mean when describing preparations in Patuakhali town?",
+   "evidence": "Meanwhile, preparations are in full swing across Patuakhali town ahead of the prime minister’s visit.",
+   "show_evidence": true,
+   "options": [
+    "Being postponed until a later date",
+    "Operating at a very active and advanced stage",
+    "Moving back and forth like a playground swing",
+    "Starting slowly with very few workers involved"
+   ],
+   "answer": 1,
+   "explanation": "The idiom \"in full swing\" means that an activity is fully underway and very active.",
+   "why_wrong": [
+    "It means they are happening actively, not postponed.",
+    "",
+    "It is a figurative idiom, not a literal playground swing.",
+    "It means active, not starting slowly."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How much funding is the Bangladesh government providing for the project?",
+   "evidence": "Of the estimated project cost of Tk 1,488.49 crore, the Bangladesh government will provide Tk 620.81 crore",
+   "show_evidence": true,
+   "options": [
+    "Tk 2.62 crore",
+    "Tk 1,488.49 crore",
+    "Tk 620.81 crore",
+    "Tk 867.68 crore"
+   ],
+   "answer": 2,
+   "explanation": "The text states the government will provide Tk 620.81 crore.",
+   "why_wrong": [
+    "Tk 2.62 is related to the project length in kilometres.",
+    "Tk 1,488.49 crore is the total estimated cost.",
+    "",
+    "Tk 867.68 crore is expected from China."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prompted",
+   "pronunciation": "/ˈprɒmptɪd/",
+   "meaning": "made someone decide to do something",
+   "bengali": "প্রণোদিত করা",
+   "synonyms": [
+    "inspired",
+    "motivated",
+    "triggered"
+   ],
+   "antonyms": [
+    "deterred",
+    "hindered"
+   ],
+   "example": "Her curiosity prompted her to ask many questions.",
+   "original": "It was a difficult journey to hospital with a family member that prompted young Abira Binte Mahmud to write"
+  },
+  {
+   "word": "hardships",
+   "pronunciation": "/ˈhɑːdʃɪps/",
+   "meaning": "severe suffering or difficult conditions",
+   "bengali": "দুর্দশা / কষ্ট",
+   "synonyms": [
+    "difficulties",
+    "struggles",
+    "adversity"
+   ],
+   "antonyms": [
+    "comforts",
+    "luxuries"
+   ],
+   "example": "The villagers faced many hardships during the rainy season.",
+   "original": "wrote about the hardships thousands of people living on either side of the river had endured for years."
+  },
+  {
+   "word": "appeal",
+   "pronunciation": "/əˈpiːl/",
+   "meaning": "a earnest or formal request for help",
+   "bengali": "আবেদন",
+   "synonyms": [
+    "request",
+    "petition",
+    "plea"
+   ],
+   "antonyms": [
+    "demand",
+    "refusal"
+   ],
+   "example": "The charity launched an appeal for warm clothing.",
+   "original": "Her appeal is now a step closer to becoming a reality"
+  },
+  {
+   "word": "refurbished",
+   "pronunciation": "/ˌriːˈfɜːbɪʃt/",
+   "meaning": "renovated or decorated again",
+   "bengali": "সংস্কার করা",
+   "synonyms": [
+    "renovated",
+    "restored",
+    "revamped"
+   ],
+   "antonyms": [
+    "damaged",
+    "ruined"
+   ],
+   "example": "They refurbished the old community center before the festival.",
+   "original": "road dividers refurbished and a large stage erected"
+  },
+  {
+   "word": "erected",
+   "pronunciation": "/ɪˈrɛktɪd/",
+   "meaning": "built or constructed",
+   "bengali": "নির্মাণ করা",
+   "synonyms": [
+    "built",
+    "constructed",
+    "set up"
+   ],
+   "antonyms": [
+    "demolished",
+    "torn down"
+   ],
+   "example": "A large tent was erected in the middle of the field.",
+   "original": "a large stage erected at the Jhautala Shaheed Minar premises."
+  },
+  {
+   "word": "scheduled",
+   "pronunciation": "/ˈʃɛdjuːld/",
+   "meaning": "planned to happen at a particular time",
+   "bengali": "নির্ধারিত",
+   "synonyms": [
+    "planned",
+    "timed",
+    "arranged"
+   ],
+   "antonyms": [
+    "unscheduled",
+    "random"
+   ],
+   "example": "The train is scheduled to leave in ten minutes.",
+   "original": "The premier is scheduled to visit Patuakhali today"
+  }
+ ]
+}
