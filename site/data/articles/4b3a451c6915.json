@@ -1,0 +1,229 @@
+{
+ "id": "4b3a451c6915",
+ "title": "$1.0t economy milestone faces formidable headwinds",
+ "url": "https://thefinancialexpress.com.bd/economy/10t-economy-milestone-faces-formidable-headwinds",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T02:33:13+00:00",
+ "category": "Economy",
+ "difficulty": "Advanced",
+ "summary": "Bangladesh has recently crossed the half-trillion-dollar GDP milestone, but experts warn that severe economic headwinds and lower growth projections make the target of reaching a one-trillion-dollar economy by 2034 very challenging. Analysts emphasize the urgent need for comprehensive reforms, increased private investment, and export diversification to accelerate the country's growth momentum.",
+ "words": 883,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_0e6233338dc68be3f8b43fa92d52d6ce.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the text, what does the term 'formidable headwinds' in the headline imply about Bangladesh's economy?",
+   "evidence": "The economy is confronting multiple challenges, including persistent inflation, subdued private-sector investment, financial-sector vulnerabilities, energy-supply constraints and external economic uncertainties.",
+   "show_evidence": true,
+   "options": [
+    "Overwhelming support from international financial institutions.",
+    "Sudden increases in foreign direct investment and employment.",
+    "Favorable weather conditions that boost agricultural production.",
+    "Severe obstacles and difficulties that hinder economic progress."
+   ],
+   "answer": 3,
+   "explanation": "Headwinds usually mean opposing forces. In this context, the text lists various challenges and uncertainties hindering the economy.",
+   "why_wrong": [
+    "Donors have reduced their growth projections due to these problems, not offered overwhelming supportive breezes.",
+    "The text mentions subdued investment and sluggish performance, not sudden increases.",
+    "Headwinds refer to economic challenges, not weather, though agriculture is mentioned separately.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'complacent' mean as used by Dr Masrur Reaz?",
+   "evidence": "the government should not become complacent about the achievement.",
+   "show_evidence": true,
+   "options": [
+    "Aggressively pursuing foreign direct investment and industrial ventures",
+    "Uncritically satisfied with current success and ignoring further risks",
+    "Fully transparent regarding government expenditure and revenue",
+    "Extremely worried about impending financial collapse and debt"
+   ],
+   "answer": 1,
+   "explanation": "Complacent means feeling or showing a smug or overly confident satisfaction with one's achievements. Synonyms: smug, self-satisfied. Antonyms: dissatisfied, concerned. Example sentence: Instead of becoming complacent after winning the first match, the team doubled their training efforts.",
+   "why_wrong": [
+    "The speaker warns against being complacent while suggesting the need to pursue investment.",
+    "",
+    "Transparency is a separate governance issue not defined by complacency.",
+    "Being complacent means being overly satisfied, not extremely worried."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the BBS provisional estimates, what was the industrial growth rate for FY2026?",
+   "evidence": "According to the BBS provisional estimates, industrial growth slowed to 2.86 per cent in FY2026 from 3.71 per cent in the previous fiscal year.",
+   "show_evidence": true,
+   "options": [
+    "6.50 per cent",
+    "4.59 per cent",
+    "3.71 per cent",
+    "2.86 per cent"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that industrial growth slowed to 2.86 per cent in FY2026.",
+   "why_wrong": [
+    "6.50 per cent is the government's ambitious GDP growth target for the year.",
+    "4.59 per cent is the growth rate of the services sector.",
+    "3.71 per cent is the industrial growth rate from the previous fiscal year.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Which of the following best describes the role of the industrial sector in Bangladesh's current economic climate based on the article?",
+   "evidence": "The industrial sector, traditionally a major driver of Bangladesh's economic expansion, has also shown signs of weakening.",
+   "show_evidence": true,
+   "options": [
+    "It has completely overtaken the services sector in total economic output.",
+    "It is expanding rapidly and driving unprecedented employment growth.",
+    "It is experiencing a slowdown that raises concerns about manufacturing and export competitiveness.",
+    "It remains entirely unaffected by energy shortages and high borrowing costs."
+   ],
+   "answer": 2,
+   "explanation": "The passage notes that industrial growth slowed down, which raises concerns about manufacturing activities and export competitiveness.",
+   "why_wrong": [
+    "The article does not state that industry has overtaken the services sector.",
+    "The text states the sector is weakening and growth slowed down, not expanding rapidly.",
+    "",
+    "The article mentions energy shortages and high borrowing costs as factors affecting investment and industrial ventures."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which organization projected Bangladesh's economic growth at 3.2 per cent for the current fiscal year (FY2027)?",
+   "evidence": "For the current fiscal year (FY2027), the International Monetary Fund (IMF) in its latest report projected Bangladesh's economic growth at a cut-down 3.2 per cent",
+   "show_evidence": true,
+   "options": [
+    "Asian Development Bank (ADB)",
+    "Bangladesh Bureau of Statistics (BBS)",
+    "World Bank",
+    "International Monetary Fund (IMF)"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly attributes the 3.2 per cent growth projection for FY2027 to the International Monetary Fund (IMF).",
+   "why_wrong": [
+    "The Asian Development Bank (ADB) forecast 3.5 per cent.",
+    "BBS estimated growth for FY2026, not the IMF's FY2027 figure.",
+    "The World Bank forecast 3.4 per cent.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "formidable",
+   "pronunciation": "/ˈfɔːmɪdəbl/",
+   "meaning": "inspiring fear or respect through being impressively large, powerful, intense, or capable; difficult to deal with",
+   "bengali": "ভীতিপ্রদ বা অত্যন্ত কঠিন",
+   "synonyms": [
+    "daunting",
+    "intimidating",
+    "formidable",
+    "challenging"
+   ],
+   "antonyms": [
+    "effortless",
+    "trivial",
+    "weak"
+   ],
+   "example": "The team faced formidable challenges before finally winning the championship.",
+   "original": ""
+  },
+  {
+   "word": "subdued",
+   "pronunciation": "/səbˈdjuːd/",
+   "meaning": "quiet, restrained, or reduced in intensity or strength",
+   "bengali": "মন্থর বা সংকুচিত",
+   "synonyms": [
+    "restrained",
+    "muted",
+    "sluggish",
+    "depressed"
+   ],
+   "antonyms": [
+    "vibrant",
+    "lively",
+    "boisterous"
+   ],
+   "example": "Consumer spending remained subdued due to rising commodity prices.",
+   "original": "The economy is confronting multiple challenges, including persistent inflation, subdued private-sector investment, financial-sector vulnerabilities"
+  },
+  {
+   "word": "divergence",
+   "pronunciation": "/daɪˈvɜːdʒəns/",
+   "meaning": "the process or state of differing or being divergent, often in views, opinions, or data",
+   "bengali": "পার্থক্য বা অনৈক্য",
+   "synonyms": [
+    "discrepancy",
+    "difference",
+    "separation",
+    "deviation"
+   ],
+   "antonyms": [
+    "convergence",
+    "agreement",
+    "similarity"
+   ],
+   "example": "The divergence between the two reports confused the committee members.",
+   "original": "The divergence between the government growth ambition and the projections by development partners reflects uncertainties"
+  },
+  {
+   "word": "complacent",
+   "pronunciation": "/kəmˈpleɪsnt/",
+   "meaning": "uncritically satisfied with oneself or one's achievements, often unaware of potential dangers",
+   "bengali": "আত্মতুষ্ট",
+   "synonyms": [
+    "smug",
+    "self-satisfied",
+    "unconcerned"
+   ],
+   "antonyms": [
+    "dissatisfied",
+    "concerned",
+    "anxious"
+   ],
+   "example": "Students should not become complacent after getting good midterm grades.",
+   "original": "the government should not become complacent about the achievement."
+  },
+  {
+   "word": "bottlenecks",
+   "pronunciation": "/ˈbɒtlneks/",
+   "meaning": "points of congestion or blockage that slow down a process or system",
+   "bengali": "বাধা বা সংকীর্ণতা",
+   "synonyms": [
+    "impediments",
+    "obstructions",
+    "barriers",
+    "hurdles"
+   ],
+   "antonyms": [
+    "facilitators",
+    "openings",
+    "catalysts"
+   ],
+   "example": "Infrastructure bottlenecks continue to delay shipments at the main port.",
+   "original": "Policy analysts say the government must address these structural bottlenecks to encourage entrepreneurs"
+  },
+  {
+   "word": "mobilisation",
+   "pronunciation": "/ˌməʊbəlaɪˈzeɪʃn/",
+   "meaning": "the action of organizing and mobilizing resources or people for a particular purpose",
+   "bengali": "সংহতিকরণ বা সংগ্রহ",
+   "synonyms": [
+    "assembly",
+    "marshalling",
+    "collection",
+    "gathering"
+   ],
+   "antonyms": [
+    "demobilization",
+    "dispersal"
+   ],
+   "example": "Effective revenue mobilisation is crucial for funding public infrastructure projects.",
+   "original": "They also point out that the country needs to improve its revenue mobilisation, strengthen financial-sector governance"
+  }
+ ]
+}

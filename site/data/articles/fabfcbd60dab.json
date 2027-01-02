@@ -1,0 +1,249 @@
+{
+ "id": "fabfcbd60dab",
+ "title": "Maresca backs Foden to play key role despite reduced game time",
+ "url": "https://www.thedailystar.net/sports/football/news/maresca-backs-foden-play-key-role-despite-reduced-game-time-4375596",
+ "source": "The Daily Star",
+ "author": [
+  "AFP",
+  "London"
+ ],
+ "published": "2027-01-02T10:12:11+06:00",
+ "category": "Sports",
+ "difficulty": "Intermediate",
+ "summary": "Manchester City manager Enzo Maresca discusses the recent lack of playing time for forward Phil Foden. Maresca expresses confidence that Foden will eventually become an important part of the squad despite fierce competition from his teammates.",
+ "words": 416,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Maresca-Foden.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message Enzo Maresca communicates regarding Phil Foden?",
+   "evidence": "Enzo Maresca said Friday he had \"no doubt\" that Phil Foden would play a key role for Manchester City this season",
+   "show_evidence": true,
+   "options": [
+    "Foden must change his position entirely to ever play again.",
+    "Foden remains a crucial part of the future plans despite current bench time.",
+    "Foden is no longer good enough to play professional football in England.",
+    "Foden will definitely be sold in the upcoming transfer window."
+   ],
+   "answer": 1,
+   "explanation": "The manager clearly states he has no doubt Foden will play a key role, showing belief in his future contributions despite his current absence from the starting lineup.",
+   "why_wrong": [
+    "While adapting is mentioned generally, the manager does not state Foden must completely change his position.",
+    "",
+    "The text explicitly says the manager believes in him, contradicting the idea that he is not good enough.",
+    "The text never mentions selling the player."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the tactical approach of modern football teams in England according to Maresca?",
+   "evidence": "You need to know that when you have the ball they are going to be very close because now it's all man-to-man oriented",
+   "show_evidence": true,
+   "options": [
+    "Teams completely ignore defensive duties to focus on scoring goals.",
+    "Teams heavily rely on man-to-man positioning and aggressive pressing.",
+    "Teams mostly utilize a very relaxed zonal defense strategy.",
+    "Teams rarely pressure opponents when they are in possession."
+   ],
+   "answer": 1,
+   "explanation": "Maresca points out that modern English football is all man-to-man oriented, meaning opponents stay very close.",
+   "why_wrong": [
+    "The manager explicitly mentions fighting to recover the ball when lacking possession, proving defense matters.",
+    "",
+    "The text states it is man-to-man oriented, not zonal.",
+    "The text implies the opposite, noting that opponents get very close when you have the ball."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'peripheral' mean as used in the article?",
+   "evidence": "even though the forward has become a peripheral figure",
+   "show_evidence": true,
+   "options": [
+    "Displaying extreme anger towards staff",
+    "Acting as the primary starting goalkeeper",
+    "Occupying a minor or secondary position",
+    "Serving as the absolute main team captain"
+   ],
+   "answer": 2,
+   "explanation": "Peripheral means marginal, secondary, or less central. Synonyms: minor, marginal, auxiliary. Antonyms: central, primary, vital. Example sentence: He played a peripheral role in the project before taking charge.",
+   "why_wrong": [
+    "The text gives no indication of emotional anger.",
+    "The article discusses a forward, not a goalkeeper, in this context.",
+    "",
+    "Being a peripheral figure means being less important, not a captain."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the manager view the situation regarding Foden's current frustration over playing time?",
+   "evidence": "In this moment I completely understand that probably he wants to play more but for me with Phil it's a matter of time",
+   "show_evidence": true,
+   "options": [
+    "He is extremely angry and plans to punish the player publicly.",
+    "He thinks the player lacks any ambition to improve his skills.",
+    "He feels unsympathetic and believes the player should complain less.",
+    "He understands the desire to play but believes patience is necessary."
+   ],
+   "answer": 3,
+   "explanation": "Maresca says he completely understands the player wants more minutes, but views it simply as a matter of time.",
+   "why_wrong": [
+    "Maresca expresses understanding, not anger or a desire to punish.",
+    "Wanting to play more shows ambition, which the manager acknowledges.",
+    "He shows empathy rather than being unsympathetic.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which player did Manchester City face in the Premier League match where Foden last started?",
+   "evidence": "The England international has not started a Premier League game for second-placed City since the 1-1 draw against Fulham",
+   "show_evidence": true,
+   "options": [
+    "Tottenham Hotspur",
+    "Fulham Football Club",
+    "Everton Football Club",
+    "Arsenal Football Club"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that Foden's last league start was in the 1-1 draw against Fulham.",
+   "why_wrong": [
+    "Tottenham is the upcoming match, not the opponent from his last start.",
+    "",
+    "Everton was the opponent in a recent draw where a goalkeeper was dropped, not Foden's last start.",
+    "Arsenal is mentioned in the context of Martin Odegaard, not as Foden's opponent."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who was chosen to start in goal instead of Gianluigi Donnarumma for the match against Everton?",
+   "evidence": "picking Argentina international Geronimo Rulli instead",
+   "show_evidence": true,
+   "options": [
+    "Enzo Fernandez",
+    "Rayan Cherki",
+    "Martin Odegaard",
+    "Geronimo Rulli"
+   ],
+   "answer": 3,
+   "explanation": "The article states that Maresca picked Argentina international Geronimo Rulli to replace Donnarumma.",
+   "why_wrong": [
+    "Enzo Fernandez is an outfield player competing in midfield.",
+    "Rayan Cherki is an outfield player competing for the number 10 role.",
+    "Martin Odegaard is mentioned as the Arsenal captain.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "peripheral",
+   "pronunciation": "/pəˈrɪfərəl/",
+   "meaning": "relating to or situated on the edge or periphery of something; secondary.",
+   "bengali": "প্রান্তীয় / গৌণ",
+   "synonyms": [
+    "marginal",
+    "secondary",
+    "minor",
+    "auxiliary"
+   ],
+   "antonyms": [
+    "central",
+    "primary",
+    "vital",
+    "key"
+   ],
+   "example": "She took a peripheral role in the discussion to let others speak.",
+   "original": "even though the forward has become a peripheral figure."
+  },
+  {
+   "word": "favour",
+   "pronunciation": "/ˈfeɪvə(r)/",
+   "meaning": "to support or prefer one option over others.",
+   "bengali": "পছন্দ করা / কৃপা করা",
+   "synonyms": [
+    "prefer",
+    "support",
+    "choose",
+    "back"
+   ],
+   "antonyms": [
+    "reject",
+    "oppose",
+    "dislike"
+   ],
+   "example": "The teacher tended to favour interactive learning methods.",
+   "original": "with City boss Maresca favouring Rayan Cherki or Enzo Fernandez"
+  },
+  {
+   "word": "competition",
+   "pronunciation": "/ˌkɒmpəˈtɪʃn/",
+   "meaning": "the activity or condition of striving to gain or win something by defeating or establishing superiority over others.",
+   "bengali": "প্রতিযোগিতা",
+   "synonyms": [
+    "rivalry",
+    "contest",
+    "opposition"
+   ],
+   "antonyms": [
+    "cooperation",
+    "harmony"
+   ],
+   "example": "There is fierce competition for jobs in the tech sector.",
+   "original": "faced tough competition for a place in the team."
+  },
+  {
+   "word": "adjust",
+   "pronunciation": "/əˈdʒʌst/",
+   "meaning": "to alter or move something slightly to achieve a desired fit, appearance, or result.",
+   "bengali": "খাপ খাইয়ে নেওয়া / মানিয়ে নেওয়া",
+   "synonyms": [
+    "adapt",
+    "modify",
+    "alter",
+    "acclimatize"
+   ],
+   "antonyms": [
+    "remain",
+    "stagnate"
+   ],
+   "example": "Players must adjust their tactics when playing away from home.",
+   "original": "he adjusts the way he plays."
+  },
+  {
+   "word": "recover",
+   "pronunciation": "/rɪˈkʌvə(r)/",
+   "meaning": "to regain possession or control of something lost.",
+   "bengali": "পুনরুদ্ধার করা",
+   "synonyms": [
+    "retrieve",
+    "regain",
+    "reclaim"
+   ],
+   "antonyms": [
+    "lose",
+    "forfeit"
+   ],
+   "example": "The team worked hard to recover the ball quickly after losing it.",
+   "original": "try to recover the ball."
+  },
+  {
+   "word": "costly",
+   "pronunciation": "/ˈkɒstli/",
+   "meaning": "resulting in great loss or negative consequences.",
+   "bengali": "ক্ষতিতিকর / ব্যয়বহুল",
+   "synonyms": [
+    "damaging",
+    "harmful",
+    "expensive"
+   ],
+   "antonyms": [
+    "beneficial",
+    "cheap",
+    "favorable"
+   ],
+   "example": "A single defensive mistake proved costly for the visiting team.",
+   "original": "after a string of costly errors by the Italian"
+  }
+ ]
+}
