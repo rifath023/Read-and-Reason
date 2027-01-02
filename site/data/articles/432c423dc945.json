@@ -1,0 +1,200 @@
+{
+ "id": "432c423dc945",
+ "title": "‘Of India, by India, for India’: Speaker Hafiz Uddin on Awami League",
+ "url": "https://www.thedailystar.net/news/news/india-india-india-speaker-hafiz-uddin-awami-league-4375866",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2027-01-02T18:08:17+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Jatiya Sangsad Speaker Hafiz Uddin Ahmad recently criticized the Awami League and questioned the 1997 Chittagong Hill Tracts Peace Accord at a seminar in Dhaka. He also emphasized the importance of national security, suggesting the creation of a citizen army and urging strong unity among political parties.",
+ "words": 519,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Speaker-Hafiz-web.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What was the primary focus of Speaker Hafiz Uddin Ahmad's speech at the seminar?",
+   "evidence": "Jatiya Sangsad Speaker Hafiz Uddin Ahmad has described the activity-banned Awami League as a party “of India, by India, for India”",
+   "show_evidence": false,
+   "options": [
+    "Economic development policies and international trade agreements",
+    "National security, border management, and political critiques",
+    "Improving diplomatic ties with neighbouring countries",
+    "Reforming the educational system in the Chittagong Hill Tracts"
+   ],
+   "answer": 1,
+   "explanation": "The speech was given at a seminar specifically about border management and national security, and it covered topics like military strength, the CHT accord, and political criticism.",
+   "why_wrong": [
+    "The text does not mention economic development or trade agreements.",
+    "",
+    "He actually criticized the influence of a neighbouring country rather than calling for better diplomatic ties.",
+    "Educational reform is not discussed in the article."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What is the Speaker's view on the timing of the 1997 Chittagong Hill Tracts Peace Accord?",
+   "evidence": "Hafiz Uddin said that the Shanti Bahini was already close to surrendering when the accord was signed and would have surrendered within a short period.",
+   "show_evidence": true,
+   "options": [
+    "It was signed at a crucial moment to stop ongoing violence",
+    "It was delayed too long, causing unnecessary civilian casualties",
+    "It was a perfect agreement that permanently solved all regional problems",
+    "It was rushed because a neighbouring country interfered while surrender was near"
+   ],
+   "answer": 3,
+   "explanation": "He argues that the Shanti Bahini was already close to surrendering and that a neighbouring country intervened to facilitate the deal at that exact point.",
+   "why_wrong": [
+    "He views the accord critically, not as a positive stop to violence.",
+    "He claims it was unnecessary because surrender was already imminent, not delayed.",
+    "He explicitly states that the accord failed to resolve many longstanding issues.",
+    ""
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'sovereignty' mean as used in the article?",
+   "evidence": "Calling for unity to protect the country's independence and sovereignty, Hafiz Uddin said there could be no compromise on the issue.",
+   "show_evidence": true,
+   "options": [
+    "Supreme power and independent authority of a state",
+    "Cultural heritage and traditional values",
+    "Military alliance with neighboring countries",
+    "Economic stability and financial independence"
+   ],
+   "answer": 0,
+   "explanation": "Sovereignty means the authority of a state to govern itself. Synonyms include autonomy, self-government, and supremacy. Example: The citizens fought hard to protect the nation's sovereignty.",
+   "why_wrong": [
+    "",
+    "It relates to political rule and independence rather than cultural heritage.",
+    "It is the opposite of relying on foreign military alliances.",
+    "It refers to political independence rather than economic stability."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the proposed concept of a 'citizen army' involve according to the Speaker?",
+   "evidence": "He said citizens should continue working in their respective professions but remain prepared to join the armed forces whenever the country needed them.",
+   "show_evidence": true,
+   "options": [
+    "The government should hire foreign fighters to protect the borders",
+    "Citizens should quit their civilian jobs and train full-time as soldiers",
+    "People should work in normal jobs while staying ready to serve in defense",
+    "Only retired military personnel should be called upon during a crisis"
+   ],
+   "answer": 2,
+   "explanation": "The text explains that citizens keep working in their regular professions but stay ready to join the armed forces when needed.",
+   "why_wrong": [
+    "Foreign fighters are not mentioned in relation to a citizen army.",
+    "The text explicitly says they should continue working in their respective professions.",
+    "",
+    "The idea involves ordinary citizens, not just retired military personnel."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which historical event did the Speaker reference to inspire the kind of national unity he wants to see today?",
+   "evidence": "He called for the kind of national unity that Bangladesh witnessed during the 1971 Liberation War.",
+   "show_evidence": true,
+   "options": [
+    "The 1971 Liberation War",
+    "The language movement of 1952",
+    "The mass uprising of 1969",
+    "The political transition of recent years"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly mentions the 1971 Liberation War as the benchmark for national unity.",
+   "why_wrong": [
+    "",
+    "The 1952 language movement is not mentioned in this context.",
+    "The 1969 uprising is not referenced in the closing remarks.",
+    "Recent political transitions are not used as the benchmark for unity here."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Sovereignty",
+   "pronunciation": "/ˈsɒvrənti/",
+   "meaning": "The authority of a state to govern itself or another state.",
+   "bengali": "সার্বভৌমত্ব",
+   "synonyms": [
+    "autonomy",
+    "independence",
+    "supremacy"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjugation"
+   ],
+   "example": "The nation fought bravely to defend its sovereignty against foreign invaders.",
+   "original": "Calling for unity to protect the country's independence and sovereignty, Hafiz Uddin said there could be no compromise on the issue."
+  },
+  {
+   "word": "Allegation",
+   "pronunciation": "/ˌælɪˈɡeɪʃn/",
+   "meaning": "A claim or assertion that someone has done something illegal or wrong, typically one made without proof.",
+   "bengali": "অভিযোগ",
+   "synonyms": [
+    "accusation",
+    "charge",
+    "claim"
+   ],
+   "antonyms": [
+    "defense",
+    "exculpation"
+   ],
+   "example": "The politician denied every allegation made against him during the press conference.",
+   "original": "He alleged that a neighbouring country took the initiative to facilitate the agreement at that point."
+  },
+  {
+   "word": "Facilitate",
+   "pronunciation": "/fəˈsɪlɪteɪt/",
+   "meaning": "To make an action or process easy or easier.",
+   "bengali": "সহজতর করা",
+   "synonyms": [
+    "help",
+    "assist",
+    "expite"
+   ],
+   "antonyms": [
+    "hinder",
+    "impede"
+   ],
+   "example": "The new software will facilitate better communication among team members.",
+   "original": "He alleged that a neighbouring country took the initiative to facilitate the agreement at that point."
+  },
+  {
+   "word": "Compromise",
+   "pronunciation": "/ˈkɒmprəmaɪz/",
+   "meaning": "An agreement or settlement of a dispute that is reached by each side making concessions.",
+   "bengali": "আপস",
+   "synonyms": [
+    "accordo",
+    "concession",
+    "settlement"
+   ],
+   "antonyms": [
+    "disagreement",
+    "stubbornness"
+   ],
+   "example": "Both parties had to make a compromise to end the long-standing dispute.",
+   "original": "Calling for unity to protect the country's independence and sovereignty, Hafiz Uddin said there could be no compromise on the issue."
+  },
+  {
+   "word": "Succeed",
+   "pronunciation": "/səkˈsiːd/",
+   "meaning": "To achieve the desired aim or result.",
+   "bengali": "সফল হওয়া",
+   "synonyms": [
+    "prosper",
+    "triumph"
+   ],
+   "antonyms": [
+    "fail"
+   ],
+   "example": "If you work hard and stay focused, you will succeed in your goals.",
+   "original": "He alleged that the accord had failed to resolve many longstanding issues in the CHT."
+  }
+ ]
+}
