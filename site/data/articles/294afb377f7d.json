@@ -1,0 +1,276 @@
+{
+ "id": "294afb377f7d",
+ "title": "PM lays foundation stone for 9th Bangladesh-China Friendship Abira Bridge",
+ "url": "https://www.thedailystar.net/news/governance/news/pm-lays-foundation-stone-9th-bangladesh-china-friendship-abira-bridge-4375661",
+ "source": "The Daily Star",
+ "author": [
+  "BSS",
+  "Bauphal"
+ ],
+ "published": "2027-01-02T12:01:44+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "Prime Minister Tarique Rahman officially started the construction project for a new friendship bridge in Patuakhali, inspired by a young student's letter detailing local travel hardships. The project is a joint effort with Chinese financial assistance and aims to improve regional connectivity and economic growth.",
+ "words": 351,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/PM-Tarique_4.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the article?",
+   "evidence": "Prime Minister Tarique Rahman today laid the foundation stone of the proposed 9th Bangladesh-China Friendship Abira Bridge over the Lohalia River",
+   "show_evidence": false,
+   "options": [
+    "To detail the history of diplomatic relations between Bangladesh and China",
+    "To report on the prime minister laying the foundation stone for a new bridge",
+    "To announce the completion of a major highway project in Patuakhali district",
+    "To highlight educational reforms implemented in primary schools across Bauphal"
+   ],
+   "answer": 1,
+   "explanation": "The article centers on the prime minister laying the foundation stone for the newly named friendship bridge.",
+   "why_wrong": [
+    "The text focuses on a specific bridge project rather than overall bilateral diplomatic history.",
+    "",
+    "The bridge construction is only beginning, not completed.",
+    "The young student is mentioned, but the focus is the bridge, not general school reforms."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did the prime minister decide to initiate the bridge construction project?",
+   "evidence": "Abira Binte Mahmud, a second-grade student of Bauphal Daspara Model Government Primary School, wrote to the prime minister, highlighting the sufferings",
+   "show_evidence": true,
+   "options": [
+    "A foreign delegation formally requested a new route for commercial transport.",
+    "Local business leaders petitioned the government for better access to river ports.",
+    "Engineering firms identified the location as the most profitable trade zone.",
+    "A local student wrote a letter explaining the hardships faced by the residents."
+   ],
+   "answer": 3,
+   "explanation": "The text states that a second-grade student wrote to the prime minister highlighting local sufferings, which prompted the action.",
+   "why_wrong": [
+    "No foreign delegation requested the route in the text.",
+    "Local business leaders are not mentioned as the ones who petitioned.",
+    "Engineering firms are not described as the reason for initiating the project.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the funding of the bridge project?",
+   "evidence": "China will provide Tk 867.68 crore as grant assistance, while the Bangladesh government will provide Tk 620.81 crore.",
+   "show_evidence": true,
+   "options": [
+    "The local upazilas are responsible for raising the funds through regional taxes.",
+    "Both nations are contributing financial resources to complete different parts of the project.",
+    "Bangladesh is paying for the main bridge while China is paying for land acquisition.",
+    "The entire cost of the project will be covered by foreign loans requiring repayment."
+   ],
+   "answer": 1,
+   "explanation": "China provides grant assistance for the main bridge, while Bangladesh covers land acquisition and other expenses, showing shared financial roles.",
+   "why_wrong": [
+    "Upazila taxation is not mentioned anywhere in the passage.",
+    "",
+    "The text states China finances the main bridge and Bangladesh covers land acquisition, which is the reverse.",
+    "China's contribution is described as grant assistance, not a loan requiring repayment."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"facilitate\" mean in the context of the passage?",
+   "evidence": "It is expected to ease travel for patients, students, traders and transport operators, facilitate the movement of agricultural produce",
+   "show_evidence": true,
+   "options": [
+    "To make an action or process easier or smoother",
+    "To completely halt or block the movement of goods",
+    "To increase the financial cost of transporting items",
+    "To inspect commercial cargo for safety compliance"
+   ],
+   "answer": 0,
+   "explanation": "Facilitate means to make an action or process easier or smoother. Synonyms include help, aid, and ease. Antonyms include hinder and block. Example: The new road will facilitate the delivery of goods to the market.",
+   "why_wrong": [
+    "",
+    "Halting or blocking is the opposite of facilitating.",
+    "Increasing costs contradicts the idea of easing or helping.",
+    "Inspecting cargo is a different action not related to the meaning of the word."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is the primary function of the phrase \"downstream of the Boga ferry ghat\" in the sentence describing the bridge's location?",
+   "evidence": "The bridge will be built downstream of the Boga ferry ghat, at the 14th kilometre of the Lebukhali-Bauphal-Galachipa-Amragachhia district highway",
+   "show_evidence": true,
+   "options": [
+    "To estimate the total financial losses caused by the previous ferry system",
+    "To provide the exact geographical placement where the bridge will be constructed",
+    "To describe the architectural style chosen by the engineering team",
+    "To explain the historical background of the river's naming convention"
+   ],
+   "answer": 1,
+   "explanation": "The phrase pinpoints the exact geographical location where the bridge is planned to be built.",
+   "why_wrong": [
+    "Financial losses of the ferry system are not detailed in this sentence.",
+    "",
+    "Architectural styles are not mentioned in this part of the article.",
+    "The text does not discuss the history of the river's name."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "When was the implementation agreement for the bridge signed by Bangladesh and China?",
+   "evidence": "Bangladesh and China signed the implementation agreement on June 11, 2026.",
+   "show_evidence": true,
+   "options": [
+    "December 2030",
+    "January 2027",
+    "June 11, 2026",
+    "December 15, 2026"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that the implementation agreement was signed on June 11, 2026.",
+   "why_wrong": [
+    "December 2030 is the scheduled completion date.",
+    "January 2027 is the scheduled start date for the project.",
+    "",
+    "December 15 is when ECNEC approved the project, not when the agreement was signed."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How long is the main portion of the bridge itself, excluding the approach roads?",
+   "evidence": "comprising a 1.348-kilometre main bridge and 1.272 kilometres of approach roads.",
+   "show_evidence": true,
+   "options": [
+    "1.272 kilometres",
+    "2.62 kilometres",
+    "1.348 kilometres",
+    "14.0 kilometres"
+   ],
+   "answer": 2,
+   "explanation": "The text specifies that the 2.62-kilometre total project comprises a 1.348-kilometre main bridge and 1.272 kilometres of approach roads.",
+   "why_wrong": [
+    "1.272 kilometres is the length of the approach roads, not the main bridge.",
+    "2.62 kilometres is the total length of the entire project.",
+    "",
+    "14.0 kilometres refers to the highway location milestone, not the bridge length."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "foundation",
+   "pronunciation": "/faʊnˈdeɪʃn/",
+   "meaning": "the lowest load-bearing part of a building or a ceremony marking the start of a construction project",
+   "bengali": "ভিত্তি",
+   "synonyms": [
+    "base",
+    "groundwork",
+    "initiation"
+   ],
+   "antonyms": [
+    "conclusion",
+    "end"
+   ],
+   "example": "The mayor laid the foundation for the new community center.",
+   "original": "Prime Minister Tarique Rahman today laid the foundation stone of the proposed 9th Bangladesh-China Friendship Abira Bridge"
+  },
+  {
+   "word": "sufferings",
+   "pronunciation": "/ˈsʌfərɪŋz/",
+   "meaning": "the state of undergoing pain, distress, or hardship",
+   "bengali": "দুর্ভোগ",
+   "synonyms": [
+    "hardship",
+    "distress",
+    "misery"
+   ],
+   "antonyms": [
+    "comfort",
+    "relief",
+    "joy"
+   ],
+   "example": "The prolonged drought brought immense sufferings to the villagers.",
+   "original": "highlighting the sufferings of thousands of people and urging him to construct a bridge"
+  },
+  {
+   "word": "downstream",
+   "pronunciation": "/ˌdaʊnˈstriːm/",
+   "meaning": "in the direction in which a river flows",
+   "bengali": "নদীর স্রোতের দিকে",
+   "synonyms": [
+    "lower down"
+   ],
+   "antonyms": [
+    "upstream"
+   ],
+   "example": "They paddled their boat downstream to reach the lake quickly.",
+   "original": "The bridge will be built downstream of the Boga ferry ghat"
+  },
+  {
+   "word": "grant",
+   "pronunciation": "/ɡrɑːnt/",
+   "meaning": "a sum of money given by an organization or government for a particular purpose without needing repayment",
+   "bengali": "অনুদান",
+   "synonyms": [
+    "subsidy",
+    "award",
+    "donation"
+   ],
+   "antonyms": [
+    "loan",
+    "debt"
+   ],
+   "example": "The laboratory received a government grant to continue its cancer research.",
+   "original": "China will provide Tk 867.68 crore as grant assistance"
+  },
+  {
+   "word": "acquisition",
+   "pronunciation": "/ˌækwɪˈzɪʃn/",
+   "meaning": "the act of obtaining or buying something, such as land or property",
+   "bengali": "অধিগ্রহণ",
+   "synonyms": [
+    "procurement",
+    "obtaining",
+    "purchase"
+   ],
+   "antonyms": [
+    "loss",
+    "disposal",
+    "surrender"
+   ],
+   "example": "Land acquisition for the new railway line began last month.",
+   "original": "while Bangladesh will bear the costs of land acquisition, utility shifting"
+  },
+  {
+   "word": "facilitate",
+   "pronunciation": "/fəˈsɪlɪteɪt/",
+   "meaning": "to make an action or process easy or easier",
+   "bengali": "সহজতর করা",
+   "synonyms": [
+    "ease",
+    "aid",
+    "assist"
+   ],
+   "antonyms": [
+    "hinder",
+    "block",
+    "impede"
+   ],
+   "example": "Better road networks facilitate the quick transport of goods.",
+   "original": "facilitate the movement of agricultural produce, fish and essentials"
+  },
+  {
+   "word": "honorarium",
+   "pronunciation": "/ˌɒnəˈreəriəm/",
+   "meaning": "a payment given for professional services that are rendered without charge or as a token of appreciation",
+   "bengali": "সম্মানী",
+   "synonyms": [
+    "fee",
+    "reward",
+    "compensation"
+   ],
+   "antonyms": [],
+   "example": "Guest speakers at the conference receive a modest honorarium.",
+   "original": "honour imams, muezzins, khadems and other religious leaders and workers with honorariums"
+  }
+ ]
+}

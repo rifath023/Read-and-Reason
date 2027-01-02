@@ -1,0 +1,228 @@
+{
+ "id": "6495165b8070",
+ "title": "Bangladesh cannot afford to leave women migrants behind",
+ "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-afford-leave-women-migrants-behind-4375436",
+ "source": "The Daily Star",
+ "author": "Ananta Neelim",
+ "published": "2027-01-02T12:02:07+06:00",
+ "category": "Economy",
+ "difficulty": "Advanced",
+ "summary": "This article discusses the decline in female labour migration from Bangladesh, contrasting it with other Asian countries where women make up the majority of migrants. It highlights the economic benefits of women's migration, such as high remittance efficiency and rapid cost recovery, while addressing the challenges of abuse and the need for better market expansion and protection.",
+ "words": 898,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Ed2_female_migrants.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Why did the share of women among total Bangladeshi migrants temporarily appear to return near 9 percent by late 2026?",
+   "evidence": "Women’s numbers barely moved, at 64,107. Their share is back near 9 percent only because fewer men are leaving.",
+   "show_evidence": true,
+   "options": [
+    "An increase in the hiring rates of female domestic workers in Kuwait and Jordan.",
+    "New government policies that successfully boosted female recruitment.",
+    "A sharp decline in the overall number of male workers leaving the country.",
+    "An unprecedented surge in the number of women securing overseas employment."
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly clarifies that the percentage went back up not because more women left, but because fewer men were leaving.",
+   "why_wrong": [
+    "The proportion is explained by the drop in male migration, not increased hiring in those countries.",
+    "There is no mention of government policies boosting recruitment to explain this specific statistical proportion.",
+    "",
+    "The text states that women's numbers barely moved."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the financial efficiency of women migrants compared to men migrants based on the RMMRU findings?",
+   "evidence": "women in the 2017 cohort paid less than a quarter of what men paid to migrate, yet remitted 84 percent as much as men did.",
+   "show_evidence": true,
+   "options": [
+    "Women require more than two years to recover their initial migration expenses.",
+    "Men spend significantly less money on travel preparations than women.",
+    "Women achieve a much faster return on investment relative to their initial expenses than men.",
+    "Women are less reliable in sending money back to their rural households."
+   ],
+   "answer": 2,
+   "explanation": "Since women paid less than a quarter of migration costs yet remitted nearly as much as men and recovered costs in under eight months, their financial efficiency and return on investment are much higher.",
+   "why_wrong": [
+    "The text states men needed more than two years, whereas women recovered costs in under eight months.",
+    "The evidence states women paid less than a quarter of what men paid, meaning men spent more.",
+    "",
+    "The text notes they sent home a higher percentage of their earnings."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the RMMRU study, what characterizes the socioeconomic background of women who migrate abroad compared to men?",
+   "evidence": "women who migrate abroad come from households with about 30 percent less income per person than men who migrate.",
+   "show_evidence": true,
+   "options": [
+    "They originate from households with roughly 30 percent less income per person.",
+    "They generally belong to urban households with stable financial foundations.",
+    "Most of them were high-income earners within their local communities before leaving.",
+    "They typically come from families with higher educational attainment levels."
+   ],
+   "answer": 0,
+   "explanation": "The text directly states that women migrate from households with about 30 percent less income per person than male migrants.",
+   "why_wrong": [
+    "",
+    "The text highlights rural households and poverty contexts rather than stable urban foundations.",
+    "The text notes very few women had significant earnings at home before migration.",
+    "The text notes that a quarter of them never went to school."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'slumped' mean in the context of the sentence: 'Overall migration has since slumped: 7,16,221 workers had left by December 22, 2026'?",
+   "evidence": "Overall migration has since slumped: 7,16,221 workers had left by December 22",
+   "show_evidence": false,
+   "options": [
+    "Became officially banned",
+    "Increased rapidly",
+    "Remained completely stable",
+    "Fell or decreased significantly"
+   ],
+   "answer": 3,
+   "explanation": "In this context, 'slumped' means to undergo a sudden and severe decrease. Synonyms: dropped, plummeted, declined. Example: The company's sales slumped after the holiday season.",
+   "why_wrong": [
+    "The text mentions restrictions elsewhere, but the term itself refers to the numerical drop.",
+    "This describes growth, whereas the numbers indicate a drop.",
+    "This describes stagnation, which contradicts the numerical decrease provided.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is the author's suggested solution regarding the issue of abuse faced by women abroad?",
+   "evidence": "The abuse is a failure of enforcement, not a reason to close the door.",
+   "show_evidence": true,
+   "options": [
+    "Relying exclusively on Saudi Arabia to resolve the grievances of domestic workers.",
+    "Improving law enforcement, penalising abusive agencies, and establishing strong complaint networks.",
+    "Reducing the required training programs to lower the initial migration expenses.",
+    "Implementing a complete ban on female labour migration similar to past restrictions."
+   ],
+   "answer": 1,
+   "explanation": "The author argues that abuse is an enforcement failure and proposes making protection enforceable, revoking licences of abusive agencies, and creating support networks.",
+   "why_wrong": [
+    "The author advises finding new markets beyond Saudi Arabia, not relying on it exclusively.",
+    "",
+    "The text suggests training women for better jobs like care work, not reducing training to cut costs.",
+    "The author explicitly argues against bans and closures."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which Southeast Asian and South Asian countries are highlighted as having a much higher proportion of women among their total migrants compared to Bangladesh?",
+   "evidence": "In Indonesia, 68 percent of all migrants are women; in the Philippines, it is 52 percent; and in Sri Lanka, 39 percent.",
+   "show_evidence": true,
+   "options": [
+    "India, Pakistan, and Nepal",
+    "Indonesia, the Philippines, and Sri Lanka",
+    "Kuwait, Jordan, and the UAE",
+    "Thailand, Vietnam, and Malaysia"
+   ],
+   "answer": 1,
+   "explanation": "The text directly names Indonesia, the Philippines, and Sri Lanka as countries where women make up large percentages of total migrants.",
+   "why_wrong": [
+    "These countries are not mentioned in the specified statistical comparison.",
+    "",
+    "These are destination countries or markets mentioned separately in the text.",
+    "These nations are not part of this specific comparison in the article."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "slump",
+   "pronunciation": "/slʌmp/",
+   "meaning": "To undergo a sudden, severe decrease or decline.",
+   "bengali": "পতন বা হ্রদ হওয়া",
+   "synonyms": [
+    "plummet",
+    "drop",
+    "decline",
+    "fall"
+   ],
+   "antonyms": [
+    "surge",
+    "soar",
+    "increase",
+    "rise"
+   ],
+   "example": "Export revenues experienced a sharp slump due to international market changes.",
+   "original": "Overall migration has since slumped: 7,16,221 workers had left by December 22, 2026."
+  },
+  {
+   "word": "cohort",
+   "pronunciation": "/ˈkoʊhɔːrt/",
+   "meaning": "A group of people sharing a particular statistical or demographic characteristic.",
+   "bengali": "একদল সমশ্রেণির মানুষ",
+   "synonyms": [
+    "group",
+    "batch",
+    "category",
+    "bracket"
+   ],
+   "antonyms": [
+    "individual",
+    "loner"
+   ],
+   "example": "The 2020 cohort of university graduates faced unique employment challenges.",
+   "original": ""
+  },
+  {
+   "word": "remittance",
+   "pronunciation": "/rɪˈmɪtəns/",
+   "meaning": "A sum of money sent, typically by mail or transfer, in payment for goods or services or to someone abroad.",
+   "bengali": "প্রবাসীর পাঠানো আয় বা রেমিট্যান্স",
+   "synonyms": [
+    "transfer",
+    "payment",
+    "funds"
+   ],
+   "antonyms": [
+    "withdrawal"
+   ],
+   "example": "Family members rely heavily on remittances sent home by relatives working overseas.",
+   "original": "women in the 2017 cohort paid less than a quarter of what men paid to migrate, yet remitted 84 percent as much as men did."
+  },
+  {
+   "word": "resilient",
+   "pronunciation": "/rɪˈzɪliənt/",
+   "meaning": "Able to withstand or recover quickly from difficult conditions.",
+   "bengali": "সহনশীল বা পুনরুজ্জীবিত হতে সক্ষম",
+   "synonyms": [
+    "robust",
+    "hardy",
+    "flexible",
+    "strong"
+   ],
+   "antonyms": [
+    "fragile",
+    "vulnerable",
+    "weak"
+   ],
+   "example": "The local economy proved resilient despite facing multiple natural disasters.",
+   "original": "Women’s earnings abroad have also proved more resilient."
+  },
+  {
+   "word": "enforcement",
+   "pronunciation": "/ɪnˈfɔːrsmənt/",
+   "meaning": "The act of compelling observance of or compliance with a law, rule, or obligation.",
+   "bengali": "বাস্তবায়ন বা কঠোর প্রয়োগ",
+   "synonyms": [
+    "application",
+    "implementation",
+    "execution"
+   ],
+   "antonyms": [
+    "neglect",
+    "abolition",
+    "violation"
+   ],
+   "example": "Stricter traffic enforcement helped reduce highway accidents significantly.",
+   "original": "The abuse is a failure of enforcement, not a reason to close the door."
+  }
+ ]
+}
