@@ -1,0 +1,263 @@
+{
+ "id": "0edd19f3d5fe",
+ "title": "How data revenue helps Robi outpace market leader Grameenphone",
+ "url": "https://www.tbsnews.net/bangladesh/telecom/how-data-revenue-helps-robi-outpace-market-leader-grameenphone-1649161",
+ "source": "The Business Standard",
+ "author": "Abbas Uddin Noyon",
+ "published": "2027-01-02T11:00:00+06:00",
+ "category": "Business",
+ "difficulty": "Intermediate",
+ "summary": "This article discusses how Robi Axiata outperformed the market leader Grameenphone over a two-year period by successfully growing its data revenue, even as the broader Bangladeshi telecommunications market faced declining overall revenues and macroeconomic challenges like inflation.",
+ "words": 888,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2027/01/02/grameenphone-robi-logo.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary reason behind Robi's better performance compared to Grameenphone in recent years?",
+   "evidence": "Growing data revenue has helped Robi Axiata outpace market leader Grameenphone in both revenue and profit growth over the past two years.",
+   "show_evidence": true,
+   "options": [
+    "Robi's success in increasing its data revenue while Grameenphone suffered declines",
+    "Grameenphone completely stopping all of its capital expenditure investments",
+    "Robi having a much larger overall subscriber base than Grameenphone",
+    "A sudden boom in the global telecom market that favored smaller operators"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that growing data revenue helped Robi outpace Grameenphone, whose data business suffered declines.",
+   "why_wrong": [
+    "",
+    "Grameenphone continued making substantial investments despite challenges.",
+    "Robi actually has a considerably smaller overall business and subscriber base.",
+    "The global telecom market trend contrasted with Bangladesh's local market slowdown."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the article, what general trend has characterized Bangladesh's telecom market in 2024 and 2025?",
+   "evidence": "According to the Association of Mobile Telecom Operators of Bangladesh (Amtob), industry revenue declined by 0.8% in both 2024 and 2025.",
+   "show_evidence": true,
+   "options": [
+    "A massive surge in voice service earnings",
+    "A steady decline in total industry revenue",
+    "Complete stagnation with zero revenue changes",
+    "Rapid expansion matching global growth rates"
+   ],
+   "answer": 1,
+   "explanation": "The passage notes that industry revenue declined by 0.8% in both 2024 and 2025, showing a broader market slowdown.",
+   "why_wrong": [
+    "Voice revenue faced pressure and declined across the sector.",
+    "",
+    "Total revenue fell from Tk32,467 crore down to Tk31,937 crore over those years.",
+    "The text states that the local trend contrasts with the global telecom market growth."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about Robi's approach to data services compared to Grameenphone's?",
+   "evidence": "Robi has been more successful in converting growing demand for mobile internet into revenue",
+   "show_evidence": true,
+   "options": [
+    "Robi turned rising mobile internet demand into revenue more effectively than Grameenphone",
+    "Robi's data consumption per user decreased while Grameenphone's increased",
+    "Robi completely abandoned voice services to focus exclusively on 5G technology",
+    "Robi spent less money on network infrastructure than any other operator in the country"
+   ],
+   "answer": 0,
+   "explanation": "The article mentions that Robi was more successful in converting the growing demand for mobile internet into revenue.",
+   "why_wrong": [
+    "",
+    "Robi's average monthly data consumption actually rose by 19.9%.",
+    "Voice revenue still contributed about 47% of Robi's total revenue.",
+    "Robi invested heavily in 4G and 5G network development over the past two years."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "In the context of the article, what does the word 'plunged' mean?",
+   "evidence": "net profit plunged 18.5%",
+   "show_evidence": true,
+   "options": [
+    "Increased by a small percentage",
+    "Remained completely stable over time",
+    "Decreased very rapidly and sharply",
+    "Fluctuated unpredictably every month"
+   ],
+   "answer": 2,
+   "explanation": "To plunge means to fall or drop suddenly and steeply. Synonyms include plummet, drop, and crash. Example: 'Company profits plunged after the new tax was announced.'",
+   "why_wrong": [
+    "Plunged indicates a steep drop, not an increase.",
+    "Stability is the opposite of plunging.",
+    "",
+    "It refers to a sharp downward movement rather than random fluctuation."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How did Grameenphone explain its financial struggles during the difficult business environment?",
+   "evidence": "Persistent inflation, weaker consumer purchasing power and broader economic challenges had affected the telecom sector",
+   "show_evidence": true,
+   "options": [
+    "The sudden departure of all major corporate clients caused massive losses",
+    "An unexpected surplus of international voice traffic lowered local earnings",
+    "Persistent inflation and weaker consumer purchasing power affected the sector",
+    "Complete government bans on mobile internet services crippled their revenue"
+   ],
+   "answer": 2,
+   "explanation": "Tanveer Mohammad of Grameenphone explicitly pointed to persistent inflation, weaker consumer purchasing power, and broader economic challenges.",
+   "why_wrong": [
+    "Corporate client departures are not cited as a reason for the revenue drop.",
+    "International voice traffic is not mentioned as a cause for the struggles.",
+    "",
+    "There is no mention of government internet bans in the text."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What was Grameenphone's net profit decline percentage in 2025?",
+   "evidence": "While Grameenphone's revenue declined by around 0.2% for the second consecutive year in 2025 and its net profit plunged 18.5%",
+   "show_evidence": true,
+   "options": [
+    "14.9%",
+    "33.3%",
+    "4.6%",
+    "18.5%"
+   ],
+   "answer": 3,
+   "explanation": "The text clearly states that Grameenphone's net profit plunged by 18.5% in 2025.",
+   "why_wrong": [
+    "14.9% is the growth in Grameenphone's bundled services revenue.",
+    "33.3% is the increase in Robi's net profit.",
+    "4.6% is the decline in Grameenphone's operating profit.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to a Robi official, what drove the customer addition during their special acquisition drive in 2026?",
+   "evidence": "A Robi official said a special acquisition drive added 1.7 million customers.",
+   "show_evidence": true,
+   "options": [
+    "A special acquisition drive added 1.7 million customers",
+    "A merger with a smaller regional telecom provider",
+    "A government mandate forcing users to switch operators",
+    "Free distribution of smartphones to rural households"
+   ],
+   "answer": 0,
+   "explanation": "The article states directly that a special acquisition drive added 1.7 million customers.",
+   "why_wrong": [
+    "",
+    "Mergers are not mentioned in relation to acquiring these customers.",
+    "There was no government mandate mentioned for switching operators.",
+    "Free smartphones are not discussed in the text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Outpace",
+   "pronunciation": "/aʊtˈpeɪs/",
+   "meaning": "To go faster or do better than someone or something else",
+   "bengali": "অতিক্রম করা বা পেছনে ফেলে এগিয়ে যাওয়া",
+   "synonyms": [
+    "surpass",
+    "exceed",
+    "outdo"
+   ],
+   "antonyms": [
+    "lag",
+    "trail",
+    "fall behind"
+   ],
+   "example": "Our company aims to outpace our competitors in technology development this year.",
+   "original": "Growing data revenue has helped Robi Axiata outpace market leader Grameenphone in both revenue and profit growth over the past two years."
+  },
+  {
+   "word": "Plunge",
+   "pronunciation": "/plʌndʒ/",
+   "meaning": "To fall or drop suddenly and steeply",
+   "bengali": "হঠাৎ পতন হওয়া বা নেমে যাওয়া",
+   "synonyms": [
+    "plummet",
+    "dive",
+    "crash"
+   ],
+   "antonyms": [
+    "soar",
+    "surge",
+    "rise"
+   ],
+   "example": "The stock prices began to plunge after the unexpected economic news broke.",
+   "original": ""
+  },
+  {
+   "word": "Persistent",
+   "pronunciation": "/pəˈsɪstənt/",
+   "meaning": "Continuing firmly in a course of action or condition despite difficulty",
+   "bengali": "অবিরাম বা স্থায়ী",
+   "synonyms": [
+    "continual",
+    "constant",
+    "ceaseless"
+   ],
+   "antonyms": [
+    "temporary",
+    "fleeting",
+    "brief"
+   ],
+   "example": "Persistent rain caused severe waterlogging throughout the city streets.",
+   "original": "Persistent inflation, weaker consumer purchasing power and broader economic challenges had affected the telecom sector, he said."
+  },
+  {
+   "word": "Offset",
+   "pronunciation": "/ˈɒfset/",
+   "meaning": "To counterbalance or make up for the effect of something",
+   "bengali": "খাতায় খাতা মেলানো বা ক্ষতি পুষিয়ে নেওয়া",
+   "synonyms": [
+    "compensate",
+    "counterbalance",
+    "neutralize"
+   ],
+   "antonyms": [
+    "aggravate",
+    "augment"
+   ],
+   "example": "Good export sales helped to offset the decline in domestic retail purchases.",
+   "original": "Although revenue from bundled services increased by 14.9% to Tk2,102 crore, the growth was insufficient to offset the decline in voice and data earnings."
+  },
+  {
+   "word": "Constrain",
+   "pronunciation": "/kənˈstreɪn/",
+   "meaning": "To restrict or limit someone or something",
+   "bengali": "সীমাবদ্ধ করা বা বাধাগ্রস্ত করা",
+   "synonyms": [
+    "restrict",
+    "limit",
+    "curb"
+   ],
+   "antonyms": [
+    "free",
+    "release",
+    "encourage"
+   ],
+   "example": "High taxes can constrain business growth and discourage new investments.",
+   "original": ""
+  },
+  {
+   "word": "Consecutive",
+   "pronunciation": "/kənˈsekjʊtɪv/",
+   "meaning": "Following continuously; in unbroken or logical sequence",
+   "bengali": "পরপর বা ক্রমানুসারে",
+   "synonyms": [
+    "successive",
+    "following",
+    "running"
+   ],
+   "antonyms": [
+    "discontinuous",
+    "separated"
+   ],
+   "example": "The team won three consecutive matches in the local football tournament.",
+   "original": ""
+  }
+ ]
+}

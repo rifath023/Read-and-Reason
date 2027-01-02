@@ -1,0 +1,229 @@
+{
+ "id": "19508307d55f",
+ "title": "Make cigarettes less affordable",
+ "url": "https://www.thedailystar.net/opinion/editorial/news/make-cigarettes-less-affordable-4375416",
+ "source": "The Daily Star",
+ "author": "The Daily Star",
+ "published": "2027-01-02T11:01:45+06:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "Despite recent price increases, cigarettes have actually become more affordable in Bangladesh due to inflation and rising incomes. Experts and research organizations are urging the government to reform the current multi-tiered tax structure to better discourage smoking and protect public health.",
+ "words": 395,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/EDITORIAL_2__Tobacco_Tax_Falling.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message of the article regarding cigarette pricing in Bangladesh?",
+   "evidence": "It is concerning that cigarettes have become more affordable despite successive price hikes, suggesting that Bangladesh’s tobacco taxation policy is not effectively discouraging smoking.",
+   "show_evidence": true,
+   "options": [
+    "Current tobacco taxes fail to reduce affordability, so the government should adopt a stronger tax structure.",
+    "Tobacco companies are struggling because the government has raised cigarette prices too high.",
+    "Bangladesh has successfully eliminated smoking by introducing a four-tier pricing system.",
+    "Cigarettes in Bangladesh are already much more expensive than in neighboring India and Pakistan."
+   ],
+   "answer": 0,
+   "explanation": "The article emphasizes that despite price hikes, cigarettes are more affordable, proving the current policy fails and urging a simpler, more effective tax structure.",
+   "why_wrong": [
+    "",
+    "The text states cigarettes have actually become more affordable, not that companies are struggling due to high prices.",
+    "The text explicitly says the current policy is not effectively discouraging smoking.",
+    "The text states cigarettes are actually more affordable in Bangladesh than in India and Pakistan."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'disproportionately' mean in the context of the article?",
+   "evidence": "The burden of tobacco consumption also falls disproportionately on poorer households",
+   "show_evidence": true,
+   "options": [
+    "Without any noticeable impact on daily living",
+    "Equally and fairly shared among all social classes",
+    "To a degree that is unfairly large or out of balance",
+    "In a manner that decreases steadily over time"
+   ],
+   "answer": 2,
+   "explanation": "Disproportionately means too much or too little in relation to something else. Synonyms: unequally, unbalanced. Example: Poorer families spend a disproportionate amount of their income on basic needs.",
+   "why_wrong": [
+    "The context shows that it does have a significant impact on poorer households.",
+    "This is the exact opposite of what the word means in this context.",
+    "",
+    "The word does not describe a steady decrease over time."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why do experts criticize the four-tier ad valorem tax structure?",
+   "evidence": "Experts have criticised the existing four-tier ad valorem tax structure for allowing smokers to switch to cheaper brands.",
+   "show_evidence": true,
+   "options": [
+    "It automatically raises the minimum retail price of cigarettes to match inflation.",
+    "It completely bans multinational companies from selling tobacco products in the country.",
+    "It permits smokers to easily switch to cheaper tobacco brands when prices go up.",
+    "It forces poorer households to stop consuming tobacco products immediately."
+   ],
+   "answer": 2,
+   "explanation": "The text states that the four-tier structure allows smokers to shift to cheaper alternatives rather than quitting.",
+   "why_wrong": [
+    "The problem is that prices do not keep up with inflation, not that they automatically do.",
+    "The text mentions multinational companies introducing cheaper variants, not being banned.",
+    "",
+    "The text notes that poorer households bear a heavy burden, not that the tax forces them to stop."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "According to the 2017 Global Adult Tobacco Survey, what percentage of adults in the poorest wealth quintile use tobacco?",
+   "evidence": "with 48 percent of adults in the poorest wealth quintile using tobacco, according to the Global Adult Tobacco Survey 2017.",
+   "show_evidence": true,
+   "options": [
+    "3.6 percent",
+    "8.4 percent",
+    "5.1 percent",
+    "48 percent"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly states that 48 percent of adults in the poorest wealth quintile use tobacco.",
+   "why_wrong": [
+    "3.6 percent represents the per capita income required for 100 packs in Bangladesh.",
+    "8.4 percent represents the percentage required in India.",
+    "5.1 percent represents the percentage required in Pakistan.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What is recommended as an 'important first step towards reducing opportunities for down-trading'?",
+   "evidence": "As PPRC has proposed, merging the low and medium price tiers would be an important first step towards reducing opportunities for down-trading.",
+   "show_evidence": true,
+   "options": [
+    "Lowering the retail price of low-tier cigarettes to Tk 60",
+    "Merging the low and medium price tiers",
+    "Eliminating all taxes on multinational tobacco companies",
+    "Increasing the number of tax tiers from four to six"
+   ],
+   "answer": 1,
+   "explanation": "The sentence directly states that merging the low and medium price tiers is the proposed first step.",
+   "why_wrong": [
+    "Prices were raised from Tk 60, not lowered back to it.",
+    "",
+    "The article calls for stronger taxation, not eliminating taxes.",
+    "The text suggests simplifying the structure, not increasing the tiers."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many Bangladeshis were pushed below the poverty line in 2022 due to out-of-pocket healthcare expenditures?",
+   "evidence": "Given that out-of-pocket healthcare expenditure pushed more than 1.08 crore Bangladeshis below the poverty line in 2022",
+   "show_evidence": true,
+   "options": [
+    "Exactly 1.600 people",
+    "Fewer than 1 million",
+    "Around 48 million",
+    "More than 1.08 crore"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that healthcare expenditures pushed more than 1.08 crore people below the poverty line in 2022.",
+   "why_wrong": [
+    "1,600 taka is the monthly spend for someone smoking eight cigarettes a day.",
+    "The correct figure given is 1.08 crore, which is more than 1 million.",
+    "There is no mention of 48 million in connection with poverty line figures.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Affordability",
+   "pronunciation": "/əˌfɔːrdəˈbɪlɪti/",
+   "meaning": "The quality of being cheap enough for people to be able to buy",
+   "bengali": "সাধ্য",
+   "synonyms": [
+    "cheapness",
+    "accessibility"
+   ],
+   "antonyms": [
+    "expensiveness",
+    "unaffordability"
+   ],
+   "example": "The government wants to reduce the affordability of harmful products like tobacco.",
+   "original": "It is concerning that cigarettes have become more affordable despite successive price hikes"
+  },
+  {
+   "word": "Successive",
+   "pronunciation": "/səkˈsesɪv/",
+   "meaning": "Following one another or following each other without interruption",
+   "bengali": "পরপর",
+   "synonyms": [
+    "consecutive",
+    "sequential"
+   ],
+   "antonyms": [
+    "intermittent",
+    "random"
+   ],
+   "example": "Successive failures only made the team train harder for the next championship.",
+   "original": "cigarettes have become more affordable despite successive price hikes"
+  },
+  {
+   "word": "Disproportionately",
+   "pronunciation": "/ˌdɪsprəˈpɔːrʃənətli/",
+   "meaning": "Too much or too little in relation to something else",
+   "bengali": "অসমানুপাতিকভাবে",
+   "synonyms": [
+    "unequally",
+    "unduly"
+   ],
+   "antonyms": [
+    "proportionately",
+    "evenly"
+   ],
+   "example": "Natural disasters often affect poorer communities disproportionately.",
+   "original": "The burden of tobacco consumption also falls disproportionately on poorer households"
+  },
+  {
+   "word": "Quintile",
+   "pronunciation": "/ˈkwɪntaɪl/",
+   "meaning": "Each of five equal groups into which a population can be divided",
+   "bengali": "পঞ্চমাংশ",
+   "synonyms": [
+    "fifth"
+   ],
+   "antonyms": [],
+   "example": "Policies should be designed to support families in the lowest income quintile.",
+   "original": "48 percent of adults in the poorest wealth quintile using tobacco"
+  },
+  {
+   "word": "Outpace",
+   "pronunciation": "/aʊtˈpeɪs/",
+   "meaning": "Go faster than or grow quicker than something else",
+   "bengali": "গতিতে ছাড়িয়ে যাওয়া",
+   "synonyms": [
+    "surpass",
+    "exceed"
+   ],
+   "antonyms": [
+    "lag",
+    "trail"
+   ],
+   "example": "Salary increases must outpace inflation to maintain a good standard of living.",
+   "original": "Cigarette prices must also be adjusted regularly to outpace both inflation and income growth."
+  },
+  {
+   "word": "Variant",
+   "pronunciation": "/ˈveriənt/",
+   "meaning": "A form or version of something that differs slightly from other forms",
+   "bengali": "রূপভেদ",
+   "synonyms": [
+    "variation",
+    "modification"
+   ],
+   "antonyms": [
+    "original",
+    "standard"
+   ],
+   "example": "The company released a cheaper variant of their popular smartphone.",
+   "original": "introduce cheaper variants of an existing brand illustrates how manufacturers can take advantage"
+  }
+ ]
+}

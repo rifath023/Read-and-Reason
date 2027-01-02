@@ -1,0 +1,247 @@
+{
+ "id": "485390ff554a",
+ "title": "Veggie prices ease at the turn of the year",
+ "url": "https://thefinancialexpress.com.bd/trade/veggie-prices-ease-at-the-turn-of-the-year",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T04:17:14+00:00",
+ "category": "Business",
+ "difficulty": "Beginner",
+ "summary": "Recent market visits reveal that the prices of several newly harvested winter vegetables have decreased compared to the previous week due to improving supplies. While grocery items and meat prices remained stable, a few specific vegetables continued to stay expensive because of seasonal factors.",
+ "words": 344,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_ddab2f1fd643c153aebfd5a89d7fb4e9.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the main point of the article?",
+   "evidence": "Prices of newly-harvested potatoes, cauliflower, cabbage, country beans, tomatoes, turnips and radishes have fallen compared with the previous week.",
+   "show_evidence": true,
+   "options": [
+    "The cost of many fresh vegetables dropped at the beginning of the year.",
+    "Meat and egg prices increased significantly over the weekend.",
+    "Vegetable farming has completely stopped due to heavy rainfall.",
+    "All food items in the local markets became cheaper this week."
+   ],
+   "answer": 0,
+   "explanation": "The article primarily discusses how the prices of newly harvested vegetables have fallen compared to the previous week.",
+   "why_wrong": [
+    "",
+    "The text explicitly mentions that prices of eggs and broiler chicken remained static.",
+    "The text states that supplies are actually increasing after past disruptions.",
+    "The article notes that grocery items and meat prices remained largely unchanged."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which vegetable's price is specifically mentioned as being between Tk 30 and Tk 50 per kg?",
+   "evidence": "New potatoes were selling at Tk 30 to Tk 50 per kg, depending on quality",
+   "show_evidence": true,
+   "options": [
+    "New potatoes",
+    "Tomatoes",
+    "Green beans",
+    "Bitter gourds"
+   ],
+   "answer": 0,
+   "explanation": "The text clearly states that new potatoes were sold at Tk 30 to Tk 50 per kg depending on quality.",
+   "why_wrong": [
+    "",
+    "Tomatoes were selling at Tk 80 to Tk 120 a kg.",
+    "Green beans were selling at Tk 60 to Tk 100 a kg.",
+    "Bitter gourds are mentioned as selling at high prices, but no specific price of Tk 30 to Tk 50 is given for them."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'eased' mean in the context of the headline 'Veggie prices ease at the turn of the year'?",
+   "evidence": "Prices of newly-harvested potatoes, cauliflower, cabbage, country beans, tomatoes, turnips and radishes have fallen",
+   "show_evidence": true,
+   "options": [
+    "Improved",
+    "Disappeared",
+    "Decreased",
+    "Increased"
+   ],
+   "answer": 2,
+   "explanation": "In this context, 'eased' means that prices have gone down or reduced. Meaning: to become less severe or lower. Synonyms: dropped, fell, decreased. Example: Traffic usually eases after the rush hour.",
+   "why_wrong": [
+    "While market conditions improved, 'eased' specifically describes the reduction in price.",
+    "The items were still being sold, just at lower prices, so they did not disappear.",
+    "",
+    "Prices went down, not up."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why did wholesale supplies of vegetables get disrupted in late November?",
+   "evidence": "several days of continuous rainfall in late November damaged a substantial quantity of vegetables in the fields",
+   "show_evidence": true,
+   "options": [
+    "Farmers refused to harvest their crops early.",
+    "Transportation costs doubled across the country.",
+    "Traders went on a strike in the markets.",
+    "Heavy rainfall damaged crops in the fields."
+   ],
+   "answer": 3,
+   "explanation": "Vendor Azhar Ali explained that continuous rainfall in late November damaged a substantial quantity of vegetables in the fields.",
+   "why_wrong": [
+    "The issue was crop damage from weather, not farmers refusing to harvest.",
+    "Transportation costs are not mentioned as the cause of disruption.",
+    "The text does not mention any trader strikes.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the prices of meat, eggs, and broiler chicken?",
+   "evidence": "Prices of eggs and broiler chicken also remained static.",
+   "show_evidence": true,
+   "options": [
+    "They rose higher than the price of mutton.",
+    "They were affected by the late November rain.",
+    "They became much cheaper than vegetables.",
+    "They stayed mostly the same as before."
+   ],
+   "answer": 3,
+   "explanation": "The text states that prices of essential commodities, eggs, and broiler chicken remained static, meaning they did not change much.",
+   "why_wrong": [
+    "Mutton remained much more expensive at Tk 1,200-1350 a kg.",
+    "Only vegetables were reported to be affected by the rain damage.",
+    "The text does not compare their affordability relative to vegetables.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "Read the sentence: 'However, brinjals, yard long beans, bitter gourds and snake gourds are still selling at relatively high prices, which traders attributed to seasonal factors.' What does 'attributed to' mean here?",
+   "evidence": "brinjals, yard long beans, bitter gourds and snake gourds are still selling at relatively high prices, which traders attributed to seasonal factors.",
+   "show_evidence": true,
+   "options": [
+    "Blamed entirely on greedy farmers",
+    "Explained as being caused by",
+    "Sold only during specific seasons",
+    "Ignored completely by the vendors"
+   ],
+   "answer": 1,
+   "explanation": "Attributed to means pointing to a cause or explaining something as the result of a particular factor.",
+   "why_wrong": [
+    "Traders blamed seasonal factors, not specifically greedy farmers.",
+    "",
+    "It explains the current price reason, not when the vegetables are sold.",
+    "Traders were discussing and explaining the prices, not ignoring them."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Which markets were visited to find out about the vegetable situation?",
+   "evidence": "The situation was found during visits to Mohammadpur Krishi Market, Adabor and Karwan Bazar on Friday.",
+   "show_evidence": true,
+   "options": [
+    "Mohammadpur Krishi Market, Adabor and Karwan Bazar",
+    "New Market, Motijheel Bazar and Farmgate Market",
+    "Gulshan Market, Uttara Bazar and Banani Market",
+    "Mohakhali Market, Dhanmondi Bazar and Mirpur Market"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly lists Mohammadpur Krishi Market, Adabor and Karwan Bazar as the visited locations.",
+   "why_wrong": [
+    "",
+    "These locations do not appear in the reading passage.",
+    "These markets are not mentioned in the text.",
+    "These markets are absent from the article's text."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Substantial",
+   "pronunciation": "/səbˈstænʃl/",
+   "meaning": "Of considerable importance, size, or worth",
+   "bengali": "substantial",
+   "synonyms": [
+    "significant",
+    "considerable",
+    "large"
+   ],
+   "antonyms": [
+    "slight",
+    "small",
+    "minor"
+   ],
+   "example": "The storm caused substantial damage to the old bridge.",
+   "original": "several days of continuous rainfall in late November damaged a substantial quantity of vegetables in the fields"
+  },
+  {
+   "word": "Disrupt",
+   "pronunciation": "/dɪsˈrʌpt/",
+   "meaning": "Interrupt Mohammadpur Krishi Market the event, activity, or process by causing a disturbance",
+   "bengali": "disrupt",
+   "synonyms": [
+    "interrupt",
+    "upset",
+    "disturb"
+   ],
+   "antonyms": [
+    "organize",
+    "maintain",
+    "arrange"
+   ],
+   "example": "Heavy traffic can disrupt your journey to the office.",
+   "original": "severely disrupting wholesale supplies."
+  },
+  {
+   "word": "Static",
+   "pronunciation": "/ˈstætɪk/",
+   "meaning": "Lacking in movement, action, or change",
+   "bengali": "static",
+   "synonyms": [
+    "unchanged",
+    "constant",
+    "stable"
+   ],
+   "antonyms": [
+    "changing",
+    "fluctuating",
+    "dynamic"
+   ],
+   "example": "House prices have remained static for the past six months.",
+   "original": "Prices of eggs and broiler chicken also remained static."
+  },
+  {
+   "word": "Attribute",
+   "pronunciation": "/əˈtrɪbjuːt/",
+   "meaning": "Regard something as being caused by someone or something",
+   "bengali": "attribute",
+   "synonyms": [
+    "ascribe",
+    "credit",
+    "assign"
+   ],
+   "antonyms": [
+    "disclaim",
+    "ignore",
+    "disconnect"
+   ],
+   "example": "She attributed her success to hard work and good guidance.",
+   "original": "which traders attributed to seasonal factors."
+  },
+  {
+   "word": "Decline",
+   "pronunciation": "/dɪˈklaɪn/",
+   "meaning": "Become smaller, fewer, or worse; decrease",
+   "bengali": "decline",
+   "synonyms": [
+    "decrease",
+    "drop",
+    "reduce"
+   ],
+   "antonyms": [
+    "increase",
+    "grow",
+    "rise"
+   ],
+   "example": "The company saw a sharp decline in sales this winter.",
+   "original": "Prices of green beans also declined to Tk 60 to Tk 100 a kg"
+  }
+ ]
+}
