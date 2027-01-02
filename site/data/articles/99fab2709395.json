@@ -1,0 +1,250 @@
+{
+ "id": "99fab2709395",
+ "title": "Govt plans to ban tourism at three Sundarbans spots",
+ "url": "https://thefinancialexpress.com.bd/trade/govt-plans-to-ban-tourism-at-three-sundarbans-spots",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-02T09:05:05+00:00",
+ "category": "Environment",
+ "difficulty": "Intermediate",
+ "summary": "The government has proposed a new ecotourism policy for the Sundarbans that includes banning tourism at three spots located inside wildlife sanctuaries. The draft policy also sets strict rules for nearby resorts, limits tourist numbers, and aims to protect the forest ecosystem, though tour operators have expressed concern over the potential impact on their businesses.",
+ "words": 867,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_db33d51d59cab53629b7de562d4164a3.jpg",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary purpose of the draft 'Sundarbans Ecotourism Policy-2027'?",
+   "evidence": "to protect the forest ecosystem and ensure that tourism activities do not hamper wildlife breeding and growth",
+   "show_evidence": true,
+   "options": [
+    "To increase the number of hotels and resorts built with concrete bricks",
+    "To protect the forest ecosystem and prevent tourism from harming wildlife",
+    "To help tour operators make more money by bringing in larger water vessels",
+    "To completely stop all people from visiting the Sundarbans for any reason"
+   ],
+   "answer": 1,
+   "explanation": "The article states that the policy is being updated to protect the forest ecosystem and ensure tourism does not hamper wildlife.",
+   "why_wrong": [
+    "The policy strictly bans concrete and bricks for resorts, requiring eco-friendly materials.",
+    "",
+    "The policy actually limits water vessels and worries tour operators, rather than aiming to help them make more money.",
+    "The policy bans tourism in only three specific sanctuary spots and regulates it elsewhere, not a total ban for everyone."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"hamper\" mean in the context of the article?",
+   "evidence": "ensure that tourism activities do not hamper wildlife breeding and growth",
+   "show_evidence": true,
+   "options": [
+    "To move objects safely from one place to another",
+    "To hinder or slow down the progress of something",
+    "To study animals closely in their natural home",
+    "To help something grow stronger and faster"
+   ],
+   "answer": 1,
+   "explanation": "Hamper means to prevent free movement, action, or progress; to hinder. Synonyms: obstruct, impede, hinder. Antonyms: aid, help, assist. Example sentence: Heavy traffic can hamper your journey to the office.",
+   "why_wrong": [
+    "The word has nothing to do with moving objects.",
+    "",
+    "The word does not mean to study animals.",
+    "This is the opposite of the word's meaning."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Why are the three tourism centres of Katka, Kochikhali, and Hiron Point facing a proposed ban?",
+   "evidence": "Since the three tourism centres are located within the sanctuaries, we have proposed suspending all tourism activities in these areas",
+   "show_evidence": true,
+   "options": [
+    "Because they are situated right inside the forest's wildlife sanctuaries",
+    "Because the owners failed to install proper solar power systems",
+    "Because tourists there refused to wear light green and khaki clothes",
+    "Because they do not have enough water vessels to carry visitors"
+   ],
+   "answer": 0,
+   "explanation": "The text explains that these centres are located within the sanctuaries, where the Wildlife Act and the new policy prohibit tourist entry.",
+   "why_wrong": [
+    "",
+    "Resort solar rules apply to the impact zone, not the reason for banning these sanctuary spots.",
+    "Clothing rules are a separate guideline for tourist behaviour, not the reason for the ban on these specific locations.",
+    "The text mentions vessels becoming idle due to the ban, not a lack of vessels."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the reaction of the Tour Operators Association of Sundarbans (TOAS) to the new policy?",
+   "evidence": "The Tour Operators Association of Sundarbans (TOAS) has expressed concern over the proposed restrictions and called for reconsideration",
+   "show_evidence": true,
+   "options": [
+    "They helped write the policy and fully support shutting down the three main centres immediately.",
+    "They are very happy because the new rules will bring more foreign tourists to Bangladesh.",
+    "They are worried that the restrictions will severely harm their tourism business and leave vessels idle.",
+    "They plan to replace all their water vessels with eco-resorts made of bamboo and wood."
+   ],
+   "answer": 2,
+   "explanation": "TOAS expressed concern, stating that shutting down the centres would affect the sector and leave expensive vessels idle, showing they are worried about negative business impacts.",
+   "why_wrong": [
+    "They called for reconsideration and expressed concern, meaning they do not fully support the sudden closure.",
+    "They are concerned and want reconsideration, not happy about increased tourism.",
+    "",
+    "Resort construction rules apply to land-based accommodations, not tour operators changing their water vessels into land resorts."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How must eco-resorts in the impact zone be built under the new guidelines?",
+   "evidence": "Resort structures will have to be built with environment-friendly materials such as golpata, bamboo, wood and thatching grass instead of concrete, bricks or heavy steel.",
+   "show_evidence": true,
+   "options": [
+    "Directly on filled land using heavy steel, concrete blocks, and strong bricks",
+    "Using plastic containers and Styrofoam to keep the buildings very light",
+    "On raised platforms using wooden or bamboo poles with eco-friendly materials",
+    "Underground to prevent any light from facing the forest after 9:00 pm"
+   ],
+   "answer": 2,
+   "explanation": "The text states resorts must be built on raised platforms supported by wooden or bamboo poles using materials like golpata and bamboo instead of concrete.",
+   "why_wrong": [
+    "The text explicitly bans concrete, bricks, and heavy steel, and prohibits building on filled land.",
+    "Single-use plastics and Styrofoam are completely prohibited.",
+    "",
+    "The text states they must be built on raised platforms, not underground."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What colour clothing are visitors advised to choose to avoid disturbing wildlife?",
+   "evidence": "advised to choose light green, khaki, brown or grey outfits to avoid disturbing wildlife",
+   "show_evidence": true,
+   "options": [
+    "Light green, khaki, brown or grey",
+    "Dark black, navy blue or purple",
+    "Pure white, yellow or gold",
+    "Bright red, orange or neon colours"
+   ],
+   "answer": 0,
+   "explanation": "The passage clearly specifies that visitors are advised to choose light green, khaki, brown or grey outfits.",
+   "why_wrong": [
+    "",
+    "These colours are not mentioned in the clothing guidelines.",
+    "These bright or light shades are not mentioned in the text.",
+    "These are the colours visitors are discouraged from wearing."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What percentage of a resort's electricity requirements must come from solar power?",
+   "evidence": "At least 50 per cent of each resort's electricity requirements must be met through solar power.",
+   "show_evidence": true,
+   "options": [
+    "At least 50 per cent",
+    "Exactly 25 per cent",
+    "Around 75 per cent",
+    "One hundred per cent"
+   ],
+   "answer": 0,
+   "explanation": "The text explicitly states that at least 50 percent of electricity requirements must be met through solar power.",
+   "why_wrong": [
+    "",
+    "The text specifies 50 percent, not 25 percent.",
+    "The text does not mention 75 percent.",
+    "The requirement is 50 percent, not all of it."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "sanctuary",
+   "pronunciation": "/ˈsæŋktʃuəri/",
+   "meaning": "a place of refuge or safety, especially for wildlife",
+   "bengali": "অভয়ারণ্য",
+   "synonyms": [
+    "reserve",
+    "refuge",
+    "shelter"
+   ],
+   "antonyms": [
+    "danger zone",
+    "harm"
+   ],
+   "example": "The government created a new bird sanctuary to protect endangered species.",
+   "original": "The three centres are located within the forest's three wildlife sanctuaries."
+  },
+  {
+   "word": "prohibit",
+   "pronunciation": "/prəˈhɪbɪt/",
+   "meaning": "to officially forbid something by law, rule, or other authority",
+   "bengali": "নিষিদ্ধ করা",
+   "synonyms": [
+    "ban",
+    "forbid",
+    "outlaw"
+   ],
+   "antonyms": [
+    "allow",
+    "permit",
+    "authorize"
+   ],
+   "example": "The school rules prohibit the use of mobile phones during class.",
+   "original": ""
+  },
+  {
+   "word": "ecosystem",
+   "pronunciation": "/ˈiːkəʊsɪstəm/",
+   "meaning": "a biological community of interacting organisms and their physical environment",
+   "bengali": "বাস্তুতন্ত্র",
+   "synonyms": [
+    "habitat",
+    "environment",
+    "biosphere"
+   ],
+   "antonyms": [],
+   "example": "Pollution in the river can damage the delicate aquatic ecosystem.",
+   "original": ""
+  },
+  {
+   "word": "biodiversity",
+   "pronunciation": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "meaning": "the variety of plant and animal life in a particular habitat",
+   "bengali": "জৈব বৈচিত্র্য",
+   "synonyms": [
+    "biological diversity",
+    "ecological variety"
+   ],
+   "antonyms": [],
+   "example": "Rainforests are known for their incredible richness of biodiversity.",
+   "original": "He said greater emphasis should therefore be placed on protecting the forest environment and biodiversity."
+  },
+  {
+   "word": "suspend",
+   "pronunciation": "/səˈspend/",
+   "meaning": "to temporarily stop or disconnect something",
+   "bengali": "স্থগিত করা",
+   "synonyms": [
+    "pause",
+    "halt",
+    "defer"
+   ],
+   "antonyms": [
+    "continue",
+    "resume",
+    "start"
+   ],
+   "example": "The match was forced to suspend due to heavy rain.",
+   "original": ""
+  },
+  {
+   "word": "ecotourism",
+   "pronunciation": "/ˈiːkəʊtʊərɪzəm/",
+   "meaning": "tourism directed towards natural environments, intended to support conservation and observe wildlife",
+   "bengali": "পরিবেশবান্ধব পর্যটন",
+   "synonyms": [
+    "green tourism",
+    "sustainable travel"
+   ],
+   "antonyms": [],
+   "example": "Ecotourism helps local villagers earn an income while preserving nature.",
+   "original": ""
+  }
+ ]
+}

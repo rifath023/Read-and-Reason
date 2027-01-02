@@ -1,0 +1,257 @@
+{
+ "id": "71d996b837fe",
+ "title": "9 killed, 25 injured in Friday's clash in Gopalganj: IGP",
+ "url": "https://www.thedailystar.net/news/news/9-killed-25-injured-yesterdays-clash-gopalganj-igp-4375801",
+ "source": "The Daily Star",
+ "author": "Star Online Report",
+ "published": "2027-01-02T16:08:08+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "The Inspector General of Police reported that nine people died and 25 were injured following a violent clash in Gopalganj between security forces and armed individuals. Authorities blamed banned political activists for orchestrating the unrest and using manipulated social media content to spread false information.",
+ "words": 580,
+ "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/IGP.jpg",
+ "questions": [
+  {
+   "type": "context",
+   "question": "According to the police chief, why are autopsies necessary for the victims?",
+   "evidence": "it would not be possible to determine whose bullets killed the victims without autopsies",
+   "show_evidence": true,
+   "options": [
+    "To identify missing persons reported by families during the curfew",
+    "To determine whose bullets were responsible for the deaths during the violence",
+    "To record the exact time of death for insurance and compensation purposes",
+    "To recover illegal firearms hidden inside the bodies of the victims"
+   ],
+   "answer": 1,
+   "explanation": "The text explicitly states that autopsies are required to figure out whose bullets caused the fatal injuries.",
+   "why_wrong": [
+    "Autopsies determine cause of death, not to identify missing persons.",
+    "",
+    "Insurance and compensation are never mentioned in the article.",
+    "Hidden firearms are not related to performing medical autopsies on victims."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What does the police chief suggest about the videos showing security forces firing indiscriminately?",
+   "evidence": "Videos suggesting that members of the joint forces had fired indiscriminately were fabricated and contained AI-generated audio",
+   "show_evidence": true,
+   "options": [
+    "They were broadcast live on national television during the actual operation.",
+    "They were officially released by the police department to show defensive tactics.",
+    "They are manipulated fabrications that use artificial intelligence to mislead the public.",
+    "They are genuine records captured by independent journalists on the scene."
+   ],
+   "answer": 2,
+   "explanation": "The IGP claims the videos are fake and rely on artificial intelligence to alter sounds and visuals.",
+   "why_wrong": [
+    "There is no mention of them being broadcast live on national television.",
+    "The police chief states they were circulated by fugitive criminals, not released officially.",
+    "",
+    "The text calls them fabricated, meaning they are not genuine records."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'mobilise' mean as used in the article?",
+   "evidence": "the criminals used mosque loudspeakers to mobilise people and surrounded members of the joint forces",
+   "show_evidence": true,
+   "options": [
+    "To provide medical treatment to injured protesters",
+    "To entertain crowds with music and public speeches",
+    "To force individuals to leave their homes permanently",
+    "To assemble and prepare people for collective action"
+   ],
+   "answer": 3,
+   "explanation": "Mobilise means to gather or bring people together for a specific purpose. Synonyms: rally, gather, marshal. Antonyms: disband, scatter. Example: The community worked together to mobilise volunteers for the cleanup.",
+   "why_wrong": [
+    "It has nothing to do with providing medical treatment.",
+    "It refers to organizing people for an action, not entertaining them.",
+    "It means to gather people together, not to force them to leave permanently.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many districts in the southern region have joint forces been deployed across?",
+   "evidence": "joint forces comprising members of the army, BGB, police and Ansar had been deployed across 10 districts in the southern region",
+   "show_evidence": true,
+   "options": [
+    "Ten districts",
+    "Six districts",
+    "Fourteen districts",
+    "Twenty districts"
+   ],
+   "answer": 0,
+   "explanation": "The article states that joint forces were deployed across 10 districts in the southern region.",
+   "why_wrong": [
+    "",
+    "Six was the previously reported death toll, not the number of districts.",
+    "Fourteen is not mentioned anywhere in the passage.",
+    "Twenty is incorrect as the text specifically notes ten districts."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What role did mosque loudspeakers play during the operation according to the police claims?",
+   "evidence": "the criminals used mosque loudspeakers to mobilise people and surrounded members of the joint forces",
+   "show_evidence": true,
+   "options": [
+    "They were used to transmit recorded peace messages from foreign diplomats.",
+    "They were used by local religious leaders to calm down the angry crowds.",
+    "They were used by criminals to gather people and surround security forces.",
+    "They were used by law enforcement to broadcast safety warnings to locals."
+   ],
+   "answer": 2,
+   "explanation": "The text states that criminals used the loudspeakers to gather people and surround members of the joint forces.",
+   "why_wrong": [
+    "Foreign diplomats are not mentioned in relation to the loudspeakers.",
+    "The text notes criminals used them to mobilize people, not calm crowds.",
+    "",
+    "The text says criminals used them, not law enforcement for safety warnings."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Initially, what did local people do regarding the autopsies of the six deceased individuals?",
+   "evidence": "police had made repeated attempts to conduct autopsies, but local people initially refused to allow them",
+   "show_evidence": true,
+   "options": [
+    "They performed the autopsies themselves without police supervision.",
+    "They demanded that foreign doctors examine the victims instead.",
+    "They immediately agreed and helped transport the bodies to the hospital.",
+    "They initially refused to allow police to conduct them."
+   ],
+   "answer": 3,
+   "explanation": "The police chief stated that local residents initially refused to let police perform the autopsies.",
+   "why_wrong": [
+    "There is no mention of locals performing autopsies themselves.",
+    "Foreign doctors are not mentioned in the passage at all.",
+    "They refused at first, rather than agreeing immediately.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Assailant",
+   "pronunciation": "/əˈseɪlənt/",
+   "meaning": "a person who physically attacks another",
+   "bengali": "হামলাকারী",
+   "synonyms": [
+    "attacker",
+    "assaulting party",
+    "mugger"
+   ],
+   "antonyms": [
+    "defender",
+    "victim",
+    "protector"
+   ],
+   "example": "The quick-moving security guards managed to apprehend the assailant before police arrived.",
+   "original": "a clash between joint forces and alleged armed assailants in Tungipara of Gopalganj"
+  },
+  {
+   "word": "Autopsy",
+   "pronunciation": "/ˈɔːtɒpsi/",
+   "meaning": "a post-mortem examination to discover the cause of death",
+   "bengali": "ময়নাতদন্ত",
+   "synonyms": [
+    "post-mortem",
+    "necropsy"
+   ],
+   "antonyms": [],
+   "example": "The medical examiner performed an autopsy to determine exactly how the poison entered the body.",
+   "original": "it would not be possible to determine whose bullets killed the victims without autopsies"
+  },
+  {
+   "word": "Mobilise",
+   "pronunciation": "/ˈməʊbəlaɪz/",
+   "meaning": "to bring people or resources together for a specific action or cause",
+   "bengali": "একত্রিত করা",
+   "synonyms": [
+    "rally",
+    "marshal",
+    "gather"
+   ],
+   "antonyms": [
+    "disband",
+    "scatter",
+    "demobilise"
+   ],
+   "example": "Community leaders worked hard to mobilise volunteers for the neighborhood clean-up campaign.",
+   "original": "the criminals used mosque loudspeakers to mobilise people and surrounded members"
+  },
+  {
+   "word": "Restraint",
+   "pronunciation": "/rɪˈstreɪnt/",
+   "meaning": "discretionary control or moderation, especially in terms of behavior or emotion",
+   "bengali": "সংযম",
+   "synonyms": [
+    "self-control",
+    "moderation",
+    "prudence"
+   ],
+   "antonyms": [
+    "recklessness",
+    "impulsiveness",
+    "abandon"
+   ],
+   "example": "Despite being provoked by the angry crowd, the officer showed remarkable restraint.",
+   "original": "law enforcement personnel showed considerable patience and restraint, firing only warning shots"
+  },
+  {
+   "word": "Fabricated",
+   "pronunciation": "/ˈfæbrɪkeɪtɪd/",
+   "meaning": "invented, falsified, or made up in order to deceive",
+   "bengali": "বানানো বা জাল",
+   "synonyms": [
+    "falsified",
+    "fake",
+    "manufactured"
+   ],
+   "antonyms": [
+    "authentic",
+    "genuine",
+    "real"
+   ],
+   "example": "Investigators proved that the financial reports presented by the manager were entirely fabricated.",
+   "original": "Videos suggesting that members of the joint forces had fired indiscriminately were fabricated"
+  },
+  {
+   "word": "Vandalism",
+   "pronunciation": "/ˈvændəlɪzəm/",
+   "meaning": "action involving deliberate destruction of or damage to public or private property",
+   "bengali": "ভাঙচুর",
+   "synonyms": [
+    "malicious damage",
+    "destruction",
+    "defacement"
+   ],
+   "antonyms": [
+    "construction",
+    "preservation",
+    "repair"
+   ],
+   "example": "Police increased night patrols in the neighborhood to prevent further acts of vandalism.",
+   "original": "including attacks on Tungipara and Muksudpur police stations, looting firearms, arson, vandalism"
+  },
+  {
+   "word": "Fugitive",
+   "pronunciation": "/ˈfjuːdʒətɪv/",
+   "meaning": "a person who has escaped from a place or is in hiding to avoid arrest",
+   "bengali": "পলাতক",
+   "synonyms": [
+    "runaway",
+    "escapee",
+    "wanted person"
+   ],
+   "antonyms": [
+    "captive",
+    "prisoner"
+   ],
+   "example": "The fugitive spent months hiding in the mountains before finally surrendering to the authorities.",
+   "original": "most of the clips shared through the accounts of fugitive criminals were old"
+  }
+ ]
+}
