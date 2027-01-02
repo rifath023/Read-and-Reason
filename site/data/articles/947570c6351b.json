@@ -1,0 +1,222 @@
+{
+ "id": "947570c6351b",
+ "title": "20 injured in clash over land dispute in Kushtia",
+ "url": "https://www.tbsnews.net/bangladesh/20-injured-clash-over-land-dispute-kushtia-1649111",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2027-01-02T00:25:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A violent confrontation erupted in Kushtia between two local groups fighting over a piece of ancestral land, leaving twenty people injured and several homes damaged. Law enforcement personnel quickly intervened to restore order, though no formal complaints have been lodged yet.",
+ "words": 287,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/02/kushtia-clash.png",
+ "questions": [
+  {
+   "type": "context",
+   "question": "Based on the text, why did Rashedul Islam's family reclaim the land recently?",
+   "evidence": "Following the political changeover in August, Rashedul's family reclaimed their ancestral property.",
+   "show_evidence": true,
+   "options": [
+    "They bought the land legally from the government in August.",
+    "Kalu Member gave the land back voluntarily after a village meeting.",
+    "They won a court case against the local administration.",
+    "A political changeover in August allowed them to take back property they previously lost."
+   ],
+   "answer": 3,
+   "explanation": "The text explains that after a political changeover in August, the family took back the land that had been forcibly grabbed from them earlier.",
+   "why_wrong": [
+    "The text states the land was ancestral property previously grabbed, not newly purchased from the government.",
+    "The text states the land was reoccupied through an unprovoked attack by Kalu Member's group, not returned voluntarily.",
+    "There is no mention of a court case in the provided article.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the current situation in Niyamatbaria village after police intervention?",
+   "evidence": "The situation in the area is currently calm and normal",
+   "show_evidence": true,
+   "options": [
+    "Another violent clash has already started between the factions.",
+    "Police presence has restored peace and the area is stable for now.",
+    "The village remains empty because all residents fled.",
+    "All villagers have filed formal complaints against each other."
+   ],
+   "answer": 1,
+   "explanation": "The police officer stated that officers reached the spot and restored order, making the situation calm and normal.",
+   "why_wrong": [
+    "The text says the situation is currently calm, contradicting the idea of an ongoing clash.",
+    "",
+    "The text does not mention residents fleeing the village entirely.",
+    "The text explicitly states that no written complaints have been filed by either side yet."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'vandalized' mean in the context of the article?",
+   "evidence": "Several houses were also vandalized during the hour-long clash.",
+   "show_evidence": true,
+   "options": [
+    "Built new rooms onto existing properties",
+    "Cleaned and painted thoroughly",
+    "Sold to new owners legally",
+    "Damaged or destroyed deliberately"
+   ],
+   "answer": 3,
+   "explanation": "Vandalized means to deliberately damage or destroy public or private property. Synonyms include damaged, wrecked, and destroyed. Example: Some hooligans vandalized the park benches.",
+   "why_wrong": [
+    "The text describes houses being destroyed or damaged during a violent clash, not newly built.",
+    "Cleaning and painting is the opposite of the destructive action described in a violent clash.",
+    "Selling property is a legal transaction, whereas vandalizing involves destruction during a conflict.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "How many people were reported injured in total during the clash?",
+   "evidence": "At least 20 people, including women, were injured-three of them critically-in a violent clash",
+   "show_evidence": true,
+   "options": [
+    "No one was injured",
+    "Exactly 3 people",
+    "Around 40 people",
+    "At least 20 people"
+   ],
+   "answer": 3,
+   "explanation": "The opening sentence of the article clearly states that at least 20 people were injured.",
+   "why_wrong": [
+    "The article explicitly mentions that numerous individuals sustained injuries.",
+    "Three is the number of critically injured people, not the total number.",
+    "The text specifies 20 people, not 40.",
+    ""
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What action have the police taken regarding formal complaints so far?",
+   "evidence": "The OC added that no written complaints have been filed by either side, assuring that legal action will be taken upon receiving formal complaints.",
+   "show_evidence": true,
+   "options": [
+    "No written complaints have been filed yet, but legal action will follow formal complaints.",
+    "They have already arrested all the leaders without any complaints.",
+    "They have filed charges against the hospital authorities.",
+    "They have closed the case because nobody wants to talk."
+   ],
+   "answer": 0,
+   "explanation": "The Officer-in-Charge stated that no written complaints have been filed yet, but legal action will be taken once formal complaints are received.",
+   "why_wrong": [
+    "",
+    "The text states no written complaints have been filed and does not mention arresting all leaders immediately.",
+    "There is no mention of charges against hospital authorities, who only provided medical care.",
+    "The police have not closed the case; they are waiting for formal complaints."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "clash",
+   "pronunciation": "/klæʃ/",
+   "meaning": "a violent confrontation or argument",
+   "bengali": "সংঘর্ষ",
+   "synonyms": [
+    "conflict",
+    "fight",
+    "encounter"
+   ],
+   "antonyms": [
+    "agreement",
+    "peace",
+    "harmony"
+   ],
+   "example": "The two rival groups engaged in a severe clash over the boundary line.",
+   "original": "At least 20 people, including women, were injured-three of them critically-in a violent clash between two rival groups"
+  },
+  {
+   "word": "vandalize",
+   "pronunciation": "/ˈvændəlaɪz/",
+   "meaning": "to deliberately destroy or damage property",
+   "bengali": "ভাঙচুর করা",
+   "synonyms": [
+    "damage",
+    "destroy",
+    "wreck"
+   ],
+   "antonyms": [
+    "repair",
+    "protect",
+    "fix"
+   ],
+   "example": "Miscreants tried to vandalize the public bus during the strike.",
+   "original": "Several houses were also vandalized during the hour-long clash."
+  },
+  {
+   "word": "ancestral",
+   "pronunciation": "/ænˈsɛstrəl/",
+   "meaning": "inherited from or belonging to one's ancestors",
+   "bengali": "পৈত্রিক",
+   "synonyms": [
+    "hereditary",
+    "patriarchal"
+   ],
+   "antonyms": [
+    "acquired",
+    "new"
+   ],
+   "example": "They decided to protect their ancestral home from illegal grabbers.",
+   "original": "A dispute had been brewing between two local factions over the possession of a piece of ancestral land"
+  },
+  {
+   "word": "reclaim",
+   "pronunciation": "/rɪˈkleɪm/",
+   "meaning": "to retrieve or get back something that was lost or taken",
+   "bengali": "পুনরুদ্ধার করা",
+   "synonyms": [
+    "recover",
+    "retrieve",
+    "reobtain"
+   ],
+   "antonyms": [
+    "surrender",
+    "lose",
+    "yield"
+   ],
+   "example": "The villagers worked hard to reclaim their stolen cattle.",
+   "original": "Following the political changeover in August, Rashedul's family reclaimed their ancestral property."
+  },
+  {
+   "word": "unprovoked",
+   "pronunciation": "/ʌnprəˈvoʊkt/",
+   "meaning": "not caused by anything done or said beforehand",
+   "bengali": "উসকানিমূলক নয় / বিনা কারণে",
+   "synonyms": [
+    "gratuitous",
+    "wanton",
+    " causeless"
+   ],
+   "antonyms": [
+    "provoked",
+    "justified"
+   ],
+   "example": "The stray dog made an unprovoked attack on the passerby.",
+   "original": ""
+  },
+  {
+   "word": "assure",
+   "pronunciation": "/əˈʃʊr/",
+   "meaning": "to tell someone something positively to dispel any doubts",
+   "bengali": "নিশ্চিত করা",
+   "synonyms": [
+    "promise",
+    "guarantee",
+    "pledge"
+   ],
+   "antonyms": [
+    "doubt",
+    "deny",
+    "warn"
+   ],
+   "example": "The teacher tried to assure the students before the final examination.",
+   "original": "assuring that legal action will be taken upon receiving formal complaints."
+  }
+ ]
+}

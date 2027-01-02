@@ -1,0 +1,276 @@
+{
+ "id": "dc39b8a1f469",
+ "title": "Another struggle may be needed to fulfil July Uprising's aspirations: Porwar",
+ "url": "https://www.tbsnews.net/bangladesh/politics/another-struggle-may-be-needed-fulfil-july-uprisings-aspirations-porwar-1649116",
+ "source": "The Business Standard",
+ "author": "UNB",
+ "published": "2027-01-02T00:30:00+06:00",
+ "category": "National Affairs",
+ "difficulty": "Intermediate",
+ "summary": "A senior political leader in Bangladesh recently commented on the unfulfilled goals of a major past movement and outlined demands for an upcoming national rally. He discussed issues related to public safety, economic pressure, and the need for national unity.",
+ "words": 347,
+ "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2027/01/02/porwar.png",
+ "questions": [
+  {
+   "type": "main_idea",
+   "question": "What is the primary message conveyed by the Jamaat leader regarding the current state of the country?",
+   "evidence": "the aspirations of the July mass uprising had yet to be fulfilled, warning that another struggle might be necessary",
+   "show_evidence": true,
+   "options": [
+    "The upcoming national rally at Suhrawardy Udyan will focus exclusively on cultural events.",
+    "People are enjoying complete peace and relief following the departure of corrupt elements.",
+    "Further struggle might be required because the goals of the July uprising remain unmet.",
+    "The government has successfully fulfilled all the promises made during the mass uprising."
+   ],
+   "answer": 2,
+   "explanation": "The article highlights that despite the passage of time, the hopes of the July uprising are unfulfilled, and another struggle may be needed to achieve a just society.",
+   "why_wrong": [
+    "The text mentions the rally will focus on implementing the people's verdict in the referendum, not cultural events.",
+    "The text states that people have yet to find relief in their lives.",
+    "",
+    "This contradicts the text, which states the aspirations are unfulfilled."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "Based on the article, what will be the primary demand at the upcoming national rally?",
+   "evidence": "implementing the people's verdict in the referendum, based on the July National Charter, would be the rally's main demand.",
+   "show_evidence": true,
+   "options": [
+    "Reserving separate seating areas for women traveling from different parts of the country",
+    "Recovering illegal firearms and restoring law and order across the capital city",
+    "Lowering the prices of daily commodities for low-income citizens immediately",
+    "Implementing the people's verdict in the referendum based on the July National Charter"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly states that the main demand of the rally is implementing the people's verdict in the referendum based on the July National Charter.",
+   "why_wrong": [
+    "While a separate area is reserved for women, it is an arrangement rather than the main demand of the rally.",
+    "While restoring law and order is called for, the specific main demand mentioned for the rally is the referendum verdict.",
+    "While rising costs are a concern, this is not stated as the main demand of the rally.",
+    ""
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the public's current economic situation from the leader's remarks?",
+   "evidence": "soaring commodity prices had made life increasingly difficult for low-income people.",
+   "show_evidence": true,
+   "options": [
+    "Citizens are experiencing financial ease due to the removal of corrupt elements.",
+    "Low-income people are facing severe hardships because of high living costs.",
+    "The cost of living has decreased significantly since the departure of fascists.",
+    "Financial relief has finally reached every corner of the country."
+   ],
+   "answer": 1,
+   "explanation": "The text notes soaring commodity prices and mentions that people have yet to find relief, indicating hardship for those with low incomes.",
+   "why_wrong": [
+    "The text explicitly says people have yet to find relief.",
+    "",
+    "The text says prices are soaring, meaning they have increased.",
+    "This contradicts the statement that people have yet to find relief in their lives."
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "What does the phrase 'hegemonic forces' imply in the context of the leader's call for national unity?",
+   "evidence": "stressing the need for national unity against what he described as hegemonic forces and the resurgence of fascism.",
+   "show_evidence": true,
+   "options": [
+    "Dominant or ruling groups attempting to exert oppressive control over others",
+    "Peaceful community workers organizing public gatherings and rallies",
+    "Low-income citizens struggling with the rising cost of everyday goods",
+    "Friendly international organizations providing financial assistance to the country"
+   ],
+   "answer": 0,
+   "explanation": "In this context, hegemonic forces are linked with fascism and the need for resistance, implying dominant, oppressive groups exerting control.",
+   "why_wrong": [
+    "",
+    "Community workers organizing rallies are not described as oppressive forces.",
+    "Low-income citizens are victims of high prices, not dominating forces.",
+    "The text pairs it with fascism, meaning it refers to oppressive groups, not friendly helpers."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word 'aspirations' mean as used in the opening sentence of the article?",
+   "evidence": "the aspirations of the July mass uprising had yet to be fulfilled",
+   "show_evidence": true,
+   "options": [
+    "Physical injuries suffered during protests",
+    "Official documents signed by political leaders",
+    "Strong hopes, aims, or ambitions for the future",
+    "Financial debts accumulated over a period"
+   ],
+   "answer": 2,
+   "explanation": "Aspirations means strong desires or hopes to achieve something. Synonyms include goals, dreams, and wishes. Example: Her aspiration is to become a doctor.",
+   "why_wrong": [
+    "Aspirations refer to goals, not injuries.",
+    "Documents are not aspirations.",
+    "",
+    "Debts are unrelated to personal or political hopes."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "Who is scheduled to preside over the national rally at Suhrawardy Udyan?",
+   "evidence": "Porwar said Jamaat Ameer Dr Shafiqur Rahman would preside over Saturday's rally",
+   "show_evidence": true,
+   "options": [
+    "Dr Shafiqur Rahman",
+    "A local police commissioner",
+    "A representative from the referendum committee",
+    "Mia Golam Porwar"
+   ],
+   "answer": 0,
+   "explanation": "The text directly states that Jamaat Ameer Dr Shafiqur Rahman will preside over Saturday's rally.",
+   "why_wrong": [
+    "",
+    "Police commissioners are not mentioned as presiding over the event.",
+    "Referendum committee representatives are not mentioned in this context.",
+    "Porwar is the Secretary General who made the remarks, not the person presiding over the rally."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "At what time is the rally officially set to begin on Saturday?",
+   "evidence": "The rally will officially begin at 2 pm and continue until 4 pm.",
+   "show_evidence": true,
+   "options": [
+    "12 pm",
+    "4 pm",
+    "10 am",
+    "2 pm"
+   ],
+   "answer": 3,
+   "explanation": "The article explicitly mentions that the rally will officially begin at 2 pm.",
+   "why_wrong": [
+    "This is incorrect according to the specified schedule.",
+    "4 pm is the scheduled ending time, not the start time.",
+    "This is incorrect; the rally starts later in the day.",
+    ""
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "Aspirations",
+   "pronunciation": "/ˌæspəˈreɪʃnz/",
+   "meaning": "Hopes or ambitions of achieving something.",
+   "bengali": "আকাঙ্ক্ষা",
+   "synonyms": [
+    "goals",
+    "ambitions",
+    "desires"
+   ],
+   "antonyms": [
+    "apathy",
+    "indifference"
+   ],
+   "example": "His lifelong aspiration was to write a bestselling novel.",
+   "original": "the aspirations of the July mass uprising had yet to be fulfilled"
+  },
+  {
+   "word": "Entrusted",
+   "pronunciation": "/ɪnˈtrʌstɪd/",
+   "meaning": "Assigned the responsibility of doing something.",
+   "bengali": "ন্যস্ত করা",
+   "synonyms": [
+    "assigned",
+    "charged",
+    "confided"
+   ],
+   "antonyms": [
+    "deprived",
+    "taken away"
+   ],
+   "example": "She was entrusted with the care of the company funds.",
+   "original": "responsibility of governing the country was entrusted to those currently in power"
+  },
+  {
+   "word": "Hegemonic",
+   "pronunciation": "/hɪˈdʒɛmɒnɪk/",
+   "meaning": "Ruling or dominant in a political or social context.",
+   "bengali": "প্রভাবশালী বা কতৃত্ববাদী",
+   "synonyms": [
+    "dominant",
+    "ruling",
+    "supreme"
+   ],
+   "antonyms": [
+    "subordinate",
+    "powerless"
+   ],
+   "example": "The citizens protested against the hegemonic control of the monopoly.",
+   "original": "national unity against what he described as hegemonic forces"
+  },
+  {
+   "word": "Resurgence",
+   "pronunciation": "/rɪˈsɜːdʒəns/",
+   "meaning": "An increase or revival after a period of little activity.",
+   "bengali": "পুনরুত্থান",
+   "synonyms": [
+    "revival",
+    "comeback",
+    "renewal"
+   ],
+   "antonyms": [
+    "decline",
+    "vanishing"
+   ],
+   "example": "There has been a resurgence of interest in traditional art forms.",
+   "original": "resurgence of fascism"
+  },
+  {
+   "word": "Plunderers",
+   "pronunciation": "/ˈplʌndərərz/",
+   "meaning": "People who steal goods using force, typically in times of civil unrest.",
+   "bengali": "লুটেরা",
+   "synonyms": [
+    "looters",
+    "thieves",
+    "pillagers"
+   ],
+   "antonyms": [
+    "protectors",
+    "guardians"
+   ],
+   "example": "The historic museum was attacked by ruthless plunderers.",
+   "original": "Despite the departure of fascists, plunderers, and corrupt elements"
+  },
+  {
+   "word": "Preside",
+   "pronunciation": "/prɪˈzaɪd/",
+   "meaning": "Be in charge of a meeting or gathering.",
+   "bengali": "সভাপত্বি করা",
+   "synonyms": [
+    "chair",
+    "lead",
+    "supervise"
+   ],
+   "antonyms": [
+    "follow",
+    "obey"
+   ],
+   "example": "The mayor will preside over the annual city meeting.",
+   "original": "Jamaat Ameer Dr Shafiqur Rahman would preside over Saturday's rally"
+  },
+  {
+   "word": "Disruption",
+   "pronunciation": "/dɪsˈrʌpʃn/",
+   "meaning": "Disturbance or problem that interrupts an event or activity.",
+   "bengali": "বিঘ্ন বা ব্যাঘাত",
+   "synonyms": [
+    "disturbance",
+    "interruption",
+    "turmoil"
+   ],
+   "antonyms": [
+    "continuity",
+    "peace"
+   ],
+   "example": "The heavy rain caused a brief disruption in the outdoor concert.",
+   "original": "cause traffic congestion and temporary disruption to normal life"
+  }
+ ]
+}

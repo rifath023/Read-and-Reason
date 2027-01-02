@@ -1,0 +1,239 @@
+{
+ "id": "c953692defc9",
+ "title": "Tackling fiscal pressures from debt buildup high priority",
+ "url": "https://thefinancialexpress.com.bd/economy/tackling-fiscal-pressures-from-debt-buildup-high-priority",
+ "source": "The Financial Express",
+ "author": null,
+ "published": "2027-01-01T18:33:26+00:00",
+ "category": "Economy",
+ "difficulty": "Intermediate",
+ "summary": "Bangladesh faces rising external debts and changing fiscal cycles to address weather-related implementation delays. The upcoming budget focuses on social safety nets, human resource development, and managing economic pressures while experts advise addressing structural bureaucratic issues.",
+ "words": 543,
+ "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188012/tackling-fiscal.jpg",
+ "questions": [
+  {
+   "type": "factual",
+   "question": "Why is the government changing the fiscal year cycle from July-June to an April-March period?",
+   "evidence": "The pivot is happening to help avoid public works spill into the monsoon in July-August period which causes implementation delay, quality compromise, and public hardship.",
+   "show_evidence": true,
+   "options": [
+    "To ensure that public works projects do not coincide with the heavy monsoon rains in July and August",
+    "To reduce the total external debt amount from over one hundred billion dollars down to thirty-eight billion",
+    "To increase the total duration of the upcoming budget year from twelve months to eighteen months",
+    "To align the national financial calendar with the traditional agricultural harvesting seasons of winter"
+   ],
+   "answer": 0,
+   "explanation": "The text clearly states the pivot avoids public works spilling into the monsoon period in July-August, preventing delays, quality compromises, and public hardship.",
+   "why_wrong": [
+    "",
+    "The fiscal calendar change is unrelated to directly reducing the absolute external debt figure.",
+    "The upcoming budget will actually be shortened to nine months, not increased.",
+    "The text specifies avoiding the monsoon period for public works, not aligning with harvest seasons."
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "question": "What does the word \"pivot\" most closely mean in the context of the passage?",
+   "evidence": "The pivot is happening to help avoid public works spill into the monsoon in July-August period",
+   "show_evidence": true,
+   "options": [
+    "A sudden reversal or turning shift in policy or direction",
+    "A permanent cancellation of all ongoing infrastructure programs",
+    "An accidental delay caused by unexpected weather patterns",
+    "A physical rotation of heavy machinery on a construction site"
+   ],
+   "answer": 0,
+   "explanation": "In this context, pivot means a turning point or a shift in policy, specifically changing the fiscal year cycle. Meaning: a turning point or policy shift. Synonyms: transition, shift, change. Antonym: stagnation. Example sentence: The company made a strategic pivot toward renewable energy sources.",
+   "why_wrong": [
+    "",
+    "It is a restructuring of the cycle, not a cancellation of programs.",
+    "An accidental delay is a consequence the shift tries to avoid, not the definition of the word.",
+    "It refers to a policy adjustment, not mechanical rotation."
+   ]
+  },
+  {
+   "type": "context",
+   "question": "According to Dr Zahid Hussain, what underlying issues might prevent the new fiscal year cycle from improving budget implementation?",
+   "evidence": "A lack of project-implementation readiness, lengthy procurement process, and various bureaucratic tangles are behind that",
+   "show_evidence": true,
+   "options": [
+    "Bureaucratic tangles, procurement delays, and poor project-implementation readiness",
+    "Severe opposition from private investors against the democratisation of the economy",
+    "Unfavorable international trade agreements signed with Middle Eastern countries",
+    "An immediate shortage of agricultural workers caused by rapid urbanization"
+   ],
+   "answer": 0,
+   "explanation": "Dr Hussain notes that weather is not the only factor; lack of readiness, lengthy procurement, and bureaucratic tangles stall progress even for good projects.",
+   "why_wrong": [
+    "",
+    "Private investment and economic democratization are supported by officials, not cited as roadblocks by the expert.",
+    "Middle Eastern conflicts are mentioned in relation to energy subsidies, not budget implementation readiness.",
+    "Urbanization and agricultural worker shortages are not cited as reasons for implementation stalls."
+   ]
+  },
+  {
+   "type": "inference",
+   "question": "What can be inferred about the impact of the Middle Eastern conflict on Bangladesh's economy based on the text?",
+   "evidence": "as mounted subsidy pressure has nearly destabilised the country's economy and is drying up funds for carrying out development works.",
+   "show_evidence": true,
+   "options": [
+    "It has completely halted all foreign debt disbursements from international financial institutions",
+    "It has required the immediate creation of family cards and farmer cards for rural households",
+    "It has forced the government to abandon its plans for women's education and technical training",
+    "It has created heavy subsidy pressures that threaten economic stability and reduce funds for development"
+   ],
+   "answer": 3,
+   "explanation": "The text explicitly links the conflict in the Middle East to mounted subsidy pressures that have nearly destabilized the economy and drained development funds.",
+   "why_wrong": [
+    "External debt repayments and disbursements are discussed separately from the Middle Eastern conflict.",
+    "Family and farmer cards are part of social safety net expansions, not directly caused by the conflict.",
+    "Women's education and technical training remain stated budgetary priorities.",
+    ""
+   ]
+  },
+  {
+   "type": "sentence",
+   "question": "How does the author describe the relationship between external debt repayments and fresh loan disbursements during the specified months?",
+   "evidence": "repayments outpaced fresh loan disbursements by $670 million during July-November of FY2026-27.",
+   "show_evidence": true,
+   "options": [
+    "External debt remained frozen at the exact same level as recorded in 2015",
+    "Loan repayments exceeded the amount of new loan disbursements received",
+    "Fresh loan disbursements were significantly higher than total external debt repayments",
+    "Loan repayments and fresh disbursements remained completely balanced at zero"
+   ],
+   "answer": 1,
+   "explanation": "The phrase \"repayments outpaced fresh loan disbursements\" means that the money paid out for debts was greater than the new loans coming in.",
+   "why_wrong": [
+    "External debt nearly tripled from 2015, so it was not frozen.",
+    "",
+    "This is the exact opposite of what \"outpaced\" means in this context.",
+    "The text explicitly gives a specific deficit figure of $670 million, showing they were not balanced."
+   ]
+  },
+  {
+   "type": "factual",
+   "question": "What specific adjustment will be made to the 2027-28 fiscal year to transition to the new financial cycle?",
+   "evidence": "To introduce the new cycle, the fiscal year 2027-28 will be shortened to nine months instead of 12 months.",
+   "show_evidence": true,
+   "options": [
+    "It will remain a standard twelve-month period starting in July",
+    "It will be extended to fifteen months to cover the monsoon gap",
+    "It will be shortened to a duration of nine months instead of twelve",
+    "It will be divided into four distinct quarters of equal length"
+   ],
+   "answer": 2,
+   "explanation": "The text explicitly states that the 2027-28 fiscal year will be shortened to nine months to accommodate the transition.",
+   "why_wrong": [
+    "It will not remain a standard twelve-month period for that specific year.",
+    "The text states it will be shortened, not extended.",
+    "",
+    "Dividing into quarters is not mentioned as the method for transitioning the fiscal year length."
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "outpace",
+   "pronunciation": "/aʊtˈpeɪs/",
+   "meaning": "to go faster, grow quicker, or surpass something else in amount or progress",
+   "bengali": "গতিতে ছাড়িয়ে যাওয়া",
+   "synonyms": [
+    "surpass",
+    "exceed",
+    "outstrip"
+   ],
+   "antonyms": [
+    "lag",
+    "fall behind"
+   ],
+   "example": "Demand for renewable energy continues to outpace current production capacity.",
+   "original": "And repayments outpaced fresh loan disbursements by $670 million during July-November of FY2026-27."
+  },
+  {
+   "word": "pivot",
+   "pronunciation": "/ˈpɪvət/",
+   "meaning": "a turning point or a sudden shift in policy, strategy, or direction",
+   "bengali": "দিক পরিবর্তন",
+   "synonyms": [
+    "shift",
+    "transition",
+    "turn"
+   ],
+   "antonyms": [
+    "stagnation",
+    "immobilization"
+   ],
+   "example": "The company made a strategic pivot toward digital-first marketing services.",
+   "original": "The pivot is happening to help avoid public works spill into the monsoon in July-August period"
+  },
+  {
+   "word": "resilience",
+   "pronunciation": "/rɪˈzɪliəns/",
+   "meaning": "the capacity to recover quickly from difficulties or withstand adverse conditions",
+   "bengali": "সহনশীলতা",
+   "synonyms": [
+    "adaptability",
+    "flexibility",
+    "fortitude"
+   ],
+   "antonyms": [
+    "fragility",
+    "vulnerability"
+   ],
+   "example": "Building community resilience is essential for coping with frequent natural disasters.",
+   "original": "agriculture and food security, developing transportation systems, canal- excavation programmes and climate resilience will remain budgetary priority dos."
+  },
+  {
+   "word": "deregulation",
+   "pronunciation": "/diːˌreɡjuˈleɪʃn/",
+   "meaning": "the reduction or elimination of government rules and restrictions in a particular industry",
+   "bengali": "নিয়ন্ত্রণমুক্তি",
+   "synonyms": [
+    "liberalization",
+    "freeing"
+   ],
+   "antonyms": [
+    "regulation",
+    "control"
+   ],
+   "example": "Further deregulation of the telecommunications sector encouraged new startup businesses.",
+   "original": "A measure is planned for strengthening \"democratisation of the economy\" by encouraging private investment and expanding deregulation initiatives."
+  },
+  {
+   "word": "stagnant",
+   "pronunciation": "/ˈstæɡnənt/",
+   "meaning": "showing no activity, growth, or development; remaining dull and motionless",
+   "bengali": "স্থবির",
+   "synonyms": [
+    "inactive",
+    "static",
+    "sluggish"
+   ],
+   "antonyms": [
+    "growing",
+    "dynamic",
+    "flourishing"
+   ],
+   "example": "Workers grew frustrated as wages remained stagnant despite rising living costs.",
+   "original": "ordinary people have no alternative but to depend on that during the \"high inflation, low real wages, and stagnant employment--kind of situation\"."
+  },
+  {
+   "word": "procurement",
+   "pronunciation": "/prəˈkjʊərmənt/",
+   "meaning": "the action of obtaining or purchasing supplies, services, or goods, especially for business or government use",
+   "bengali": "ক্রয় বা সংগ্রহ",
+   "synonyms": [
+    "purchasing",
+    "acquisition",
+    "sourcing"
+   ],
+   "antonyms": [
+    "disposal",
+    "loss"
+   ],
+   "example": "The government streamlined its procurement process to speed up infrastructure projects.",
+   "original": "A lack of project-implementation readiness, lengthy procurement process, and various bureaucratic tangles are behind that"
+  }
+ ]
+}
